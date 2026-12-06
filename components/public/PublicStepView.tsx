@@ -118,14 +118,17 @@ export function PublicStepView({ p, m }: { p: PublicStep; m: PublicModel }) {
       {papers.length > 0 ? (
         <section className="space-y-2">
           <SectionHeading icon="document">関係する紙</SectionHeading>
-          <ul className="grid grid-cols-1 gap-2 min-[360px]:grid-cols-2 sm:grid-cols-3">
+          {/* 1枚ずつ、絵と名前の下に「どうするか」の文章を幅いっぱいで置く（2列に並べると、文章が細くなって縦長になる） */}
+          <ul className="space-y-2">
             {papers.map((d) => {
               const issuer = (d.issued_by ?? (/^\d{5}$/.test(d.region_code ?? "") ? "ward" : "other")) as Issuer;
               return (
-                <li key={d.id} className="card card-quiet flex flex-col items-center gap-1 p-3 text-center">
-                  <PaperIllustration variant={paperVariantOf(d)} issuer={issuer} />
-                  <span className="text-base leading-snug font-bold text-ink">{d.name}</span>
-                  {d.what_to_do ? <span className="text-sm text-slate-600">{d.what_to_do}</span> : null}
+                <li key={d.id} className="card card-quiet space-y-2 p-4">
+                  <span className="flex items-center gap-3">
+                    <span className="shrink-0"><PaperIllustration variant={paperVariantOf(d)} issuer={issuer} className="h-16 w-14" /></span>
+                    <span className="min-w-0 text-base leading-snug font-bold text-ink">{d.name}</span>
+                  </span>
+                  {d.what_to_do ? <span className="block text-base text-slate-600">{d.what_to_do}</span> : null}
                 </li>
               );
             })}
