@@ -49,7 +49,10 @@ export function requestServiceProblem(s: typeof REQUEST_SERVICE = REQUEST_SERVIC
  * - 案内だけ（support_only）のとき: 手続きのあるところすべて（2026-12-07 運営者の指示「アクションが必要なところ全てに置いて」）。
  *   日本語が難しい人は、受診や面接の予約でも手が止まる。病院のおすすめはしない（/request の「できないこと」に書いてある）。
  * - 書類を作る形（partner・licensed）のとき: 書類を出す手続き（申請・届・免除・登録…）だけ。医療機関が相手の手続きには出さない。
- * どちらの形でも、「病院と締切」の画面（/hospitals）には置かない（病院の情報の画面に、サービスの案内を置かない。設計原則8）。
+ * 「病院と締切」の画面（/hospitals）と、流産・死産のときの画面には、案内だけ（無料）のあいだだけ出す（requestShown の freeOnly）。
+ * 2026-12-07 運営者の指示「病院と締切のボタンの間にも相談ボタンを置いて。すべて反映して」。
+ * 相談は運営自身の無料の案内で、広告・製品ではない（設計原則8の「病院情報の画面に広告・製品を置かない」は変えない。病院のおすすめもしない）。
+ * 有料の形（partner・licensed）に変えたら、この2か所からは自動で消える。
  */
 export function requestable(step: { title: string; deadline_base?: string | null }, targets: readonly string[], mode: RequestMode = REQUEST_SERVICE.mode): boolean {
   if (mode === "support_only") return true;
@@ -58,20 +61,27 @@ export function requestable(step: { title: string; deadline_base?: string | null
   return /申請|届|免除|減額|軽減|加入|登録|書類|請求/.test(step.title);
 }
 
+/** 無料のあいだだけ出す場所（病院と締切の画面・流産や死産のときの画面）か、いつも出す場所か */
+export const requestShown = (o: { freeOnly?: boolean }, s: { enabled: boolean; mode: RequestMode } = REQUEST_SERVICE) => s.enabled && (!o.freeOnly || s.mode === "support_only");
+
 /**
  * 受付の画面の場所。日本語は /request、ほかの言語は /<lang>/request。
- * 手続きの id と区のコードだけを渡す（題名は渡さない＝URLの文字をそのまま画面に出さない）
+ * 手続きの id と区のコードだけを渡す（題名は渡さない＝URLの文字をそのまま画面に出さない）。
+ * about = "booking": 「病院と締切」の画面から。分娩予約の手続き（期限が施設ごとの手続き）の相談として開く
  */
-export const requestHref = (stepId?: string | null, regionCode?: string | null, lang: Lang = "ja") => {
-  const q = new URLSearchParams({ ...(stepId ? { step: stepId } : {}), ...(regionCode ? { region: regionCode } : {}) }).toString();
+export const requestHref = (stepId?: string | null, regionCode?: string | null, lang: Lang = "ja", about?: "booking" | null) => {
+  const q = new URLSearchParams({ ...(stepId ? { step: stepId } : {}), ...(!stepId && about ? { about } : {}), ...(regionCode ? { region: regionCode } : {}) }).toString();
   return `${lang === "ja" ? "" : `/${lang}`}/request${q ? `?${q}` : ""}`;
 };
 
-/** 相談のメール（件名と本文のひな形。言語ごと）。氏名・住所・マイナンバーの欄は作らない */
-export function requestMailto(contact: string, o: { title?: string | null; regionName?: string | null; lang?: Lang }): string {
+/**
+ * 相談のメール（件名と本文のひな形。言語ごと）。氏名・住所・マイナンバーの欄は作らない。
+ * loss: 流産・死産のあとの手続きの相談。「出産予定日」をたずねる行は出さない（つらい人に、予定日を書かせない）
+ */
+export function requestMailto(contact: string, o: { title?: string | null; regionName?: string | null; lang?: Lang; loss?: boolean }): string {
   const m = REQUEST_TEXT[o.lang ?? "ja"].mail;
   const region = (o.regionName ?? "").replace(/^東京都/, "");
-  const body = [m.intro, "", `${m.procedure}${o.title ?? ""}`, `${m.ward}${region}`, m.due, m.trouble, "", m.note].join("\n");
+  const body = [m.intro, "", `${m.procedure}${o.title ?? ""}`, `${m.ward}${region}`, ...(o.loss ? [] : [m.due]), m.trouble, "", m.note].join("\n");
   return `mailto:${contact}?subject=${encodeURIComponent(m.subject(o.title ?? null, region))}&body=${encodeURIComponent(body)}`;
 }
 

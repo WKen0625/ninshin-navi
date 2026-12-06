@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import type { Lang } from "@/lib/i18n";
-import { REQUEST_SERVICE, requestable, requestButtonLabel, requestHref, requestLangOf } from "@/lib/request-service";
+import { requestable, requestButtonLabel, requestHref, requestLangOf, requestShown } from "@/lib/request-service";
 import { Icon } from "./Icon";
 
 /**
@@ -25,13 +25,14 @@ export function useRequestLang(fixed?: Lang): Lang {
  * - button: 枠線のボタン（次にやること・公開ページ・コラムの最後）
  * - row: カードの下の1行（このあとの手続き・助成金Navi）
  * - link: 文の中・開閉の中のリンク
- * 「病院と締切」の画面（/hospitals）には置かない（設計原則8）。
+ * freeOnly: 「病院と締切」の画面と、流産・死産のときの画面で使う。案内だけ（無料）のあいだだけ出る（lib/request-service.ts の requestShown）。
+ * about="booking": 「病院と締切」の画面から。分娩予約の相談として受付を開く。
  */
-export function RequestLink({ step, targets = [], regionCode, variant = "link", lang: fixed, className = "" }: { step?: { id: string; title: string; deadline_base?: string | null } | null; targets?: readonly string[]; regionCode?: string | null; variant?: "button" | "row" | "link"; lang?: Lang; className?: string }) {
+export function RequestLink({ step, targets = [], regionCode, variant = "link", lang: fixed, className = "", freeOnly = false, about }: { step?: { id: string; title: string; deadline_base?: string | null } | null; targets?: readonly string[]; regionCode?: string | null; variant?: "button" | "row" | "link"; lang?: Lang; className?: string; freeOnly?: boolean; about?: "booking" }) {
   const lang = useRequestLang(fixed);
-  if (!REQUEST_SERVICE.enabled) return null;
+  if (!requestShown({ freeOnly })) return null;
   if (step && !requestable(step, targets)) return null;
-  const href = requestHref(step?.id, regionCode, lang);
+  const href = requestHref(step?.id, regionCode, lang, about);
   const label = requestButtonLabel(lang);
   if (variant === "button") {
     // 印は付けない（付けると、スマホの幅で文字が2行に折れる）

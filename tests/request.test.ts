@@ -5,7 +5,7 @@
 import { describe, expect, it } from "vitest";
 import { LANGS } from "../lib/i18n";
 import { REQUEST_TEXT } from "../lib/request-i18n";
-import { REQUEST_SERVICE, requestable, requestButtonLabel, requestHref, requestLangOf, requestMailto, requestServiceProblem } from "../lib/request-service";
+import { REQUEST_SERVICE, requestable, requestButtonLabel, requestHref, requestLangOf, requestMailto, requestServiceProblem, requestShown } from "../lib/request-service";
 
 describe("相談の受付の設定", () => {
   it("いまの設定は、公開してよい形になっている", () => {
@@ -42,6 +42,34 @@ describe("ボタンを出す手続き", () => {
     expect(requestable({ title: "分娩施設を選び、電話で分娩予約する", deadline_base: "facility" }, ["facility"], "partner")).toBe(false);
     expect(requestable({ title: "出産育児一時金の「直接支払制度」の書類を分娩施設で書く" }, ["facility"], "partner")).toBe(false);
     expect(requestable({ title: "みなとプレママ応援事業（妊婦全員面接）を受ける" }, ["ward"], "partner")).toBe(false);
+  });
+});
+
+describe("病院と締切の画面・流産や死産のときの画面", () => {
+  // 2026-12-07 運営者の指示「病院と締切のボタンの間にも相談ボタンを置いて。すべて反映して」。
+  // 相談は運営自身の無料の案内。有料の形に変えたら、この2か所からは自動で消える（病院の画面に製品を置かない＝設計原則8）
+  it("案内だけ（無料）のあいだは出る。有料の形（partner・licensed）では出ない。公開の設定が切なら、どこにも出ない", () => {
+    expect(requestShown({ freeOnly: true }, { enabled: true, mode: "support_only" })).toBe(true);
+    expect(requestShown({ freeOnly: true }, { enabled: true, mode: "partner" })).toBe(false);
+    expect(requestShown({ freeOnly: true }, { enabled: true, mode: "licensed" })).toBe(false);
+    expect(requestShown({ freeOnly: false }, { enabled: true, mode: "partner" })).toBe(true);
+    expect(requestShown({ freeOnly: false }, { enabled: false, mode: "support_only" })).toBe(false);
+    expect(requestShown({ freeOnly: true }, { enabled: false, mode: "support_only" })).toBe(false);
+  });
+  it("病院と締切の画面からは、分娩予約の相談として開く（手続きの id があるときは、そちらを使う）", () => {
+    expect(requestHref(null, "13103", "ja", "booking")).toBe("/request?about=booking&region=13103");
+    expect(requestHref(null, "13103", "en", "booking")).toBe("/en/request?about=booking&region=13103");
+    expect(requestHref("jp.s02", "13103", "ja", "booking")).toBe("/request?step=jp.s02&region=13103");
+  });
+  it("流産・死産のあとの相談では、どの言語のひな形でも「出産予定日」をたずねない", () => {
+    for (const lang of LANGS) {
+      const normal = new URLSearchParams(requestMailto("info@tsugiraku.jp", { title: "死産届を出す", regionName: "東京都港区", lang }).split("?")[1]).get("body") ?? "";
+      const loss = new URLSearchParams(requestMailto("info@tsugiraku.jp", { title: "死産届を出す", regionName: "東京都港区", lang, loss: true }).split("?")[1]).get("body") ?? "";
+      const due = REQUEST_TEXT[lang].mail.due.trim();
+      expect(normal, lang).toContain(due);
+      expect(loss, lang).not.toContain(due);
+      expect(loss.split("\n").filter((l) => /^(■|- )/.test(l)).length, lang).toBe(3);
+    }
   });
 });
 

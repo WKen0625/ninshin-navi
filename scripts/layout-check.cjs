@@ -8,7 +8,7 @@
 //   1. ページが横にはみ出していないか（scrollWidth > 画面の幅）
 //   2. 文章が細い列に押し込まれていないか（1行に7文字ぶん未満の幅で、3行以上に折れている文章 ＝「細い」。失敗にする）
 //      11文字ぶん未満で6行以上は「やや細い」（知らせるだけ。とても長い題名など）
-// 調べるページ: サイトマップの全ページ＋入力が要る画面（3つの家族の状況で）。
+// 調べるページ: サイトマップの全ページ＋入力が要る画面（4つの家族の状況で。流産・死産のあとを含む）。
 // 入力は端末の中（localStorage）に入れるだけで、サーバーには何も送らない。
 const { chromium } = require("playwright");
 
@@ -19,6 +19,7 @@ const STATES = {
     held_documents: [{ document_id: "setagaya.hoken_bag", held_at: "2026-10-01" }],
     progress: ["jp.s01", "tokyo.s01", "jp.s02", "setagaya.s03", "setagaya.s03b", "jp.s04", "setagaya.s05"].map((step_id) => ({ step_id, status: "done", at: "2026-11-01" })),
   },
+  "世田谷区・流産や死産のあと": { region_code: "13112", region_name: "世田谷区", due_offset_days: 140, born_offset_days: -7, loss: true, preferences: { epidural: "undecided", distance: "30min", insurance: "employer", work: "employee", children: 1 }, held_documents: [], progress: [] },
   "新宿区・出産後": { region_code: "13104", region_name: "新宿区", due_offset_days: -20, born_offset_days: -12, preferences: { epidural: "no", distance: "30min", insurance: "employer", work: "employee", children: 2 }, held_documents: [], progress: [] },
 };
 const APP_PATHS = ["/todo", "/hospitals", "/money", "/subsidies", "/print", "/share", "/junbi", "/navi", "/request"];
@@ -27,7 +28,7 @@ const EXTRA_PATHS = ["/request?step=jp.s09&region=13103", "/en/request?step=jp.s
 const day = (offset) => new Date(Date.now() + offset * 86400000).toISOString().slice(0, 10);
 const stateOf = (s) => ({
   region_code: s.region_code, region_name: s.region_name, due_date: day(s.due_offset_days), due_date_basis: "known", confirmation_date: day(s.due_offset_days - 230),
-  birth_date: s.born_offset_days != null ? day(s.born_offset_days) : null, preferences: s.preferences, held_documents: s.held_documents, progress: s.progress,
+  birth_date: s.born_offset_days != null ? day(s.born_offset_days) : null, ...(s.loss ? { loss: true } : {}), preferences: s.preferences, held_documents: s.held_documents, progress: s.progress,
   consent_survey: false, consent_sensitive: false, surveys_closed: s.progress.map((p) => p.step_id), stuck: [],
 });
 

@@ -155,7 +155,7 @@ function ItemCard({ item, state, rules, today, claimed, onClaim }: { item: Benef
         <SourceLink url={sourceUrl} verifiedAt={verifiedAt} needsReview={needsReview} />
       </Disclosure>
       {/* 「Tsugirakuチームに相談する」（lib/request-service.ts。手続きが分かるときは、その手続きの相談として送る） */}
-      {!state.loss ? <RequestLink variant="row" step={item.step ?? null} targets={classifyApplyTo(fallback, regionCode)} regionCode={state.region_code} /> : null}
+      <RequestLink variant="row" step={item.step ?? null} targets={classifyApplyTo(fallback, regionCode)} regionCode={state.region_code} freeOnly={state.loss === true} />
       <label className="flex min-h-11 items-center gap-3 text-base">
         <input type="checkbox" className="check" checked={claimed} onChange={(e) => onClaim(e.target.checked)} />
         申請した（この端末に記録）

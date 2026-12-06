@@ -15,6 +15,7 @@ import { SectionHeading } from "./Icon";
 import { FeedbackLink } from "./FeedbackLink";
 import { SurveyCard } from "./SurveyCard";
 import { SourceLink } from "./SourceLink";
+import { RequestLink } from "./RequestLink";
 import { StatusBadge } from "./StatusBadge";
 import { todayLocal, useArchive, useFamilyState } from "./useFamilyState";
 
@@ -149,7 +150,10 @@ function FacilityCard({ item, travel, station, mine, chosen, regionCode, onChoos
           {mine.length > 0 ? "もう一度この施設に電話した結果を記録する" : "この施設に電話した結果を記録する（任意）"}
         </button>
       ) : null}
-      <button type="button" onClick={onChoose} aria-pressed={chosen} className={`btn ${chosen ? "btn-primary" : "btn-ghost"}`}>
+      {/* 「Tsugirakuチームに相談する」（2026-12-07 運営者の指示「病院と締切のボタンの間にも相談ボタンを置いて」）。
+          運営自身の無料の案内で、広告・製品ではない。案内だけ（無料）のあいだだけ出る（freeOnly）。病院のおすすめはしない（受付の「できないこと」） */}
+      <RequestLink variant="button" about="booking" freeOnly regionCode={regionCode} />
+      <button type="button" onClick={onChoose} aria-pressed={chosen} className={`btn w-full ${chosen ? "btn-primary" : "btn-ghost"}`}>
         {chosen ? "この施設で「お金」を計算中" : "この施設で「お金」を計算する"}
       </button>
       <div>
