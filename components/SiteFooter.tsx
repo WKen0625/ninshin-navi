@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname, useSearchParams } from "next/navigation";
 import { useEffect } from "react";
 import { FOOTER, langOf } from "@/lib/i18n";
+import { REQUEST_SERVICE, requestButtonLabel, requestHref } from "@/lib/request-service";
 
 /** 画面下の共通部分。言語に合わせた文言と、<html lang> と書体（globals.css の [data-lang]）の切り替え */
 export function SiteFooter() {
@@ -26,6 +27,7 @@ export function SiteFooter() {
         {lang === "ja" ? <Link href="/junbi" className="link">出産準備リスト</Link> : null}
         <Link href="/about" className="link">{t.about}</Link>
         <Link href="/contact" className="link">{t.contact}</Link>
+        {REQUEST_SERVICE.enabled ? <Link href={requestHref(null, null, lang)} className="link">{requestButtonLabel(lang)}</Link> : null}
         <Link href="/privacy" className="link">{t.privacy}</Link>
         <Link href="/terms" className="link">{t.terms}{t.draft}</Link>
         <Link href="/policy" className="link">{t.policy}{t.draft}</Link>

@@ -150,7 +150,7 @@ export function PublicStepView({ p, m }: { p: PublicStep; m: PublicModel }) {
         {contact ? <ContactBox contact={contact} fallback={[]} heading={false} /> : <p className="text-base">住んでいる区の子育て・母子保健の窓口に聞いてください。<Link href="/tokyo" className="link-inline">区ごとの手続き一覧</Link>から、区の問い合わせ先を確かめられます。</p>}
       </section>
 
-      <NaviCta ward={ward} />
+      <NaviCta ward={ward} step={step} targets={targets} />
 
       <section className="space-y-1">
         <p className="text-base font-bold text-ink">出典と確認日</p>

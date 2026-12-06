@@ -9,6 +9,7 @@ import type { MoneyData, Rules } from "@/lib/rules";
 import { classifyApplyTo } from "@/lib/apply-to";
 import { EmptyState } from "./EmptyState";
 import { ApplyToChips, ApplyWindowBox } from "./ApplyWindow";
+import { RequestLink } from "./RequestLink";
 import { FeedbackLink } from "./FeedbackLink";
 import { SectionHeading } from "./Icon";
 import { MoneyChart } from "./MoneyChart";
@@ -41,6 +42,8 @@ function Line({ line, sign, today }: { line: MoneyLine; sign: "−" | "＋" | ""
       {s.taxable ? <p className="text-base text-gray-700">税金: 課税の対象です。</p> : null}
       <ApplyWindowBox window={line.window} today={today} />
       <SourceLink url={s.source_url} verifiedAt={s.verified_at} needsReview={s.needs_review} />
+      {/* 申請が要る行には「Tsugirakuチームに相談する」（lib/request-service.ts。区は端末の入力から分かる） */}
+      {line.window.from || line.window.until ? <RequestLink variant="row" /> : null}
     </li>
   );
 }

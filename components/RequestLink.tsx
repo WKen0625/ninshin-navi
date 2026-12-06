@@ -1,26 +1,55 @@
+"use client";
+
 import Link from "next/link";
-import { REQUEST_SERVICE, requestable, requestHref } from "@/lib/request-service";
+import { useEffect, useState } from "react";
+import type { Lang } from "@/lib/i18n";
+import { REQUEST_SERVICE, requestable, requestButtonLabel, requestHref, requestLangOf } from "@/lib/request-service";
 import { Icon } from "./Icon";
 
 /**
- * 「Tsugirakuチームに依頼する」。書類を出す手続きのカードに出す（lib/request-service.ts の enabled が true のときだけ）。
- * button: カードの中の枠線のボタン（次にやること）／ link: 開閉の中の1行
+ * ボタンの言語。ページの言語が決まっているとき（外国語のトップ・コラム）は、その言語。
+ * 日本語の画面（Navi 本体・公開ページ）では、ブラウザの言語を見る: 日本語が入っていない人には、その人の言語のボタンを出し、
+ * その言語の受付の画面（/<lang>/request）へ送る（2026-12-07 運営者の指示「特に多言語においては、アクションが必要なところ全てに」）。
  */
-export function RequestLink({ step, targets, regionCode, variant = "link" }: { step: { id: string; title: string; deadline_base?: string | null }; targets: readonly string[]; regionCode: string; variant?: "button" | "link" }) {
-  if (!REQUEST_SERVICE.enabled || !requestable(step, targets)) return null;
-  const href = requestHref(step.id, regionCode);
+export function useRequestLang(fixed?: Lang): Lang {
+  const [lang, setLang] = useState<Lang>(fixed ?? "ja");
+  useEffect(() => {
+    if (fixed) return;
+    setLang(requestLangOf(navigator.languages?.length ? navigator.languages : [navigator.language]));
+  }, [fixed]);
+  return fixed ?? lang;
+}
+
+/**
+ * 「Tsugirakuチームに相談する」。手続きのあるところすべてに置く（lib/request-service.ts の enabled が true のときだけ）。
+ * - button: 枠線のボタン（次にやること・公開ページ・コラムの最後）
+ * - row: カードの下の1行（このあとの手続き・助成金Navi）
+ * - link: 文の中・開閉の中のリンク
+ * 「病院と締切」の画面（/hospitals）には置かない（設計原則8）。
+ */
+export function RequestLink({ step, targets = [], regionCode, variant = "link", lang: fixed, className = "" }: { step?: { id: string; title: string; deadline_base?: string | null } | null; targets?: readonly string[]; regionCode?: string | null; variant?: "button" | "row" | "link"; lang?: Lang; className?: string }) {
+  const lang = useRequestLang(fixed);
+  if (!REQUEST_SERVICE.enabled) return null;
+  if (step && !requestable(step, targets)) return null;
+  const href = requestHref(step?.id, regionCode, lang);
+  const label = requestButtonLabel(lang);
   if (variant === "button") {
+    // 印は付けない（付けると、スマホの幅で文字が2行に折れる）
+    return <Link href={href} hrefLang={lang} lang={lang} className={`btn btn-ghost w-full px-3 text-base ${className}`}>{label}</Link>;
+  }
+  if (variant === "row") {
     return (
-      // 印は付けない（付けると、スマホの幅で文字が2行に折れる）
-      <Link href={href} className="btn btn-ghost w-full px-3 text-base">
-        Tsugirakuチームに依頼する
+      <Link href={href} hrefLang={lang} lang={lang} className={`flex min-h-11 items-center justify-between gap-2 text-base font-bold text-indigo-800 ${className}`}>
+        {/* 印は付けない（付けると、カードの幅で文字が2行に折れる） */}
+        <span className="min-w-0">{label}</span>
+        <Icon name="chevron" className="size-5 shrink-0 text-slate-400" />
       </Link>
     );
   }
   return (
-    <Link href={href} className="link">
+    <Link href={href} hrefLang={lang} lang={lang} className={`link ${className}`}>
       <Icon name="mail" className="mr-1.5 size-5" />
-      Tsugirakuチームに依頼する
+      {label}
     </Link>
   );
 }

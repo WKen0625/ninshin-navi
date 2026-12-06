@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname, useSearchParams } from "next/navigation";
 import { isAppPath } from "@/lib/app-paths";
+import { requestHref } from "@/lib/request-service";
 import { columnsOf, HEADER, homeOf, LANG_NAME, langOf, LANGS, type Lang } from "@/lib/i18n";
 
 /** 上のタブ: Tsugiraku Navi（アプリ）／負担軽減コラム／コンタクト。アプリの画面では出さない（下のタブを使う）。タップ領域は 44px 以上 */
@@ -14,10 +15,11 @@ const TABS: { key: "navi" | "columns" | "contact"; href: string; match: string[]
 
 /**
  * 言語の切り替え。ボタン1つに畳み、押すと一覧が開く（東京アプリの上部は ロゴ＋1つのボタン だけ）。JSなしでも開く。
- * コラムを見ているときは、その言語のコラム一覧へ（一覧の「ほかの言語」の行は、ここにまとめた）。それ以外は、その言語のトップへ
+ * コラムを見ているときは、その言語のコラム一覧へ（一覧の「ほかの言語」の行は、ここにまとめた）。相談の画面では、その言語の相談の画面へ。それ以外は、その言語のトップへ
  */
 function LangMenu({ lang, path }: { lang: Lang; path: string }) {
   const inColumns = path === "/articles" || path.startsWith("/articles/");
+  const inRequest = path === "/request" || /^\/[a-z]{2}\/request$/.test(path);
   const t = HEADER[lang];
   return (
     <details className="group relative">
@@ -30,7 +32,7 @@ function LangMenu({ lang, path }: { lang: Lang; path: string }) {
       <ul className="absolute right-0 z-30 mt-2 w-44 rounded-2xl border border-slate-200 bg-white p-1 shadow-card">
         {LANGS.map((l) => (
           <li key={l}>
-            <Link href={inColumns ? columnsOf(l) : homeOf(l)} hrefLang={l} lang={l} aria-current={l === lang ? "true" : undefined} className={`flex min-h-11 items-center rounded-xl px-3 text-base ${l === lang ? "font-bold text-indigo-800" : "text-slate-700 hover:bg-slate-50"}`}>
+            <Link href={inRequest ? requestHref(null, null, l) : inColumns ? columnsOf(l) : homeOf(l)} hrefLang={l} lang={l} aria-current={l === lang ? "true" : undefined} className={`flex min-h-11 items-center rounded-xl px-3 text-base ${l === lang ? "font-bold text-indigo-800" : "text-slate-700 hover:bg-slate-50"}`}>
               {LANG_NAME[l]}
             </Link>
           </li>

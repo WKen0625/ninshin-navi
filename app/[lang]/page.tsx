@@ -5,6 +5,7 @@ import { ArticleRows } from "@/components/ArticleRows";
 import { Disclosure } from "@/components/Disclosure";
 import { Icon, type IconName } from "@/components/Icon";
 import { LangFonts } from "@/components/LangFonts";
+import { RequestLink } from "@/components/RequestLink";
 import { SiteJsonLd } from "@/components/public/SiteJsonLd";
 import { listArticles } from "@/lib/articles";
 import { articleOf, columnsOf, ENGLISH_HINT, FOREIGN_LANGS, HOME, isLang, type Lang } from "@/lib/i18n";
@@ -53,10 +54,15 @@ export default async function HomeIntl({ params }: Params) {
         </h1>
         <p className="text-base text-slate-600">{t.lead}</p>
         <Link href="/navi" className="btn btn-primary w-full px-4 text-base">{t.navi}</Link>
-        <Link href={columnsOf(lang)} className="btn btn-ghost w-full px-4 text-base"><Icon name="book" className="size-6" />{t.columns}</Link>
+        {/* Navi は日本語だけなので、この言語で相談できる入口を、はじめるボタンのすぐ下に置く（lib/request-service.ts） */}
+        <RequestLink variant="button" lang={lang} />
+        <Link href={columnsOf(lang)} className="btn btn-quiet w-full px-4 text-base"><Icon name="book" className="size-6" />{t.columns}</Link>
       </section>
 
-      <p className="notice notice-info">{t.naviNote}</p>
+      <div className="notice notice-info space-y-1">
+        <p>{t.naviNote}</p>
+        <RequestLink lang={lang} />
+      </div>
       {ENGLISH_HINT[lang] ? (
         <p className="text-base">
           <Link href="/en" hrefLang="en" className="link">{ENGLISH_HINT[lang]}</Link>

@@ -81,15 +81,16 @@ export function Blocks({ blocks, skipH1 = false, sponsored = false, products, re
  * 押すと章が開く。見出しの並びが目次になるので [[toc]] は出さない。商品のある記事は、章の上に絵と名前の並びを置く。
  * 章が2つ未満の文書は、分けずにそのまま出す。
  */
-export function ArticleBody({ blocks, sponsored = false, products, related, labels }: { blocks: Block[]; sponsored?: boolean; products?: Map<string, Offer>; related?: Map<string, RelatedCard>; labels: { hint: string; openAll: string; closeAll: string; products: string; related: string } }) {
+export function ArticleBody({ blocks, sponsored = false, products, related, labels, afterIntro }: { blocks: Block[]; sponsored?: boolean; products?: Map<string, Offer>; related?: Map<string, RelatedCard>; labels: { hint: string; openAll: string; closeAll: string; products: string; related: string }; /** 導入のすぐ下（章の並びの上）に置くもの */ afterIntro?: React.ReactNode }) {
   const anchors = anchorsOf(blocks);
   const common = { sponsored, products, related, anchors: anchors.byBlock, relatedTitle: labels.related };
   const { intro, sections, notes, tail } = sectionsOf(blocks);
-  if (sections.length < 2) return <div className="prose-ja"><Blocks blocks={blocks} skipH1 {...common} /></div>;
+  if (sections.length < 2) return <><div className="prose-ja"><Blocks blocks={blocks} skipH1 {...common} /></div>{afterIntro}</>;
   const items = [...anchors.byProduct].flatMap(([id, anchor]) => { const offer = products?.get(id); return offer ? [{ offer, anchor }] : []; });
   return (
     <>
       {intro.some((b) => b.type !== "h1") ? <div className="prose-ja"><Blocks blocks={intro} skipH1 top={false} {...common} /></div> : null}
+      {afterIntro}
       <ProductStrip title={labels.products} items={items} />
       <div className="space-y-3">
         <SectionControls hint={labels.hint} openAll={labels.openAll} closeAll={labels.closeAll} />

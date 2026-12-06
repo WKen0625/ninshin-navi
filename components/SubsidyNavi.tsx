@@ -153,9 +153,9 @@ function ItemCard({ item, state, rules, today, claimed, onClaim }: { item: Benef
         {amountNote ? <p className="text-base text-slate-700"><span className="font-bold">金額: </span>{amountNote}</p> : null}
         <ApplyWindowBox window={window} today={today} label="申請" />
         <SourceLink url={sourceUrl} verifiedAt={verifiedAt} needsReview={needsReview} />
-        {/* 「Tsugirakuチームに依頼する」（lib/request-service.ts。公開の設定が入のときだけ） */}
-        {item.step && !state.loss ? <RequestLink step={item.step} targets={classifyApplyTo(fallback, regionCode)} regionCode={state.region_code} /> : null}
       </Disclosure>
+      {/* 「Tsugirakuチームに相談する」（lib/request-service.ts。手続きが分かるときは、その手続きの相談として送る） */}
+      {!state.loss ? <RequestLink variant="row" step={item.step ?? null} targets={classifyApplyTo(fallback, regionCode)} regionCode={state.region_code} /> : null}
       <label className="flex min-h-11 items-center gap-3 text-base">
         <input type="checkbox" className="check" checked={claimed} onChange={(e) => onClaim(e.target.checked)} />
         申請した（この端末に記録）

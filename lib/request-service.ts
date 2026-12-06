@@ -1,4 +1,5 @@
-// 「Tsugirakuチームに依頼する」（書類づくりの手伝いの受付）。2026-12-07 運営者の指示で用意した。
+// 「Tsugirakuチームに相談する」（手続きの相談の受付。書類を作る形にしたときは「依頼する」）。2026-12-07 運営者の指示で用意した。
+// 文言は lib/request-i18n.ts（5言語）。
 //
 // ■ 法律の決まり（公開する前に、必ず確かめる）
 // - 役所（区・都・国）に出す書類を、報酬を得て代わりに作れるのは行政書士だけ（行政書士法 第19条）。
@@ -20,12 +21,17 @@
  * - partner: 提携する行政書士・社会保険労務士が作る。Tsugirakuチームは受付と段取りの案内
  * - licensed: 運営者（チーム）自身が有資格者。資格の範囲の書類だけ
  */
+import type { Lang } from "./i18n";
+import { REQUEST_TEXT } from "./request-i18n";
+
 export type RequestMode = "support_only" | "partner" | "licensed";
 export type Professional = { kind: "行政書士" | "社会保険労務士"; name: string; /** 登録番号（行政書士は日本行政書士会連合会、社会保険労務士は全国社会保険労務士会連合会の登録） */ registration: string };
 
 export const REQUEST_SERVICE: { enabled: boolean; mode: RequestMode; professionals: Professional[] } = {
   /** true にすると、手続きのカード・助成金Navi に「Tsugirakuチームに依頼する」が出て、/request で受け付ける */
-  enabled: false,
+  // 2026-12-07 運営者の決定: 「案内だけ」（support_only）で公開する。書類は作らない。料金は「いまは無料」。
+  // 書類を作る形（partner・licensed）に変えるときは、上の「法律の決まり」を確かめ、professionals に資格のある人を書く
+  enabled: true,
   mode: "support_only",
   /** mode が partner・licensed のときは必須（名前と登録番号）。画面に出す */
   professionals: [],
@@ -39,34 +45,42 @@ export function requestServiceProblem(s: typeof REQUEST_SERVICE = REQUEST_SERVIC
 }
 
 /**
- * このボタンを出す手続きか。書類を出す手続き（申請・届・免除・登録…）だけ。
- * 医療機関が相手の手続き（受診・分娩予約など）には出さない（病院の情報のそばに、サービスの案内を置かない。設計原則8）。
+ * このボタンを出す手続きか。
+ * - 案内だけ（support_only）のとき: 手続きのあるところすべて（2026-12-07 運営者の指示「アクションが必要なところ全てに置いて」）。
+ *   日本語が難しい人は、受診や面接の予約でも手が止まる。病院のおすすめはしない（/request の「できないこと」に書いてある）。
+ * - 書類を作る形（partner・licensed）のとき: 書類を出す手続き（申請・届・免除・登録…）だけ。医療機関が相手の手続きには出さない。
+ * どちらの形でも、「病院と締切」の画面（/hospitals）には置かない（病院の情報の画面に、サービスの案内を置かない。設計原則8）。
  */
-export function requestable(step: { title: string; deadline_base?: string | null }, targets: readonly string[]): boolean {
+export function requestable(step: { title: string; deadline_base?: string | null }, targets: readonly string[], mode: RequestMode = REQUEST_SERVICE.mode): boolean {
+  if (mode === "support_only") return true;
   if (step.deadline_base === "facility") return false;
   if (targets.length > 0 && targets.every((t) => t === "facility")) return false;
   return /申請|届|免除|減額|軽減|加入|登録|書類|請求/.test(step.title);
 }
 
-/** /request の場所（手続きの id と区のコードだけを渡す。題名は渡さない＝URLの文字をそのまま画面に出さない） */
-export const requestHref = (stepId?: string | null, regionCode?: string | null) => {
+/**
+ * 受付の画面の場所。日本語は /request、ほかの言語は /<lang>/request。
+ * 手続きの id と区のコードだけを渡す（題名は渡さない＝URLの文字をそのまま画面に出さない）
+ */
+export const requestHref = (stepId?: string | null, regionCode?: string | null, lang: Lang = "ja") => {
   const q = new URLSearchParams({ ...(stepId ? { step: stepId } : {}), ...(regionCode ? { region: regionCode } : {}) }).toString();
-  return `/request${q ? `?${q}` : ""}`;
+  return `${lang === "ja" ? "" : `/${lang}`}/request${q ? `?${q}` : ""}`;
 };
 
-/** 依頼のメール（件名と本文のひな形）。氏名・住所・マイナンバーの欄は作らない */
-export function requestMailto(contact: string, o: { title?: string | null; regionName?: string | null }): string {
+/** 相談のメール（件名と本文のひな形。言語ごと）。氏名・住所・マイナンバーの欄は作らない */
+export function requestMailto(contact: string, o: { title?: string | null; regionName?: string | null; lang?: Lang }): string {
+  const m = REQUEST_TEXT[o.lang ?? "ja"].mail;
   const region = (o.regionName ?? "").replace(/^東京都/, "");
-  const subject = `【依頼】${o.title ?? "手続きの書類づくり"}${region ? `（${region}）` : ""}`;
-  const body = [
-    "（わかる範囲で大丈夫です。このまま送っても届きます）",
-    "",
-    `■ 依頼したい手続き: ${o.title ?? ""}`,
-    `■ お住まいの区: ${region}`,
-    "■ 出産予定日（または出産した日）: ",
-    "■ 困っていること・頼みたいこと: ",
-    "",
-    "※ 氏名・住所・マイナンバーは、まだ書かないでください。必要になったときに、送り方をご案内します。",
-  ].join("\n");
-  return `mailto:${contact}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  const body = [m.intro, "", `${m.procedure}${o.title ?? ""}`, `${m.ward}${region}`, m.due, m.trouble, "", m.note].join("\n");
+  return `mailto:${contact}?subject=${encodeURIComponent(m.subject(o.title ?? null, region))}&body=${encodeURIComponent(body)}`;
 }
+
+/** ブラウザの言語から、ボタンと受付の画面の言語を決める。日本語が入っていれば日本語。無ければ、対応している最初の言語（無ければ英語） */
+export function requestLangOf(languages: readonly string[]): Lang {
+  const codes = languages.map((l) => (l ?? "").toLowerCase().split("-")[0]);
+  if (codes.includes("ja")) return "ja";
+  return codes.find((c): c is Lang => c === "en" || c === "zh" || c === "ko" || c === "ru") ?? "en";
+}
+
+/** ボタンの名前。案内だけのときは「相談する」。書類を作る形（partner・licensed）の日本語は「依頼する」 */
+export const requestButtonLabel = (lang: Lang, mode: RequestMode = REQUEST_SERVICE.mode) => (mode !== "support_only" && lang === "ja" ? "Tsugirakuチームに依頼する" : REQUEST_TEXT[lang].button);

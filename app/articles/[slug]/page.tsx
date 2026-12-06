@@ -5,6 +5,7 @@ import { LangFonts } from "@/components/LangFonts";
 import { Disclosure } from "@/components/Disclosure";
 import { Icon } from "@/components/Icon";
 import { ArticleBody } from "@/components/Markdown";
+import { RequestLink } from "@/components/RequestLink";
 import { JsonLd } from "@/components/public/JsonLd";
 import { ORGANIZATION } from "@/components/public/SiteJsonLd";
 import { getArticle, isLang, STAGE_LABEL, type Lang } from "@/lib/articles";
@@ -71,6 +72,8 @@ export default async function ArticlePage({ params, searchParams }: Params) {
         products={loadProducts()}
         related={new Map(relatedSlugsIn(a.blocks).flatMap((s) => { const r = getArticle(s, lang) ?? getArticle(s, "ja"); return r ? [[s, { slug: s, title: r.title, description: r.description, href: articleOf(s, r.lang) }] as const] : []; }))}
         labels={{ hint: t.hint, openAll: t.openAll, closeAll: t.closeAll, products: t.products, related: t.related }}
+        // 外国語の記事: 読んでも手続きは日本語。導入のすぐ下に、その言語で相談できる入口を置く（lib/request-service.ts）
+        afterIntro={lang !== "ja" ? <RequestLink variant="button" lang={lang} /> : null}
       />
 
       {a.pr ? (
@@ -96,6 +99,7 @@ export default async function ArticlePage({ params, searchParams }: Params) {
 
       <p className="notice notice-muted">{t.disclaimer}</p>
       <Link href="/navi" className="btn btn-primary w-full">{t.navi}</Link>
+      <RequestLink variant="button" lang={lang} />
 
       {/* 検索エンジン向け: 記事の構造化データ（題名・公開日・更新日・言語・出典）とパンくず */}
       <JsonLd

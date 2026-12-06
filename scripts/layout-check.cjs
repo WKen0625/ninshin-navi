@@ -22,6 +22,8 @@ const STATES = {
   "新宿区・出産後": { region_code: "13104", region_name: "新宿区", due_offset_days: -20, born_offset_days: -12, preferences: { epidural: "no", distance: "30min", insurance: "employer", work: "employee", children: 2 }, held_documents: [], progress: [] },
 };
 const APP_PATHS = ["/todo", "/hospitals", "/money", "/subsidies", "/print", "/share", "/junbi", "/navi", "/request"];
+// サイトマップに無い公開ページ（検索に出していない相談の受付。5言語）
+const EXTRA_PATHS = ["/request?step=jp.s09&region=13103", "/en/request?step=jp.s09&region=13103", "/zh/request", "/ko/request", "/ru/request"];
 const day = (offset) => new Date(Date.now() + offset * 86400000).toISOString().slice(0, 10);
 const stateOf = (s) => ({
   region_code: s.region_code, region_name: s.region_name, due_date: day(s.due_offset_days), due_date_basis: "known", confirmation_date: day(s.due_offset_days - 230),
@@ -71,6 +73,7 @@ async function measure() {
 
   const xml = await (await fetch(`${base}/sitemap.xml`)).text();
   let publicPaths = [...xml.matchAll(/<loc>https?:\/\/[^/<]+([^<]*)<\/loc>/g)].map((m) => (m[1] || "/").replaceAll("&amp;", "&"));
+  publicPaths.push(...EXTRA_PATHS);
   if (only) publicPaths = publicPaths.filter((p) => p.startsWith(only));
   if (limit) publicPaths = publicPaths.slice(0, limit);
   const appPaths = only ? APP_PATHS.filter((p) => p.startsWith(only)) : APP_PATHS;

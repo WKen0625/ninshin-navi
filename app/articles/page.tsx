@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArticleRows } from "@/components/ArticleRows";
 import { LangFonts } from "@/components/LangFonts";
+import { RequestLink } from "@/components/RequestLink";
 import { StageHint } from "@/components/StageHint";
 import { isLang, isStage, listArticles, STAGE_LABEL, STAGES, type Lang, type Stage } from "@/lib/articles";
 import { columnsOf, ENGLISH_HINT, LANGS, LIST } from "@/lib/i18n";
@@ -34,6 +35,9 @@ export default async function ArticlesPage({ searchParams }: { searchParams: Pro
         <p className="text-base text-slate-600">{t.lead}</p>
         {ENGLISH_HINT[lang] ? <p className="text-base"><Link href={columnsOf("en", stage)} hrefLang="en" className="link">{ENGLISH_HINT[lang]}</Link></p> : null}
       </header>
+
+      {/* 外国語の一覧には、その言語で相談できる入口（lib/request-service.ts） */}
+      {lang !== "ja" ? <RequestLink variant="button" lang={lang} /> : null}
 
       {/* 予定日が入っている人には、いまの時期のコラムへの近道（日本語の一覧・絞り込みなしのときだけ） */}
       {lang === "ja" && stage === "all" ? <StageHint /> : null}

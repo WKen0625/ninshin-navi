@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { FeedbackLink } from "@/components/FeedbackLink";
+import { RequestLink } from "@/components/RequestLink";
+import { REQUEST_SERVICE } from "@/lib/request-service";
 import { loadServiceArea } from "@/lib/service-area";
 
 export const metadata: Metadata = { title: "コンタクト｜Tsugiraku" };
@@ -34,9 +36,18 @@ export default function ContactPage() {
           ))}
         </ul>
         <p className="notice notice-info">
-          メールには、体調・健診の結果・母子手帳の番号など、健康にかかわることを書かないでください。手続きの相談は、お住まいの区の窓口へ。医療の相談は、医療機関へ。
+          メールには、体調・健診の結果・母子手帳の番号など、健康にかかわることを書かないでください。医療の相談は、医療機関へ。
         </p>
       </section>
+
+      {/* 手続きの相談（lib/request-service.ts。公開の設定が入のときだけ出る） */}
+      {REQUEST_SERVICE.enabled ? (
+        <section className="card space-y-3">
+          <h2 className="h-section">手続きの相談</h2>
+          <p className="text-base text-slate-700">手続きで手が止まったら、Tsugirakuチームにメールで相談できます。区の窓口の連絡先は、「今週やること」の各手続きにも出しています。</p>
+          <RequestLink variant="button" />
+        </section>
+      ) : null}
 
       <section className="card space-y-3">
         <h2 className="h-section">名前を出さずに、まちがいを知らせる</h2>

@@ -23,7 +23,8 @@ import { TARGET_ICON } from "./CounterGrid";
 import { DocumentGuide } from "./DocumentGuide";
 import { FeedbackLink } from "./FeedbackLink";
 import { LangHint } from "./LangHint";
-import { RequestLink } from "./RequestLink";
+import { REQUEST_SERVICE, requestButtonLabel, requestHref } from "@/lib/request-service";
+import { RequestLink, useRequestLang } from "./RequestLink";
 import { SourceLink } from "./SourceLink";
 import { StatusBadge } from "./StatusBadge";
 import { SurveyCard } from "./SurveyCard";
@@ -204,13 +205,12 @@ function ActionCard({ action, today, emphasized, regionCode, state, week, rules,
         ) : null}
         <SourceLink url={step.source_url} verifiedAt={step.verified_at} needsReview={action.needs_review} />
         {emphasized ? <FeedbackLink target={`steps:${step.id}`} regionCode={regionCode} /> : null}
-        {/* 書類を出す手続きには「Tsugirakuチームに依頼する」（lib/request-service.ts。公開の設定が入のときだけ。流産・死産のときは出さない） */}
-        {!emphasized && !state.loss ? <RequestLink step={step} targets={targets} regionCode={regionCode} /> : null}
       </Disclosure>
       {stuck ? (
         <p className="notice notice-info">
           「わからない」を付けています（{stuckLabel(stuck.reason)}）。窓口に聞くか、「まちがいを知らせる」から質問できます。
           <button type="button" onClick={() => onSave(clearStep(state, step.id))} className="link ml-2">印を消す</button>
+          {!state.loss ? <span className="block"><RequestLink step={step} targets={targets} regionCode={regionCode} /></span> : null}
         </p>
       ) : null}
       {asking ? (
@@ -231,7 +231,8 @@ function ActionCard({ action, today, emphasized, regionCode, state, week, rules,
               </button>
             ) : null}
           </div>
-          {emphasized && !state.loss ? <RequestLink variant="button" step={step} targets={targets} regionCode={regionCode} /> : null}
+          {/* 手続きのあるところすべてに「Tsugirakuチームに相談する」（lib/request-service.ts。流産・死産のときは出さない）。次にやること＝ボタン、ほかのカード＝1行 */}
+          {!state.loss ? <RequestLink variant={emphasized ? "button" : "row"} step={step} targets={targets} regionCode={regionCode} /> : null}
         </div>
       )}
     </article>
@@ -281,6 +282,8 @@ function Panel({ title, onClose, children }: { title: string; onClose: () => voi
 
 export function TodoList() {
   const { state, loaded, save } = useFamilyState();
+  // 「相談する」のタイルの言語（日本語が入っていないブラウザには、その人の言語）
+  const requestLang = useRequestLang();
   const [rules, setRules] = useState<Rules | null>(null);
   const [failed, setFailed] = useState(false);
   const [surveys, setSurveys] = useState<Survey[]>([]);
@@ -362,6 +365,8 @@ export function TodoList() {
     { key: "print", href: "/print", label: "1枚に印刷する", icon: "print", tone: "slate" },
     ...(notifyAvailable && !loss ? [{ key: "notify", href: "/notify", label: "期限をメールで", icon: "bell", tone: "indigo" } as Tile] : []),
     ...(!loss ? [{ key: "docs", panel: "docs", label: "紙の見分け方", icon: "document", tone: "slate" } as Tile] : []),
+    // 「Tsugirakuチームに相談する」（lib/request-service.ts。公開の設定が入のときだけ。流産・死産のときは出さない）
+    ...(REQUEST_SERVICE.enabled && !loss ? [{ key: "request", href: requestHref(null, state.region_code, requestLang), label: requestLang === "ja" ? "チームに相談" : requestButtonLabel(requestLang), icon: "mail", tone: "indigo" } as Tile] : []),
     ...(rules.contacts.length > 0 && !loss ? [{ key: "contacts", panel: "contacts", label: "困ったら聞く", icon: "phone", tone: "blue" } as Tile] : []),
   ];
 
