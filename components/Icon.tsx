@@ -43,6 +43,10 @@ const PATHS = {
   sparkle: "M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3zM19 17l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7.7-2z",
   shield: "M12 3l8 3v6c0 5-3.5 8.5-8 9-4.5-.5-8-4-8-9V6l8-3zM9 12l2 2 4-4",
   lock: "M6 11h12v10H6zM8 11V7a4 4 0 0 1 8 0v4",
+  share: "M18 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM6 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM18 22a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM8.6 13.5l6.8 4M15.4 6.5l-6.8 4",
+  print: "M6 9V3h12v6M6 18H4a1 1 0 0 1-1-1v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6a1 1 0 0 1-1 1h-2M6 14h12v7H6z",
+  bell: "M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.9 1.9 0 0 0 3.4 0",
+  chevron: "M9 6l6 6-6 6",
   stethoscope: "M6 3v6a5 5 0 0 0 10 0V3M11 14v3a4 4 0 0 0 8 0v-2M19 13a2 2 0 1 0 0-4 2 2 0 0 0 0 4z",
 } as const;
 
@@ -65,7 +69,7 @@ export const TILE = {
   sky: "bg-sky-100 text-sky-700",
   violet: "bg-violet-100 text-violet-700",
   slate: "bg-slate-200 text-slate-700",
-  hero: "bg-gradient-to-br from-indigo-600 to-violet-600 text-white shadow-hero",
+  hero: "bg-indigo-700 text-white",
 } as const;
 export type Tone = keyof typeof TILE;
 
@@ -80,8 +84,8 @@ export function IconTile({ name, tone = "indigo", size = "size-11" }: { name: Ic
 /** 絵つきの見出し。h2 が基本。id は aria-labelledby 用 */
 export function SectionHeading({ icon, tone = "indigo", children, id, as: Tag = "h2", className = "" }: { icon: IconName; tone?: Tone; children: React.ReactNode; id?: string; as?: "h1" | "h2" | "h3" | "legend" | "p"; className?: string }) {
   return (
-    <Tag id={id} className={`flex items-center gap-3 text-2xl leading-tight font-bold text-ink ${className}`}>
-      <IconTile name={icon} tone={tone} />
+    <Tag id={id} className={`flex items-center gap-3 text-xl leading-tight font-bold text-ink ${className}`}>
+      <IconTile name={icon} tone={tone} size="size-10" />
       <span>{children}</span>
     </Tag>
   );

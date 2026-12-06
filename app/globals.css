@@ -1,7 +1,9 @@
 @import "tailwindcss";
 
 /* UI規約（CLAUDE.md §6）: 本文16px以上・タップ領域44px以上・赤を使わない。期限の注意=琥珀、完了=緑、情報=青。
-   見た目の方針: やわらかい光のグラデーションの上に、半透明のカードを重ねる。強調は藍〜紫のグラデーション1色だけ。 */
+   見た目の方針（2026-12-07、東京都公式アプリの画面を手本に）: 平らな薄い灰色の地に、白いカード。強調は藍の1色だけ（グラデーションは使わない）。
+   ボタンは丸い1色、1画面に主なボタンは1つ。文字は少なく、説明は「くわしく」の中へ。
+   東京都の公式アプリと見間違えられないよう、緑の配色と銀杏のマークはまねない。 */
 @theme {
   --color-notice: var(--color-amber-600);
   --color-done: var(--color-emerald-700);
@@ -22,12 +24,7 @@ body {
   /* 常に明るい配色（端末がダークモードでも白地のカードと濃い線で読む） */
   color-scheme: light;
   color: #1f2340;
-  background-color: #f7f7fc;
-  background-image:
-    radial-gradient(60rem 32rem at 110% -10%, rgb(167 139 250 / 0.22), transparent 60%),
-    radial-gradient(48rem 28rem at -20% 8%, rgb(125 211 252 / 0.24), transparent 60%),
-    radial-gradient(40rem 30rem at 50% 120%, rgb(199 210 254 / 0.35), transparent 60%);
-  background-attachment: fixed;
+  background-color: #f3f4f7;
   font-family: var(--font-sans);
   font-feature-settings: "palt";
   letter-spacing: 0.01em;
@@ -72,14 +69,10 @@ main .text-xs {
 
 @layer components {
   .h-page {
-    @apply text-[2.2rem] leading-tight font-bold tracking-tight text-ink;
+    @apply text-[1.75rem] leading-snug font-bold tracking-tight text-ink;
   }
   .h-section {
-    @apply flex items-center gap-2 text-2xl font-bold text-ink;
-  }
-  .h-section::before {
-    content: "";
-    @apply inline-block h-4 w-1.5 rounded-full bg-gradient-to-b from-indigo-500 to-violet-500;
+    @apply flex items-center gap-2 text-xl font-bold text-ink;
   }
   /* legend を枠線の上ではなく、カードの中に置く */
   fieldset.card > legend {
@@ -89,55 +82,55 @@ main .text-xs {
     clear: both;
   }
 
-  /* 枠をはっきり: 白地・濃いめの線・余白を広く */
+  /* カード: 灰色の地に白、角は大きめの丸、線は細く薄く（東京アプリの型） */
   .card {
-    @apply rounded-2xl border-2 border-slate-200 bg-white p-5 shadow-card;
+    @apply rounded-[1.25rem] border border-slate-200/80 bg-white p-5 shadow-card;
   }
   .card-quiet {
-    @apply border-slate-200 bg-white shadow-none;
+    @apply shadow-none;
   }
   .card-selected {
     @apply border-indigo-400 ring-2 ring-indigo-300/60;
   }
   .card-ai {
-    @apply border-indigo-200/80 bg-gradient-to-br from-indigo-50/90 via-white/80 to-sky-50/90;
+    @apply border-indigo-100 bg-indigo-50/70;
   }
-  /* 次にやること: 藍〜紫のグラデーションの縁取りと、やわらかい光 */
+  /* 次にやること: 白いカードに藍の細い縁 */
   .card-hero {
-    @apply relative border-transparent bg-white shadow-hero;
-    background:
-      linear-gradient(#fff, #fff) padding-box,
-      linear-gradient(135deg, #6366f1, #a855f7 55%, #38bdf8) border-box;
-    border: 2px solid transparent;
+    @apply border-2 border-indigo-200 bg-white shadow-card;
   }
 
+  /* 小さなラベル（例: 「5つ入れるだけ」）。飾りの記号は付けない */
   .chip-ai {
-    @apply inline-flex items-center gap-1.5 rounded-full bg-gradient-to-r from-indigo-600 to-violet-600 px-3 py-1 text-sm font-bold tracking-wide text-white shadow-sm;
-  }
-  .chip-ai::before {
-    content: "✦";
-    @apply text-xs opacity-90;
+    @apply inline-flex items-center gap-1.5 rounded-full bg-indigo-50 px-3 py-1 text-sm font-bold text-indigo-800;
   }
 
+  /* ボタン: 丸い1色。主なボタン（primary）は1画面に1つ */
   .btn {
-    @apply inline-flex min-h-14 items-center justify-center gap-2 rounded-xl px-5 py-2 text-lg font-bold transition duration-150 active:scale-[0.98] disabled:opacity-60;
+    @apply inline-flex min-h-14 items-center justify-center gap-2 rounded-full px-6 py-2 text-center text-lg font-bold transition duration-150 active:scale-[0.98] disabled:opacity-60;
   }
   .btn-primary {
-    @apply min-h-12 bg-gradient-to-r from-indigo-600 to-violet-600 font-bold text-white shadow-hero hover:from-indigo-500 hover:to-violet-500;
+    @apply bg-indigo-700 font-bold text-white hover:bg-indigo-800;
   }
   .btn-done {
-    @apply bg-emerald-600 font-bold text-white shadow-sm hover:bg-emerald-500;
+    @apply bg-emerald-700 font-bold text-white hover:bg-emerald-800;
   }
   /* 1行の大きなボタン: 幅いっぱい・折り返さない・画面幅に合わせて文字を少し伸び縮み */
   .btn-wide {
     @apply w-full px-4 whitespace-nowrap text-[clamp(1.05rem,5.2vw,1.35rem)];
   }
+  /* 2番目のボタン: 白地に藍の線 */
   .btn-ghost {
-    @apply border border-slate-300 bg-white/80 text-slate-700 hover:bg-white;
+    @apply border-2 border-indigo-700 bg-white text-indigo-800 hover:bg-indigo-50;
+  }
+  /* 3番目のボタン（やめる・閉じるなど）: 線だけ薄く */
+  .btn-quiet {
+    @apply border border-slate-300 bg-white text-slate-700 hover:bg-slate-50;
   }
 
+  /* 入力欄: 薄い灰色の地、丸い角（東京アプリの入力欄の型） */
   .field {
-    @apply mt-1 block min-h-12 w-full rounded-xl border border-slate-300 bg-white/90 px-3 py-2 text-base shadow-sm transition focus:border-indigo-400 focus:ring-4 focus:ring-indigo-200/60 focus:outline-none disabled:bg-slate-100;
+    @apply mt-1 block min-h-14 w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-2 text-base transition focus:border-indigo-500 focus:bg-white focus:ring-4 focus:ring-indigo-200/60 focus:outline-none disabled:bg-slate-100;
   }
   .check {
     @apply size-6 shrink-0 rounded-md accent-indigo-600;
@@ -150,20 +143,32 @@ main .text-xs {
     @apply font-medium text-info underline decoration-blue-300 underline-offset-4;
   }
 
+  /* お知らせの枠: 線なし・薄い色の地・左に記号（情報=i、注意=三角、完了=チェック）。色だけに頼らない */
   .notice {
-    @apply rounded-xl border-2 p-4 text-base;
+    @apply rounded-2xl p-4 text-base;
+  }
+  .notice-info,
+  .notice-warn,
+  .notice-done {
+    padding-left: 3rem;
+    background-repeat: no-repeat;
+    background-position: 1rem 1.15rem;
+    background-size: 1.35rem 1.35rem;
   }
   .notice-info {
-    @apply border-blue-200/80 bg-blue-50/80 text-info;
+    @apply bg-blue-50 text-blue-900;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231d4ed8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cpath d='M12 16v-5M12 8h.01'/%3E%3C/svg%3E");
   }
   .notice-warn {
-    @apply border-amber-200 bg-amber-50/90 text-amber-800;
+    @apply bg-amber-50 text-amber-900;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23b45309' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 9v4M12 17h.01M10.3 3.9L2.5 17.5A2 2 0 0 0 4.2 20.5h15.6a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z'/%3E%3C/svg%3E");
   }
   .notice-done {
-    @apply border-emerald-200 bg-emerald-50/90 text-done;
+    @apply bg-emerald-50 text-done;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23047857' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cpath d='M8 12.5l3 3 5-6'/%3E%3C/svg%3E");
   }
   .notice-muted {
-    @apply border-slate-200 bg-slate-100/80 text-slate-700;
+    @apply bg-slate-100 text-slate-700;
   }
 }
 

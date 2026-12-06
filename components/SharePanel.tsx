@@ -50,7 +50,7 @@ export function SharePanel() {
     if (incoming === "broken") return <p className="notice notice-warn">このリンクは読めませんでした。出した側で、もう一度QRコードを作ってください。</p>;
     return (
       <div className="space-y-5">
-        <SectionHeading as="h1" icon="download" tone="green" className="text-[2.2rem]">この内容を取り込む</SectionHeading>
+        <SectionHeading as="h1" icon="download" tone="green" className="text-[1.75rem]">この内容を取り込む</SectionHeading>
         <div className="card space-y-1 text-base">
           <p><b>{incoming.region_name}</b></p>
           <p>{incoming.birth_date ? `出産日 ${fmt(incoming.birth_date)}` : `予定日 ${fmt(incoming.due_date)}`}</p>
@@ -78,7 +78,7 @@ export function SharePanel() {
   }
   return (
     <div className="space-y-5">
-      <SectionHeading as="h1" icon="globe" tone="violet" className="text-[2.2rem]">パートナーの端末にも出す</SectionHeading>
+      <SectionHeading as="h1" icon="globe" tone="violet" className="text-[1.75rem]">パートナーの端末にも出す</SectionHeading>
       <p className="text-base text-slate-700">相手のスマホでこのQRコードを読むか、リンクを送ると、同じ「今週やること」が相手の端末にも出ます。ログインは要りません。</p>
       {qr ? (
         <div className="card flex flex-col items-center gap-3">

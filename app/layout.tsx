@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Suspense } from "react";
 import { Nav } from "@/components/Nav";
 import { SiteFooter } from "@/components/SiteFooter";
-import { HeaderView, SiteHeader } from "@/components/SiteHeader";
+import { HeaderFallback, SiteHeader } from "@/components/SiteHeader";
 import { SITE_URL } from "@/lib/site";
 import "./globals.css";
 
@@ -29,8 +29,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="ja">
       {/* ウェブフォントは日本語以外のページだけ（components/LangFonts.tsx）。日本語ページは端末の書体で、外部CSSを待たずに表示する */}
       <body className="min-h-dvh antialiased">
-        {/* fallback は本物と同じ高さの日本語の上部（CLS を防ぐ）。?lang= を読む本物に、読み込み後に置き換わる */}
-        <Suspense fallback={<HeaderView lang="ja" path="" />}>
+        {/* fallback は本物と同じ高さ・同じタブの上部（CLS を防ぐ）。?lang= を読む本物に、読み込み後に置き換わる */}
+        <Suspense fallback={<HeaderFallback />}>
           <SiteHeader />
         </Suspense>
         <main className="mx-auto max-w-2xl px-4 py-6">{children}</main>

@@ -98,7 +98,7 @@ export const HOME: Record<Exclude<Lang, "ja">, HomeText> = {
     chip: "For families expecting a baby in Tokyo's 23 wards",
     h1a: "Pregnancy paperwork in Tokyo:", h1b: "know your next step.",
     lead: "Ward office forms, hospital booking deadlines, the money you can claim. Instead of searching everything separately, Tsugiraku shows the one thing you need to do now, with its official source.",
-    navi: "Open Tsugiraku Navi (Japanese)", columns: "Read the columns in English",
+    navi: "Open the Navi (Japanese)", columns: "Columns in English",
     naviNote: "The Navi itself is in Japanese for now. The columns in your language explain what it does and the paperwork you will meet, so you can use it with a translation tool or a Japanese-speaking partner. Screens in other languages are planned.",
     promises: "What we promise",
     promise: [
@@ -170,7 +170,7 @@ export const HOME: Record<Exclude<Lang, "ja">, HomeText> = {
     chip: "Семьям, ожидающим ребёнка в 23 районах Токио",
     h1a: "Документы при беременности в Токио:", h1b: "знайте свой следующий шаг.",
     lead: "Заявления в районную администрацию, сроки записи в роддом, выплаты, которые можно получить. Вместо поиска по частям Tsugiraku показывает одно действие, которое нужно сделать сейчас, — с официальным источником.",
-    navi: "Открыть Tsugiraku Navi (на японском)", columns: "Читать статьи на русском",
+    navi: "Открыть Navi (на японском)", columns: "Статьи на русском",
     naviNote: "Сам Navi пока только на японском. Статьи на русском объясняют, что он делает и какие документы вас ждут, чтобы пользоваться им с переводчиком или с партнёром, знающим японский. Экраны на других языках планируются.",
     promises: "Что мы обещаем",
     promise: [

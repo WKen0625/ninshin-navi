@@ -35,13 +35,14 @@ export default async function ArticlesPage({ searchParams }: { searchParams: Pro
           ))}
         </p>
       </header>
-      <nav aria-label={t.filter} className="flex flex-wrap gap-1 rounded-2xl border border-white/70 bg-white/70 p-1">
+      {/* 時期で絞る（東京アプリの型: 文字の長さに合わせた丸いチップ。選んでいるものだけ塗る） */}
+      <nav aria-label={t.filter} className="flex flex-wrap gap-2">
         {STAGES.map((s) => (
           <Link
             key={s}
             href={columnsOf(lang, s)}
             aria-current={s === stage ? "page" : undefined}
-            className={`min-h-11 flex-1 rounded-xl px-2 py-2 text-center text-sm font-bold leading-tight whitespace-nowrap ${s === stage ? "bg-gradient-to-br from-indigo-600 to-violet-600 text-white shadow-sm" : "text-slate-700 hover:bg-white"}`}
+            className={`flex min-h-11 items-center rounded-full border px-4 text-base font-bold whitespace-nowrap transition ${s === stage ? "border-indigo-700 bg-indigo-700 text-white" : "border-slate-300 bg-white text-slate-700 hover:border-indigo-300"}`}
           >
             {s === "all" ? t.all : STAGE_LABEL[lang][s]}
           </Link>
@@ -53,7 +54,7 @@ export default async function ArticlesPage({ searchParams }: { searchParams: Pro
         <ul className="space-y-3">
           {articles.map((a) => (
             <li key={a.slug}>
-              <Link href={articleOf(a.slug, lang)} className="card block space-y-1 transition hover:bg-white">
+              <Link href={articleOf(a.slug, lang)} className="card block space-y-1 transition hover:border-indigo-300">
                 <span className="flex flex-wrap items-center gap-2 text-sm text-slate-500">
                   <time dateTime={a.published}>{a.published.replaceAll("-", "/")}</time>
                   <span className="rounded-md border border-indigo-200 bg-indigo-50 px-1.5 text-indigo-800">{STAGE_LABEL[lang][a.stage]}</span>
@@ -61,7 +62,7 @@ export default async function ArticlesPage({ searchParams }: { searchParams: Pro
                   {a.langs.filter((l) => l !== lang).map((l) => <span key={l} className="rounded-md border border-slate-300 px-1.5" lang={l}>{LANG_NAME[l]}</span>)}
                 </span>
                 <span className="block text-lg leading-snug font-bold text-ink">{a.title}</span>
-                <span className="block text-base text-slate-700">{a.description}</span>
+                <span className="line-clamp-2 block text-base text-slate-600">{a.description}</span>
               </Link>
             </li>
           ))}

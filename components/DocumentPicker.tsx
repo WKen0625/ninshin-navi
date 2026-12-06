@@ -49,7 +49,7 @@ export function DocumentPicker({
   return (
     <div className="space-y-4">
       {bags.map((d) => (
-        <div key={d.id} className={`rounded-2xl border-2 p-4 ${isOn(d) ? "border-indigo-400 bg-indigo-50/70" : "border-indigo-200 bg-white/80"}`}>
+        <div key={d.id} className={`rounded-2xl border-2 p-4 ${isOn(d) ? "border-indigo-400 bg-indigo-50/70" : "border-indigo-200 bg-white"}`}>
           <label className="flex min-h-11 items-start gap-3 text-base">
             <input type="checkbox" className="check mt-1" checked={isOn(d)} onChange={() => onToggle(d.id)} />
             <span>
@@ -67,7 +67,7 @@ export function DocumentPicker({
       {quick.length > 0 ? (
         <ul className="space-y-2">
           {quick.map((d) => (
-            <li key={d.id} className="rounded-xl border border-slate-200 bg-white/70 p-3">
+            <li key={d.id} className="rounded-xl border border-slate-200 bg-white p-3">
               <label className="flex min-h-11 items-center gap-3 text-base">
                 <input type="checkbox" className="check" checked={selected.includes(d.id)} onChange={() => onToggle(d.id)} />
                 <span className="font-bold">{d.name}</span>
@@ -87,7 +87,7 @@ export function DocumentPicker({
       {tabs.length > 0 ? (
         <div className="space-y-3">
           <p className="text-base text-gray-700">ほかに持っている紙があれば、下から選んでください。紙の名前を押すと説明が出ます。</p>
-          <div role="tablist" aria-label="紙の種類" className="flex flex-wrap gap-1 rounded-2xl border border-white/70 bg-white/70 p-1">
+          <div role="tablist" aria-label="紙の種類" className="flex flex-wrap gap-1 rounded-2xl border border-slate-200 bg-white p-1">
             {tabs.map((t) => {
               const count = rest.filter((d) => d.phase === t.key && isOn(d)).length;
               const active = t.key === current;
@@ -98,7 +98,7 @@ export function DocumentPicker({
                   role="tab"
                   aria-selected={active}
                   onClick={() => setTab(t.key)}
-                  className={`min-h-11 flex-1 rounded-xl px-2 text-sm font-bold whitespace-nowrap transition sm:text-base ${active ? "bg-gradient-to-br from-indigo-600 to-violet-600 text-white shadow-sm" : "text-slate-700 hover:bg-white"}`}
+                  className={`min-h-11 flex-1 rounded-xl px-2 text-sm font-bold whitespace-nowrap transition sm:text-base ${active ? "bg-indigo-700 text-white" : "text-slate-700 hover:bg-white"}`}
                 >
                   {t.label}
                   {count > 0 ? <span className={`ml-1 rounded-full px-1.5 text-xs ${active ? "bg-white/25" : "bg-indigo-100 text-indigo-800"}`}>{count}</span> : null}
@@ -111,7 +111,7 @@ export function DocumentPicker({
               const inside = includedBy.get(d.id);
               const expanded = open === d.id;
               return (
-                <li key={d.id} className={`rounded-xl border p-3 ${isOn(d) ? "border-indigo-300 bg-indigo-50/60" : "border-slate-200 bg-white/70"}`}>
+                <li key={d.id} className={`rounded-xl border p-3 ${isOn(d) ? "border-indigo-300 bg-indigo-50/60" : "border-slate-200 bg-white"}`}>
                   <div className="flex items-start gap-3">
                     <input type="checkbox" className="check mt-2.5" aria-label={d.name} checked={isOn(d)} disabled={inside != null} onChange={() => onToggle(d.id)} />
                     <button

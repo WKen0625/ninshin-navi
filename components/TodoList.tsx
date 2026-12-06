@@ -13,10 +13,11 @@ import { NA_REASONS, naLabel, STUCK_REASONS, stuckLabel, type NaReason, type Stu
 import { expandHeldDocuments, resolveNextActions, type NextAction, type Step } from "@/lib/next-actions";
 import type { Rules } from "@/lib/rules";
 import type { Survey } from "@/lib/surveys";
+import { EmptyState } from "./EmptyState";
 import { ApplyToChips, ApplyWindowBox, isApplication } from "./ApplyWindow";
 import { ContactBox, ContactList } from "./ContactBox";
 import { Disclosure } from "./Disclosure";
-import { Icon, IconTile, SectionHeading } from "./Icon";
+import { Icon, IconTile, SectionHeading, type IconName, type Tone } from "./Icon";
 import { JourneyMap } from "./JourneyMap";
 import { TARGET_ICON } from "./CounterGrid";
 import { DocumentGuide } from "./DocumentGuide";
@@ -31,6 +32,11 @@ const fmt = (d: string) => {
   const [y, m, day] = d.split("-").map(Number);
   return `${y}年${m}月${day}日`;
 };
+const fmtShort = (d: string) => {
+  const [, m, day] = d.split("-").map(Number);
+  return `${m}月${day}日`;
+};
+const daysBetween = (from: string, to: string) => Math.round((Date.parse(`${to}T00:00:00Z`) - Date.parse(`${from}T00:00:00Z`)) / 86400000);
 
 type StuckStat = { reason: StuckReason | NaReason; reports: number };
 
@@ -89,7 +95,7 @@ function StuckBox({ step, state, week, mode, onSave, onClose }: { step: Step; st
           {total > 1 ? `いちばん多い理由は「${label([...stats].sort((a, b) => Number(b.reports) - Number(a.reports))[0].reason as StuckReason)}」。` : ""}
           {na ? "本当に対象外か不安なときは、窓口に一度聞くと安心です。" : "運営が案内の書き方を直す材料にします。窓口に聞くときは、母子手帳と身分証を持っていくと早いです。"}
         </p>
-        <button type="button" onClick={onClose} className="btn btn-ghost">閉じる</button>
+        <button type="button" onClick={onClose} className="btn btn-quiet">閉じる</button>
       </div>
     );
   }
@@ -115,7 +121,7 @@ function StuckBox({ step, state, week, mode, onSave, onClose }: { step: Step; st
       {error ? <p role="alert" className="notice notice-warn">{error}</p> : null}
       <div className="flex flex-wrap gap-3">
         <button type="submit" disabled={sending} className="btn btn-primary">{sending ? "送っています…" : na ? "該当しないにする" : "記録する"}</button>
-        <button type="button" onClick={onClose} className="btn btn-ghost">やめる</button>
+        <button type="button" onClick={onClose} className="btn btn-quiet">やめる</button>
       </div>
     </form>
   );
@@ -131,57 +137,42 @@ function ActionCard({ action, today, emphasized, regionCode, state, week, rules,
   const mark = TARGET_ICON[targets[0] ?? "ward"];
   const who = whoOf(step, state.assignments);
   const event = eventOfStep(step, window, state.region_name);
+  // 東京アプリの型: 1枚のカードに 題名・期限の1行・主なボタン だけ。やり方・窓口・担当・カレンダーは「くわしく」の中
   return (
-    <article className={emphasized ? "card card-hero space-y-3" : "card card-quiet space-y-2"}>
-      {emphasized ? (
-        <p className="flex flex-wrap items-center gap-2 text-base">
-          <span className="chip-ai">Next Action</span>
-          <span className={action.reason === "flow" ? "text-gray-700" : "font-bold text-amber-800"}>
-            {action.reason === "overdue"
-              ? "期限を過ぎているので、いちばん先に出しています"
-              : action.reason === "deadline_soon"
-                ? "期限が30日以内なので、いちばん先に出しています"
-                : "手続きの順番で、次はこれです"}
-          </span>
+    <article id={`step-${step.id}`} className={`scroll-mt-4 ${emphasized ? "card card-hero space-y-4" : "card space-y-3"}`}>
+      {emphasized || action.reason !== "flow" ? (
+        <p className="flex flex-wrap items-center gap-2">
+          {emphasized ? <span className="text-base font-bold text-indigo-800">次にやること</span> : null}
+          {action.reason !== "flow" ? <StatusBadge status={action.reason === "overdue" ? "overdue" : "soon"} /> : null}
         </p>
-      ) : action.reason !== "flow" ? (
-        <p><StatusBadge status={action.reason === "overdue" ? "overdue" : "soon"} /></p>
       ) : null}
-      <h3 className={`flex items-center gap-3 font-bold leading-snug ${emphasized ? "text-2xl" : "text-lg"}`}>
-        <IconTile name={mark.icon} tone={mark.tone} size={emphasized ? "size-14" : "size-11"} />
-        <span>{step.title}</span>
-      </h3>
-      {/* 文字を減らす: 期限の1行だけ常に見せ、やり方・窓口・根拠は押すと開く */}
+      {/* 次にやること（大きいカード）は印を上に置き、題名を横幅いっぱいに（題名が長くても行数が増えすぎない） */}
+      {emphasized ? (
+        <div className="space-y-3">
+          <IconTile name={mark.icon} tone={mark.tone} size="size-12" />
+          <h3 className="text-[1.4rem] leading-snug font-bold text-ink">{step.title}</h3>
+        </div>
+      ) : (
+        <h3 className="flex items-center gap-3 text-lg leading-snug font-bold text-ink">
+          <IconTile name={mark.icon} tone={mark.tone} size="size-10" />
+          <span>{step.title}</span>
+        </h3>
+      )}
       {window.until?.date ? (
         <p className="flex items-start gap-2 text-lg">
           <Icon name={window.until.date < today ? "alert" : "clock"} className="mt-1 size-6 shrink-0 text-amber-800" />
           <span>
             <span className="font-bold text-amber-900">{isApplication(step.title) ? "申請期限" : "期限"}: {fmt(window.until.date)}まで{window.until.estimated ? "（推定）" : ""}</span>
-            {window.until.date < today ? <span className="block font-normal text-slate-700">期限は過ぎていますが、過ぎても受け付けてもらえる手続きが多いです。体調のよいときに窓口へ相談してください。</span> : null}
+            {window.until.date < today ? <span className="block font-normal text-slate-700">過ぎても受け付けてもらえる手続きが多いです。窓口に相談してください。</span> : null}
           </span>
         </p>
       ) : window.from?.text ? (
-        <p className="flex items-start gap-2 text-base text-gray-700">
+        <p className="flex items-start gap-2 text-base text-slate-700">
           <Icon name="calendar" className="mt-1 size-6 shrink-0 text-slate-500" />
-          <span>{isApplication(step.title) ? "申請可能な時期" : "できる時期"}: {window.from.text}</span>
+          <span>{isApplication(step.title) ? "申請できる時期" : "できる時期"}: {window.from.text}</span>
         </p>
       ) : null}
-      {/* 担当: パートナーと分担するための目安。押して付け替えられる */}
-      <p className="flex flex-wrap items-center gap-2 text-base">
-        <span className={`rounded-md border px-2 py-0.5 font-bold ${who.who === "partner" ? "border-emerald-200 bg-emerald-50 text-emerald-800" : who.who === "mother" ? "border-amber-200 bg-amber-50 text-amber-800" : "border-slate-300 bg-slate-50 text-slate-700"}`}>
-          {WHO_LABEL[who.who]}{who.assigned ? "" : "（目安）"}
-        </span>
-        <button type="button" onClick={() => onSave(assignStep(state, step.id, who.who === "partner" ? "mother" : "partner"))} className="link min-h-9">
-          {who.who === "partner" ? "本人がやるにする" : "パートナーがやるにする"}
-        </button>
-      </p>
-      {event ? (
-        <a href={googleCalendarUrl(event)} target="_blank" rel="noopener noreferrer" className="link">
-          <Icon name="calendar" className="mr-1.5 size-5" />
-          Googleカレンダーに入れる（{fmt(event.date)}）
-        </a>
-      ) : null}
-      <Disclosure summary="くわしく（やり方・窓口・期限の根拠）" open={false}>
+      <Disclosure summary="やり方・窓口を見る">
         {step.detail ? <p className="text-base">{step.detail}</p> : null}
         <ApplyToChips targets={targets} detail={step.channel} />
         <ApplyWindowBox window={window} today={today} label={isApplication(step.title) ? "申請" : ""} />
@@ -196,34 +187,91 @@ function ActionCard({ action, today, emphasized, regionCode, state, week, rules,
           </Link>
         ) : null}
         <ContactBox contact={step.contact_id ? rules.contacts.find((c) => c.id === step.contact_id) ?? null : null} fallback={rules.contacts.filter((c) => c.region_code === state.region_code).slice(0, 1)} />
+        {/* 担当: パートナーと分担するための目安。押して付け替えられる */}
+        <p className="flex flex-wrap items-center gap-2 text-base">
+          <span className="font-bold">担当:</span>
+          <span>{WHO_LABEL[who.who]}{who.assigned ? "" : "（目安）"}</span>
+          <button type="button" onClick={() => onSave(assignStep(state, step.id, who.who === "partner" ? "mother" : "partner"))} className="link min-h-9">
+            {who.who === "partner" ? "本人がやるにする" : "パートナーがやるにする"}
+          </button>
+        </p>
+        {event ? (
+          <a href={googleCalendarUrl(event)} target="_blank" rel="noopener noreferrer" className="link">
+            <Icon name="calendar" className="mr-1.5 size-5" />
+            Googleカレンダーに入れる（{fmt(event.date)}）
+          </a>
+        ) : null}
         <SourceLink url={step.source_url} verifiedAt={step.verified_at} needsReview={action.needs_review} />
+        {emphasized ? <FeedbackLink target={`steps:${step.id}`} regionCode={regionCode} /> : null}
       </Disclosure>
       {stuck ? (
-        <p className="notice notice-info flex flex-wrap items-center justify-between gap-2">
-          <span>「わからない」を付けています（{stuckLabel(stuck.reason)}）。窓口に聞くか、下の「まちがいを知らせる」から質問できます。</span>
-          <button type="button" onClick={() => onSave(clearStep(state, step.id))} className="btn btn-ghost">印を消す</button>
+        <p className="notice notice-info">
+          「わからない」を付けています（{stuckLabel(stuck.reason)}）。窓口に聞くか、「まちがいを知らせる」から質問できます。
+          <button type="button" onClick={() => onSave(clearStep(state, step.id))} className="link ml-2">印を消す</button>
         </p>
       ) : null}
       {asking ? (
         <StuckBox step={step} state={state} week={week} mode={asking} onSave={onSave} onClose={() => setAsking(null)} />
       ) : (
-        <div className="grid grid-cols-2 gap-3">
-          <button type="button" onClick={() => onMark(step, "done")} className="btn btn-done col-span-2">
+        <div className="space-y-2">
+          <button type="button" onClick={() => onMark(step, "done")} className="btn btn-done w-full">
             <Icon name="check" className="size-5" />
             完了した
           </button>
-          <button type="button" onClick={() => setAsking("na")} className={`btn btn-ghost ${stuck ? "col-span-2" : ""}`}>
-            該当しない
-          </button>
-          {!stuck ? (
-            <button type="button" onClick={() => setAsking("stuck")} className="btn btn-ghost">
-              わからない
+          <div className="grid grid-cols-2 gap-2">
+            <button type="button" onClick={() => setAsking("na")} className={`btn btn-quiet min-h-12 px-3 text-base ${stuck ? "col-span-2" : ""}`}>
+              該当しない
             </button>
-          ) : null}
+            {!stuck ? (
+              <button type="button" onClick={() => setAsking("stuck")} className="btn btn-quiet min-h-12 px-3 text-base">
+                わからない
+              </button>
+            ) : null}
+          </div>
         </div>
       )}
-      {emphasized ? <FeedbackLink target={`steps:${step.id}`} regionCode={regionCode} /> : null}
     </article>
+  );
+}
+
+type Tile = { key: string; label: string; icon: IconName; tone: Tone; href?: string; panel?: "calendar" | "docs" | "contacts" };
+
+/** 機能のタイル（東京アプリのホームの2列のタイルの型）。アイコンと短い名前だけ */
+function TileGrid({ tiles, open, onOpen }: { tiles: Tile[]; open: Tile["panel"] | null; onOpen: (p: Tile["panel"] | null) => void }) {
+  const cls = "flex min-h-[6.5rem] flex-col items-start justify-between gap-2 rounded-[1.25rem] border border-slate-200 bg-white p-4 text-left shadow-card transition hover:border-indigo-300";
+  return (
+    <ul className="grid grid-cols-2 gap-3">
+      {tiles.map((t) => (
+        <li key={t.key}>
+          {t.href ? (
+            <Link href={t.href} className={cls}>
+              <IconTile name={t.icon} tone={t.tone} size="size-11" />
+              <span className="text-base leading-snug font-bold text-ink">{t.label}</span>
+            </Link>
+          ) : (
+            <button type="button" aria-expanded={open === t.panel} onClick={() => onOpen(open === t.panel ? null : t.panel!)} className={`${cls} w-full ${open === t.panel ? "border-indigo-400 ring-2 ring-indigo-200" : ""}`}>
+              <IconTile name={t.icon} tone={t.tone} size="size-11" />
+              <span className="text-base leading-snug font-bold text-ink">{t.label}</span>
+            </button>
+          )}
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+/** タイルで開く中身（カレンダー・紙の調べ方・窓口）。閉じるボタンつき */
+function Panel({ title, onClose, children }: { title: string; onClose: () => void; children: React.ReactNode }) {
+  return (
+    <section className="card space-y-3" aria-label={title}>
+      <div className="flex items-center justify-between gap-3">
+        <h2 className="text-lg font-bold text-ink">{title}</h2>
+        <button type="button" onClick={onClose} aria-label="閉じる" className="grid size-11 place-items-center rounded-full bg-slate-100 text-slate-600 hover:bg-slate-200">
+          <svg viewBox="0 0 24 24" className="size-5" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+        </button>
+      </div>
+      {children}
+    </section>
   );
 }
 
@@ -234,6 +282,7 @@ export function TodoList() {
   const [surveys, setSurveys] = useState<Survey[]>([]);
   const [applyTo, setApplyTo] = useState<ApplyTo | "all">("all");
   const [whoFilter, setWhoFilter] = useState<"all" | "partner" | "mother">("all");
+  const [panel, setPanel] = useState<Tile["panel"] | null>(null);
   const notifyAvailable = useNotifyAvailable();
   const today = todayLocal();
 
@@ -264,12 +313,7 @@ export function TodoList() {
 
   if (!loaded) return <p className="text-base">読み込み中…</p>;
   if (!state) {
-    return (
-      <div className="space-y-4">
-        <p className="text-base">まだ入力がありません。</p>
-        <Link href="/navi" className="link">最初の入力へ</Link>
-      </div>
-    );
+    return <EmptyState icon="flag" title="次にやること" body="住んでいる区と予定日を入れると、次にやる手続きが期限の日付つきで出ます。" />;
   }
   if (failed) return <p className="notice notice-warn">情報を読み込めませんでした。少し待ってから開き直してください。</p>;
   if (!result || !rules) return <p className="text-base">読み込み中…</p>;
@@ -278,8 +322,9 @@ export function TodoList() {
   // カレンダー: 日付のある手続きをまとめて .ics に（期限の7日前に通知の印）
   const familyNow = toFamily(state);
   const held = expandHeldDocuments(familyNow.held_documents, rules.documents);
+  const windows = new Map(result.actions.map((a) => [a.step.id, applyWindowOf(a.step, { ...familyNow, held_documents: held }, rules.documents)]));
   const events = [
-    ...result.actions.map((a) => eventOfStep(a.step, applyWindowOf(a.step, { ...familyNow, held_documents: held }, rules.documents), state.region_name)).filter((e) => e != null),
+    ...result.actions.map((a) => eventOfStep(a.step, windows.get(a.step.id)!, state.region_name)).filter((e) => e != null),
     ...reentryEvents(state, typeof window === "undefined" ? undefined : window.location.origin),
   ];
   const loss = state.loss === true && state.birth_date != null;
@@ -288,6 +333,12 @@ export function TodoList() {
   const weekLabel = state.birth_date ? (loss ? "妊娠を終えた" : "出産後") : `妊娠${result.gestational_week}週`;
   const finished = state.progress.filter((p) => stepById.has(p.step_id));
   const mark = (step: Step, status: "done" | "not_applicable") => save(markStep(state, step, status, today));
+  // 期限が近いもの（東京アプリの「重要なお知らせ」の型）: 次にやること以外で、期限の日付があるものを近い順に3件
+  const soon = result.upcoming
+    .map((a) => ({ a, until: windows.get(a.step.id)?.until?.date ?? null }))
+    .filter((x): x is { a: NextAction; until: string } => x.until != null)
+    .sort((x, y) => x.until.localeCompare(y.until))
+    .slice(0, 3);
 
   // 完了チェック直後に、任意で1問だけ（設計原則7）。「該当しない」のときは出さない。答えた／答えないと決めたら二度と出さない。
   const asking = state.progress
@@ -295,49 +346,67 @@ export function TodoList() {
     .map((p) => ({ stepId: p.step_id, survey: surveys.find((s) => s.id === stepById.get(p.step_id)?.survey_question_id) }))
     .find((x) => x.survey != null);
 
+  const tiles: Tile[] = [
+    ...(!loss ? [
+      { key: "hospitals", href: "/hospitals", label: "病院と締切", icon: "hospital", tone: "sky" },
+      { key: "money", href: "/money", label: "お金の見通し", icon: "money", tone: "green" },
+      { key: "subsidies", href: "/subsidies", label: "助成金Navi", icon: "document", tone: "violet" },
+    ] as Tile[] : []),
+    ...(!loss && (state.birth_date || result.gestational_week >= 16) ? [{ key: "junbi", href: "/junbi", label: "出産準備リスト", icon: "bag", tone: "amber" } as Tile] : []),
+    ...(events.length > 0 ? [{ key: "calendar", panel: "calendar", label: "カレンダーに追加", icon: "calendar", tone: "indigo" } as Tile] : []),
+    { key: "share", href: "/share", label: "家族と共有する", icon: "share", tone: "blue" },
+    { key: "print", href: "/print", label: "1枚に印刷する", icon: "print", tone: "slate" },
+    ...(notifyAvailable && !loss ? [{ key: "notify", href: "/notify", label: "期限をメールで", icon: "bell", tone: "indigo" } as Tile] : []),
+    ...(!loss ? [{ key: "docs", panel: "docs", label: "紙の見分け方", icon: "document", tone: "slate" } as Tile] : []),
+    ...(rules.contacts.length > 0 && !loss ? [{ key: "contacts", panel: "contacts", label: "困ったら聞く", icon: "phone", tone: "blue" } as Tile] : []),
+  ];
+
+  const segment = (active: boolean) => `min-h-11 flex-1 rounded-full px-3 text-sm font-bold whitespace-nowrap transition ${active ? "bg-white text-indigo-800 shadow-sm" : "text-slate-600"}`;
+
   return (
-    <div className="space-y-6">
-      <header className="space-y-2">
-        {loss ? (
-          <>
-            <SectionHeading as="h1" icon="heart" tone="slate" className="text-[2.2rem]">これからの手続き</SectionHeading>
-            <p className="text-base text-gray-700">{state.region_name}・妊娠が終わった日 {fmt(state.birth_date!)}。ゆっくりで大丈夫です。必要なときに見てください。</p>
-          </>
-        ) : (
-          <>
-            <SectionHeading as="h1" icon="flag" tone="hero" className="text-[2.2rem]">今週やること</SectionHeading>
-            <p className="text-base text-gray-700">
-              {state.region_name}
-              {state.birth_date ? `・出産日 ${fmt(state.birth_date)}` : `・いま妊娠${result.gestational_week}週・予定日 ${fmt(state.due_date)}${provisional ? "（仮）" : ""}`}
+    <div className="space-y-5">
+      <h1 className="sr-only">{loss ? "これからの手続き" : "今週やること"}</h1>
+
+      {/* 1. いまの状況（東京アプリのプロフィールのカードの型） */}
+      <section aria-label="いまの状況" className="card space-y-4">
+        <div className="flex items-start justify-between gap-3">
+          <div className="min-w-0">
+            <p className="text-2xl font-bold text-ink">{state.region_name}</p>
+            <p className="text-base text-slate-600">
+              {loss ? `妊娠が終わった日 ${fmt(state.birth_date!)}` : state.birth_date ? `出産日 ${fmt(state.birth_date)}` : `予定日 ${fmt(state.due_date)}${provisional ? "（仮）" : ""}`}
             </p>
-            {provisional && !state.birth_date ? (
-              <p className="notice notice-info">
-                予定日は仮です（{BASIS_LABEL[state.due_date_basis!]}）。期限もその前提の目安です。病院で予定日がわかったら、<Link href="/navi" className="link-inline">入力を直す</Link>で直してください。
-              </p>
-            ) : null}
-          </>
-        )}
-        <div className="flex flex-wrap gap-x-4">
-          <Link href="/navi" className="link">入力を直す（紙が増えたとき・出産したとき）</Link>
-          <Link href="/share" className="link">パートナーの端末にも出す（QR）</Link>
-          <Link href="/print" className="link">1枚にして印刷する</Link>
-          {notifyAvailable && !loss ? <Link href="/notify" className="link">期限が近づいたらメールで知らせる</Link> : null}
+          </div>
+          <Link href="/navi" className="btn btn-quiet min-h-11 shrink-0 px-4 text-base">変更</Link>
         </div>
-        <LangHint />
-      </header>
+        {!loss ? (
+          <dl className="grid grid-cols-3 rounded-2xl bg-slate-50 py-3 text-center">
+            <div>
+              <dt className="text-sm text-slate-500">いま</dt>
+              <dd className="text-xl font-bold text-ink">{state.birth_date ? "産後" : `${result.gestational_week}週`}</dd>
+            </div>
+            <div className="border-x border-slate-200">
+              <dt className="text-sm text-slate-500">のこり</dt>
+              <dd className="text-xl font-bold text-ink">{journey.totalRemaining}件</dd>
+            </div>
+            <div>
+              <dt className="text-sm text-slate-500">済み</dt>
+              <dd className="text-xl font-bold text-emerald-700">{journey.totalDone}件</dd>
+            </div>
+          </dl>
+        ) : (
+          <p className="text-base text-slate-700">ゆっくりで大丈夫です。必要なときに見てください。</p>
+        )}
+      </section>
 
-      {!loss ? <JourneyMap journey={journey} weekLabel={weekLabel} /> : null}
-
-      {!loss && (state.birth_date || result.gestational_week >= 16) ? (
-        <Link href="/junbi" className="card card-quiet flex items-center gap-3 hover:border-indigo-300">
-          <IconTile name="bag" tone="amber" size="size-11" />
-          <span className="min-w-0 flex-1">
-            <span className="block text-lg font-bold text-ink">出産準備リスト</span>
-            <span className="block text-base text-slate-600">入院バッグ・家の準備を時期ごとにチェック（商品の例はPRを含みます）</span>
-          </span>
-          <Icon name="next" className="size-5 text-indigo-500" />
-        </Link>
+      {provisional && !state.birth_date ? (
+        <p className="notice notice-info">予定日は仮です（{BASIS_LABEL[state.due_date_basis!]}）。病院で予定日がわかったら「変更」から直してください。</p>
       ) : null}
+      {result.region_unverified ? (
+        <p className="notice notice-info">
+          {result.regions.some((r) => r.code === state.region_code) ? "この区の情報は確認中です。" : "この区の情報はまだありません。国と都の共通の手続きだけを出しています。"}
+        </p>
+      ) : null}
+      <LangHint />
 
       {loss && rules.contacts.length > 0 ? (
         <section className="space-y-3">
@@ -352,38 +421,14 @@ export function TodoList() {
         </section>
       ) : null}
 
-
-      {events.length > 0 ? (
-        <section className="card card-ai space-y-3" aria-labelledby="cal">
-          <div className="flex items-center gap-3">
-            <IconTile name="calendar" tone="violet" size="size-12" />
-            <div>
-              <h2 id="cal" className="text-xl font-bold text-ink">期限をカレンダーに入れる</h2>
-              <p className="text-base text-slate-600">{events.length}件。期限は7日前にお知らせ。{loss ? "" : state.birth_date ? "出産後30日に「届いた紙を足す」の予定も入れます。" : "出産予定日に「出産日を入れる」の予定も入れます。"}</p>
-            </div>
-          </div>
-          <button type="button" onClick={() => downloadIcs(icsOf(events))} className="btn btn-primary btn-wide">
-            <Icon name="download" className="size-6" />
-            まとめてカレンダーに入れる
-          </button>
-          <Disclosure summary="入れ方（Google・iPhone・Outlook）">
-            <ul className="list-disc space-y-1 pl-5">
-              <li><b>iPhone</b>: 保存したファイルを開き「すべて追加」。Googleカレンダーを使っている人は、追加先にGoogleを選べます。</li>
-              <li><b>Android・パソコンのGoogleカレンダー</b>: calendar.google.com → 設定 → 「インポート／エクスポート」でファイルを選びます。</li>
-              <li><b>1件ずつ</b>: 各手続きの「Googleカレンダーに入れる」を押すと、その予定だけがGoogleカレンダーに開きます。</li>
-            </ul>
-            <p className="text-base text-slate-600">カレンダーへはあなたの端末から直接渡します。Tsugirakuのサーバーには送りません。期限が変わったら、もう一度入れ直してください（同じ予定は上書きされます）。</p>
-          </Disclosure>
-        </section>
-      ) : null}
-
-      {result.region_unverified ? (
-        <p className="notice notice-info">
-          {result.regions.some((r) => r.code === state.region_code)
-            ? "この市区町村の情報は確認中です。"
-            : "この市区町村の情報はまだありません。国と都道府県の共通の手続きだけを表示しています。"}
+      {/* 2. 次にやること（いちばん大きく1件だけ） */}
+      {result.current ? (
+        <ActionCard action={result.current} today={today} emphasized regionCode={state.region_code} state={state} week={state.birth_date ? null : result.gestational_week} rules={rules} onMark={mark} onSave={save} />
+      ) : (
+        <p className="notice notice-done">
+          {loss ? "いま出せる手続きは、すべて終わっています。" : "いま出せる手続きは、すべて終わっています。新しい紙を受け取ったら「変更」から足してください。"}
         </p>
-      ) : null}
+      )}
 
       {asking?.survey && !loss ? (
         <SurveyCard
@@ -395,61 +440,81 @@ export function TodoList() {
         />
       ) : null}
 
-      {!loss ? (
-      <section className="space-y-3">
-        <SectionHeading icon="document">もらった紙はどれ？</SectionHeading>
-        <Disclosure summary="病院や区でもらった紙を調べる">
-          <DocumentGuide documents={rules.documents} steps={rules.steps} regionCode={state.region_code} />
-        </Disclosure>
-      </section>
-      ) : null}
-
-      <section className="space-y-3">
-        <SectionHeading icon="next" tone="hero">次にやること</SectionHeading>
-        {result.current ? (
-          <ActionCard action={result.current} today={today} emphasized regionCode={state.region_code} state={state} week={state.birth_date ? null : result.gestational_week} rules={rules} onMark={mark} onSave={save} />
-        ) : (
-          <p className="notice notice-done">
-            {loss ? "いま出せる手続きは、すべて終わっています。" : "いま出せる手続きは、すべて終わっています。新しい紙を受け取ったら「入力を直す」から追加してください。"}
-          </p>
-        )}
-      </section>
-
-      {finished.length > 0 ? (
-        <section className="space-y-2">
-          <SectionHeading icon="checkCircle" tone="green">終わったもの</SectionHeading>
-          <ul className="space-y-2">
-            {finished.map((p) => (
-              <li key={p.step_id} className="card card-quiet flex flex-wrap items-center justify-between gap-2 text-base">
-                <span className="flex flex-wrap items-center gap-2">
-                  <StatusBadge status={p.status === "done" ? "done" : "na"} />
-                  <span>{stepById.get(p.step_id)!.title}</span>{p.reason ? <span className="block text-gray-600">理由: {naLabel(p.reason)}</span> : null}
-                </span>
-                <button type="button" onClick={() => save(clearStep(state, p.step_id))} className="btn btn-ghost">
-                  元に戻す
-                </button>
-              </li>
-            ))}
+      {/* 3. 期限が近いもの（東京アプリの「重要なお知らせ」の型） */}
+      {soon.length > 0 ? (
+        <section aria-labelledby="soon" className="card space-y-1 px-2 py-3">
+          <h2 id="soon" className="px-3 text-lg font-bold text-ink">期限が近いもの</h2>
+          <ul>
+            {soon.map(({ a, until }) => {
+              const days = daysBetween(today, until);
+              const urgent = days <= 30;
+              return (
+                <li key={a.step.id}>
+                  <a href={`#step-${a.step.id}`} className="flex min-h-14 items-center gap-3 rounded-2xl px-3 py-2 hover:bg-slate-50">
+                    <span aria-hidden="true" className={`size-2.5 shrink-0 rounded-full ${urgent ? "bg-amber-500" : "bg-indigo-500"}`} />
+                    <span className="min-w-0 flex-1">
+                      <span className="block text-base leading-snug font-bold text-ink">{a.step.title}</span>
+                      <span className={`block text-base ${urgent ? "font-bold text-amber-800" : "text-slate-600"}`}>
+                        {fmtShort(until)}まで{days >= 0 ? `（あと${days}日）` : "（過ぎています）"}
+                      </span>
+                    </span>
+                    <Icon name="chevron" className="size-5 shrink-0 text-slate-400" />
+                  </a>
+                </li>
+              );
+            })}
           </ul>
         </section>
       ) : null}
-      {rules.contacts.length > 0 && !loss ? (
-        <section className="space-y-3">
-          <SectionHeading icon="phone" tone="blue">困ったら、ここに聞く</SectionHeading>
-          <Disclosure summary="窓口と電話相談を見る">
+
+      {/* 4. 機能のタイル（2列） */}
+      <section aria-label="できること" className="space-y-3">
+        <TileGrid tiles={tiles} open={panel} onOpen={setPanel} />
+        {panel === "calendar" ? (
+          <Panel title="期限をカレンダーに入れる" onClose={() => setPanel(null)}>
+            <p className="text-base text-slate-700">{events.length}件。期限の7日前にお知らせします。</p>
+            <button type="button" onClick={() => downloadIcs(icsOf(events))} className="btn btn-primary w-full">
+              <Icon name="download" className="size-6" />
+              まとめてカレンダーに入れる
+            </button>
+            <Disclosure summary="入れ方（Google・iPhone・Outlook）">
+              <ul className="list-disc space-y-1 pl-5">
+                <li><b>iPhone</b>: 保存したファイルを開き「すべて追加」。Googleカレンダーを使っている人は、追加先にGoogleを選べます。</li>
+                <li><b>Android・パソコンのGoogleカレンダー</b>: calendar.google.com → 設定 → 「インポート／エクスポート」でファイルを選びます。</li>
+                <li><b>1件ずつ</b>: 各手続きの「やり方・窓口を見る」の中の「Googleカレンダーに入れる」から入れられます。</li>
+              </ul>
+              <p className="text-base text-slate-600">{loss ? "" : state.birth_date ? "出産後30日に「届いた紙を足す」の予定も入ります。" : "出産予定日に「出産日を入れる」の予定も入ります。"}カレンダーへはあなたの端末から直接渡します。Tsugirakuのサーバーには送りません。</p>
+            </Disclosure>
+          </Panel>
+        ) : null}
+        {panel === "docs" ? (
+          <Panel title="もらった紙を調べる" onClose={() => setPanel(null)}>
+            <DocumentGuide documents={rules.documents} steps={rules.steps} regionCode={state.region_code} />
+          </Panel>
+        ) : null}
+        {panel === "contacts" ? (
+          <Panel title="困ったら、ここに聞く" onClose={() => setPanel(null)}>
             <ContactList contacts={rules.contacts} regionCode={state.region_code} regionName={state.region_name} />
-          </Disclosure>
+          </Panel>
+        ) : null}
+      </section>
+
+      {/* 5. 全体マップ */}
+      {!loss ? (
+        <section aria-labelledby="map" className="space-y-3">
+          <h2 id="map" className="h-section">全体マップ</h2>
+          <JourneyMap journey={journey} weekLabel={weekLabel} />
         </section>
       ) : null}
 
+      {/* 6. このあとの手続き（全部） */}
       {result.upcoming.length > 0 ? (
-        <section className="space-y-3">
-          <SectionHeading icon="calendar" tone="violet">このあと</SectionHeading>
-          <p className="text-base text-gray-600">期限が近い順。先に終わったものはここでチェックできます。</p>
-          <div role="group" aria-label="担当で絞る" className="flex flex-wrap gap-1 rounded-2xl border border-white/70 bg-white/70 p-1">
+        <section aria-labelledby="later" className="space-y-3">
+          <h2 id="later" className="h-section">このあとの手続き（{result.upcoming.length}件）</h2>
+          <div role="group" aria-label="担当で絞る" className="flex gap-1 rounded-full bg-slate-200/70 p-1">
             {(["all", "partner", "mother"] as const).map((w) => (
-              <button key={w} type="button" aria-pressed={whoFilter === w} onClick={() => setWhoFilter(w)} className={`min-h-11 rounded-xl px-3 text-sm font-bold ${whoFilter === w ? "bg-gradient-to-br from-emerald-600 to-teal-600 text-white" : "text-slate-700 hover:bg-white"}`}>
-                {w === "all" ? "本人もパートナーも" : w === "partner" ? "パートナーの分" : "本人の分"}
+              <button key={w} type="button" aria-pressed={whoFilter === w} onClick={() => setWhoFilter(w)} className={segment(whoFilter === w)}>
+                {w === "all" ? "全員" : w === "partner" ? "パートナー" : "本人"}
               </button>
             ))}
           </div>
@@ -458,19 +523,36 @@ export function TodoList() {
             if (present.size < 2) return null;
             const options: (ApplyTo | "all")[] = ["all", ...(["ward", "tokyo", "national", "employer", "facility"] as ApplyTo[]).filter((t) => present.has(t))];
             return (
-              <div role="group" aria-label="窓口で絞る" className="flex flex-wrap gap-1 rounded-2xl border border-white/70 bg-white/70 p-1">
-                {options.map((t) => (
-                  <button key={t} type="button" aria-pressed={applyTo === t} onClick={() => setApplyTo(t)} className={`min-h-11 rounded-xl px-3 text-sm font-bold ${applyTo === t ? "bg-gradient-to-br from-indigo-600 to-violet-600 text-white" : "text-slate-700 hover:bg-white"}`}>
-                    {t === "all" ? "すべての窓口" : APPLY_TO_LABEL[t]}
-                  </button>
-                ))}
-              </div>
+              <label className="block text-base">
+                <span className="sr-only">窓口で絞る</span>
+                <select className="field mt-0" value={applyTo} onChange={(e) => setApplyTo(e.target.value as ApplyTo | "all")}>
+                  {options.map((t) => <option key={t} value={t}>{t === "all" ? "すべての窓口" : APPLY_TO_LABEL[t]}</option>)}
+                </select>
+              </label>
             );
           })()}
           {result.upcoming.filter((a) => applyTo === "all" || classifyApplyTo(a.step.channel, a.step.region_code).includes(applyTo)).filter((a) => whoFilter === "all" || whoOf(a.step, state.assignments).who === whoFilter || (whoFilter === "partner" && whoOf(a.step, state.assignments).who === "either")).map((a) => <ActionCard key={a.step.id} action={a} today={today} emphasized={false} regionCode={state.region_code} state={state} week={state.birth_date ? null : result.gestational_week} rules={rules} onMark={mark} onSave={save} />)}
         </section>
       ) : null}
 
+      {/* 7. 終わったもの（開閉） */}
+      {finished.length > 0 ? (
+        <Disclosure summary={`終わったもの（${finished.length}件）`}>
+          <ul className="space-y-2">
+            {finished.map((p) => (
+              <li key={p.step_id} className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-2 text-base last:border-0">
+                <span className="flex flex-wrap items-center gap-2">
+                  <StatusBadge status={p.status === "done" ? "done" : "na"} />
+                  <span>{stepById.get(p.step_id)!.title}</span>{p.reason ? <span className="block text-slate-600">理由: {naLabel(p.reason)}</span> : null}
+                </span>
+                <button type="button" onClick={() => save(clearStep(state, p.step_id))} className="btn btn-quiet min-h-11 text-base">
+                  元に戻す
+                </button>
+              </li>
+            ))}
+          </ul>
+        </Disclosure>
+      ) : null}
     </div>
   );
 }

@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Icon, IconTile, SectionHeading, type IconName } from "@/components/Icon";
+import { Disclosure } from "@/components/Disclosure";
+import { Icon, type IconName } from "@/components/Icon";
 import { LangFonts } from "@/components/LangFonts";
 import { SiteJsonLd } from "@/components/public/SiteJsonLd";
 import { listArticles } from "@/lib/articles";
@@ -16,7 +17,6 @@ export function generateStaticParams() {
 }
 export const dynamicParams = false;
 
-const STEP_ICONS: IconName[] = ["pen", "next", "money"];
 const PROMISE_ICONS: IconName[] = ["document", "lock", "stethoscope"];
 
 const TITLE: Record<Exclude<Lang, "ja">, { title: string; description: string }> = {
@@ -39,77 +39,78 @@ export default async function HomeIntl({ params }: Params) {
   const area = loadServiceArea();
   const articles = listArticles(lang).slice(0, 3);
   return (
-    <div className="space-y-10" lang={lang}>
+    <div className="space-y-8" lang={lang}>
       <LangFonts lang={lang} />
       <SiteJsonLd lang={lang} />
-      <section className="space-y-5">
-        <p className="chip-ai">{t.chip}</p>
-        <h1 className="text-[2.2rem] leading-[1.15] font-bold tracking-tight text-ink sm:text-[2.6rem]">
+
+      {/* 1. はじめる（日本語のトップと同じ型: 何のサイトか1行・見出し・大きなボタン1つ。説明が長い言語なので左寄せ） */}
+      <section className="card space-y-5 px-5 py-7">
+        <p className="text-base font-bold text-indigo-800">{t.chip}</p>
+        <h1 className="text-[1.6rem] leading-snug font-bold tracking-tight text-ink">
           {t.h1a}
-          <span className="block bg-gradient-to-r from-indigo-600 via-violet-600 to-sky-500 bg-clip-text text-transparent">{t.h1b}</span>
+          <span className="block">{t.h1b}</span>
         </h1>
-        <p className="text-lg leading-relaxed text-slate-700">{t.lead}</p>
-        <div className="space-y-3">
-          <Link href="/navi" className="btn btn-primary btn-wide"><Icon name="next" className="size-6" />{t.navi}</Link>
-          <Link href={columnsOf(lang)} className="btn btn-ghost btn-wide"><Icon name="book" className="size-6" />{t.columns}</Link>
-        </div>
-        <p className="notice notice-info">{t.naviNote}</p>
-        {ENGLISH_HINT[lang] ? (
-          <p className="text-base">
-            <Link href="/en" hrefLang="en" className="link">{ENGLISH_HINT[lang]}</Link>
-          </p>
-        ) : null}
+        <p className="text-base text-slate-600">{t.lead}</p>
+        <Link href="/navi" className="btn btn-primary w-full px-4 text-base">{t.navi}</Link>
+        <Link href={columnsOf(lang)} className="btn btn-ghost w-full px-4 text-base"><Icon name="book" className="size-6" />{t.columns}</Link>
       </section>
 
-      <section aria-labelledby="promises" className="space-y-4">
-        <SectionHeading id="promises" icon="shield" tone="green">{t.promises}</SectionHeading>
-        <ul className="grid gap-3 sm:grid-cols-2">
-          {t.promise.map((p, i) => (
-            <li key={p.title} className="card space-y-2">
-              <IconTile name={PROMISE_ICONS[i] ?? "check"} size="size-12" />
-              <h3 className="text-lg leading-snug font-bold text-ink">{p.title}</h3>
-              <p className="text-base text-slate-700">{p.body}</p>
-            </li>
-          ))}
-        </ul>
-      </section>
+      <p className="notice notice-info">{t.naviNote}</p>
+      {ENGLISH_HINT[lang] ? (
+        <p className="text-base">
+          <Link href="/en" hrefLang="en" className="link">{ENGLISH_HINT[lang]}</Link>
+        </p>
+      ) : null}
 
-      <section aria-labelledby="how" className="space-y-4">
-        <SectionHeading id="how" icon="flag">{t.how}</SectionHeading>
-        <ol className="space-y-3">
+      {/* 2. 使い方（番号つきの行） */}
+      <section aria-labelledby="how" className="space-y-3">
+        <h2 id="how" className="h-section">{t.how}</h2>
+        <ol className="card divide-y divide-slate-100 p-0">
           {t.steps.map((s, i) => (
-            <li key={s.title} className="card flex gap-4">
-              <IconTile name={STEP_ICONS[i] ?? "check"} tone="hero" size="size-14" />
-              <div>
-                <h3 className="text-xl font-bold text-ink"><span className="mr-2 text-indigo-600">{i + 1}.</span>{s.title}</h3>
-                <p className="text-base text-slate-700">{s.body}</p>
+            <li key={s.title} className="flex gap-4 px-5 py-4">
+              <span aria-hidden="true" className="grid size-9 shrink-0 place-items-center rounded-full bg-indigo-700 text-base font-bold text-white">{i + 1}</span>
+              <div className="min-w-0">
+                <h3 className="text-lg leading-snug font-bold text-ink">{s.title}</h3>
+                <p className="text-base text-slate-600">{s.body}</p>
               </div>
             </li>
           ))}
         </ol>
       </section>
 
-      <section aria-labelledby="scope" className="card card-ai space-y-2">
-        <SectionHeading id="scope" icon="pin" tone="sky">{t.coverage}</SectionHeading>
-        <p className="text-base text-slate-700">{t.coverageBody(area.municipalities.length, area.contact)}</p>
+      {/* 3. 約束（題名だけ見せ、押すと説明が出る） */}
+      <section aria-labelledby="promises" className="space-y-3">
+        <h2 id="promises" className="h-section">{t.promises}</h2>
+        <ul className="space-y-2">
+          {t.promise.map((p, i) => (
+            <li key={p.title}>
+              <Disclosure summary={p.title}>
+                <p className="flex gap-3 text-slate-700">
+                  <Icon name={PROMISE_ICONS[i] ?? "check"} className="mt-0.5 size-6 shrink-0 text-indigo-700" />
+                  <span>{p.body}</span>
+                </p>
+              </Disclosure>
+            </li>
+          ))}
+        </ul>
       </section>
 
+      {/* 4. コラム（題名だけの行。PRは一覧でも分かるように） */}
       {articles.length > 0 ? (
-        <section aria-labelledby="columns" className="space-y-4">
-          <div className="flex items-baseline justify-between">
-            <SectionHeading id="columns" icon="book" tone="violet">{t.columnsTitle}</SectionHeading>
+        <section aria-labelledby="columns" className="space-y-3">
+          <div className="flex items-baseline justify-between gap-3">
+            <h2 id="columns" className="h-section">{t.columnsTitle}</h2>
             <Link href={columnsOf(lang)} className="link">{t.allColumns}</Link>
           </div>
-          <ul className="space-y-3">
+          <ul className="card divide-y divide-slate-100 p-0">
             {articles.map((a) => (
               <li key={a.slug}>
-                <Link href={articleOf(a.slug, lang)} className="card block space-y-1 transition hover:bg-white">
-                  <span className="flex flex-wrap items-center gap-2 text-sm text-slate-500">
-                    <time dateTime={a.published}>{a.published.replaceAll("-", "/")}</time>
-                    {a.pr ? <span className="rounded-md border border-amber-300 bg-amber-50 px-1.5 text-amber-800">PR</span> : null}
+                <Link href={articleOf(a.slug, lang)} className="flex min-h-14 items-center gap-3 px-5 py-3 hover:bg-slate-50">
+                  <span className="min-w-0 flex-1 text-base leading-snug font-bold text-ink">
+                    {a.pr ? <span className="mr-2 inline-block rounded-md border border-amber-300 bg-amber-50 px-1.5 text-sm font-bold text-amber-800">PR</span> : null}
+                    {a.title}
                   </span>
-                  <span className="block text-lg leading-snug font-bold text-ink">{a.title}</span>
-                  <span className="block text-base text-slate-700">{a.description}</span>
+                  <Icon name="chevron" className="size-5 shrink-0 text-slate-400" />
                 </Link>
               </li>
             ))}
@@ -117,9 +118,15 @@ export default async function HomeIntl({ params }: Params) {
         </section>
       ) : null}
 
-      <section aria-labelledby="operator" className="space-y-2 text-base text-slate-700">
-        <SectionHeading id="operator" icon="mail" tone="slate">{t.operator}</SectionHeading>
-        <p>{t.operatorBody(area.contact)}</p>
+      {/* 5. 対応地域と運営 */}
+      <section aria-labelledby="scope" className="space-y-2">
+        <h2 id="scope" className="h-section">{t.coverage}</h2>
+        <p className="text-base text-slate-600">{t.coverageBody(area.municipalities.length, area.contact)}</p>
+      </section>
+
+      <section aria-labelledby="operator" className="space-y-2">
+        <h2 id="operator" className="h-section">{t.operator}</h2>
+        <p className="text-base text-slate-600">{t.operatorBody(area.contact)}</p>
         <p className="flex flex-wrap gap-x-4">
           <Link href="/terms" className="link">{t.terms}</Link>
           <Link href="/policy" className="link">{t.policy}</Link>

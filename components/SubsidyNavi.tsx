@@ -11,6 +11,7 @@ import { toFamily, type FamilyState } from "@/lib/family-state";
 import { amountOf } from "@/lib/money";
 import { expandHeldDocuments } from "@/lib/next-actions";
 import type { MoneyData, Rules } from "@/lib/rules";
+import { EmptyState } from "./EmptyState";
 import { ApplyToChips, ApplyWindowBox, isApplication } from "./ApplyWindow";
 import { CounterGrid } from "./CounterGrid";
 import { Disclosure } from "./Disclosure";
@@ -190,12 +191,7 @@ export function SubsidyNavi() {
 
   if (!loaded) return <p className="text-base">読み込み中…</p>;
   if (!state) {
-    return (
-      <div className="space-y-4">
-        <p className="text-base">まだ入力がありません。</p>
-        <Link href="/navi" className="link">最初の入力へ</Link>
-      </div>
-    );
+    return <EmptyState icon="document" tone="violet" title="助成金Navi" body="住んでいる区と予定日を入れると、もらえるお金と、どこに何を出すかが出ます。" />;
   }
   if (failed) return <p className="notice notice-warn">情報を読み込めませんでした。少し待ってから開き直してください。</p>;
   if (!data) return <p className="text-base">読み込み中…</p>;
@@ -216,7 +212,7 @@ export function SubsidyNavi() {
   return (
     <div className="space-y-6">
       <header className="space-y-2">
-        <SectionHeading as="h1" icon="money" tone="green" className="text-[2.2rem]">助成金Navi</SectionHeading>
+        <SectionHeading as="h1" icon="money" tone="green" className="text-[1.75rem]">助成金Navi</SectionHeading>
         <p className="text-base text-gray-700">{state.region_name}・もらえるお金と、保険料や医療費が減る手続き。あなたの答えから「対象かどうか」「どこに・何を出すか」を出します。</p>
       </header>
 

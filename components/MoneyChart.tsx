@@ -20,7 +20,7 @@ export function MoneyChart({ result }: { result: MoneyResult }) {
     { label: "一時金で減る（窓口で差し引かれる）", value: counter, cls: "bg-emerald-500", icon: "check", sign: "−" },
     { label: "退院のとき窓口で払う", value: pay, cls: "bg-amber-400", icon: "building" },
     { label: "あとから申請して受け取る", value: later, cls: "bg-sky-500", icon: "download", sign: "−" },
-    ...(net != null ? [{ label: "実際の負担の目安", value: net, cls: "bg-gradient-to-r from-indigo-600 to-violet-600", icon: "flag" as const }] : []),
+    ...(net != null ? [{ label: "実際の負担の目安", value: net, cls: "bg-indigo-700", icon: "flag" as const }] : []),
   ];
   return (
     <figure className="card space-y-3">

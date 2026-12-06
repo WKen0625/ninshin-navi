@@ -39,7 +39,7 @@ export function Talk({ lines, render }: { lines: TalkLine[]; render: (text: stri
       {lines.map((l, i) =>
         l.who === "q" ? (
           <div key={i} className="flex items-start gap-3">
-            <span className="flex w-14 shrink-0 flex-col items-center gap-1">
+            <span className="flex w-[4.75rem] shrink-0 flex-col items-center gap-1">
               <span className="grid size-12 place-items-center rounded-full border-2 border-sky-200 bg-sky-50 text-sky-700"><Icon name="help" className="size-7" /></span>
               <span className="text-center text-xs leading-tight text-slate-500">よくある<br />疑問</span>
             </span>
@@ -47,8 +47,8 @@ export function Talk({ lines, render }: { lines: TalkLine[]; render: (text: stri
           </div>
         ) : (
           <div key={i} className="flex flex-row-reverse items-start gap-3">
-            <span className="flex w-14 shrink-0 flex-col items-center gap-1">
-              <span className="grid size-12 place-items-center rounded-full bg-gradient-to-br from-indigo-600 via-violet-600 to-sky-500 text-white">
+            <span className="flex w-[4.75rem] shrink-0 flex-col items-center gap-1">
+              <span className="grid size-12 place-items-center rounded-full bg-indigo-700 text-white">
                 <svg viewBox="0 0 24 24" className="size-7" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg>
               </span>
               <span className="text-xs leading-tight text-slate-500">Tsugiraku</span>

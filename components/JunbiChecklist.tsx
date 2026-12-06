@@ -57,7 +57,7 @@ export function JunbiChecklist({ groups }: { groups: JunbiGroupView[] }) {
           <span className="font-bold text-ink">{done} / {total}</span>
         </p>
         <div className="h-3 overflow-hidden rounded-full bg-slate-200">
-          <div className="h-full rounded-full bg-gradient-to-r from-emerald-500 to-teal-500 transition-all" style={{ width: `${total ? Math.round((done / total) * 100) : 0}%` }} />
+          <div className="h-full rounded-full bg-emerald-600 transition-all" style={{ width: `${total ? Math.round((done / total) * 100) : 0}%` }} />
         </div>
         <p className="text-base text-slate-600">
           {week == null ? (
@@ -66,7 +66,7 @@ export function JunbiChecklist({ groups }: { groups: JunbiGroupView[] }) {
             <>いま妊娠{week}週。準備は{Math.min(...groups.map((g) => g.from_week))}週ごろからで間に合います。いまは<Link href="/articles/early-dont-buy-yet" className="link-inline">買わなくていいもの</Link>を先に。</>
           ) : `いま妊娠${week}週。「いまの時期」の見出しから見てください。`}
         </p>
-        <button type="button" onClick={() => window.print()} className="btn btn-ghost"><Icon name="download" className="size-5" />印刷する（チェック欄つき）</button>
+        <button type="button" onClick={() => window.print()} className="btn btn-quiet w-full"><Icon name="print" className="size-5" />チェック欄つきで印刷</button>
       </div>
 
       {groups.map((g) => {
@@ -77,7 +77,7 @@ export function JunbiChecklist({ groups }: { groups: JunbiGroupView[] }) {
               {now ? <span className="chip-ai text-base">いまの時期</span> : null}
               {g.title}
             </h2>
-            {g.lead ? <p className="text-base leading-loose text-slate-700">{g.lead}</p> : null}
+            {g.lead ? <p className="text-base text-slate-700">{g.lead}</p> : null}
             <ul className="space-y-5">
               {g.items.map((i) => {
                 const key = `${g.id}:${i.id}`;
@@ -88,7 +88,7 @@ export function JunbiChecklist({ groups }: { groups: JunbiGroupView[] }) {
                       <input type="checkbox" className="check mt-1.5" checked={on} onChange={() => toggle(key)} />
                       <span className="min-w-0">
                         <span className={`block text-lg leading-snug font-bold ${on ? "text-slate-400 line-through" : "text-ink"}`}>{i.name}</span>
-                        <span className="mt-1 block text-base leading-loose text-slate-700">{i.why}</span>
+                        <span className="mt-1 block text-base text-slate-700">{i.why}</span>
                         {i.article || i.source_url ? (
                           <span className="mt-1 flex flex-wrap gap-x-4 text-base">
                             {i.article ? <Link href={i.article} className="link-inline">くわしい選び方</Link> : null}

@@ -7,6 +7,7 @@ import { calculateMoney, schemesOf, type MoneyLine, type MoneyResult } from "@/l
 import { expandHeldDocuments } from "@/lib/next-actions";
 import type { MoneyData, Rules } from "@/lib/rules";
 import { classifyApplyTo } from "@/lib/apply-to";
+import { EmptyState } from "./EmptyState";
 import { ApplyToChips, ApplyWindowBox } from "./ApplyWindow";
 import { FeedbackLink } from "./FeedbackLink";
 import { SectionHeading } from "./Icon";
@@ -151,12 +152,7 @@ export function MoneyView() {
 
   if (!loaded) return <p className="text-base">読み込み中…</p>;
   if (!state) {
-    return (
-      <div className="space-y-4">
-        <p className="text-base">まだ入力がありません。</p>
-        <Link href="/navi" className="link">最初の入力へ</Link>
-      </div>
-    );
+    return <EmptyState icon="money" tone="green" title="お金の見通し" body="住んでいる区と予定日を入れると、出産にかかる費用から、もらえるお金を引いた目安が出ます。" />;
   }
   if (failed) return <p className="notice notice-warn">情報を読み込めませんでした。少し待ってから開き直してください。</p>;
   if (!data) return <p className="text-base">読み込み中…</p>;
@@ -168,7 +164,7 @@ export function MoneyView() {
     <div className="space-y-6">
       {state.loss && state.birth_date ? <p className="notice notice-muted">妊娠を終えた設定になっています。出産費用の計算は表示していません。出産育児一時金（妊娠12週以後の流産・死産も対象）は「今週やること」に出ています。</p> : null}
       <header className="space-y-1">
-        <SectionHeading as="h1" icon="money" tone="green" className="text-[2.2rem]">お金</SectionHeading>
+        <SectionHeading as="h1" icon="money" tone="green" className="text-[1.75rem]">お金</SectionHeading>
         <p className="text-base text-gray-700">{state.region_name}・出産にかかる費用から、もらえるお金を引いた目安です。</p>
       </header>
 

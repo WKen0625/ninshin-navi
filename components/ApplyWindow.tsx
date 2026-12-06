@@ -64,7 +64,7 @@ export function ApplyToChips({ targets, detail }: { targets: ApplyTo[]; detail?:
       {targets.map((t) => (
         <span key={t} className={`rounded-md border px-2 py-0.5 text-sm font-bold ${CHIP[t]}`}>{APPLY_TO_LABEL[t]}</span>
       ))}
-      {detail && !targets.some((t) => APPLY_TO_LABEL[t] === detail || APPLY_TO_LABEL[t].startsWith(detail)) ? <span className="text-gray-700">{detail}</span> : null}
+      {detail && !targets.some((t) => APPLY_TO_LABEL[t] === detail || APPLY_TO_LABEL[t].startsWith(detail)) ? <span className="min-w-0 text-gray-700 [overflow-wrap:anywhere]">{detail}</span> : null}
     </p>
   );
 }

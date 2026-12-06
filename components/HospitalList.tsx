@@ -9,6 +9,7 @@ import { lookupPostal, nearestStation, PREFERENCE_MINUTES, travelTo, type Neares
 import { gestationalWeek } from "@/lib/next-actions";
 import type { HospitalData } from "@/lib/rules";
 import type { Survey } from "@/lib/surveys";
+import { EmptyState } from "./EmptyState";
 import { Disclosure } from "./Disclosure";
 import { SectionHeading } from "./Icon";
 import { FeedbackLink } from "./FeedbackLink";
@@ -30,8 +31,9 @@ function DeadlineBox({ item }: { item: FacilityItem }) {
   if (item.status === "unknown") {
     return <p className="notice notice-muted"><StatusBadge status="unknown" className="mr-2" />締切の週は公表されていません（または未確認です）。早めに施設へ電話で確認してください。</p>;
   }
+  // 印（アイコン）は StatusBadge が持つので、枠は色だけ（notice-warn にすると印が2つ並ぶ）
   return (
-    <p className="notice notice-warn">
+    <p className="notice bg-amber-50 text-amber-900">
       <StatusBadge status={item.status === "passed" ? "overdue" : item.status === "this_week" ? "this_week" : "open"} label={item.status === "passed" ? "公表の目安を過ぎています" : item.status === "this_week" ? "今週が目安の週" : `あと${item.weeks_left}週`} className="mb-1" />
       <span className="block font-bold">
         施設が公表している目安: 妊娠{week}週まで（{fmt(item.deadline!)}ごろ）
@@ -238,12 +240,7 @@ export function HospitalList() {
 
   if (!loaded) return <p className="text-base">読み込み中…</p>;
   if (!state) {
-    return (
-      <div className="space-y-4">
-        <p className="text-base">まだ入力がありません。</p>
-        <Link href="/navi" className="link">最初の入力へ</Link>
-      </div>
-    );
+    return <EmptyState icon="hospital" tone="sky" title="病院と締切" body="住んでいる区と予定日を入れると、区でお産ができる施設と、分娩予約の締切の目安が出ます。" />;
   }
   if (failed) return <p className="notice notice-warn">情報を読み込めませんでした。少し待ってから開き直してください。</p>;
   if (!data) return <p className="text-base">読み込み中…</p>;
@@ -252,7 +249,7 @@ export function HospitalList() {
     <div className="space-y-6">
       {state.loss && state.birth_date ? <p className="notice notice-muted">妊娠を終えた設定になっています。病院の締切は表示していません。設定は<Link href="/navi" className="link-inline">入力を直す</Link>で変えられます。</p> : null}
       <header className="space-y-1">
-        <SectionHeading as="h1" icon="hospital" tone="sky" className="text-[2.2rem]">病院と締切</SectionHeading>
+        <SectionHeading as="h1" icon="hospital" tone="sky" className="text-[1.75rem]">病院と締切</SectionHeading>
         <p className="text-base text-gray-700">
           {state.region_name}でお産ができる施設
           {state.birth_date ? "" : `・いま妊娠${gestationalWeek(state.due_date, today)}週`}
