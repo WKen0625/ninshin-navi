@@ -172,7 +172,7 @@ function ActionCard({ action, today, emphasized, regionCode, state, week, rules,
           <span>{isApplication(step.title) ? "申請できる時期" : "できる時期"}: {window.from.text}</span>
         </p>
       ) : null}
-      <Disclosure summary="やり方・窓口を見る">
+      <Disclosure flush summary="やり方・窓口を見る">
         {step.detail ? <p className="text-base">{step.detail}</p> : null}
         <ApplyToChips targets={targets} detail={step.channel} />
         <ApplyWindowBox window={window} today={today} label={isApplication(step.title) ? "申請" : ""} />
@@ -353,7 +353,7 @@ export function TodoList() {
       { key: "subsidies", href: "/subsidies", label: "助成金Navi", icon: "document", tone: "violet" },
     ] as Tile[] : []),
     ...(!loss && (state.birth_date || result.gestational_week >= 16) ? [{ key: "junbi", href: "/junbi", label: "出産準備リスト", icon: "bag", tone: "amber" } as Tile] : []),
-    ...(events.length > 0 ? [{ key: "calendar", panel: "calendar", label: "カレンダーに追加", icon: "calendar", tone: "indigo" } as Tile] : []),
+    ...(events.length > 0 ? [{ key: "calendar", panel: "calendar", label: "カレンダー登録", icon: "calendar", tone: "indigo" } as Tile] : []),
     { key: "share", href: "/share", label: "家族と共有する", icon: "share", tone: "blue" },
     { key: "print", href: "/print", label: "1枚に印刷する", icon: "print", tone: "slate" },
     ...(notifyAvailable && !loss ? [{ key: "notify", href: "/notify", label: "期限をメールで", icon: "bell", tone: "indigo" } as Tile] : []),

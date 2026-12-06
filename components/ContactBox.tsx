@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import type { Contact } from "@/lib/next-actions";
+import { Icon } from "./Icon";
 import { SourceLink } from "./SourceLink";
 
 const tel = (phone: string) => `tel:${phone.replace(/^0/, "+81-").replace("#", "%23")}`;
@@ -26,8 +27,9 @@ export function ContactBox({ contact, fallback, heading = true }: { contact: Con
   const list = contact ? [contact] : fallback;
   if (list.length === 0) return null;
   return (
-    <div className="notice notice-info space-y-1">
-      {heading ? <p className="font-bold">困ったら、ここに聞く</p> : null}
+    // 左の印（notice-info）は付けず、見出しの中に印を置く。開閉の中に入るので、幅を文章に使う
+    <div className="notice space-y-1 bg-blue-50 text-blue-900">
+      {heading ? <p className="flex items-center gap-2 font-bold"><Icon name="phone" className="size-5 shrink-0" />困ったら、ここに聞く</p> : null}
       {list.map((c) => <ContactLine key={c.id} c={c} />)}
     </div>
   );

@@ -16,33 +16,35 @@ export function ApplyWindowBox({ window, today, label = "申請" }: { window: Ap
   const overdue = until?.date != null && until.date < today;
   // 見出しと日付は濃い琥珀色で太く、詳細（根拠の文章）は灰色で細く。色で読み分けられるようにする
   const detail = "block text-base font-normal text-slate-600";
+  // 見出しの下に文章を置く（横に並べない）。横に並べると、スマホでは文章の列が細くなり、1行に数文字ずつの縦長になる（2026-12-07 運営者の指摘）
+  // 左の印（notice-warn）も付けない。開閉の中に入るので、幅を文章に使う
   return (
-    <dl className="notice notice-warn grid grid-cols-[auto_1fr] gap-x-3 gap-y-1">
+    <dl className="notice space-y-3 bg-amber-50 text-amber-900">
       {from ? (
-        <>
+        <div>
           <dt className="font-bold text-amber-900">{label}可能な時期</dt>
           <dd>
-            {from.date ? <span className="font-bold text-amber-900">{fmt(from.date)}から</span> : null}
-            {from.text ? <span className={from.date ? detail : "font-bold text-amber-900"}>{from.text}</span> : null}
+            {from.date ? <span className="block text-lg font-bold text-amber-900">{fmt(from.date)}から</span> : null}
+            {from.text ? <span className={from.date ? detail : "block font-bold text-amber-900"}>{from.text}</span> : null}
           </dd>
-        </>
+        </div>
       ) : null}
       {until ? (
-        <>
+        <div>
           <dt className="font-bold text-amber-900">{label}期限</dt>
           <dd>
             {until.date ? (
-              <span className="text-xl font-bold text-amber-900">
+              <span className="block text-xl font-bold text-amber-900">
                 {fmt(until.date)}まで{until.estimated ? "（推定）" : ""}
               </span>
             ) : (
-              <span className="font-bold text-amber-900">決まった日付はない</span>
+              <span className="block font-bold text-amber-900">決まった日付はない</span>
             )}
             {until.text ? <span className={detail}>{until.text}</span> : null}
             {overdue ? <span className="block font-bold text-amber-900">期限を過ぎています。早めに窓口へ相談してください。</span> : null}
             {until.estimated ? <span className={detail}>心拍を確認した日が未入力のため、予定日から推定しています。</span> : null}
           </dd>
-        </>
+        </div>
       ) : null}
     </dl>
   );

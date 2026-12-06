@@ -145,7 +145,7 @@ function ItemCard({ item, state, rules, today, claimed, onClaim }: { item: Benef
           </span>
         </p>
       ) : null}
-      <Disclosure summary="どこに・何を・用紙は（申請の手順）">
+      <Disclosure flush summary="どこに・何を・用紙は（申請の手順）">
         <GuideBody guide={guide} fallbackChannel={fallback} regionCode={regionCode} sourceUrl={sourceUrl} />
         {item.kind === "subsidy" && item.subsidy.conditions ? <p className="text-base text-slate-700"><span className="font-bold">条件: </span>{item.subsidy.conditions}</p> : null}
         {item.kind === "subsidy" && item.step?.detail ? <p className="text-base text-slate-700"><span className="font-bold">手続きの説明: </span>{item.step.detail}</p> : null}

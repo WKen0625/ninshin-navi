@@ -71,7 +71,7 @@ function FacilityCard({ item, travel, station, mine, chosen, regionCode, onChoos
         {f.cost ? <span>費用の目安 {yen(f.cost.yen)}</span> : null}
       </p>
 
-      <Disclosure summary="くわしく（予約のルール・費用・みんなの記録）">
+      <Disclosure flush summary="くわしく（予約のルール・費用・みんなの記録）">
       {f.booking_policy ? (
         <div>
           <p className="text-base"><span className="font-bold">予約のルール: </span>{f.booking_policy}</p>
@@ -79,29 +79,38 @@ function FacilityCard({ item, travel, station, mine, chosen, regionCode, onChoos
         </div>
       ) : null}
 
-      <dl className="grid grid-cols-[auto_1fr] gap-x-3 gap-y-1 text-base">
-        <dt className="text-gray-600">無痛分娩</dt>
-        <dd>
-          {yesNo(f.has_epidural, "希望すればできる", "行っていない")}
-          {f.has_epidural ? `（${yesNo(f.epidural_24h, "24時間対応", "24時間は対応していない")}）` : ""}
-        </dd>
-        <dt className="text-gray-600">無痛分娩の助成</dt>
-        <dd>{yesNo(f.tokyo_epidural_subsidy_target, "都道府県の対象医療機関の一覧に載っている", "対象医療機関の一覧に載っていない")}</dd>
+      {/* 見出しの下に文章（横に並べない。スマホで文章の列が細くなるのを防ぐ） */}
+      <dl className="facts">
+        <div>
+          <dt>無痛分娩</dt>
+          <dd>
+            {yesNo(f.has_epidural, "希望すればできる", "行っていない")}
+            {f.has_epidural ? `（${yesNo(f.epidural_24h, "24時間対応", "24時間は対応していない")}）` : ""}
+          </dd>
+        </div>
+        <div>
+          <dt>無痛分娩の助成</dt>
+          <dd>{yesNo(f.tokyo_epidural_subsidy_target, "都道府県の対象医療機関の一覧に載っている", "対象医療機関の一覧に載っていない")}</dd>
+        </div>
         {travel ? (
-          <>
-            <dt className="text-gray-600">自宅から</dt>
+          <div>
+            <dt>自宅から</dt>
             <dd>
               直線で約{travel.km}km（目安{travel.minutes}分）
               {travel.within === false ? <span className="block text-slate-600">希望の時間より遠い目安です</span> : null}
             </dd>
-          </>
+          </div>
         ) : null}
-        <dt className="text-gray-600">費用の目安</dt>
-        <dd>
-          {f.cost ? `${yen(f.cost.yen)}（出産なびの${f.cost.basis === "median" ? "中央値" : "平均値"}。一時金を引く前${f.cost.period ? `、${f.cost.period}` : ""}）` : "データなし"}
-        </dd>
-        <dt className="text-gray-600">費用の制度</dt>
-        <dd>{f.scheme === "lumpsum" ? "出産育児一時金（50万円）" : f.scheme === "new_scheme" ? "新しい制度" : "どちらも選べる"}</dd>
+        <div>
+          <dt>費用の目安</dt>
+          <dd>
+            {f.cost ? `${yen(f.cost.yen)}（出産なびの${f.cost.basis === "median" ? "中央値" : "平均値"}。一時金を引く前${f.cost.period ? `、${f.cost.period}` : ""}）` : "データなし"}
+          </dd>
+        </div>
+        <div>
+          <dt>費用の制度</dt>
+          <dd>{f.scheme === "lumpsum" ? "出産育児一時金（50万円）" : f.scheme === "new_scheme" ? "新しい制度" : "どちらも選べる"}</dd>
+        </div>
       </dl>
 
       {item.stat ? (

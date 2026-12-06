@@ -26,16 +26,15 @@ function Line({ line, sign, today }: { line: MoneyLine; sign: "−" | "＋" | ""
   const s = line.subsidy;
   return (
     <li className="card space-y-1">
-      <div className="flex items-baseline justify-between gap-3 text-base">
-        <span className="font-bold">{s.name}</span>
-        <span className="shrink-0 font-bold">
-          {line.amount_yen == null
-            ? line.needs_facility
-              ? "施設を選ぶと計算します"
-              : "金額は人による"
-            : `${s.amount_is_upper_limit ? "最大 " : ""}${sign}${yen(line.amount_yen)}${s.kind === "recurring" ? "（くり返し受け取る）" : ""}`}
-        </span>
-      </div>
+      {/* 名前の下に金額（横に並べない。金額の文字が長いと、名前の列が細くなって縦長になる） */}
+      <p className="text-base font-bold text-ink">{s.name}</p>
+      <p className="text-xl font-bold text-ink">
+        {line.amount_yen == null
+          ? line.needs_facility
+            ? "施設を選ぶと計算します"
+            : "金額は人による"
+          : `${s.amount_is_upper_limit ? "最大 " : ""}${sign}${yen(line.amount_yen)}${s.kind === "recurring" ? "（くり返し受け取る）" : ""}`}
+      </p>
       {s.amount_note ? <p className="text-base text-gray-700">{s.amount_note}</p> : null}
       {s.conditions ? <p className="text-base text-gray-700">条件: {s.conditions}</p> : null}
       {s.apply_via ? <ApplyToChips targets={classifyApplyTo(s.apply_via, s.region_code)} detail={s.apply_via} /> : null}

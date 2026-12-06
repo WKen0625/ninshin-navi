@@ -64,11 +64,12 @@ export default async function ComparePage({ params }: Params) {
                 <Link href={`/tokyo/${p.ward!.slug}`} className="link-inline">{p.ward!.name}</Link>
               </h2>
               <p className="text-lg font-bold"><Link href={p.url} className="link-inline">{p.step.title}</Link></p>
-              <dl className="grid grid-cols-[auto_1fr] gap-x-3 gap-y-1 text-base">
-                {p.step.channel ? (<><dt className="font-bold text-slate-600">窓口</dt><dd>{p.step.channel}</dd></>) : null}
-                {w.from ? (<><dt className="font-bold text-slate-600">時期</dt><dd>{w.from}</dd></>) : null}
-                {w.until ? (<><dt className="font-bold text-amber-900">期限</dt><dd className="font-bold text-amber-900">{w.until}</dd></>) : null}
-                {amount ? (<><dt className="font-bold text-slate-600">金額</dt><dd>{amount}</dd></>) : null}
+              {/* 見出しの下に文章（横に並べない。スマホで文章の列が細くなるのを防ぐ） */}
+              <dl className="facts">
+                {p.step.channel ? (<div><dt>窓口</dt><dd>{p.step.channel}</dd></div>) : null}
+                {w.from ? (<div><dt>時期</dt><dd>{w.from}</dd></div>) : null}
+                {w.until ? (<div><dt className="!text-amber-900">期限</dt><dd className="font-bold text-amber-900">{w.until}</dd></div>) : null}
+                {amount ? (<div><dt>金額</dt><dd>{amount}</dd></div>) : null}
               </dl>
               <p className="text-sm text-slate-500">確認日 {p.step.verified_at.replaceAll("-", "/")}</p>
             </li>

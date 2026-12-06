@@ -170,6 +170,16 @@ main .text-xs {
   .notice-muted {
     @apply bg-slate-100 text-slate-700;
   }
+  /* 項目の並び（見出し→改行→文章）。項目名と中身を横に並べない: スマホでは中身の列が細くなり、1行に数文字ずつの縦長になる（2026-12-07 運営者の指摘） */
+  .facts {
+    @apply space-y-2 text-base;
+  }
+  .facts dt {
+    @apply font-bold text-slate-600;
+  }
+  .facts dd {
+    @apply text-ink;
+  }
 }
 
 @media (prefers-reduced-motion: no-preference) {
