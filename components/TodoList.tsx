@@ -23,6 +23,7 @@ import { TARGET_ICON } from "./CounterGrid";
 import { DocumentGuide } from "./DocumentGuide";
 import { FeedbackLink } from "./FeedbackLink";
 import { LangHint } from "./LangHint";
+import { RequestLink } from "./RequestLink";
 import { SourceLink } from "./SourceLink";
 import { StatusBadge } from "./StatusBadge";
 import { SurveyCard } from "./SurveyCard";
@@ -203,6 +204,8 @@ function ActionCard({ action, today, emphasized, regionCode, state, week, rules,
         ) : null}
         <SourceLink url={step.source_url} verifiedAt={step.verified_at} needsReview={action.needs_review} />
         {emphasized ? <FeedbackLink target={`steps:${step.id}`} regionCode={regionCode} /> : null}
+        {/* 書類を出す手続きには「Tsugirakuチームに依頼する」（lib/request-service.ts。公開の設定が入のときだけ。流産・死産のときは出さない） */}
+        {!emphasized && !state.loss ? <RequestLink step={step} targets={targets} regionCode={regionCode} /> : null}
       </Disclosure>
       {stuck ? (
         <p className="notice notice-info">
@@ -228,6 +231,7 @@ function ActionCard({ action, today, emphasized, regionCode, state, week, rules,
               </button>
             ) : null}
           </div>
+          {emphasized && !state.loss ? <RequestLink variant="button" step={step} targets={targets} regionCode={regionCode} /> : null}
         </div>
       )}
     </article>

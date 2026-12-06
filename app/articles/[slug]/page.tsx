@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { LangFonts } from "@/components/LangFonts";
-import { Blocks } from "@/components/Markdown";
+import { Disclosure } from "@/components/Disclosure";
+import { Icon } from "@/components/Icon";
+import { ArticleBody } from "@/components/Markdown";
 import { JsonLd } from "@/components/public/JsonLd";
 import { ORGANIZATION } from "@/components/public/SiteJsonLd";
 import { getArticle, isLang, STAGE_LABEL, type Lang } from "@/lib/articles";
@@ -35,41 +37,41 @@ export default async function ArticlePage({ params, searchParams }: Params) {
   const t = ARTICLE[lang];
   const fmt = (d: string) => d.replaceAll("-", "/");
   const others = a.langs.filter((l) => l !== lang);
+  // 本文が段落から始まる記事は、その段落が導入になる。要約（description）は検索結果用にだけ使い、画面には重ねて出さない（文字を減らす）
+  const first = a.blocks.find((x) => x.type !== "h1");
+  const paren = (n: number) => (lang === "en" || lang === "ru" ? ` (${n})` : `（${n}）`);
   return (
     <article className="space-y-6 text-base" lang={lang}>
       <LangFonts lang={lang} />
+      {/* 上の部分（東京アプリの型）: もどる・時期の印・題名・日付だけ */}
       <header className="space-y-3">
-        <p className="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-slate-500">
-          <Link href={columnsOf(lang)} className="link-inline">{t.back}</Link>
+        <Link href={columnsOf(lang)} className="-ml-1 inline-flex min-h-11 items-center gap-1 text-base font-bold text-indigo-800">
+          <Icon name="chevron" className="size-5 rotate-180" />
+          {t.back}
+        </Link>
+        <p className="flex flex-wrap items-center gap-2">
+          <span className="rounded-full bg-indigo-50 px-3 py-0.5 text-sm font-bold text-indigo-800">{STAGE_LABEL[lang][a.stage]}</span>
+          {/* 設計原則8: PR表記必須（ステマ規制・各ASPの規約）。本文より前は「PR」の印だけ（文は出さない）。くわしい文言と規約の文言は記事の最後 */}
+          {a.pr ? <span className="rounded-md border border-amber-300 bg-amber-50 px-1.5 text-sm font-bold tracking-wide text-amber-800">PR</span> : null}
+        </p>
+        <h1 className="text-2xl leading-snug font-bold tracking-tight text-ink">{a.title}</h1>
+        <p className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-slate-500">
           <span>
             {t.published} <time dateTime={a.published}>{fmt(a.published)}</time>
             {a.updated ? <>・{t.updated} <time dateTime={a.updated}>{fmt(a.updated)}</time></> : null}
           </span>
+          {others.map((l) => <Link key={l} href={articleOf(a.slug, l)} className="link-inline" hrefLang={l} lang={l}>{LANG_NAME[l]}</Link>)}
         </p>
-        {others.length > 0 ? (
-          <p className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-slate-600">
-            <span>{t.readIn}:</span>
-            {others.map((l) => <Link key={l} href={articleOf(a.slug, l)} className="link-inline" hrefLang={l} lang={l}>{LANG_NAME[l]}</Link>)}
-          </p>
-        ) : null}
-        <p className="flex flex-wrap items-center gap-2">
-          <span className="rounded-md border border-indigo-200 bg-indigo-50 px-1.5 text-sm text-indigo-800">{STAGE_LABEL[lang][a.stage]}</span>
-          {/* 設計原則8: PR表記必須（ステマ規制・各ASPの規約）。本文より前は「PR」の印だけ（文は出さない）。くわしい文言と規約の文言は記事の最後 */}
-          {a.pr ? <span className="rounded-md border border-amber-300 bg-amber-50 px-1.5 text-sm font-bold tracking-wide text-amber-800">PR</span> : null}
-        </p>
-        <h1 className="h-page">{a.title}</h1>
-        <p className="text-lg text-slate-700">{a.description}</p>
+        {first?.type === "p" ? null : <p className="text-base text-slate-600">{a.description}</p>}
       </header>
 
-      <div className="prose-ja">
-        <Blocks
-          blocks={a.blocks}
-          skipH1
-          sponsored={a.pr}
-          products={loadProducts()}
-          related={new Map(relatedSlugsIn(a.blocks).flatMap((s) => { const r = getArticle(s, lang) ?? getArticle(s, "ja"); return r ? [[s, { slug: s, title: r.title, description: r.description, href: articleOf(s, r.lang) }] as const] : []; }))}
-        />
-      </div>
+      <ArticleBody
+        blocks={a.blocks}
+        sponsored={a.pr}
+        products={loadProducts()}
+        related={new Map(relatedSlugsIn(a.blocks).flatMap((s) => { const r = getArticle(s, lang) ?? getArticle(s, "ja"); return r ? [[s, { slug: s, title: r.title, description: r.description, href: articleOf(s, r.lang) }] as const] : []; }))}
+        labels={{ hint: t.hint, openAll: t.openAll, closeAll: t.closeAll, products: t.products, related: t.related }}
+      />
 
       {a.pr ? (
         <section className="space-y-1 border-t border-slate-200 pt-4 text-sm leading-relaxed text-slate-500">
@@ -78,18 +80,18 @@ export default async function ArticlePage({ params, searchParams }: Params) {
         </section>
       ) : null}
 
+      {/* 出典の一覧は開閉の中（本文の数字の横には、出典へのリンクがある） */}
       {a.sources.length > 0 ? (
-        <section className="card card-quiet space-y-2">
-          <h2 className="h-section">{t.sources}</h2>
-          <ul className="space-y-1">
+        <Disclosure summary={`${t.sources}${paren(a.sources.length)}`}>
+          <ul className="space-y-2">
             {a.sources.map((s) => (
               <li key={s.url}>
                 <a href={s.url} target="_blank" rel="noopener noreferrer" className="link-inline">{s.label}</a>
-                <span className="text-slate-600">・{t.checked} {fmt(s.verified_at)}</span>
+                <span className="block text-slate-600">{t.checked} {fmt(s.verified_at)}</span>
               </li>
             ))}
           </ul>
-        </section>
+        </Disclosure>
       ) : null}
 
       <p className="notice notice-muted">{t.disclaimer}</p>

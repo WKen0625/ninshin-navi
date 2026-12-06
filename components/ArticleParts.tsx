@@ -1,5 +1,6 @@
-// 記事の部品: 目次・囲み・吹き出し・表・商品の比較表（lib/markdown.ts の書き方）。
+// 記事の部品: 章の開閉・囲み・吹き出し・表・商品の比較表（lib/markdown.ts の書き方）。
 // 吹き出しの話し手は「よくある疑問」と「Tsugiraku」だけ。実在の人や体験談のように見せない（作った体験談は載せない）。
+// 見た目は東京アプリの型（2026-12-07）: 平らな白いカード、細い枠、文字を減らす（章は閉じて見出しだけ）。
 
 import type { BoxKind, TalkLine } from "@/lib/markdown";
 import { Icon, type IconName } from "./Icon";
@@ -9,20 +10,20 @@ import { ILLUST_LABELS } from "@/lib/illust";
 export type RelatedCard = { slug: string; title: string; description: string; href: string };
 
 const BOX: Record<BoxKind, { title: string; icon: IconName; cls: string; iconCls: string }> = {
-  summary: { title: "この記事でわかること", icon: "flag", cls: "border-indigo-200 bg-indigo-50/70", iconCls: "bg-indigo-600 text-white" },
-  point: { title: "ポイント", icon: "sparkle", cls: "border-amber-200 bg-amber-50/80", iconCls: "bg-amber-500 text-white" },
-  check: { title: "チェックリスト", icon: "check", cls: "border-emerald-200 bg-emerald-50/70", iconCls: "bg-emerald-600 text-white" },
+  summary: { title: "この記事でわかること", icon: "flag", cls: "border-indigo-200 bg-indigo-50", iconCls: "bg-indigo-700 text-white" },
+  point: { title: "ポイント", icon: "sparkle", cls: "border-amber-200 bg-amber-50", iconCls: "bg-amber-500 text-white" },
+  check: { title: "チェックリスト", icon: "check", cls: "border-emerald-200 bg-emerald-50", iconCls: "bg-emerald-600 text-white" },
   caution: { title: "気をつけること", icon: "alert", cls: "border-amber-300 bg-amber-50", iconCls: "bg-amber-600 text-white" },
-  good: { title: "こんな人に合います", icon: "heart", cls: "border-emerald-200 bg-white", iconCls: "bg-emerald-600 text-white" },
-  bad: { title: "こんな人は別の型も見て", icon: "help", cls: "border-slate-300 bg-white", iconCls: "bg-slate-600 text-white" },
-  memo: { title: "メモ", icon: "pen", cls: "border-slate-200 bg-slate-50", iconCls: "bg-slate-500 text-white" },
+  good: { title: "こんな人に合います", icon: "heart", cls: "border-slate-200 bg-white", iconCls: "bg-emerald-600 text-white" },
+  bad: { title: "こんな人は別の型も見て", icon: "help", cls: "border-slate-200 bg-white", iconCls: "bg-slate-600 text-white" },
+  memo: { title: "メモ", icon: "pen", cls: "border-slate-200 bg-white", iconCls: "bg-slate-500 text-white" },
 };
 
 /** :::<kind> の囲み。中身（children）は本文と同じ部品 */
 export function ArticleBox({ kind, title, children }: { kind: BoxKind; title: string | null; children: React.ReactNode }) {
   const b = BOX[kind];
   return (
-    <section className={`article-box rounded-2xl border-2 p-4 ${b.cls} ${kind === "check" ? "article-box-check" : ""}`}>
+    <section className={`article-box rounded-2xl border p-4 ${b.cls} ${kind === "check" ? "article-box-check" : ""}`}>
       <p className="mb-2 flex items-center gap-2 text-lg font-bold text-ink">
         <span className={`grid size-8 shrink-0 place-items-center rounded-full ${b.iconCls}`}><Icon name={b.icon} className="size-5" /></span>
         {title ?? b.title}
@@ -32,45 +33,91 @@ export function ArticleBox({ kind, title, children }: { kind: BoxKind; title: st
   );
 }
 
-/** 吹き出し。Q は読む人のよくある疑問（左）、A は Tsugiraku の答え（右） */
-export function Talk({ lines, render }: { lines: TalkLine[]; render: (text: string) => React.ReactNode }) {
+/**
+ * 章（##）の並び。閉じた状態で見出しだけを並べ、押すと中身が開く（ネイティブの details。JSなしでも開く）。
+ * 見出しの並びがそのまま目次になる。中身は枠に入れず、ページの幅をそのまま使う（枠を重ねると文章が細くなる）。
+ */
+export function ArticleSections({ sections }: { sections: { id: string; title: string; body: React.ReactNode }[] }) {
   return (
-    <div className="space-y-4">
-      {lines.map((l, i) =>
-        l.who === "q" ? (
-          <div key={i} className="flex items-start gap-3">
-            <span className="flex w-[4.75rem] shrink-0 flex-col items-center gap-1">
-              <span className="grid size-12 place-items-center rounded-full border-2 border-sky-200 bg-sky-50 text-sky-700"><Icon name="help" className="size-7" /></span>
-              <span className="text-center text-xs leading-tight text-slate-500">よくある<br />疑問</span>
-            </span>
-            <div className="talk-bubble talk-q relative min-w-0 flex-1 rounded-2xl border-2 border-sky-100 bg-white px-4 py-3 whitespace-pre-line">{render(l.text)}</div>
-          </div>
-        ) : (
-          <div key={i} className="flex flex-row-reverse items-start gap-3">
-            <span className="flex w-[4.75rem] shrink-0 flex-col items-center gap-1">
-              <span className="grid size-12 place-items-center rounded-full bg-indigo-700 text-white">
-                <svg viewBox="0 0 24 24" className="size-7" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg>
-              </span>
-              <span className="text-xs leading-tight text-slate-500">Tsugiraku</span>
-            </span>
-            <div className="talk-bubble talk-a relative min-w-0 flex-1 rounded-2xl border-2 border-indigo-100 bg-indigo-50/60 px-4 py-3 whitespace-pre-line">{render(l.text)}</div>
-          </div>
-        ),
-      )}
+    <div className="space-y-2">
+      {sections.map((s) => (
+        <details key={s.id} data-article-section className="group/sec">
+          <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-3 rounded-2xl border border-slate-200 bg-white px-4 py-3 group-open/sec:border-indigo-200 group-open/sec:bg-indigo-50 [&::-webkit-details-marker]:hidden">
+            <h2 id={s.id} className="scroll-mt-4 text-lg leading-snug font-bold text-ink">{s.title}</h2>
+            <Icon name="chevron" className="size-6 shrink-0 text-slate-500 transition group-open/sec:rotate-90" />
+          </summary>
+          <div className="prose-ja pt-5 pb-6">{s.body}</div>
+        </details>
+      ))}
     </div>
   );
 }
 
-/** 目次（## の見出しへのリンク） */
+/**
+ * 記事に出てくる商品を、絵（または写真）と名前だけで先に並べる（「この記事に出てくるもの」）。
+ * 章を閉じていても、何の話かが絵で伝わるように。押すと、その商品の箱（章の中）へ飛ぶ。順位ではない（記事に出てくる順）。
+ */
+export function ProductStrip({ title, items }: { title: string; items: { offer: Offer; anchor: string }[] }) {
+  if (items.length < 2) return null;
+  const sponsored = items.some(({ offer: o }) => o.asin || o.rakuten_keyword || o.a8_html);
+  return (
+    <section aria-label={title} className="space-y-2">
+      <p className="flex items-center gap-2 text-base font-bold text-ink">
+        {sponsored ? <span className="rounded border border-slate-300 px-1 text-xs font-bold tracking-wide text-slate-500">PR</span> : null}
+        {title}
+      </p>
+      <ul className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1 [scrollbar-width:none]">
+        {items.map(({ offer: o, anchor }) => (
+          <li key={o.id} className="relative flex w-[9.5rem] shrink-0 flex-col items-center gap-2 rounded-2xl border border-slate-200 bg-white p-3 text-center">
+            {/* 写真（楽天の画像）は、その商品のページへのリンクつきのまま出す（OfferImage）。絵のときは、枠ぜんたいが記事の中への移動 */}
+            <span className={o.photo ? "relative z-10" : ""}><OfferImage offer={o} size="size-20" /></span>
+            <a href={`#${anchor}`} className="text-base leading-snug font-bold text-ink no-underline after:absolute after:inset-0 after:rounded-2xl">
+              <span className="line-clamp-2">{o.name.replace(/（.*$/, "")}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
+/**
+ * 吹き出し。Q は読む人のよくある疑問、A は Tsugiraku の答え。
+ * 話し手の名前を上に、ことばをその下に幅いっぱいで置く（印を横に置くと、ことばの列が細くなって縦長になる）。
+ */
+export function Talk({ lines, render }: { lines: TalkLine[]; render: (text: string) => React.ReactNode }) {
+  return (
+    <div className="space-y-4">
+      {lines.map((l, i) => {
+        const q = l.who === "q";
+        return (
+          <div key={i} className="space-y-1.5">
+            <p className={`flex items-center gap-2 text-sm leading-tight font-bold ${q ? "text-sky-800" : "text-indigo-800"}`}>
+              {q ? (
+                <span className="grid size-8 shrink-0 place-items-center rounded-full border border-sky-200 bg-sky-50 text-sky-700"><Icon name="help" className="size-5" /></span>
+              ) : (
+                <span className="grid size-8 shrink-0 place-items-center rounded-full bg-indigo-700 text-white"><Icon name="check" className="size-5" /></span>
+              )}
+              {q ? "よくある疑問" : "Tsugiraku"}
+            </p>
+            <div className={`talk-bubble rounded-2xl border px-4 py-3 whitespace-pre-line ${q ? "border-slate-200 bg-white" : "border-indigo-100 bg-indigo-50"}`}>{render(l.text)}</div>
+          </div>
+        );
+      })}
+    </div>
+  );
+}
+
+/** 目次（## の見出しへのリンク）。コラムは章の見出しの並びが目次になるので使わない（sectionsOf）。章に分けない文書用 */
 export function Toc({ items }: { items: { id: string; text: string }[] }) {
   if (items.length < 2) return null;
   return (
-    <nav aria-label="目次" className="rounded-2xl border-2 border-slate-200 bg-white p-4">
-      <p className="mb-2 flex items-center gap-2 text-lg font-bold text-ink"><Icon name="book" className="size-6 text-indigo-600" />目次</p>
+    <nav aria-label="目次" className="rounded-2xl border border-slate-200 bg-white p-4">
+      <p className="mb-2 flex items-center gap-2 text-lg font-bold text-ink"><Icon name="book" className="size-6 text-indigo-700" />目次</p>
       <ol className="space-y-1">
         {items.map((t, i) => (
           <li key={t.id} className="flex gap-2">
-            <span className="w-6 shrink-0 text-right font-bold text-indigo-600">{i + 1}.</span>
+            <span className="w-6 shrink-0 text-right font-bold text-indigo-700">{i + 1}.</span>
             <a href={`#${t.id}`} className="link-inline">{t.text}</a>
           </li>
         ))}
@@ -79,21 +126,26 @@ export function Toc({ items }: { items: { id: string; text: string }[] }) {
   );
 }
 
-/** | a | b | の表。横に長いときはスクロール */
+/**
+ * | a | b | の表。
+ * スマホでは表にしない: 1行を1枚のカードにして、列の名前の下に中身を置く（見出し→改行→文章）。
+ * 列を横に並べると文章の列が細くなり、1行に数文字ずつの縦長になる（2026-12-07 運営者の指摘）。見た目は globals.css の .article-table
+ */
 export function ArticleTable({ head, rows, render }: { head: string[]; rows: string[][]; render: (text: string) => React.ReactNode }) {
-  // 中身が短い列（6文字まで。例: 「腰ベルト型」）は折り返さない。答えの列が細く折れて読みにくくなるのを防ぐ
+  // 中身が短い列（6文字まで。例: 「腰ベルト型」）は、広い画面の表で折り返さない
   const short = head.map((_, j) => j > 0 && rows.every((r) => (r[j] ?? "").length <= 6));
+  // スマホ: 列の名前も中身も短い列は、名前と中身を1行に（例: 「合う型　腰ベルト型」）。長い列は、名前の下に中身
+  const inline = head.map((h, j) => j > 0 && h.length <= 10 && rows.every((r) => (r[j] ?? "").length <= 8));
   return (
-    <div className="article-table -mx-4 overflow-x-auto px-4">
-      {/* 3列までは画面の幅に収め（折り返す）、4列以上は横に動かす */}
-      <table className="w-full border-separate border-spacing-0 overflow-hidden rounded-2xl border-2 border-slate-200 text-base" style={head.length >= 4 ? { minWidth: `${head.length * 7.5}rem` } : undefined}>
-        <thead>
-          <tr>{head.map((h, i) => <th key={i} scope="col" className="border-b-2 border-slate-200 bg-indigo-50 px-3 py-2 text-left font-bold text-ink">{render(h)}</th>)}</tr>
+    <div className="article-table">
+      <table role="table" className={`${head.length === 2 ? "cols-2" : ""} ${head.length >= 4 ? "wide" : ""}`} style={head.length >= 4 ? ({ "--cols": head.length } as React.CSSProperties) : undefined}>
+        <thead role="rowgroup">
+          <tr role="row">{head.map((h, i) => <th key={i} role="columnheader" scope="col">{render(h)}</th>)}</tr>
         </thead>
-        <tbody>
+        <tbody role="rowgroup">
           {rows.map((r, i) => (
-            <tr key={i} className="even:bg-slate-50/70">
-              {r.map((c, j) => (j === 0 ? <th key={j} scope="row" className="border-b border-slate-200 px-3 py-2 text-left align-top font-bold text-slate-700">{render(c)}</th> : <td key={j} className={`border-b border-slate-200 px-3 py-2 align-top ${short[j] ? "font-bold whitespace-nowrap text-ink" : ""}`}>{render(c)}</td>))}
+            <tr key={i} role="row">
+              {r.map((c, j) => (j === 0 ? <th key={j} role="rowheader" scope="row">{render(c)}</th> : <td key={j} role="cell" data-label={head[j] ?? ""} className={`${inline[j] ? "is-inline" : ""} ${short[j] ? "is-short" : ""}`}>{render(c)}</td>))}
             </tr>
           ))}
         </tbody>
@@ -105,23 +157,24 @@ export function ArticleTable({ head, rows, render }: { head: string[]; rows: str
 /**
  * 商品を横に並べた比較表（[[compare:a,b,c]]）。画像・商品名・specs の項目・ボタン。
  * 数字はメーカーの公表値（products.yaml の specs）。価格・評価は出さない（Amazon の規約。変わるため）。
+ * 1列の幅を固定して横に動かす（列を細くしない）。
  */
-export function ProductCompare({ offers }: { offers: Offer[] }) {
+export function ProductCompare({ offers, id }: { offers: Offer[]; /** ページ内の行き先（lib/markdown.ts anchorsOf） */ id?: string }) {
   if (offers.length < 2) return null;
   const keys = [...new Set(offers.flatMap((o) => Object.keys(o.specs ?? {})))];
   const [y, m] = offers[0].checked_at.split("-").map(Number);
   const sponsored = offers.some((o) => o.asin || o.rakuten_keyword);
   return (
-    <figure className="space-y-2">
+    <figure id={id} className="scroll-mt-4 space-y-2">
       <div className="-mx-4 overflow-x-auto px-4">
-        <table className="w-full border-separate border-spacing-0 overflow-hidden rounded-2xl border-2 border-slate-200 bg-white text-base" style={{ minWidth: `${7 + offers.length * 10.5}rem` }}>
+        <table className="w-full border-separate border-spacing-0 overflow-hidden rounded-2xl border border-slate-200 bg-white text-base" style={{ minWidth: `${7 + offers.length * 10.5}rem` }}>
           <thead>
             <tr>
-              <th scope="col" className="sticky left-0 z-10 w-28 border-b-2 border-slate-200 bg-white px-2 py-3 text-left text-sm font-bold text-slate-500">
+              <th scope="col" className="sticky left-0 z-10 w-28 border-b border-slate-200 bg-white px-2 py-3 text-left text-sm font-bold text-slate-500">
                 {sponsored ? <span className="rounded border border-slate-300 px-1 text-xs font-bold tracking-wide text-slate-500">PR</span> : null}
               </th>
               {offers.map((o) => (
-                <th key={o.id} scope="col" className="w-[10.5rem] border-b-2 border-slate-200 px-2 py-3 align-top font-normal">
+                <th key={o.id} scope="col" className="w-[10.5rem] border-b border-slate-200 px-2 py-3 align-top font-normal">
                   <div className="flex flex-col items-center gap-2 text-center">
                     <OfferImage offer={o} size="size-24" />
                     <span className="text-sm text-slate-500">{o.photo ? o.item : ILLUST_LABELS[illustOf(o)]}</span>
@@ -152,21 +205,18 @@ export function ProductCompare({ offers }: { offers: Offer[] }) {
   );
 }
 
-/** 関連記事のカード（[[related:a,b]]）。「あわせて読みたい」 */
-export function RelatedCards({ cards }: { cards: RelatedCard[] }) {
+/** 関連記事（[[related:a,b]]）。題名だけの行（東京アプリの一覧の型） */
+export function RelatedCards({ cards, title = "あわせて読みたい" }: { cards: RelatedCard[]; title?: string }) {
   if (cards.length === 0) return null;
   return (
-    <section aria-label="あわせて読みたい" className="space-y-2">
-      <p className="flex items-center gap-2 text-lg font-bold text-ink"><Icon name="book" className="size-6 text-violet-600" />あわせて読みたい</p>
-      <ul className="space-y-2">
+    <section aria-label={title} className="space-y-2">
+      <p className="text-lg font-bold text-ink">{title}</p>
+      <ul className="divide-y divide-slate-100 overflow-hidden rounded-2xl border border-slate-200 bg-white">
         {cards.map((c) => (
           <li key={c.slug}>
-            <a href={c.href} className="flex items-start gap-3 rounded-2xl border-2 border-slate-200 bg-white p-3 no-underline transition hover:border-indigo-300">
-              <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-violet-50 text-violet-700"><Icon name="next" className="size-6" /></span>
-              <span className="min-w-0">
-                <span className="block text-base leading-snug font-bold text-ink">{c.title}</span>
-                <span className="mt-1 line-clamp-2 block text-sm text-slate-600">{c.description}</span>
-              </span>
+            <a href={c.href} className="flex min-h-14 items-center gap-3 px-4 py-3 no-underline hover:bg-slate-50">
+              <span className="min-w-0 flex-1 text-base leading-snug font-bold text-ink">{c.title}</span>
+              <Icon name="chevron" className="size-5 shrink-0 text-slate-400" />
             </a>
           </li>
         ))}

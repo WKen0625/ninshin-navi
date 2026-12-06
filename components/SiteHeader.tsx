@@ -12,8 +12,12 @@ const TABS: { key: "navi" | "columns" | "contact"; href: string; match: string[]
   { key: "contact", href: "/contact", match: ["/contact", "/about"] },
 ];
 
-/** 言語の切り替え。ボタン1つに畳み、押すと一覧が開く（東京アプリの上部は ロゴ＋1つのボタン だけ）。JSなしでも開く */
-function LangMenu({ lang }: { lang: Lang }) {
+/**
+ * 言語の切り替え。ボタン1つに畳み、押すと一覧が開く（東京アプリの上部は ロゴ＋1つのボタン だけ）。JSなしでも開く。
+ * コラムを見ているときは、その言語のコラム一覧へ（一覧の「ほかの言語」の行は、ここにまとめた）。それ以外は、その言語のトップへ
+ */
+function LangMenu({ lang, path }: { lang: Lang; path: string }) {
+  const inColumns = path === "/articles" || path.startsWith("/articles/");
   const t = HEADER[lang];
   return (
     <details className="group relative">
@@ -26,7 +30,7 @@ function LangMenu({ lang }: { lang: Lang }) {
       <ul className="absolute right-0 z-30 mt-2 w-44 rounded-2xl border border-slate-200 bg-white p-1 shadow-card">
         {LANGS.map((l) => (
           <li key={l}>
-            <Link href={homeOf(l)} hrefLang={l} lang={l} aria-current={l === lang ? "true" : undefined} className={`flex min-h-11 items-center rounded-xl px-3 text-base ${l === lang ? "font-bold text-indigo-800" : "text-slate-700 hover:bg-slate-50"}`}>
+            <Link href={inColumns ? columnsOf(l) : homeOf(l)} hrefLang={l} lang={l} aria-current={l === lang ? "true" : undefined} className={`flex min-h-11 items-center rounded-xl px-3 text-base ${l === lang ? "font-bold text-indigo-800" : "text-slate-700 hover:bg-slate-50"}`}>
               {LANG_NAME[l]}
             </Link>
           </li>
@@ -56,7 +60,7 @@ export function HeaderView({ lang, path }: { lang: Lang; path: string }) {
           <span className="text-xl font-bold text-ink">Tsugiraku</span>
           <span className="sr-only">{t.tagline}</span>
         </Link>
-        <LangMenu lang={lang} />
+        <LangMenu lang={lang} path={path} />
       </div>
       {app ? null : (
         <nav aria-label="Tsugiraku" className="flex gap-1 rounded-full border border-slate-200 bg-white p-1">

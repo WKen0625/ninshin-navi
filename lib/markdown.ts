@@ -3,7 +3,7 @@
 // 文書は自分たちで書いたものだけを渡す（利用者の入力は渡さない）。
 //
 // 記事で使える書き方（docs/ARTICLES.md）:
-//   [[toc]]                       … 目次（## の見出しから作る）
+//   [[toc]]                       … 目次（## の見出しから作る）。コラムでは出さない（章の見出しを閉じて並べるので、それが目次になる。sectionsOf）
 //   [[product:<id>]]              … 商品ボックス（content/shop/products.yaml）
 //   [[compare:<id>,<id>,<id>]]    … 商品を横に並べて比べる表（画像・specs・ボタン）
 //   [[related:<slug>,<slug>]]     … 関連記事のカード（content/articles の slug）
@@ -189,4 +189,61 @@ export function parseInline(text: string): InlinePart[] {
   }
   if (last < text.length) parts.push({ type: "text", text: text.slice(last) });
   return parts;
+}
+
+export type Section = { id: string; title: string; blocks: Block[] };
+
+/**
+ * 記事を「導入・章（##）・補足・最後に置くもの」に分ける（表示用。components/Markdown.tsx の ArticleBody）。
+ * 章は閉じた状態で見出しだけを並べ、押すと開く（文字を減らす。2026-12-07 運営者の指示「コラムも東京アプリの型に」）。
+ * - 見出しの並びが目次になるので [[toc]] は出さない。
+ * - 導入（最初の ## より前）の「この記事でわかること」（summary）は、「先に結論」（point）があるときは出さない
+ *   （何が書いてあるかは、すぐ下の見出しの並びでわかる。同じことを2回見せない）。
+ * - 導入の「この記事の前提」など（memo）は、章の並びの下（notes）に回す。最初の画面は 導入の文＋結論＋見出し だけにする。
+ * - 関連記事（[[related:…]]）は、章を閉じていても見えるように最後（tail）へ回す。
+ * id は tocOf と同じ規則（sec-1, sec-2, …）
+ */
+export function sectionsOf(blocks: Block[]): { intro: Block[]; sections: Section[]; notes: Block[]; tail: Block[] } {
+  const head: Block[] = [];
+  const sections: Section[] = [];
+  const tail: Block[] = [];
+  for (const b of blocks) {
+    if (b.type === "toc") continue;
+    if (b.type === "related") tail.push(b);
+    else if (b.type === "h2") sections.push({ id: `sec-${sections.length + 1}`, title: b.text, blocks: [] });
+    else (sections.length ? sections[sections.length - 1].blocks : head).push(b);
+  }
+  const isBox = (b: Block, kind: BoxKind) => b.type === "box" && b.kind === kind;
+  const hasPoint = head.some((b) => isBox(b, "point"));
+  const intro = head.filter((b) => !isBox(b, "memo") && !(hasPoint && isBox(b, "summary")));
+  const notes = head.filter((b) => isBox(b, "memo"));
+  return { intro, sections, notes, tail };
+}
+
+/**
+ * 商品ボックス・比較表の、ページ内の行き先（id）。記事の上の「この記事に出てくるもの」から飛ぶために使う。
+ * byBlock: ブロック → id（商品ボックスは offer-<id>。同じ商品の2つ目以降には付けない。比較表は cmp-1, cmp-2, …）
+ * byProduct: 商品の id → 行き先（商品ボックスがあればそこ。無ければ、その商品が出る最初の比較表）。記事に出てくる順
+ */
+export function anchorsOf(blocks: Block[]): { byBlock: Map<Block, string>; byProduct: Map<string, string> } {
+  const byBlock = new Map<Block, string>();
+  const byProduct = new Map<string, string>();
+  const boxed = new Set<string>();
+  let cmp = 0;
+  const walk = (bs: Block[]) => {
+    for (const b of bs) {
+      if (b.type === "product") {
+        if (boxed.has(b.id)) continue;
+        boxed.add(b.id);
+        byBlock.set(b, `offer-${b.id}`);
+        byProduct.set(b.id, `offer-${b.id}`);
+      } else if (b.type === "compare") {
+        cmp += 1;
+        byBlock.set(b, `cmp-${cmp}`);
+        for (const id of b.ids) if (!byProduct.has(id)) byProduct.set(id, `cmp-${cmp}`);
+      } else if (b.type === "box") walk(b.blocks);
+    }
+  };
+  walk(blocks);
+  return { byBlock, byProduct };
 }

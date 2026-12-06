@@ -76,7 +76,7 @@ export function OfferButtons({ offer, stacked = false }: { offer: Offer; stacked
  * 商品ボックス（コラム・出産準備リスト）。画像・品目と商品名・事実・Amazon と楽天市場（・提携先）へのボタン。
  * 価格は出さない（Amazon の規約）。「例」はおすすめ順ではないと添える。小さな PR の印つき。
  */
-export function OfferCard({ offer, compact = false }: { offer: Offer; compact?: boolean }) {
+export function OfferCard({ offer, compact = false, id }: { offer: Offer; compact?: boolean; /** ページ内の行き先（コラムの「この記事に出てくるもの」から飛ぶ） */ id?: string }) {
   const [y, m] = offer.checked_at.split("-").map(Number);
   // 紹介料が発生するリンクがあるときだけ PR の印を付ける（公式サイトへの普通のリンクだけなら広告ではない）
   const sponsored = Boolean(offer.asin || offer.rakuten_keyword || offer.a8_html);
@@ -84,20 +84,18 @@ export function OfferCard({ offer, compact = false }: { offer: Offer; compact?: 
   const a8 = offer.a8_html ? a8Kind(offer.a8_html) : null;
   const isService = !offer.asin && !offer.rakuten_keyword;
   return (
-    <aside className={`relative rounded-2xl border-2 border-slate-200 bg-white ${compact ? "p-3" : "p-4"} space-y-3 shadow-sm`} aria-label={`${offer.item}の例`}>
-      <div className="flex items-start gap-3">
+    <aside id={id} className={`relative scroll-mt-4 space-y-3 rounded-2xl border border-slate-200 bg-white ${compact ? "p-3" : "p-4"}`} aria-label={`${offer.item}の例`}>
+      {/* 絵の横には短い種類の名前だけ。商品名と説明は絵の下に、枠の幅いっぱいで（絵の横に置くと細くなって縦長になる） */}
+      <div className="flex items-center gap-3">
         {/* A8 のバナーがあるサービスは、バナー自体が画像なので絵は出さない */}
-        {a8 === "banner" ? null : <OfferImage offer={offer} size={compact ? "size-16" : "size-24"} />}
-        <div className="min-w-0 flex-1">
-          <p className="flex flex-wrap items-center gap-2 text-sm text-slate-600">
-            {sponsored ? <span className="rounded border border-slate-300 px-1 text-xs font-bold tracking-wide text-slate-500">PR</span> : null}
-            {offer.item}{isService ? "" : "の例"}
-          </p>
-          <p className="text-lg leading-snug font-bold text-ink">{offer.name}</p>
-          {offer.note && !compact ? <p className="mt-1 text-base leading-relaxed text-slate-700">{offer.note}</p> : null}
-        </div>
+        {a8 === "banner" ? null : <OfferImage offer={offer} size={compact ? "size-16" : "size-20"} />}
+        <p className="min-w-0 flex-1 text-sm leading-snug text-slate-600">
+          {sponsored ? <span className="mr-2 rounded border border-slate-300 px-1 text-xs font-bold tracking-wide text-slate-500">PR</span> : null}
+          {offer.item}{isService ? "" : "の例"}
+        </p>
       </div>
-      {offer.note && compact ? <p className="text-base leading-relaxed text-slate-700">{offer.note}</p> : null}
+      <p className="text-lg leading-snug font-bold text-ink">{offer.name}</p>
+      {offer.note ? <p className="text-base leading-relaxed text-slate-700">{offer.note}</p> : null}
       <OfferButtons offer={offer} />
       {/* A8 の広告コード（バナー＋1×1の計測画像、またはテキスト＋計測画像）。A8 の規約で改変できないので、受け取ったHTMLのまま */}
       {a8 && offer.a8_html ? <div className={a8 === "banner" ? "a8-banner" : "a8-text"} dangerouslySetInnerHTML={{ __html: offer.a8_html.trim() }} /> : null}

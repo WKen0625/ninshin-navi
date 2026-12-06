@@ -307,28 +307,123 @@ html[data-lang="ru"] .prose-ja {
 .prose-ja .article-box > div > * + * {
   margin-top: 0.9em;
 }
-/* 吹き出しのしっぽ */
-.talk-bubble::before {
-  content: "";
-  position: absolute;
-  top: 16px;
-  width: 12px;
-  height: 12px;
-  transform: rotate(45deg);
-  border: inherit;
-  background: inherit;
-}
-.talk-q::before {
-  left: -8px;
-  border-top-color: transparent;
-  border-right-color: transparent;
-}
-.talk-a::before {
-  right: -8px;
-  border-bottom-color: transparent;
-  border-left-color: transparent;
-}
 .prose-ja table th,
 .prose-ja table td {
   line-height: 1.6;
+}
+
+/*
+ * 記事の表（components/ArticleParts.tsx の ArticleTable）。
+ * スマホでは表にしない: 1行を1枚のカードにして、列の名前の下に中身を置く（見出し→改行→文章）。
+ * 列を横に並べると文章の列が細くなり、1行に数文字ずつの縦長になる（2026-12-07 運営者の指摘）。
+ */
+.article-table table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 1rem;
+  letter-spacing: 0.01em;
+}
+.article-table th,
+.article-table td {
+  text-align: left;
+  vertical-align: top;
+  line-height: 1.6;
+}
+@media (max-width: 639.98px) {
+  .article-table table,
+  .article-table tbody,
+  .article-table tr,
+  .article-table tbody th,
+  .article-table td {
+    display: block;
+  }
+  /* 列の名前の行は、読み上げ用に残して画面からは隠す（列の名前は各カードの中に出す） */
+  .article-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .article-table tbody tr {
+    border: 1px solid var(--color-slate-200);
+    border-radius: 1rem;
+    background: #fff;
+    padding: 0.85rem 1rem;
+  }
+  .article-table tbody tr + tr {
+    margin-top: 0.5rem;
+  }
+  .article-table tbody th {
+    font-weight: 700;
+    color: var(--color-ink);
+  }
+  .article-table td {
+    margin-top: 0.45rem;
+    color: var(--color-slate-800);
+  }
+  .article-table td::before {
+    content: attr(data-label);
+    display: block;
+    font-weight: 700;
+    color: var(--color-slate-500);
+  }
+  .article-table td.is-inline {
+    font-weight: 700;
+    color: var(--color-ink);
+  }
+  .article-table td.is-inline::before {
+    display: inline;
+    margin-right: 0.75em;
+    font-weight: 400;
+  }
+  /* 2列の表は、1列目が見出し・2列目が文章。列の名前は出さない */
+  .article-table table.cols-2 td::before,
+  .article-table td[data-label=""]::before {
+    content: none;
+  }
+}
+@media (min-width: 640px) {
+  .article-table {
+    margin-inline: -1rem;
+    overflow-x: auto;
+    padding-inline: 1rem;
+  }
+  .article-table table {
+    overflow: hidden;
+    border: 1px solid var(--color-slate-200);
+    border-radius: 1rem;
+    background: #fff;
+  }
+  .article-table table.wide {
+    min-width: calc(var(--cols) * 7.5rem);
+  }
+  .article-table th,
+  .article-table td {
+    border-bottom: 1px solid var(--color-slate-200);
+    padding: 0.5rem 0.75rem;
+  }
+  .article-table thead th {
+    background: var(--color-indigo-50);
+    font-weight: 700;
+    color: var(--color-ink);
+  }
+  .article-table tbody th {
+    font-weight: 700;
+    color: var(--color-slate-700);
+  }
+  .article-table tbody tr:nth-child(even) {
+    background: var(--color-slate-50);
+  }
+  .article-table tbody tr:last-child th,
+  .article-table tbody tr:last-child td {
+    border-bottom: 0;
+  }
+  .article-table td.is-short {
+    font-weight: 700;
+    white-space: nowrap;
+    color: var(--color-ink);
+  }
 }

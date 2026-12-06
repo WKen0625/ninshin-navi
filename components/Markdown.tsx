@@ -1,7 +1,8 @@
 import { withAffiliate } from "@/lib/affiliate";
-import { parseInline, tocOf, type Block } from "@/lib/markdown";
-import { ArticleBox, ArticleTable, ProductCompare, RelatedCards, Talk, Toc, type RelatedCard } from "./ArticleParts";
+import { anchorsOf, parseInline, sectionsOf, tocOf, type Block } from "@/lib/markdown";
+import { ArticleBox, ArticleSections, ArticleTable, ProductCompare, ProductStrip, RelatedCards, Talk, Toc, type RelatedCard } from "./ArticleParts";
 import { OfferCard, type Offer } from "./OfferCard";
+import { SectionControls } from "./SectionControls";
 
 /** 行の中の 太字・リンク・【要確認】。リンクは外部なら新しいタブで開き、rel を付ける */
 export function Inline({ text, sponsored = false }: { text: string; /** PR記事: 外部リンクに rel="sponsored" を付ける（検索エンジン向けの広告リンクの印） */ sponsored?: boolean }) {
@@ -21,9 +22,9 @@ export function Inline({ text, sponsored = false }: { text: string; /** PR記事
   );
 }
 
-type Props = { blocks: Block[]; skipH1?: boolean; sponsored?: boolean; /** [[product:id]]・[[compare:...]] の中身 */ products?: Map<string, Offer>; /** [[related:...]] の中身（slug → カード） */ related?: Map<string, RelatedCard>; /** 目次と見出しの id を付ける（いちばん外側だけ） */ top?: boolean };
+type Props = { blocks: Block[]; skipH1?: boolean; sponsored?: boolean; /** [[product:id]]・[[compare:...]] の中身 */ products?: Map<string, Offer>; /** [[related:...]] の中身（slug → カード） */ related?: Map<string, RelatedCard>; /** 目次と見出しの id を付ける（いちばん外側だけ） */ top?: boolean; /** 商品ボックス・比較表のページ内の行き先の id（lib/markdown.ts anchorsOf の byBlock） */ anchors?: Map<Block, string>; /** 関連記事の見出し */ relatedTitle?: string };
 
-export function Blocks({ blocks, skipH1 = false, sponsored = false, products, related, top = true }: Props) {
+export function Blocks({ blocks, skipH1 = false, sponsored = false, products, related, top = true, anchors, relatedTitle }: Props) {
   const render = (t: string) => <Inline text={t} sponsored={sponsored} />;
   // 目次と ## の見出しの id（sec-1, sec-2, …）。囲みの中の見出しは数えない
   const toc = top ? tocOf(blocks) : [];
@@ -40,19 +41,19 @@ export function Blocks({ blocks, skipH1 = false, sponsored = false, products, re
           case "h3":
             return <h3 key={i} className="text-lg font-bold text-ink">{b.text}</h3>;
           case "product":
-            return products?.get(b.id) ? <OfferCard key={i} offer={products.get(b.id)!} /> : null;
+            return products?.get(b.id) ? <OfferCard key={i} id={anchors?.get(b)} offer={products.get(b.id)!} /> : null;
           case "compare": {
             const offers = b.ids.map((id) => products?.get(id)).filter((o): o is Offer => Boolean(o));
-            return <ProductCompare key={i} offers={offers} />;
+            return <ProductCompare key={i} id={anchors?.get(b)} offers={offers} />;
           }
           case "toc":
             return <Toc key={i} items={toc} />;
           case "related":
-            return <RelatedCards key={i} cards={b.slugs.map((s) => related?.get(s)).filter((c): c is RelatedCard => Boolean(c))} />;
+            return <RelatedCards key={i} title={relatedTitle} cards={b.slugs.map((s) => related?.get(s)).filter((c): c is RelatedCard => Boolean(c))} />;
           case "box":
             return (
               <ArticleBox key={i} kind={b.kind} title={b.title}>
-                <Blocks blocks={b.blocks} sponsored={sponsored} products={products} related={related} top={false} />
+                <Blocks blocks={b.blocks} sponsored={sponsored} products={products} related={related} top={false} anchors={anchors} relatedTitle={relatedTitle} />
               </ArticleBox>
             );
           case "talk":
@@ -71,6 +72,31 @@ export function Blocks({ blocks, skipH1 = false, sponsored = false, products, re
             return null;
         }
       })}
+    </>
+  );
+}
+
+/**
+ * コラムの本文（東京アプリの型。2026-12-07）: 導入（最初の段落と要点の囲み）だけを見せ、章（##）は閉じた見出しの並びにする。
+ * 押すと章が開く。見出しの並びが目次になるので [[toc]] は出さない。商品のある記事は、章の上に絵と名前の並びを置く。
+ * 章が2つ未満の文書は、分けずにそのまま出す。
+ */
+export function ArticleBody({ blocks, sponsored = false, products, related, labels }: { blocks: Block[]; sponsored?: boolean; products?: Map<string, Offer>; related?: Map<string, RelatedCard>; labels: { hint: string; openAll: string; closeAll: string; products: string; related: string } }) {
+  const anchors = anchorsOf(blocks);
+  const common = { sponsored, products, related, anchors: anchors.byBlock, relatedTitle: labels.related };
+  const { intro, sections, notes, tail } = sectionsOf(blocks);
+  if (sections.length < 2) return <div className="prose-ja"><Blocks blocks={blocks} skipH1 {...common} /></div>;
+  const items = [...anchors.byProduct].flatMap(([id, anchor]) => { const offer = products?.get(id); return offer ? [{ offer, anchor }] : []; });
+  return (
+    <>
+      {intro.some((b) => b.type !== "h1") ? <div className="prose-ja"><Blocks blocks={intro} skipH1 top={false} {...common} /></div> : null}
+      <ProductStrip title={labels.products} items={items} />
+      <div className="space-y-3">
+        <SectionControls hint={labels.hint} openAll={labels.openAll} closeAll={labels.closeAll} />
+        <ArticleSections sections={sections.map((s) => ({ id: s.id, title: s.title, body: <Blocks blocks={s.blocks} top={false} {...common} /> }))} />
+      </div>
+      {notes.length > 0 ? <div className="prose-ja"><Blocks blocks={notes} top={false} {...common} /></div> : null}
+      {tail.length > 0 ? <Blocks blocks={tail} top={false} {...common} /> : null}
     </>
   );
 }

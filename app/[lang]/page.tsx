@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { ArticleRows } from "@/components/ArticleRows";
 import { Disclosure } from "@/components/Disclosure";
 import { Icon, type IconName } from "@/components/Icon";
 import { LangFonts } from "@/components/LangFonts";
@@ -102,19 +103,7 @@ export default async function HomeIntl({ params }: Params) {
             <h2 id="columns" className="h-section">{t.columnsTitle}</h2>
             <Link href={columnsOf(lang)} className="link">{t.allColumns}</Link>
           </div>
-          <ul className="card divide-y divide-slate-100 p-0">
-            {articles.map((a) => (
-              <li key={a.slug}>
-                <Link href={articleOf(a.slug, lang)} className="flex min-h-14 items-center gap-3 px-5 py-3 hover:bg-slate-50">
-                  <span className="min-w-0 flex-1 text-base leading-snug font-bold text-ink">
-                    {a.pr ? <span className="mr-2 inline-block rounded-md border border-amber-300 bg-amber-50 px-1.5 text-sm font-bold text-amber-800">PR</span> : null}
-                    {a.title}
-                  </span>
-                  <Icon name="chevron" className="size-5 shrink-0 text-slate-400" />
-                </Link>
-              </li>
-            ))}
-          </ul>
+          <ArticleRows articles={articles} />
         </section>
       ) : null}
 

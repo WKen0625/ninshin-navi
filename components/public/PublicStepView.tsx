@@ -62,10 +62,9 @@ export function PublicStepView({ p, m }: { p: PublicStep; m: PublicModel }) {
       <Breadcrumbs items={crumbs} />
       <header className="space-y-3">
         <p className="chip-ai">{ward ? `東京都${ward.name}の手続き` : "東京23区共通（国・東京都の制度）"}</p>
-        <h1 className="flex items-start gap-3 text-[1.9rem] leading-tight font-bold text-ink">
-          <IconTile name={mark.icon} tone={mark.tone} size="size-14" />
-          <span>{step.title}</span>
-        </h1>
+        {/* 窓口の絵は題名の上に置く（横に置くと、題名の列が細くなって縦長になる） */}
+        <IconTile name={mark.icon} tone={mark.tone} size="size-12" />
+        <h1 className="text-[1.75rem] leading-snug font-bold tracking-tight text-ink">{step.title}</h1>
         <p className="text-lg text-slate-700">
           {place}{ward ? "" : "のどの区でも同じ"}の手続きです。いつから・いつまでに・どこで・何を持って行くかを、{ward ? "区" : "国・東京都"}の公式ページをもとにまとめました（{ym(step.verified_at)}に確認）。
         </p>
@@ -119,7 +118,7 @@ export function PublicStepView({ p, m }: { p: PublicStep; m: PublicModel }) {
       {papers.length > 0 ? (
         <section className="space-y-2">
           <SectionHeading icon="document">関係する紙</SectionHeading>
-          <ul className="grid grid-cols-2 gap-2 sm:grid-cols-3">
+          <ul className="grid grid-cols-1 gap-2 min-[360px]:grid-cols-2 sm:grid-cols-3">
             {papers.map((d) => {
               const issuer = (d.issued_by ?? (/^\d{5}$/.test(d.region_code ?? "") ? "ward" : "other")) as Issuer;
               return (

@@ -40,7 +40,7 @@ export function DocumentGuide({ documents, steps, regionCode }: { documents: Doc
             {g.label}
             <span className="text-base font-normal text-slate-500">{g.docs.length}枚</span>
           </h3>
-          <ul className="grid grid-cols-2 gap-2 sm:grid-cols-3">
+          <ul className="grid grid-cols-1 gap-2 min-[360px]:grid-cols-2 sm:grid-cols-3">
             {g.docs.map((d) => {
               const related = steps.filter((s) => s.trigger_document_id === d.id || s.produces_document_id === d.id);
               const variant = paperVariantOf(d);

@@ -2,7 +2,8 @@
 
 import { describe, expect, it } from "vitest";
 import { getArticle, listArticles, validateArticles } from "../lib/articles";
-import { blockTexts, parseInline, parseMarkdown, productIdsIn, relatedSlugsIn, tocOf } from "../lib/markdown";
+import { splitTitle } from "../lib/article-title";
+import { anchorsOf, blockTexts, parseInline, parseMarkdown, productIdsIn, relatedSlugsIn, sectionsOf, tocOf } from "../lib/markdown";
 import { loadJunbi, loadProducts } from "../lib/products";
 
 const products = loadProducts();
@@ -133,6 +134,61 @@ describe("記事の部品（目次・囲み・吹き出し・表・比較）", (
     expect(tocOf(bs)).toEqual([{ id: "sec-1", text: "一" }, { id: "sec-2", text: "二" }]);
     expect(productIdsIn(bs)).toEqual(["stroller-a", "stroller-b", "cable"]);
     expect(bs.flatMap(blockTexts)).toContain("一");
+  });
+});
+
+// コラムの見せ方（2026-12-07、東京アプリの型）: 導入だけを見せ、章（##）は閉じた見出しの並びにする
+describe("コラムを章に分ける（sectionsOf）", () => {
+  const src = "# 題\n\n導入の文\n\n:::summary この記事でわかること\n- a\n:::\n\n:::point 先に結論\n- b\n:::\n\n:::memo この記事の前提\nレビューではない\n:::\n\n[[toc]]\n\n## 一\n\n本文1\n\n### 小見出し\n\n[[product:cable]]\n\n## 二\n\n本文2\n\n[[related:hospital-bag]]";
+  it("章は ## ごと。id は目次と同じ（sec-1, sec-2）。目次は出さず、関連記事は最後、前提（memo）は章の下へ", () => {
+    const { intro, sections, notes, tail } = sectionsOf(parseMarkdown(src));
+    expect(sections.map((s) => [s.id, s.title, s.blocks.map((b) => b.type)])).toEqual([["sec-1", "一", ["p", "h3", "product"]], ["sec-2", "二", ["p"]]]);
+    expect(sections.map((s) => s.id)).toEqual(tocOf(parseMarkdown(src)).map((t) => t.id));
+    // 導入: 題・最初の文・結論。「この記事でわかること」は結論があるときは出さない（見出しの並びでわかる）
+    expect(intro.map((b) => (b.type === "box" ? b.kind : b.type))).toEqual(["h1", "p", "point"]);
+    expect(notes.map((b) => (b.type === "box" ? b.kind : b.type))).toEqual(["memo"]);
+    expect(tail).toEqual([{ type: "related", slugs: ["hospital-bag"] }]);
+  });
+  it("結論（point）が無い記事では「この記事でわかること」を導入に残す", () => {
+    const { intro } = sectionsOf(parseMarkdown("導入\n\n:::summary\n- a\n:::\n\n## 一\n\nx\n\n## 二\n\ny"));
+    expect(intro.map((b) => (b.type === "box" ? b.kind : b.type))).toEqual(["p", "summary"]);
+  });
+  it("公開しているすべての記事は、章が2つ以上あり、本文が段落から始まる（導入の文が最初の画面に出る）", () => {
+    for (const { slug, lang } of validateArticles()) {
+      const a = getArticle(slug, lang);
+      if (!a) continue;
+      expect(sectionsOf(a.blocks).sections.length, `${slug} ${lang}`).toBeGreaterThanOrEqual(2);
+      expect(a.blocks.find((b) => b.type !== "h1")?.type, `${slug} ${lang}`).toBe("p");
+    }
+  });
+  it("商品の行き先: 商品ボックスがあればそこ（offer-<id>）。比較表にしか無い商品は、その比較表（cmp-1）", () => {
+    const bs = parseMarkdown("## 一\n\n[[compare:stroller-a,stroller-b]]\n\n:::memo\n[[product:stroller-a]]\n:::\n\n[[product:cable]]\n\n[[product:cable]]");
+    const { byBlock, byProduct } = anchorsOf(bs);
+    expect([...byProduct]).toEqual([["stroller-a", "offer-stroller-a"], ["stroller-b", "cmp-1"], ["cable", "offer-cable"]]);
+    // 同じ商品の2つ目の箱には id を付けない（id の重複を作らない）
+    expect([...byBlock.values()]).toEqual(["cmp-1", "offer-stroller-a", "offer-cable"]);
+  });
+});
+
+describe("一覧に出す短い題名（splitTitle）", () => {
+  it("最初の区切りまでを見せる。「？」は残す", () => {
+    expect(splitTitle("抱っこ紐はどれを選ぶ？3つの型の違いと「生後○か月から」の見方【2026年版】")).toEqual({ short: "抱っこ紐はどれを選ぶ？", rest: "3つの型の違いと「生後○か月から」の見方【2026年版】" });
+    expect(splitTitle("退院の日の精算 — 一時金50万円を引いた残りを、どう払うか").short).toBe("退院の日の精算");
+    expect(splitTitle("産後の入金カレンダー: 一時金・出産手当金・児童手当・育児休業給付金はいつ入るか").short).toBe("産後の入金カレンダー");
+    expect(splitTitle("里帰り出産の段取り表（決める時期・転院・受診票の払い戻し・出生届）").short).toBe("里帰り出産の段取り表");
+  });
+  it("区切りが無い題名・短くなりすぎる題名は、そのまま", () => {
+    expect(splitTitle("出生届の持ち物と、夜間・休日の窓口で起きること")).toEqual({ short: "出生届の持ち物と、夜間・休日の窓口で起きること", rest: "" });
+    expect(splitTitle("保育園（認可）の申込みは産後すぐ始まる: 4月入園の締切").short).toBe("保育園（認可）の申込みは産後すぐ始まる");
+  });
+  it("公開しているすべての記事で、短い題名は6文字以上あり、短い部分＋残り＝元の題名（文字を落とさない）", () => {
+    for (const { slug, lang } of validateArticles()) {
+      const a = getArticle(slug, lang);
+      if (!a) continue;
+      const { short, rest } = splitTitle(a.title);
+      expect(short.length, `${slug} ${lang}`).toBeGreaterThanOrEqual(6);
+      expect((short + rest).replace(/\s/g, ""), `${slug} ${lang}`).toBe(a.title.replace(/\s/g, ""));
+    }
   });
 });
 
