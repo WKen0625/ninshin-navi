@@ -84,7 +84,8 @@ export function OfferCard({ offer, compact = false, id }: { offer: Offer; compac
   const a8 = offer.a8_html ? a8Kind(offer.a8_html) : null;
   const isService = !offer.asin && !offer.rakuten_keyword;
   return (
-    <aside id={id} className={`relative scroll-mt-4 space-y-3 rounded-2xl border border-slate-200 bg-white ${compact ? "p-3" : "p-4"}`} aria-label={`${offer.item}の例`}>
+    // data-offer: 商品の名前はメーカーの表記のまま出す（英字の名前がある）。言語の混ざりを調べる道具（scripts/lang-check.cjs）が、ここの英字を数えないための印
+    <aside id={id} data-offer="" className={`relative scroll-mt-4 space-y-3 rounded-2xl border border-slate-200 bg-white ${compact ? "p-3" : "p-4"}`} aria-label={`${offer.item}の例`}>
       {/* 絵の横には短い種類の名前だけ。商品名と説明は絵の下に、枠の幅いっぱいで（絵の横に置くと細くなって縦長になる） */}
       <div className="flex items-center gap-3">
         {/* A8 のバナーがあるサービスは、バナー自体が画像なので絵は出さない */}

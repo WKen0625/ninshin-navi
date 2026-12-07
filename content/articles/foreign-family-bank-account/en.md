@@ -40,7 +40,7 @@ tags: [foreign parents, money, bank account]
 
 # Opening a Japanese bank account before the birth: child allowance goes to the recipient's own account
 
-**Open one Japanese bank account, in the name of the parent who will receive the child allowance, before the baby is born.** If you arrived in Japan recently, choose a bank that accepts you as long as your residence card has more than 3 months left. The Japanese version is at [外国籍の家族が出産前に作る銀行口座](/articles/foreign-family-bank-account).
+**Open one Japanese bank account, in the name of the parent who will receive the child allowance, before the baby is born.** If you arrived in Japan recently, choose a bank that accepts you as long as your residence card has more than 3 months left. A [Japanese version](/articles/foreign-family-bank-account) is also available.
 
 ## Why before the birth
 

@@ -9,7 +9,6 @@ import type { Rules } from "@/lib/rules";
 import { normalizePostal } from "@/lib/geo";
 import { DocumentGuide } from "./DocumentGuide";
 import { DocumentPicker } from "./DocumentPicker";
-import { LangHint } from "./LangHint";
 import { Disclosure } from "./Disclosure";
 import { Icon } from "./Icon";
 import { todayLocal, useFamilyState } from "./useFamilyState";
@@ -273,7 +272,6 @@ export function EntryForm({ area }: { area: Area }) {
         <h1 className="h-page">{cur.title}</h1>
         <p className="text-base text-slate-600">{cur.lead}</p>
       </header>
-      {step === 0 ? <LangHint /> : null}
 
       {step === 0 ? (
         <div className="space-y-3">

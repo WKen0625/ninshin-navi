@@ -2,38 +2,77 @@
 
 import Link from "next/link";
 import { usePathname, useSearchParams } from "next/navigation";
+import { useRef, useState } from "react";
 import { isAppPath } from "@/lib/app-paths";
-import { requestHref } from "@/lib/request-service";
-import { columnsOf, HEADER, homeOf, LANG_NAME, langOf, LANGS, type Lang } from "@/lib/i18n";
+import { columnsOf, contactOf, HEADER, homeOf, isLang, LANG_NAME, LANG_SWITCH, langOf, LANGS, type Lang } from "@/lib/i18n";
+import { langTarget } from "@/lib/lang-target";
 
-/** 上のタブ: Tsugiraku Navi（アプリ）／負担軽減コラム／コンタクト。アプリの画面では出さない（下のタブを使う）。タップ領域は 44px 以上 */
-const TABS: { key: "navi" | "columns" | "contact"; href: string; match: string[] }[] = [
-  { key: "navi", href: "/navi", match: ["/navi", "/tokyo"] },
-  { key: "columns", href: "/articles", match: ["/articles"] },
-  { key: "contact", href: "/contact", match: ["/contact", "/about"] },
-];
+type Tab = { label: string; href: string; active: boolean };
+
+/**
+ * 上のタブ（公開ページだけ。アプリの画面では出さず、下のタブを使う）。タップ領域は 44px 以上。
+ * - 日本語: Tsugiraku Navi（/navi）／負担軽減コラム／コンタクト
+ * - 外国語: ホーム（その言語のトップ）／コラム／コンタクト（その言語）。どのタブも、その言語のページへ送る（1ページ＝1言語。lib/i18n.ts）
+ */
+function tabsOf(lang: Lang, path: string): Tab[] {
+  const t = HEADER[lang];
+  const under = (...roots: string[]) => roots.some((m) => path === m || path.startsWith(`${m}/`));
+  if (lang === "ja") {
+    return [
+      { label: t.start, href: "/navi", active: under("/navi", "/tokyo") },
+      { label: t.columns, href: columnsOf(lang), active: under("/articles") },
+      { label: t.contact, href: contactOf(lang), active: under("/contact", "/about") },
+    ];
+  }
+  return [
+    { label: t.start, href: homeOf(lang), active: path === homeOf(lang) },
+    { label: t.columns, href: columnsOf(lang), active: under("/articles") },
+    { label: t.contact, href: contactOf(lang), active: under(contactOf(lang)) },
+  ];
+}
 
 /**
  * 言語の切り替え。ボタン1つに畳み、押すと一覧が開く（東京アプリの上部は ロゴ＋1つのボタン だけ）。JSなしでも開く。
- * コラムを見ているときは、その言語のコラム一覧へ（一覧の「ほかの言語」の行は、ここにまとめた）。相談の画面では、その言語の相談の画面へ。それ以外は、その言語のトップへ
+ * ボタンの名前は、どの言語のページでも英語の "Language"（2026-12-07 運営者の指示「言語を変える所だけは英語」。
+ * ページの言語が読めない人が、ここを見つけられるように）。中の言語の名前は、その言語の文字。
+ * いまの言語には、色だけでなく印（✓）も付ける。data-lang-switch は、言語の混ざりを調べる道具（scripts/lang-check.cjs）がここを除くための印
  */
-function LangMenu({ lang, path }: { lang: Lang; path: string }) {
-  const inColumns = path === "/articles" || path.startsWith("/articles/");
-  const inRequest = path === "/request" || /^\/[a-z]{2}\/request$/.test(path);
-  const t = HEADER[lang];
+function LangMenu({ lang, path, query }: { lang: Lang; path: string; query: string }) {
+  const ref = useRef<HTMLDetailsElement>(null);
+  // 記事のページにある言語（開いたときに読む。サーバーの HTML では一覧へのリンクにしておく）
+  const [langs, setLangs] = useState<string[] | null>(null);
   return (
-    <details className="group relative">
-      <summary className="flex min-h-11 cursor-pointer list-none items-center gap-1.5 rounded-full border border-slate-300 bg-white px-3 text-sm font-bold text-slate-700 [&::-webkit-details-marker]:hidden" aria-label={t.switcher}>
+    <details
+      ref={ref}
+      data-lang-switch=""
+      lang="en"
+      className="group relative"
+      onToggle={(e) => { if (e.currentTarget.open) setLangs(document.querySelector("article[data-langs]")?.getAttribute("data-langs")?.split(",").filter(isLang) ?? null); }}
+    >
+      <summary className="flex min-h-11 cursor-pointer list-none items-center gap-1.5 rounded-full border border-slate-300 bg-white px-3 text-sm font-bold text-slate-700 [&::-webkit-details-marker]:hidden">
         <svg viewBox="0 0 24 24" className="size-5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
           <path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20" />
         </svg>
-        {LANG_NAME[lang]}
+        {LANG_SWITCH}
       </summary>
       <ul className="absolute right-0 z-30 mt-2 w-44 rounded-2xl border border-slate-200 bg-white p-1 shadow-card">
         {LANGS.map((l) => (
           <li key={l}>
-            <Link href={inRequest ? requestHref(null, null, l) : inColumns ? columnsOf(l) : homeOf(l)} hrefLang={l} lang={l} aria-current={l === lang ? "true" : undefined} className={`flex min-h-11 items-center rounded-xl px-3 text-base ${l === lang ? "font-bold text-indigo-800" : "text-slate-700 hover:bg-slate-50"}`}>
+            <Link
+              href={langTarget(l, path, query, langs)}
+              hrefLang={l}
+              lang={l}
+              aria-current={l === lang ? "true" : undefined}
+              // 選んだら閉じる（上の部分はページをまたいで残るので、閉じないと開いたままになる）
+              onClick={() => ref.current?.removeAttribute("open")}
+              className={`flex min-h-11 items-center justify-between gap-2 rounded-xl px-3 text-base ${l === lang ? "font-bold text-indigo-800" : "text-slate-700 hover:bg-slate-50"}`}
+            >
               {LANG_NAME[l]}
+              {l === lang ? (
+                <svg viewBox="0 0 24 24" className="size-5 shrink-0" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M5 12.5l4.5 4.5L19 7.5" />
+                </svg>
+              ) : null}
             </Link>
           </li>
         ))}
@@ -47,11 +86,11 @@ function LangMenu({ lang, path }: { lang: Lang; path: string }) {
  * layout.tsx の Suspense の fallback（HeaderFallback）にも同じものを出し、サーバーの HTML の時点で高さを確保する
  * （fallback が空だと、読み込み後に本文がずれ、CLS が悪くなる）
  */
-export function HeaderView({ lang, path }: { lang: Lang; path: string }) {
+export function HeaderView({ lang, path, query = "" }: { lang: Lang; path: string; query?: string }) {
   const t = HEADER[lang];
   const app = isAppPath(path);
   return (
-    <header className="mx-auto max-w-2xl space-y-3 px-4 pt-4">
+    <header className="mx-auto max-w-2xl space-y-3 px-4 pt-4" lang={lang}>
       <div className="flex min-h-12 items-center justify-between gap-3">
         <Link href={homeOf(lang)} className="flex items-center gap-2.5">
           <span className="grid size-10 place-items-center rounded-xl bg-indigo-700 text-white">
@@ -62,24 +101,20 @@ export function HeaderView({ lang, path }: { lang: Lang; path: string }) {
           <span className="text-xl font-bold text-ink">Tsugiraku</span>
           <span className="sr-only">{t.tagline}</span>
         </Link>
-        <LangMenu lang={lang} path={path} />
+        <LangMenu lang={lang} path={path} query={query} />
       </div>
       {app ? null : (
         <nav aria-label="Tsugiraku" className="flex gap-1 rounded-full border border-slate-200 bg-white p-1">
-          {TABS.map((tab) => {
-            const active = tab.match.some((m) => path === m || path.startsWith(`${m}/`));
-            const href = tab.key === "columns" ? columnsOf(lang) : tab.href;
-            return (
-              <Link
-                key={tab.key}
-                href={href}
-                aria-current={active ? "page" : undefined}
-                className={`flex min-h-11 flex-1 items-center justify-center rounded-full px-2 text-center text-base font-bold leading-tight transition ${active ? "bg-indigo-700 text-white" : "text-slate-700 hover:bg-slate-50"}`}
-              >
-                {t[tab.key]}
-              </Link>
-            );
-          })}
+          {tabsOf(lang, path).map((tab) => (
+            <Link
+              key={tab.href}
+              href={tab.href}
+              aria-current={tab.active ? "page" : undefined}
+              className={`flex min-h-11 flex-1 items-center justify-center rounded-full px-2 text-center text-base font-bold leading-tight transition ${tab.active ? "bg-indigo-700 text-white" : "text-slate-700 hover:bg-slate-50"}`}
+            >
+              {tab.label}
+            </Link>
+          ))}
         </nav>
       )}
     </header>
@@ -95,9 +130,10 @@ export function HeaderFallback() {
   return <HeaderView lang={langOf(path, null)} path={path} />;
 }
 
-/** 上の部分。言語は URL（/en など）と、コラムの ?lang= から決める */
+/** 上の部分。言語は URL（/en など）と、コラムの ?lang= から決める（ブラウザの言語では決めない） */
 export function SiteHeader() {
   const path = usePathname();
-  const lang = langOf(path, useSearchParams().get("lang"));
-  return <HeaderView lang={lang} path={path} />;
+  const params = useSearchParams();
+  const lang = langOf(path, params.get("lang"));
+  return <HeaderView lang={lang} path={path} query={params.toString()} />;
 }

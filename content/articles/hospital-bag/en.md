@@ -40,7 +40,7 @@ Search "hospital bag Japan" and you will find dozens of long lists. The most rel
 
 ## About costs
 
-Separately from the bag, the fee for the stay itself varies widely between hospitals. The [Money](/money) screen shows each facility's typical fee in your ward, minus the lump-sum allowance and subsidies, with sources and check dates (for example the MHLW directory "Shussan Navi").
+Separately from the bag, the fee for the stay itself varies widely between hospitals. The [Money](/money) screen (in Japanese) shows each facility's typical fee in your ward, minus the lump-sum allowance and subsidies, with sources and check dates (for example the MHLW directory "Shussan Navi").
 
 ## About this article
 

@@ -2,10 +2,14 @@
 // 役所や健康保険に出す書類を、報酬を得て代わりに作れるのは有資格者だけ（行政書士法19条・社会保険労務士法27条・税理士法52条）。
 // 設定をまちがえて、資格のある人の記載が無いまま「書類を作ります」と公開しないための検査と、5言語の文言の検査。
 
+import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { LANGS } from "../lib/i18n";
 import { REQUEST_TEXT } from "../lib/request-i18n";
-import { REQUEST_SERVICE, requestable, requestButtonLabel, requestHref, requestLangOf, requestMailto, requestServiceProblem, requestShown } from "../lib/request-service";
+import { join } from "node:path";
+import { loadSeedData } from "../lib/seed/load";
+import { wardNameIn, WARDS } from "../lib/wards";
+import { bookingStepOf, REQUEST_SERVICE, requestable, requestButtonLabel, requestHref, requestMailto, requestServiceProblem, requestShown } from "../lib/request-service";
 
 describe("相談の受付の設定", () => {
   it("いまの設定は、公開してよい形になっている", () => {
@@ -56,6 +60,20 @@ describe("病院と締切の画面・流産や死産のときの画面", () => {
     expect(requestShown({ freeOnly: false }, { enabled: false, mode: "support_only" })).toBe(false);
     expect(requestShown({ freeOnly: true }, { enabled: false, mode: "support_only" })).toBe(false);
   });
+  // 2026-12-07 の公開直後、期限が施設ごとの手続きの「最初の1件」を取っていて、一時金の直接支払制度の書類（jp.s06）を開いていた
+  it("病院と締切の画面からの相談は、どの区でも「分娩予約」の手続きを指す（一時金の書類と取り違えない）", () => {
+    const seed = loadSeedData(join(process.cwd(), "data")).data;
+    const national = seed.steps.filter((s) => s.region_code === "JP");
+    expect(national.filter((s) => s.deadline_base === "facility").length).toBeGreaterThan(1);
+    for (const w of WARDS) {
+      const steps = seed.steps.filter((s) => ["JP", "13", w.code].includes(s.region_code));
+      const step = bookingStepOf(steps);
+      expect(step?.title, w.name).toMatch(/分娩予約/);
+    }
+    // 並びが逆でも、同じ手続きを取る
+    expect(bookingStepOf([...national].reverse())?.id).toBe(bookingStepOf(national)?.id);
+    expect(bookingStepOf([{ title: "出産育児一時金の「直接支払制度」の書類を分娩施設で書く", deadline_base: "facility", survey_question_id: null }])).toBeNull();
+  });
   it("病院と締切の画面からは、分娩予約の相談として開く（手続きの id があるときは、そちらを使う）", () => {
     expect(requestHref(null, "13103", "ja", "booking")).toBe("/request?about=booking&region=13103");
     expect(requestHref(null, "13103", "en", "booking")).toBe("/en/request?about=booking&region=13103");
@@ -74,16 +92,16 @@ describe("病院と締切の画面・流産や死産のときの画面", () => {
 });
 
 describe("言語", () => {
-  it("ブラウザの言語に日本語が入っていれば日本語。無ければ、対応している最初の言語（無ければ英語）", () => {
-    expect(requestLangOf(["ja-JP", "en-US"])).toBe("ja");
-    expect(requestLangOf(["en-US", "ja"])).toBe("ja");
-    expect(requestLangOf(["en-US"])).toBe("en");
-    expect(requestLangOf(["zh-CN", "en"])).toBe("zh");
-    expect(requestLangOf(["ko-KR"])).toBe("ko");
-    expect(requestLangOf(["ru-RU"])).toBe("ru");
-    expect(requestLangOf(["fr-FR"])).toBe("en");
-    expect(requestLangOf(["vi", "ko"])).toBe("ko");
-    expect(requestLangOf([])).toBe("en");
+  // 2026-12-07 運営者の指摘「日本語のページに Ask the Tsugiraku team と英語で出ている」。
+  // ボタンの言語は、ページの言語で決める。ブラウザの言語（navigator.language）では決めない
+  it("ボタンと受付の言語は、ページの言語。言語を渡さなければ日本語（日本語の画面）", () => {
+    expect(requestButtonLabel("ja")).toBe("Tsugirakuチームに相談する");
+    expect(requestHref("jp.s12", "13112")).toBe("/request?step=jp.s12&region=13112");
+    for (const file of ["components/RequestLink.tsx", "components/TodoList.tsx", "components/EntryForm.tsx", "components/SiteHeader.tsx", "components/SiteFooter.tsx", "components/RequestStart.tsx"]) {
+      expect(readFileSync(file, "utf8"), file).not.toMatch(/navigator\.languages?\b/);
+    }
+    // 日本語の画面に置く相談ボタンは、言語を渡さない（＝日本語）
+    expect(readFileSync("components/RequestLink.tsx", "utf8")).toContain('lang = "ja"');
   });
   it("受付の画面の場所: 日本語は /request、ほかは /<lang>/request。手続きの id と区のコードだけを付ける（題名の文字は付けない）", () => {
     expect(requestHref("jp.s12", "13112")).toBe("/request?step=jp.s12&region=13112");
@@ -99,7 +117,7 @@ describe("言語", () => {
       expect(t.can.length, lang).toBe(ja.can.length);
       expect(t.cannot.length, lang).toBe(ja.cannot.length);
       expect(t.flow.length, lang).toBe(ja.flow.length);
-      for (const s of [t.button, t.title, t.lead, t.langNote, t.procedure, t.mailButton, t.mailHint, t.canTitle, t.cannotTitle, t.flowTitle, t.feeTitle, t.fee, t.privacyTitle, t.privacy, t.noHealth, t.policy, t.disclaimer, ...t.can, ...t.cannot, ...t.flow.flatMap((f) => [f.title, f.body])]) expect(s.trim().length, lang).toBeGreaterThan(0);
+      for (const s of [t.button, t.title, t.lead, t.langNote, t.mailButton, t.mailHint, t.canTitle, t.cannotTitle, t.flowTitle, t.feeTitle, t.fee, t.privacyTitle, t.privacy, t.noHealth, t.policy, t.disclaimer, ...t.can, ...t.cannot, ...t.flow.flatMap((f) => [f.title, f.body])]) expect(s.trim().length, lang).toBeGreaterThan(0);
       expect(t.mailFallback, lang).toContain("{contact}");
     }
   });
@@ -120,18 +138,39 @@ describe("相談のメール", () => {
   });
   it("どの言語でも、ひな形の欄は4つ（手続き・区・予定日・困っていること）だけで、名前や住所の欄は無い", () => {
     for (const lang of LANGS) {
-      const q = new URLSearchParams(requestMailto("info@tsugiraku.jp", { title: "児童手当を申請する", regionName: "東京都港区", lang }).split("?")[1]);
+      const q = new URLSearchParams(requestMailto("info@tsugiraku.jp", { title: "児童手当を申請する", stepId: "jp.s09", regionName: wardNameIn("13103", lang), regionCode: "13103", lang }).split("?")[1]);
       const lines = (q.get("body") ?? "").split("\n");
       // 欄（■ か - で始まる行）は4つ
       expect(lines.filter((l) => /^(■|- )/.test(l)).length, lang).toBe(4);
-      // 手続きの名前（日本語のまま）と区が入る
-      expect(lines.some((l) => l.endsWith("児童手当を申請する")), lang).toBe(true);
-      expect(lines.some((l) => l.endsWith("港区")), lang).toBe(true);
       // 最後の注記に My Number（マイナンバー）と健康のことが入っている
       const note = lines[lines.length - 1];
       expect(/マイナンバー|My Number|마이넘버/.test(note), lang).toBe(true);
-      expect((q.get("subject") ?? "").includes("児童手当を申請する"), lang).toBe(true);
     }
+  });
+  it("日本語のひな形には手続きの名前と区の名前。外国語のひな形には日本語を入れず、手続きの番号と、その言語の区の名前＋区のコード", () => {
+    const body = (lang: (typeof LANGS)[number]) => {
+      const q = new URLSearchParams(requestMailto("info@tsugiraku.jp", { title: "児童手当を申請する", stepId: "jp.s09", regionName: wardNameIn("13103", lang), regionCode: "13103", lang }).split("?")[1]);
+      return { subject: q.get("subject") ?? "", lines: (q.get("body") ?? "").split("\n") };
+    };
+    const ja = body("ja");
+    expect(ja.subject).toBe("【相談】児童手当を申請する（港区）");
+    expect(ja.lines).toContain("■ 相談したい手続き: 児童手当を申請する");
+    expect(ja.lines).toContain("■ お住まいの区: 港区");
+    expect(body("en").lines).toContain("- Procedure: [jp.s09]");
+    expect(body("en").lines).toContain("- Ward you live in: Minato [13103]");
+    expect(body("en").subject).toBe("[Question] Pregnancy and childbirth paperwork (Minato)");
+    expect(body("zh").lines).toContain("■ 居住的区: 港区 [13103]");
+    expect(body("ko").lines).toContain("■ 사는 구: 미나토구 [13103]");
+    expect(body("ru").lines).toContain("- Район проживания: Минато [13103]");
+    // 外国語のメールに、かな（日本語）が入らない
+    for (const lang of LANGS.filter((l) => l !== "ja")) {
+      const m = body(lang);
+      expect(`${m.subject}\n${m.lines.join("\n")}`, lang).not.toMatch(/[\u3040-\u30ff]/);
+    }
+    // 手続きも区も分からないときは、欄を空にする
+    const empty = new URLSearchParams(requestMailto("info@tsugiraku.jp", { lang: "en" }).split("?")[1]).get("body") ?? "";
+    expect(empty.split("\n")).toContain("- Procedure: ");
+    expect(empty.split("\n")).toContain("- Ward you live in: ");
   });
   it("手続きが分からないときも、送れる形になる", () => {
     expect(new URLSearchParams(requestMailto("info@tsugiraku.jp", {}).split("?")[1]).get("subject")).toBe("【相談】妊娠・出産の手続き");

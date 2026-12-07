@@ -5,14 +5,14 @@ import { LangFonts } from "@/components/LangFonts";
 import { RequestLink } from "@/components/RequestLink";
 import { StageHint } from "@/components/StageHint";
 import { isLang, isStage, listArticles, STAGE_LABEL, STAGES, type Lang, type Stage } from "@/lib/articles";
-import { columnsOf, ENGLISH_HINT, LANGS, LIST } from "@/lib/i18n";
+import { columnsOf, ENGLISH_HINT, LANGS, LIST, pageTitle } from "@/lib/i18n";
 
 export async function generateMetadata({ searchParams }: { searchParams: Promise<{ lang?: string; stage?: string }> }): Promise<Metadata> {
   const { lang: raw } = await searchParams;
   const lang: Lang = isLang(raw) ? raw : "ja";
   // 周期で絞ったページは一覧と同じ中身なので、正規のURLは言語ごとの一覧
   return {
-    title: `${LIST[lang].title}｜Tsugiraku`,
+    title: pageTitle(lang, LIST[lang].title),
     description: LIST[lang].description,
     alternates: { canonical: columnsOf(lang), languages: Object.fromEntries(LANGS.map((l) => [l, columnsOf(l)])) },
   };

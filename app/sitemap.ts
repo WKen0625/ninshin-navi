@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { listArticles } from "@/lib/articles";
-import { articleOf, columnsOf, homeOf, LANGS } from "@/lib/i18n";
+import { articleOf, columnsOf, contactOf, homeOf, LANGS } from "@/lib/i18n";
 import { latestVerified } from "@/lib/public-model";
 import { getPublicModel } from "@/lib/rules";
 import { absUrl } from "@/lib/site";
@@ -28,7 +28,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: absUrl("/navi"), changeFrequency: "monthly", priority: 0.8 },
     { url: absUrl("/junbi"), changeFrequency: "monthly", priority: 0.9 },
     { url: absUrl("/about"), changeFrequency: "yearly", priority: 0.4 },
-    { url: absUrl("/contact"), changeFrequency: "yearly", priority: 0.3 },
+    // コンタクト（5言語。外国語は /<lang>/contact）
+    ...LANGS.map((l) => ({ url: absUrl(contactOf(l)), changeFrequency: "yearly" as const, priority: l === "ja" ? 0.3 : 0.2, alternates: { languages: Object.fromEntries(LANGS.map((x) => [x, absUrl(contactOf(x))])) } })),
     { url: absUrl("/terms"), changeFrequency: "yearly", priority: 0.2 },
     { url: absUrl("/policy"), changeFrequency: "yearly", priority: 0.2 },
     // 制度の公開ページ

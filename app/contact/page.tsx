@@ -2,10 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { FeedbackLink } from "@/components/FeedbackLink";
 import { RequestLink } from "@/components/RequestLink";
+import { contactOf, LANGS } from "@/lib/i18n";
 import { REQUEST_SERVICE } from "@/lib/request-service";
 import { loadServiceArea } from "@/lib/service-area";
 
-export const metadata: Metadata = { title: "コンタクト｜Tsugiraku" };
+// ほかの言語の版は /<lang>/contact（app/[lang]/contact/page.tsx）
+export const metadata: Metadata = { title: "コンタクト｜Tsugiraku", alternates: { canonical: "/contact", languages: Object.fromEntries(LANGS.map((l) => [l, contactOf(l)])) } };
 
 const SUBJECTS = [
   { label: "対象地域のリクエスト", body: "追加してほしい市区町村: " },

@@ -13,7 +13,7 @@ export function NaviCta({ ward, step, targets }: { ward: Ward | null; /** 手続
         <Icon name="next" className="size-6" />
         Tsugiraku Naviで期限を出す
       </Link>
-      {/* 手続きで手が止まった人・日本語が難しい人へ（lib/request-service.ts。ブラウザの言語に合わせて出る） */}
+      {/* 手続きで手が止まった人へ（lib/request-service.ts） */}
       <RequestLink variant="button" step={step} targets={targets} regionCode={ward?.code} />
     </section>
   );

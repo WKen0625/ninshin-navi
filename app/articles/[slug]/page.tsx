@@ -10,7 +10,7 @@ import { JsonLd } from "@/components/public/JsonLd";
 import { ORGANIZATION } from "@/components/public/SiteJsonLd";
 import { getArticle, isLang, STAGE_LABEL, type Lang } from "@/lib/articles";
 import { relatedSlugsIn } from "@/lib/markdown";
-import { ARTICLE, articleOf, columnsOf, homeOf, LANG_NAME, LIST, PROGRAM_TEXT } from "@/lib/i18n";
+import { ARTICLE, articleOf, columnsOf, homeOf, LIST, pageTitle, PROGRAM_TEXT } from "@/lib/i18n";
 import { loadProducts } from "@/lib/products";
 import { absUrl, OG_IMAGE } from "@/lib/site";
 
@@ -20,9 +20,10 @@ export async function generateMetadata({ params, searchParams }: Params): Promis
   const { slug } = await params;
   const { lang: raw } = await searchParams;
   const a = getArticle(slug, isLang(raw) ? raw : "ja");
-  if (!a) return { title: "Tsugiraku" };
+  // 記事が無いとき（404）。題名と説明は、言語によらない形にする（app/not-found.tsx と同じ。親の日本語の説明を引き継がない）
+  if (!a) return { title: "404 - Tsugiraku", description: "Tsugiraku", robots: { index: false, follow: true } };
   return {
-    title: `${a.title}｜Tsugiraku`,
+    title: pageTitle(a.lang, a.title),
     description: a.description,
     alternates: { canonical: articleOf(a.slug, a.lang), languages: Object.fromEntries(a.langs.map((l) => [l, articleOf(a.slug, l)])) },
     openGraph: { images: [OG_IMAGE], title: a.title, description: a.description, type: "article", url: articleOf(a.slug, a.lang), ...(a.updated ? { modifiedTime: a.updated } : {}), publishedTime: a.published },
@@ -37,12 +38,14 @@ export default async function ArticlePage({ params, searchParams }: Params) {
   if (!a) notFound();
   const t = ARTICLE[lang];
   const fmt = (d: string) => d.replaceAll("-", "/");
-  const others = a.langs.filter((l) => l !== lang);
   // 本文が段落から始まる記事は、その段落が導入になる。要約（description）は検索結果用にだけ使い、画面には重ねて出さない（文字を減らす）
   const first = a.blocks.find((x) => x.type !== "h1");
-  const paren = (n: number) => (lang === "en" || lang === "ru" ? ` (${n})` : `（${n}）`);
+  // かっこと区切りの記号は、その言語のもの（韓国語・英語・ロシア語は半角。日本語の「・」を外国語のページに出さない）
+  const paren = (n: number) => (lang === "ja" || lang === "zh" ? `（${n}）` : ` (${n})`);
+  const sep = lang === "ja" ? "・" : " · ";
   return (
-    <article className="space-y-6 text-base" lang={lang}>
+    // data-langs: この記事がある言語。右上の言語ボタン（components/SiteHeader.tsx）が読み、同じ記事のその言語の版へ送る
+    <article className="space-y-6 text-base" lang={lang} data-langs={a.langs.join(",")}>
       <LangFonts lang={lang} />
       {/* 上の部分（東京アプリの型）: もどる・時期の印・題名・日付だけ */}
       <header className="space-y-3">
@@ -56,12 +59,10 @@ export default async function ArticlePage({ params, searchParams }: Params) {
           {a.pr ? <span className="rounded-md border border-amber-300 bg-amber-50 px-1.5 text-sm font-bold tracking-wide text-amber-800">PR</span> : null}
         </p>
         <h1 className="text-2xl leading-snug font-bold tracking-tight text-ink">{a.title}</h1>
-        <p className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-slate-500">
-          <span>
-            {t.published} <time dateTime={a.published}>{fmt(a.published)}</time>
-            {a.updated ? <>・{t.updated} <time dateTime={a.updated}>{fmt(a.updated)}</time></> : null}
-          </span>
-          {others.map((l) => <Link key={l} href={articleOf(a.slug, l)} className="link-inline" hrefLang={l} lang={l}>{LANG_NAME[l]}</Link>)}
+        {/* ほかの言語の版へは、右上の言語ボタンから（ページの中に、ほかの言語の文字を置かない。lib/i18n.ts） */}
+        <p className="text-sm text-slate-500">
+          {t.published} <time dateTime={a.published}>{fmt(a.published)}</time>
+          {a.updated ? <>{sep}{t.updated} <time dateTime={a.updated}>{fmt(a.updated)}</time></> : null}
         </p>
         {first?.type === "p" ? null : <p className="text-base text-slate-600">{a.description}</p>}
       </header>

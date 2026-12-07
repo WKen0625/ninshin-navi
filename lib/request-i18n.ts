@@ -13,8 +13,6 @@ export type RequestText = {
   lead: string;
   /** 書く言語と、返事の言語 */
   langNote: string;
-  /** 「相談する手続き」 */
-  procedure: string;
   mailButton: string;
   mailHint: string;
   /** メールが開かないとき。{contact} がメールアドレスに置き換わる */
@@ -43,7 +41,6 @@ export const REQUEST_TEXT: Record<Lang, RequestText> = {
     title: "Tsugirakuチームに相談する",
     lead: "手続きで手が止まったら、Tsugirakuチームにメールで相談できます。",
     langNote: "日本語と英語でお返事します。",
-    procedure: "相談する手続き",
     mailButton: "メールで相談する",
     mailHint: "メールのアプリが開きます。氏名や住所は、まだ要りません。",
     mailFallback: "開かないときは、{contact} へ直接お送りください。",
@@ -79,7 +76,6 @@ export const REQUEST_TEXT: Record<Lang, RequestText> = {
     title: "Ask the Tsugiraku team",
     lead: "Stuck on pregnancy or childbirth paperwork in Tokyo? Email the Tsugiraku team.",
     langNote: "Write in English or Japanese. We reply in English or Japanese.",
-    procedure: "Procedure you are asking about",
     mailButton: "Ask by email",
     mailHint: "Your mail app will open. No name or address is needed yet.",
     mailFallback: "If it does not open, write to {contact}.",
@@ -115,7 +111,6 @@ export const REQUEST_TEXT: Record<Lang, RequestText> = {
     title: "咨询 Tsugiraku 团队",
     lead: "在东京办理怀孕、分娩的手续时遇到困难，可以发邮件咨询 Tsugiraku 团队。",
     langNote: "可以用中文、英语或日语写信。我们用英语或日语回复。",
-    procedure: "要咨询的手续",
     mailButton: "发邮件咨询",
     mailHint: "将打开邮件应用。现在还不需要填写姓名和地址。",
     mailFallback: "如果没有打开，请直接发邮件到 {contact}。",
@@ -137,7 +132,7 @@ export const REQUEST_TEXT: Record<Lang, RequestText> = {
     policy: "隐私政策（日语）",
     disclaimer: "不提供医疗判断。最终请向区役所窗口或医疗机构确认。",
     mail: {
-      subject: (title, region) => `【咨询】${title ?? "怀孕・分娩的手续"}${region ? `（${region}）` : ""}`,
+      subject: (title, region) => `【咨询】${title ?? "怀孕、分娩的手续"}${region ? `（${region}）` : ""}`,
       intro: "（请填写知道的部分。直接发送也可以。）",
       procedure: "■ 要咨询的手续: ",
       ward: "■ 居住的区: ",
@@ -151,7 +146,6 @@ export const REQUEST_TEXT: Record<Lang, RequestText> = {
     title: "Tsugiraku 팀에 상담하기",
     lead: "도쿄에서 임신·출산 절차를 진행하다 막히면, Tsugiraku 팀에 메일로 상담할 수 있습니다.",
     langNote: "한국어, 영어, 일본어로 써 주세요. 답장은 영어 또는 일본어로 드립니다.",
-    procedure: "상담할 절차",
     mailButton: "메일로 상담하기",
     mailHint: "메일 앱이 열립니다. 이름과 주소는 아직 필요 없습니다.",
     mailFallback: "열리지 않으면 {contact} 로 직접 보내 주세요.",
@@ -173,7 +167,7 @@ export const REQUEST_TEXT: Record<Lang, RequestText> = {
     policy: "개인정보 처리방침(일본어)",
     disclaimer: "의료적 판단은 하지 않습니다. 최종 확인은 구청 창구·의료기관에서 하세요.",
     mail: {
-      subject: (title, region) => `【상담】${title ?? "임신·출산 절차"}${region ? `（${region}）` : ""}`,
+      subject: (title, region) => `[상담] ${title ?? "임신·출산 절차"}${region ? ` (${region})` : ""}`,
       intro: "(아는 범위에서 적어 주세요. 그대로 보내셔도 됩니다.)",
       procedure: "■ 상담할 절차: ",
       ward: "■ 사는 구: ",
@@ -187,7 +181,6 @@ export const REQUEST_TEXT: Record<Lang, RequestText> = {
     title: "Спросить команду Tsugiraku",
     lead: "Застряли с документами при беременности и родах в Токио? Напишите команде Tsugiraku.",
     langNote: "Пишите на русском, английском или японском. Мы отвечаем на английском или японском.",
-    procedure: "Процедура, о которой вы спрашиваете",
     mailButton: "Спросить по почте",
     mailHint: "Откроется почтовое приложение. Имя и адрес пока не нужны.",
     mailFallback: "Если оно не открылось, напишите на {contact}.",

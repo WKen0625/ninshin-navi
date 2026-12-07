@@ -25,7 +25,7 @@ tags: [foreign parents, birth registration]
 
 # Foreign parents in Tokyo: the big picture after your baby is born
 
-This guide lists what you need to do **in addition to** the Japanese birth registration when one or both parents are not Japanese nationals, with the order and the deadlines. The Japanese version is at [外国籍の親のための全体像](/articles/foreign-parent-overview). The Navi itself is in Japanese for now; the [English guide](/en) explains how to use it with a translation tool or a Japanese-speaking partner.
+This guide lists what you need to do **in addition to** the Japanese birth registration when one or both parents are not Japanese nationals, with the order and the deadlines. A [Japanese version](/articles/foreign-parent-overview) is also available. The Navi itself is in Japanese for now; the [English guide](/en) explains how to use it with a translation tool or a Japanese-speaking partner.
 
 ## The big picture: three things beyond the birth registration
 

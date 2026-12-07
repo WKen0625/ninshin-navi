@@ -66,6 +66,7 @@ export const requestShown = (o: { freeOnly?: boolean }, s: { enabled: boolean; m
 
 /**
  * 受付の画面の場所。日本語は /request、ほかの言語は /<lang>/request。
+ * 言語はページの言語で決める（日本語の画面からは、いつも日本語の受付。ブラウザの言語では変えない。lib/i18n.ts）。
  * 手続きの id と区のコードだけを渡す（題名は渡さない＝URLの文字をそのまま画面に出さない）。
  * about = "booking": 「病院と締切」の画面から。分娩予約の手続き（期限が施設ごとの手続き）の相談として開く
  */
@@ -75,21 +76,31 @@ export const requestHref = (stepId?: string | null, regionCode?: string | null, 
 };
 
 /**
- * 相談のメール（件名と本文のひな形。言語ごと）。氏名・住所・マイナンバーの欄は作らない。
- * loss: 流産・死産のあとの手続きの相談。「出産予定日」をたずねる行は出さない（つらい人に、予定日を書かせない）
+ * 「病院と締切」の画面からの相談（about=booking）が指す手続き: 分娩予約。
+ * 期限が施設ごとの手続き（deadline_base = facility）は2つある（分娩予約と、一時金の直接支払制度の書類）ので、
+ * 分娩予約の記録の質問（survey_question_id = booking_result）が付いている手続きで見分ける。無ければ、題名に「予約」がある施設ごとの手続き。
+ * （2026-12-07 の公開直後は、先に並んでいた「直接支払制度の書類」を取り違えていた。tests/request.test.ts で全部の区を確かめる）
  */
-export function requestMailto(contact: string, o: { title?: string | null; regionName?: string | null; lang?: Lang; loss?: boolean }): string {
-  const m = REQUEST_TEXT[o.lang ?? "ja"].mail;
-  const region = (o.regionName ?? "").replace(/^東京都/, "");
-  const body = [m.intro, "", `${m.procedure}${o.title ?? ""}`, `${m.ward}${region}`, ...(o.loss ? [] : [m.due]), m.trouble, "", m.note].join("\n");
-  return `mailto:${contact}?subject=${encodeURIComponent(m.subject(o.title ?? null, region))}&body=${encodeURIComponent(body)}`;
+export function bookingStepOf<T extends { title: string; deadline_base?: string | null; survey_question_id?: string | null }>(steps: readonly T[]): T | null {
+  return steps.find((s) => s.survey_question_id === "booking_result") ?? steps.find((s) => s.deadline_base === "facility" && /予約/.test(s.title)) ?? null;
 }
 
-/** ブラウザの言語から、ボタンと受付の画面の言語を決める。日本語が入っていれば日本語。無ければ、対応している最初の言語（無ければ英語） */
-export function requestLangOf(languages: readonly string[]): Lang {
-  const codes = languages.map((l) => (l ?? "").toLowerCase().split("-")[0]);
-  if (codes.includes("ja")) return "ja";
-  return codes.find((c): c is Lang => c === "en" || c === "zh" || c === "ko" || c === "ru") ?? "en";
+/**
+ * 相談のメール（件名と本文のひな形。言語ごと）。氏名・住所・マイナンバーの欄は作らない。
+ * - 日本語: 手続きの名前（title）と区の名前（regionName）を入れる。
+ * - 外国語: 手続きの名前は日本語しか無いので入れない（1ページ＝1言語。lib/i18n.ts）。代わりに手続きの番号（[jp.s02]）を入れ、
+ *   区はその言語の名前（regionName。lib/wards.ts の wardNameIn）と区のコード（[13103]）を入れる。番号とコードは、返事をする側が読むためのもの。
+ * loss: 流産・死産のあとの手続きの相談。「出産予定日」をたずねる行は出さない（つらい人に、予定日を書かせない）
+ */
+export function requestMailto(contact: string, o: { title?: string | null; stepId?: string | null; regionName?: string | null; regionCode?: string | null; lang?: Lang; loss?: boolean }): string {
+  const lang = o.lang ?? "ja";
+  const m = REQUEST_TEXT[lang].mail;
+  const region = (o.regionName ?? "").replace(/^東京都/, "");
+  const title = lang === "ja" ? o.title ?? null : null;
+  const procedure = lang === "ja" ? title ?? "" : o.stepId ? `[${o.stepId}]` : "";
+  const ward = lang === "ja" || !o.regionCode ? region : `${region} [${o.regionCode}]`.trim();
+  const body = [m.intro, "", `${m.procedure}${procedure}`, `${m.ward}${ward}`, ...(o.loss ? [] : [m.due]), m.trouble, "", m.note].join("\n");
+  return `mailto:${contact}?subject=${encodeURIComponent(m.subject(title, region))}&body=${encodeURIComponent(body)}`;
 }
 
 /** ボタンの名前。案内だけのときは「相談する」。書類を作る形（partner・licensed）の日本語は「依頼する」 */

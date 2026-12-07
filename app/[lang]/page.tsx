@@ -22,10 +22,10 @@ export const dynamicParams = false;
 const PROMISE_ICONS: IconName[] = ["document", "lock", "stethoscope"];
 
 const TITLE: Record<Exclude<Lang, "ja">, { title: string; description: string }> = {
-  en: { title: "Tsugiraku｜Know your next step in pregnancy paperwork in Tokyo", description: "Enter your ward, due date and the papers you hold; get your next step, hospital booking deadlines and your estimated out-of-pocket cost. Every figure with its official source and check date." },
-  zh: { title: "Tsugiraku｜东京的怀孕・分娩手续，马上知道下一步", description: "输入居住的区、预产期和手头的文件，即可得到下一步、分娩预约截止日和自付估算。每个数字都附官方出处和核对日期。" },
-  ko: { title: "Tsugiraku｜도쿄의 임신·출산 절차, 다음 할 일을 바로", description: "사는 구·출산 예정일·갖고 있는 서류를 입력하면 다음 할 일, 분만 예약 마감, 실제 부담 추정이 나옵니다. 모든 숫자에 공식 출처와 확인일." },
-  ru: { title: "Tsugiraku｜Документы при беременности в Токио: следующий шаг", description: "Введите район, дату родов и имеющиеся документы — получите следующий шаг, сроки записи в роддом и ориентировочную доплату. Каждая цифра с официальным источником и датой проверки." },
+  en: { title: "Tsugiraku | Know your next step in pregnancy paperwork in Tokyo", description: "Enter your ward, due date and the papers you hold; get your next step, hospital booking deadlines and your estimated out-of-pocket cost. Every figure with its official source and check date." },
+  zh: { title: "Tsugiraku｜东京的怀孕、分娩手续，马上知道下一步", description: "输入居住的区、预产期和手头的文件，即可得到下一步、分娩预约截止日和自付估算。每个数字都附官方出处和核对日期。" },
+  ko: { title: "Tsugiraku | 도쿄의 임신·출산 절차, 다음 할 일을 바로", description: "사는 구·출산 예정일·갖고 있는 서류를 입력하면 다음 할 일, 분만 예약 마감, 실제 부담 추정이 나옵니다. 모든 숫자에 공식 출처와 확인일." },
+  ru: { title: "Tsugiraku | Документы при беременности в Токио: следующий шаг", description: "Введите район, дату родов и имеющиеся документы — получите следующий шаг, сроки записи в роддом и ориентировочную доплату. Каждая цифра с официальным источником и датой проверки." },
 };
 
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
@@ -48,7 +48,7 @@ export default async function HomeIntl({ params }: Params) {
       {/* 1. はじめる（日本語のトップと同じ型: 何のサイトか1行・見出し・大きなボタン1つ。説明が長い言語なので左寄せ） */}
       <section className="card space-y-5 px-5 py-7">
         <p className="text-base font-bold text-indigo-800">{t.chip}</p>
-        <h1 className="text-[1.6rem] leading-snug font-bold tracking-tight text-ink">
+        <h1 className="text-[1.6rem] leading-snug font-bold tracking-tight text-balance text-ink">
           {t.h1a}
           <span className="block">{t.h1b}</span>
         </h1>

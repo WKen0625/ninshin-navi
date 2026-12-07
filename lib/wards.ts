@@ -29,5 +29,22 @@ export const WARDS: Ward[] = [
   { code: "13123", slug: "edogawa", name: "江戸川区" },
 ];
 
+/**
+ * 区の名前（英語・中国語・韓国語・ロシア語）。外国語の相談のメールのひな形に入れる（lib/request-service.ts）。
+ * 英語はヘボン式（長音の記号なし）、中国語は簡体字、韓国語は外来語表記法、ロシア語はポリワーノフ式。並びは WARDS と同じ（tests/i18n.test.ts）
+ */
+const WARD_NAMES: Record<"en" | "zh" | "ko" | "ru", string[]> = {
+  en: ["Chiyoda", "Chuo", "Minato", "Shinjuku", "Bunkyo", "Taito", "Sumida", "Koto", "Shinagawa", "Meguro", "Ota", "Setagaya", "Shibuya", "Nakano", "Suginami", "Toshima", "Kita", "Arakawa", "Itabashi", "Nerima", "Adachi", "Katsushika", "Edogawa"],
+  zh: ["千代田区", "中央区", "港区", "新宿区", "文京区", "台东区", "墨田区", "江东区", "品川区", "目黑区", "大田区", "世田谷区", "涩谷区", "中野区", "杉并区", "丰岛区", "北区", "荒川区", "板桥区", "练马区", "足立区", "葛饰区", "江户川区"],
+  ko: ["지요다구", "주오구", "미나토구", "신주쿠구", "분쿄구", "다이토구", "스미다구", "고토구", "시나가와구", "메구로구", "오타구", "세타가야구", "시부야구", "나카노구", "스기나미구", "도시마구", "기타구", "아라카와구", "이타바시구", "네리마구", "아다치구", "가쓰시카구", "에도가와구"],
+  ru: ["Тиёда", "Тюо", "Минато", "Синдзюку", "Бункё", "Тайто", "Сумида", "Кото", "Синагава", "Мэгуро", "Ота", "Сэтагая", "Сибуя", "Накано", "Сугинами", "Тосима", "Кита", "Аракава", "Итабаси", "Нэрима", "Адати", "Кацусика", "Эдогава"],
+};
+/** 区の名前を、その言語で。日本語は「港区」。分からない区のコードは null */
+export function wardNameIn(code: string, lang: "ja" | "en" | "zh" | "ko" | "ru"): string | null {
+  const i = WARDS.findIndex((w) => w.code === code);
+  if (i < 0) return null;
+  return lang === "ja" ? WARDS[i].name : WARD_NAMES[lang][i] ?? null;
+}
+
 export const wardBySlug = (slug: string) => WARDS.find((w) => w.slug === slug) ?? null;
 export const wardByCode = (code: string) => WARDS.find((w) => w.code === code) ?? null;

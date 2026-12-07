@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { RequestPageView } from "@/components/RequestPageView";
-import { FOREIGN_LANGS, isLang } from "@/lib/i18n";
+import { FOREIGN_LANGS, isLang, pageTitle } from "@/lib/i18n";
 import { REQUEST_TEXT } from "@/lib/request-i18n";
+import { REQUEST_SERVICE } from "@/lib/request-service";
 
 type Params = { params: Promise<{ lang: string }> };
 
@@ -17,7 +18,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { lang } = await params;
   if (!isLang(lang) || lang === "ja") return {};
   return {
-    title: `${REQUEST_TEXT[lang].title}｜Tsugiraku`,
+    title: pageTitle(lang, REQUEST_TEXT[lang].title),
     description: REQUEST_TEXT[lang].lead,
     alternates: { canonical: `/${lang}/request`, languages: { ja: "/request", ...Object.fromEntries(FOREIGN_LANGS.map((l) => [l, `/${l}/request`])) } },
     robots: { index: false, follow: true },
@@ -26,6 +27,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
 
 export default async function RequestPageIntl({ params }: Params) {
   const { lang } = await params;
-  if (!isLang(lang) || lang === "ja") notFound();
+  // 受付を止めているあいだ（lib/request-service.ts の enabled = false）は、外国語のページは出さない（「準備中」の文言は日本語しか無い）
+  if (!isLang(lang) || lang === "ja" || !REQUEST_SERVICE.enabled) notFound();
   return <RequestPageView lang={lang} />;
 }

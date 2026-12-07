@@ -72,13 +72,6 @@ export default function AboutPage() {
         <p className="text-base">各画面の「まちがいを知らせる」（名前もメールアドレスも要りません）か、<Link href="/contact" className="link-inline">コンタクト</Link>から知らせてください。確かめたうえで直します。</p>
       </section>
 
-      <section className="space-y-2 text-base text-slate-700" lang="en">
-        <h2 className="h-section">About this site (English)</h2>
-        <p>
-          Tsugiraku is a guide to pregnancy and childbirth paperwork for families living in Tokyo&apos;s 23 wards: what to do next, where, by when, what to bring, and the money involved. Every figure links to its official source (ward, Tokyo or national government) with the date we checked it. We do not give medical advice and do not rank hospitals. Product mentions appear only in columns and the birth-prep checklist, marked &ldquo;PR&rdquo;, and may use affiliate links; they never change the paperwork guidance. The site is run by the Tsugiraku office (an individual). Contact: <a href={`mailto:${area.contact}`} className="link-inline">{area.contact}</a>. <Link href="/en" className="link-inline">English guide</Link>
-        </p>
-      </section>
-
       <p className="flex flex-wrap gap-x-4 text-base">
         <Link href="/terms" className="link">利用規約</Link>
         <Link href="/policy" className="link">プライバシーポリシー</Link>

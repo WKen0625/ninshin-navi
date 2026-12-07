@@ -54,6 +54,25 @@ html[data-lang="ko"] body {
   word-break: keep-all;
 }
 
+/* 右上の言語ボタン（components/SiteHeader.tsx）。どの言語のページでも同じ見た目にする:
+   ボタンの名前（"Language"。英語）は欧文の書体、中の言語の名前は、その言語の書体で出す
+   （日本語の書体でキリル文字を出すと、1文字ずつ全角の幅になって間のびする）。端末にある書体だけを使う（ウェブフォントを待たない） */
+[data-lang-switch] summary,
+[data-lang-switch] a[lang="en"],
+[data-lang-switch] a[lang="ru"] {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  letter-spacing: 0;
+}
+[data-lang-switch] a[lang="ja"] {
+  font-family: var(--font-sans);
+}
+[data-lang-switch] a[lang="zh"] {
+  font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif;
+}
+[data-lang-switch] a[lang="ko"] {
+  font-family: "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", system-ui, sans-serif;
+}
+
 :focus-visible {
   outline: 3px solid rgb(99 102 241 / 0.55);
   outline-offset: 2px;

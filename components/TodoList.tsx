@@ -22,9 +22,8 @@ import { JourneyMap } from "./JourneyMap";
 import { TARGET_ICON } from "./CounterGrid";
 import { DocumentGuide } from "./DocumentGuide";
 import { FeedbackLink } from "./FeedbackLink";
-import { LangHint } from "./LangHint";
-import { requestButtonLabel, requestHref, requestShown } from "@/lib/request-service";
-import { RequestLink, useRequestLang } from "./RequestLink";
+import { requestHref, requestShown } from "@/lib/request-service";
+import { RequestLink } from "./RequestLink";
 import { SourceLink } from "./SourceLink";
 import { StatusBadge } from "./StatusBadge";
 import { SurveyCard } from "./SurveyCard";
@@ -283,8 +282,6 @@ function Panel({ title, onClose, children }: { title: string; onClose: () => voi
 
 export function TodoList() {
   const { state, loaded, save } = useFamilyState();
-  // 「相談する」のタイルの言語（日本語が入っていないブラウザには、その人の言語）
-  const requestLang = useRequestLang();
   const [rules, setRules] = useState<Rules | null>(null);
   const [failed, setFailed] = useState(false);
   const [surveys, setSurveys] = useState<Survey[]>([]);
@@ -356,7 +353,7 @@ export function TodoList() {
 
   // 「Tsugirakuチームに相談する」のタイル（lib/request-service.ts）。「病院と締切」のすぐ隣に置く
   // （2026-12-07 運営者の指示「病院と締切ボタンの間にも相談ボタンを置いて」）。流産・死産のときは、無料のあいだだけ、最後に置く
-  const requestTile: Tile[] = requestShown({ freeOnly: loss }) ? [{ key: "request", href: requestHref(null, state.region_code, requestLang), label: requestLang === "ja" ? "チームに相談" : requestButtonLabel(requestLang), icon: "mail", tone: "indigo" }] : [];
+  const requestTile: Tile[] = requestShown({ freeOnly: loss }) ? [{ key: "request", href: requestHref(null, state.region_code), label: "チームに相談", icon: "mail", tone: "indigo" }] : [];
   const tiles: Tile[] = [
     ...(!loss ? [
       { key: "hospitals", href: "/hospitals", label: "病院と締切", icon: "hospital", tone: "sky" },
@@ -419,7 +416,6 @@ export function TodoList() {
           {result.regions.some((r) => r.code === state.region_code) ? "この区の情報は確認中です。" : "この区の情報はまだありません。国と都の共通の手続きだけを出しています。"}
         </p>
       ) : null}
-      <LangHint />
 
       {loss && rules.contacts.length > 0 ? (
         <section className="space-y-3">

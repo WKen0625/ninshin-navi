@@ -20,19 +20,19 @@ sources:
   - label: 楽天銀行「本人確認書類」（在留カードは必須・交付から6か月未満のときの追加書類）
     url: https://www.rakuten-bank.co.jp/account/id.html
     verified_at: 2026-10-25
-  - label: 楽天銀行 Account Opening（英語の申込・英語の電話窓口・申込後のサポートは日本語）
+  - label: 楽天銀行 口座開設の案内（英語のページ。英語の申込・英語の電話窓口・申込後のサポートは日本語）
     url: https://www.rakuten-bank.co.jp/english/account/opening/
     verified_at: 2026-10-25
   - label: PayPay銀行「本人確認書類（在留カード）」（満了日まで3か月未満は受付不可）
     url: https://www.paypay-bank.co.jp/account/confirm/iidentity_19.html
     verified_at: 2026-10-25
-  - label: PayPay銀行 Steps to Opening an Account（2026年6月14日以降に発行の在留カードは郵送）
+  - label: PayPay銀行 口座開設の手順（英語のページ。2026年6月14日以降に発行の在留カードは郵送）
     url: https://www.paypay-bank.co.jp/en/account.html
     verified_at: 2026-10-25
   - label: セブン銀行「インターネットで口座開設（外国籍の方）」（入国6か月未満は就労の証明・新しい在留カードは利用不可）
     url: https://www.sevenbank.co.jp/personal/account/application/online-kaisetsu-foreignnational.html
     verified_at: 2026-10-25
-  - label: 三菱UFJ銀行 Opening an Account（来店・居住者の条件・残り4か月以下は更新後に）
+  - label: 三菱UFJ銀行 口座開設の案内（英語のページ。来店・居住者の条件・残り4か月以下は更新後に）
     url: https://www.bk.mufg.jp/global/productsandservices/p_banking/pb_account.html
     verified_at: 2026-10-25
 tags: [外国籍, お金, 口座]
@@ -40,7 +40,7 @@ tags: [外国籍, お金, 口座]
 
 # 外国籍の家族が出産前に作る銀行口座（児童手当は本人名義の口座へ・在留カードの条件）
 
-結論から書きます。出産の前に、**児童手当を受け取る人の名義で、日本の銀行口座を1つ**作っておきます。来日してまもない人は、在留カードの残りの期間が3か月を超えていれば申し込める銀行から選ぶと、出生のあとの手続きが止まりません。英語版は [English](/articles/foreign-family-bank-account?lang=en) にあります。
+結論から書きます。出産の前に、**児童手当を受け取る人の名義で、日本の銀行口座を1つ**作っておきます。来日してまもない人は、在留カードの残りの期間が3か月を超えていれば申し込める銀行から選ぶと、出生のあとの手続きが止まりません。[英語版はこちら](/articles/foreign-family-bank-account?lang=en)です。
 
 ## なぜ出産前なのか
 

@@ -66,7 +66,7 @@ export function ProductStrip({ title, items }: { title: string; items: { offer: 
         {sponsored ? <span className="rounded border border-slate-300 px-1 text-xs font-bold tracking-wide text-slate-500">PR</span> : null}
         {title}
       </p>
-      <ul className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1 [scrollbar-width:none]">
+      <ul data-offer="" className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1 [scrollbar-width:none]">
         {items.map(({ offer: o, anchor }) => (
           <li key={o.id} className="relative flex w-[9.5rem] shrink-0 flex-col items-center gap-2 rounded-2xl border border-slate-200 bg-white p-3 text-center">
             {/* 写真（楽天の画像）は、その商品のページへのリンクつきのまま出す（OfferImage）。絵のときは、枠ぜんたいが記事の中への移動 */}
@@ -165,7 +165,7 @@ export function ProductCompare({ offers, id }: { offers: Offer[]; /** ページ�
   const [y, m] = offers[0].checked_at.split("-").map(Number);
   const sponsored = offers.some((o) => o.asin || o.rakuten_keyword);
   return (
-    <figure id={id} className="scroll-mt-4 space-y-2">
+    <figure id={id} data-offer="" className="scroll-mt-4 space-y-2">
       <div className="-mx-4 overflow-x-auto px-4">
         <table className="w-full border-separate border-spacing-0 overflow-hidden rounded-2xl border border-slate-200 bg-white text-base" style={{ minWidth: `${7 + offers.length * 10.5}rem` }}>
           <thead>
