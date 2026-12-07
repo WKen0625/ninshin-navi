@@ -29,6 +29,10 @@ body {
   font-feature-settings: "palt";
   letter-spacing: 0.01em;
   line-height: 1.85;
+  /* 長いURLなど、切れない文字列が行に入りきらないときは、途中で折る（画面の幅を越えさせない）。
+     入りきる言葉は切らない。制度データの説明文に、URL がそのまま入っていることがある（2026-12-07。
+     出産後の手続きの「やり方・窓口を見る」を開くと、ページが横にはみ出していた） */
+  overflow-wrap: break-word;
 }
 
 /* 言語ごとの書体（<html data-lang> は components/SiteFooter.tsx が合わせる）。

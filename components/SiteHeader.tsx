@@ -50,7 +50,8 @@ function LangMenu({ lang, path, query }: { lang: Lang; path: string; query: stri
       onToggle={(e) => { if (e.currentTarget.open) setLangs(document.querySelector("article[data-langs]")?.getAttribute("data-langs")?.split(",").filter(isLang) ?? null); }}
     >
       <summary className="flex min-h-11 cursor-pointer list-none items-center gap-1.5 rounded-full border border-slate-300 bg-white px-3 text-sm font-bold text-slate-700 [&::-webkit-details-marker]:hidden">
-        <svg viewBox="0 0 24 24" className="size-5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        {/* 地球の印は、幅 360px 未満の画面では出さない（"Language" の文字とロゴが、320px の幅に1行で収まらなくなる） */}
+        <svg viewBox="0 0 24 24" className="size-5 max-[359px]:hidden" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
           <path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20" />
         </svg>
         {LANG_SWITCH}
@@ -101,21 +102,24 @@ export function HeaderView({ lang, path, query = "" }: { lang: Lang; path: strin
               <path d="M5 12.5l4.5 4.5L19 7.5" />
             </svg>
           </span>
-          <span className="text-xl font-bold text-ink">Tsugiraku</span>
+          {/* 幅 360px 未満では、名前を少し小さくする（言語ボタンと合わせて、左右の余白の内側に収める） */}
+          <span className="text-xl font-bold text-ink max-[359px]:text-lg">Tsugiraku</span>
           <span className="sr-only">{t.tagline}</span>
         </Link>
         <LangMenu lang={lang} path={path} query={query} />
       </div>
       {app ? null : (
+        // 幅 360px 未満では、タブの左右の余白を詰め、文字を少し小さくする（「コンタクト」を1行に、「負担軽減コラム」を2行に収める）
         <nav aria-label="Tsugiraku" className="flex gap-1 rounded-full border border-slate-200 bg-white p-1">
           {tabsOf(lang, path).map((tab) => (
             <Link
               key={tab.href}
               href={tab.href}
               aria-current={tab.active ? "page" : undefined}
-              className={`flex min-h-11 flex-1 items-center justify-center rounded-full px-2 text-center text-base font-bold leading-tight transition ${tab.active ? "bg-indigo-700 text-white" : "text-slate-700 hover:bg-slate-50"}`}
+              className={`flex min-h-11 flex-1 flex-wrap items-center justify-center rounded-full px-2 text-center text-base font-bold leading-tight transition max-[359px]:px-1 max-[359px]:text-[0.9rem] ${tab.active ? "bg-indigo-700 text-white" : "text-slate-700 hover:bg-slate-50"}`}
             >
-              {tab.label}
+              {/* 言葉のかたまり（「|」で区切ったもの）の途中では折らない。2行になるときは、かたまりの間で折る */}
+              {tab.label.split("|").map((part) => <span key={part} className="inline-block">{part}</span>)}
             </Link>
           ))}
         </nav>

@@ -5,7 +5,7 @@
 //       pnpm layout:check https://www.tsugiraku.jp --width=320
 //
 // 調べること（開閉 <details> はすべて開いてから測る。閉じた中の崩れを見落とさないため）:
-//   1. ページが横にはみ出していないか（scrollWidth > 画面の幅）
+//   1. ページが横にはみ出していないか（中身の幅 > 調べる幅。スマホの表示は、はみ出すと画面のほうを広げて見せるので、調べる幅と比べる）
 //   2. 文章が細い列に押し込まれていないか（1行に7文字ぶん未満の幅で、3行以上に折れている文章 ＝「細い」。失敗にする）
 //      11文字ぶん未満で6行以上は「やや細い」（知らせるだけ。とても長い題名など）
 // 調べるページ: サイトマップの全ページ＋入力が要る画面（4つの家族の状況で。流産・死産のあとを含む）。
@@ -32,8 +32,8 @@ const stateOf = (s) => ({
   consent_survey: false, consent_sensitive: false, surveys_closed: s.progress.map((p) => p.step_id), stuck: [],
 });
 
-/** ページの中で測る（ブラウザの中で動く） */
-async function measure() {
+/** ページの中で測る（ブラウザの中で動く）。width = 調べる幅（--width） */
+async function measure(width) {
   document.querySelectorAll("main details").forEach((d) => (d.open = true));
   await new Promise((r) => setTimeout(r, 150));
   const inline = (el) => { const d = getComputedStyle(el).display; return d.startsWith("inline") || d === "contents"; };
@@ -60,7 +60,28 @@ async function measure() {
     for (let x = el, i = 0; x && i < 3; x = x.parentElement, i++) chain.push(`${x.tagName.toLowerCase()}.${String(x.className).split(" ").slice(0, 2).join(".")}`);
     found.push({ tier, text: `${Math.round((width / size) * 10) / 10}文字ぶん×${lines}行 「${text.slice(0, 20)}」 ${chain.join(" < ")}` });
   }
-  return { overflow: document.documentElement.scrollWidth > window.innerWidth + 1 ? document.documentElement.scrollWidth : 0, found };
+  // はみ出し: 中身の幅が、調べる幅より広い。スマホの表示では、はみ出すと画面のほうが広がって（全体を縮めて）見せるので、
+  // window.innerWidth も一緒に広がる。innerWidth と比べると見落とすので、調べる幅と比べる（2026-12-07 に見落としを見つけた）
+  const actual = Math.max(document.documentElement.scrollWidth, window.innerWidth);
+  // どこがはみ出しているか。①部品（右端が調べる幅を越えている、いちばん内側の部品）②無ければ文字（長いURLなど、切れない文字列）。
+  // 画面に固定した帯（下のタブ）の中は数えない（はみ出すと画面が広がり、帯も一緒に広がるだけなので）
+  let who = "";
+  if (actual > width + 1) {
+    const inFixed = (el) => { for (let x = el; x && x !== document.body; x = x.parentElement) if (getComputedStyle(x).position === "fixed") return true; return false; };
+    const name = (el) => { const chain = []; for (let x = el, i = 0; x && x !== document.body && i < 3; x = x.parentElement, i++) chain.push(`${x.tagName.toLowerCase()}.${String(x.className.baseVal ?? x.className).split(" ").slice(0, 2).join(".")}`); return chain.join(" < "); };
+    const over = [...document.querySelectorAll("body *")].filter((el) => { const r = el.getBoundingClientRect(); return r.width > 0 && r.right > width + 1 && !inFixed(el); });
+    const leaf = over.find((el) => ![...el.children].some((c) => over.includes(c)));
+    if (leaf) who = `部品 ${name(leaf)}`;
+    else {
+      const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+      for (let n = w.nextNode(); n; n = w.nextNode()) {
+        if (!n.nodeValue.trim() || inFixed(n.parentElement)) continue;
+        const range = document.createRange(); range.selectNodeContents(n);
+        if (Math.max(0, ...[...range.getClientRects()].map((x) => x.right)) > width + 1) { who = `文字「${n.nodeValue.trim().slice(0, 30)}…」 ${name(n.parentElement)}`; break; }
+      }
+    }
+  }
+  return { overflow: actual > width + 1 ? actual : 0, who, found };
 }
 
 (async () => {
@@ -96,14 +117,14 @@ async function measure() {
       await page.waitForTimeout(350);
       if (!res || res.status() !== 200) { notOk++; console.log(`開けない（${res ? res.status() : "応答なし"}） ${job.path}`); continue; }
       pages++;
-      const r = await page.evaluate(measure);
+      const r = await page.evaluate(measure, width);
       const lines = [...new Set(r.found.map((f) => `  [${f.tier}] ${f.text}`))];
       strict += r.found.filter((f) => f.tier === "細い").length;
       mild += r.found.filter((f) => f.tier === "やや細い").length;
       if (r.overflow) overflow++;
       if (r.overflow || lines.length) {
         console.log(`\n${job.path}${job.label ? `（${job.label}）` : ""}`);
-        if (r.overflow) console.log(`  [はみ出し] ページの幅が ${r.overflow}px（画面は ${width}px）`);
+        if (r.overflow) console.log(`  [はみ出し] ページの幅が ${r.overflow}px（画面は ${width}px） ${r.who}`);
         for (const l of lines.slice(0, 8)) console.log(l);
       }
     }

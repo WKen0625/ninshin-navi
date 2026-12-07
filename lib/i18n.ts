@@ -82,10 +82,12 @@ export const STAGE_LABEL: Record<Lang, Record<Stage, string>> = {
 
 /**
  * 上の部分の文言。start は1つめのタブ: 日本語は「Tsugiraku Navi」（/navi へ）、外国語は「ホーム」（その言語のトップへ）。
- * 外国語のタブは、その言語のページだけへ送る（Navi 本体は日本語なので、トップの「Navi を開く（日本語）」から入る）
+ * 外国語のタブは、その言語のページだけへ送る（Navi 本体は日本語なので、トップの「Navi を開く（日本語）」から入る）。
+ * 「|」は、タブが2行になるときに折ってよい位置（画面には出ない。components/SiteHeader.tsx）。
+ * 入れないと、端末の書体によって「負担軽減コ／ラム」のように言葉の途中で折れる
  */
 export const HEADER: Record<Lang, { tagline: string; start: string; columns: string; contact: string }> = {
-  ja: { tagline: "次にやることが、すぐわかる", start: "Tsugiraku Navi", columns: "負担軽減コラム", contact: "コンタクト" },
+  ja: { tagline: "次にやることが、すぐわかる", start: "Tsugiraku Navi", columns: "負担軽減|コラム", contact: "コンタクト" },
   en: { tagline: "Know your next step", start: "Home", columns: "Columns", contact: "Contact" },
   zh: { tagline: "马上知道下一步该做什么", start: "首页", columns: "专栏", contact: "联系" },
   ko: { tagline: "다음에 할 일을 바로 알 수 있다", start: "홈", columns: "칼럼", contact: "문의" },

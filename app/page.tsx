@@ -77,13 +77,14 @@ export default function Home() {
       </section>
 
       {/* 4. 出産準備リスト */}
-      <Link href="/junbi" className="card flex items-center gap-4 hover:border-indigo-300">
+      {/* 幅 360px 未満では、右の「›」を出さず、すき間を詰める（説明の列が細くなって、1行に数文字ずつの縦長になるのを防ぐ） */}
+      <Link href="/junbi" className="card flex items-center gap-4 hover:border-indigo-300 max-[359px]:gap-3">
         <IconTile name="bag" tone="amber" size="size-12" />
         <span className="min-w-0 flex-1">
           <span className="block text-lg font-bold text-ink">出産準備リスト</span>
           <span className="block text-base text-slate-600">時期ごとにチェックできる（PRを含みます）</span>
         </span>
-        <Icon name="chevron" className="size-6 shrink-0 text-slate-400" />
+        <Icon name="chevron" className="size-6 shrink-0 text-slate-400 max-[359px]:hidden" />
       </Link>
 
       {/* 5. 負担軽減コラム（題名だけの行） */}
