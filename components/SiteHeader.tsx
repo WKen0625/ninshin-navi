@@ -58,12 +58,15 @@ function LangMenu({ lang, path, query }: { lang: Lang; path: string; query: stri
       <ul className="absolute right-0 z-30 mt-2 w-44 rounded-2xl border border-slate-200 bg-white p-1 shadow-card">
         {LANGS.map((l) => (
           <li key={l}>
-            <Link
+            {/* 言語を変えるリンクは、ページを読み込み直す（<Link> ではなく <a>）。コラムの一覧どうし（?lang= だけが違う）を
+                読み込み直さずに移ると、ブラウザのタブの題名が前の言語のまま残る（公開中のサイトで確認。2026-12-07）。
+                読み込み直せば、題名・<html lang>・書体が、その言語でそろう */}
+            <a
               href={langTarget(l, path, query, langs)}
               hrefLang={l}
               lang={l}
               aria-current={l === lang ? "true" : undefined}
-              // 選んだら閉じる（上の部分はページをまたいで残るので、閉じないと開いたままになる）
+              // 選んだら閉じる（「戻る」で前のページに戻ったとき、開いたままにしない）
               onClick={() => ref.current?.removeAttribute("open")}
               className={`flex min-h-11 items-center justify-between gap-2 rounded-xl px-3 text-base ${l === lang ? "font-bold text-indigo-800" : "text-slate-700 hover:bg-slate-50"}`}
             >
@@ -73,7 +76,7 @@ function LangMenu({ lang, path, query }: { lang: Lang; path: string; query: stri
                   <path d="M5 12.5l4.5 4.5L19 7.5" />
                 </svg>
               ) : null}
-            </Link>
+            </a>
           </li>
         ))}
       </ul>

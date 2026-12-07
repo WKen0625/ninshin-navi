@@ -4,7 +4,7 @@
 // ほかの言語の文字が混ざっていないことを確かめる。画面そのものは pnpm lang:check（scripts/lang-check.cjs）で調べる。
 // 見分け方（文字の種類）と例外の一覧は、道具と同じもの（scripts/lang-rules.cjs・scripts/lang-allow.json）を使う。
 
-import { existsSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { createRequire } from "node:module";
 import { describe, expect, it } from "vitest";
 import { getArticle, validateArticles } from "../lib/articles";
@@ -126,6 +126,23 @@ describe("外国語のページから、日本語のページへ黙って送ら�
       }
     }
     expect(found).toEqual([]);
+  });
+});
+
+describe("言語が変わるリンクは、ページを読み込み直す", () => {
+  // コラムの一覧どうし（?lang= だけが違う）を <Link> で移ると、ブラウザのタブの題名が前の言語のまま残る（公開中のサイトで確認）
+  it("言語ボタンの中と、英語のページへの案内は <a>（<Link> にしない）", () => {
+    const header = readFileSync("components/SiteHeader.tsx", "utf8");
+    // 説明のコメント（{/* … */}）は除いて見る
+    const menu = header.slice(header.indexOf("{LANGS.map((l) => ("), header.indexOf("</ul>")).replace(/\{\/\*[\s\S]*?\*\/\}/g, "");
+    expect(menu).toContain("<a\n");
+    expect(menu).not.toContain("<Link");
+    for (const file of ["app/articles/page.tsx", "app/[lang]/page.tsx"]) {
+      const src = readFileSync(file, "utf8");
+      const line = src.split("\n").find((l) => l.includes("{ENGLISH_HINT[lang]}")) ?? "";
+      expect(line, file).toContain("<a href=");
+      expect(line, file).not.toContain("<Link");
+    }
   });
 });
 

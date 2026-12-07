@@ -65,7 +65,8 @@ export default async function HomeIntl({ params }: Params) {
       </div>
       {ENGLISH_HINT[lang] ? (
         <p className="text-base">
-          <Link href="/en" hrefLang="en" className="link">{ENGLISH_HINT[lang]}</Link>
+          {/* 言語が変わるリンクは、ページを読み込み直す（<a>。components/SiteHeader.tsx の言語ボタンと同じ理由） */}
+          <a href="/en" hrefLang="en" className="link">{ENGLISH_HINT[lang]}</a>
         </p>
       ) : null}
 

@@ -33,7 +33,8 @@ export default async function ArticlesPage({ searchParams }: { searchParams: Pro
       <header className="space-y-2">
         <h1 className="h-page">{t.title}</h1>
         <p className="text-base text-slate-600">{t.lead}</p>
-        {ENGLISH_HINT[lang] ? <p className="text-base"><Link href={columnsOf("en", stage)} hrefLang="en" className="link">{ENGLISH_HINT[lang]}</Link></p> : null}
+        {/* 言語が変わるリンクは、ページを読み込み直す（<a>。components/SiteHeader.tsx の言語ボタンと同じ理由） */}
+        {ENGLISH_HINT[lang] ? <p className="text-base"><a href={columnsOf("en", stage)} hrefLang="en" className="link">{ENGLISH_HINT[lang]}</a></p> : null}
       </header>
 
       {/* 外国語の一覧には、その言語で相談できる入口（lib/request-service.ts） */}
