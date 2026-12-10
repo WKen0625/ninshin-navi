@@ -1,5 +1,5 @@
 # 中央区（全国地方公共団体コード 13102）  確認日: 2026-09-20
-# 区の公式サイト（city.chuo.lg.jp）で読めた内容だけを入れた。全行が人の承認待ち（needs_review: true）。
+# 区の公式サイト（city.chuo.lg.jp）で読めた内容だけを入れた。各行は2026-12-10に区の公式ページで確認した。確認できなかった点は docs/research/13102.md に書いた。
 # 根拠の引用は docs/research/13102.md。区独自の出産費用の助成（現金）は、区の「助成」の一覧に見当たらなかったので入れていない。
 
 region:
@@ -7,8 +7,8 @@ region:
   level: municipality
   name: 中央区
   parent_code: "13"
-  status: in_progress
-  verified_at: 2026-09-20
+  status: verified
+  verified_at: 2026-12-10
 
 documents:
   - id: chuo.hoken_bag
@@ -27,57 +27,57 @@ documents:
     phase: notification
     description: 妊娠届を出すと受け取る。中身は、母子健康手帳、妊婦健康診査・産前歯科健康診査の受診票、出生通知書（赤ちゃん訪問連絡はがき）、プレママ教室・パパママ教室のお知らせなど。
     source_url: https://www.city.chuo.lg.jp/a0031/kosodate/shussan/tetyokohu.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: chuo.kenshin_ticket
     name: 妊婦健康診査受診票（中央区）
     aliases: [受診票, 補助券]
     phase: notification
-    description: 妊婦健康診査14回分（1回目は水色、2〜14回目は黄色）、妊婦超音波検査4回分（白色）、妊婦子宮頸がん検診1回分（桃色）。都内の契約医療機関の受付に、受診の前に出す。令和6年10月1日以降に妊娠届を出した人は、都内の助産所でも使える（1回目の健診、超音波検査、子宮頸がん検診などは医療機関で受ける）。
+    description: 妊婦健康診査14回分（1回目は水色、2〜14回目は黄色）のほか、超音波検査4回分、子宮頸がん検診1回分。都内の契約医療機関の受付に、受診の前に出す。妊娠しているかを調べる検査には使えない。令和6年10月1日以降に妊娠届を出した人は、都内の助産所でも使える（1回目の健診、超音波検査、子宮頸がん検診などは医療機関で受ける）。
     source_url: https://www.city.chuo.lg.jp/a0031/kosodate/shussan/kenshin/ninpukenshin.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: chuo.shika_kenshin_ticket
     name: 産前歯科健康診査受診票（中央区）
     phase: pregnancy
     description: 「母と子の保健バッグ」に入っている。産後の受診票は、3〜4か月児健康診査のお知らせ（郵送）に同封される。
     source_url: https://www.city.chuo.lg.jp/a0031/kosodate/shussan/kenshin/sanzensango.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: chuo.shussei_tsuchisho
     name: 出生通知書（赤ちゃん訪問連絡はがき）（中央区）
     aliases: [赤ちゃん訪問のはがき]
     phase: postpartum
     description: 「母と子の保健バッグ」に入っている。出産後に郵送すると、新生児訪問（赤ちゃん訪問）を申し込める。電子申請でも申し込める。
     source_url: https://www.city.chuo.lg.jp/a0031/kosodate/shussan/shussanshien/homonsido.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: chuo.shinseiji_choukaku_ticket
     name: 新生児聴覚検査受診票（中央区）
     phase: birth
     description: 「母と子の保健バッグ」に入っている。上限3,000円（1人につき検査1回）。
     source_url: https://www.city.chuo.lg.jp/a0031/kosodate/shussan/kodomonokenkou/kenshin/sinseijichokaku.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: chuo.sanpu_kenshin_ticket
     name: 産婦健康診査受診票（中央区）
     phase: postpartum
     description: 令和8年4月以降に妊娠届を出す人は「母と子の保健バッグ」に同封。令和8年3月以前に届け出た人で、出産予定日が令和8年8月15日以降の人には、妊娠7か月ごろに「妊娠8か月アンケート」と一緒に郵送される。1回5,000円まで、2回まで。
     source_url: https://www.city.chuo.lg.jp/a0031/kosodate/shussan/kenshin/sanpukenshin.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: chuo.ikkagetsuji_kenshin_ticket
     name: 1か月児健康診査受診票（中央区）
     phase: postpartum
     description: 令和8年4月以降に妊娠届を出す人は「母と子の保健バッグ」に同封。令和8年3月以前に届け出た人で、出産予定日が令和8年8月15日以降の人には、妊娠7か月ごろに郵送される。1回6,000円まで。
     source_url: https://www.city.chuo.lg.jp/a0031/kosodate/shussan/kodomonokenkou/kenshin/01kagetu.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: chuo.shien_kyufu_annai_1
     name: 妊婦支援給付金（1回目）の案内通知（中央区）
     phase: pregnancy
     description: 妊婦面談のときに受け取る。申請サイトの二次元コードとURLが書いてある。他人に渡したり、SNSなどに載せたりしてはいけない。
     source_url: https://www.city.chuo.lg.jp/a0031/kosodate/shussan/shussanshien/ninpunotamenoshienkyufu.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: chuo.shien_kyufu_annai_2
     name: 妊婦支援給付金（2回目）の案内通知（中央区）
     phase: postpartum
     description: 新生児訪問（赤ちゃん訪問）のときに受け取る。1回目と同じく、専用の申請サイトから申請する。
     source_url: https://www.city.chuo.lg.jp/a0031/kosodate/shussan/shussanshien/ninpunotamenoshienkyufu.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
 contacts:
   # 出典: 中央区「子育てガイドブック」（令和8年3月発行、区の公式PDF。分割PDFの #page= は各PDF内のページ番号。案内ページ https://www.city.chuo.lg.jp/a0020/kosodate/kosodate/shien/sasshi/kosodateguidebook.html）。冊子に無い受付時間・夜間休日窓口は区の公式ページから。
@@ -85,41 +85,41 @@ contacts:
     name: 中央区保健所 健康推進課 健康係
     topics: 妊娠届・母子健康手帳（母と子の保健バッグ）・妊婦健康診査／産婦健康診査の受診票・妊婦面談（母子保健コーディネーター）・あのねママ・パパメール・プレママ教室・産後ケア・新生児訪問（赤ちゃん訪問）・里帰り出産などの健診費用助成・こころの相談
     phone: "03-3541-5930"
-    hours: 相談時間は平日 9:00〜17:00（冊子p.19の相談窓口の記載。窓口の受付時間は区のページで確認）
+    hours: 平日 8:30〜17:00（区役所の窓口受付時間。保健所の窓口の時間は区のページに別の記載なし）
     address: 中央区明石町12-1
     url: https://www.city.chuo.lg.jp/a0030/kenkouiryou/kenkou/hokenjo/hokennjyo.html
-    note: 住所地を担当する保健センターでも同じ手続きができる（日本橋保健センター健康係 03-3661-5071 日本橋堀留町1-1-1／月島保健センター健康係 03-5560-0765 月島2-10-3／晴海保健センター健康係 03-6381-2972 晴海4-8-1）。妊娠届・母子健康手帳の交付は区役所の区民生活課住民記録係 03-3546-5320 と特別出張所区民係（日本橋 03-3666-4253／月島 03-3531-1153／晴海 03-3520-8096）でも受け付け。こころの相談（要予約）は保健所 03-3541-5963
+    note: 住所地を担当する保健センターでも同じ手続きができる（日本橋保健センター健康係 03-3661-5071 日本橋堀留町1-1-1／月島保健センター健康係 03-5560-0765 月島2-10-3／晴海保健センター健康係 03-6381-2972 晴海4-8-1）。妊娠届・母子健康手帳の交付は、区役所と日本橋・月島の特別出張所でも受け付けている（マイナポータルで届け出た人は、保健所か保健センターで受け取る）
     source_url: https://www.city.chuo.lg.jp/documents/4889/9_.pdf#page=1
-    verified_at: 2026-09-25
+    verified_at: 2026-12-10
   - id: chuo.c_hoken_kyufu
     name: 中央区保健所 健康推進課 給付係
     topics: 妊婦のための支援給付（妊婦支援給付金）・妊産婦用江戸バス無料乗車券・妊娠高血圧症候群等の医療費助成・禁煙外来医療費助成・流産・死産のときの手続き
     phone: "03-3541-5930"
     address: 中央区明石町12-1
     url: https://www.city.chuo.lg.jp/a0030/kenkouiryou/kenkou/hokenjo/hokennjyo.html
-    note: 日本橋・月島・晴海の各保健センター健康係でも受け付け（電話は c_hoken の note）。妊婦支援給付金の電子申請の操作は専用コールセンター 050-3821-1200（既存 steps の記載）
+    note: 妊婦支援給付金の電子申請の操作は、専用コールセンター 050-3821-1200（多言語対応。平日9〜17時）に聞く。日本橋保健センター 03-3661-5071、月島保健センター 03-5560-0765、晴海保健センター 03-6381-2972 でも問い合わせできる
     source_url: https://www.city.chuo.lg.jp/documents/4889/9_.pdf#page=3
-    verified_at: 2026-09-25
+    verified_at: 2026-12-10
   - id: chuo.c_teate
     name: 中央区役所 福祉保健部 子ども子育て支援課 子育て給付係
     topics: 児童手当・子ども医療費助成（乳幼児医療証・子ども医療証・高校生等医療証）・新生児誕生祝品（区内共通買物・食事券）・出産支援祝品（タクシー利用券）
     phone: "03-3546-5350"
-    hours: 平日 8:30〜17:00。毎週水曜日は 19:00 まで（児童手当等各種手当・子ども医療証の申請受付。祝日と12月28日〜1月4日を除く）
+    hours: 平日 8:30〜17:00（区役所の窓口受付時間）
     address: 中央区築地1-1-1 区役所本庁舎6階
     url: https://www.city.chuo.lg.jp/a0020/kosodate/kosodate/teatejosei/202409jidouteate.html
-    note: 電話は 03-3546-5351 でもよい。窓口は区役所6階のほか日本橋・月島・晴海の特別出張所地域活動係。郵送と「ぴったりサービス」（中央区オンライン手続きポータル）でも申請できる。特別出張所・郵送・オンラインで医療証を申請すると、医療証は後日郵送
+    note: 電話は 03-3546-5351 でもよい。窓口は区役所6階のほか日本橋・月島・晴海の特別出張所地域活動係。郵送でも申請できる（区に届いた日が申請日になる）
     source_url: https://www.city.chuo.lg.jp/documents/4889/10_.pdf#page=3
-    verified_at: 2026-09-25
+    verified_at: 2026-12-10
   - id: chuo.c_koseki
     name: 中央区役所 区民部 区民生活課 戸籍係
     topics: 出生届・戸籍の届出・母子健康手帳への出生届出済証明
     phone: "03-3546-5317"
-    hours: 月・火・木・金曜日 8:30〜17:00、水曜日 8:30〜19:00（祝日を除く）。日曜開庁日は 9:00〜17:00（戸籍届書の受領のみ）
+    hours: 月・火・木・金曜日 8:30〜17:00、水曜日 8:30〜19:00（祝日を除く）。日曜開庁日は 9:00〜17:00
     address: 中央区築地1-1-1 区役所本庁舎1階
     url: https://www.city.chuo.lg.jp/a0012/kurashi/touroku/koseki/syusseitodoke/index.html
-    note: 平日の日中は日本橋・月島・晴海の特別出張所区民係にも出せる（日本橋 03-3666-4253／月島 03-3531-1153／晴海 03-3520-8096）。休日・夜間は区役所本庁舎1階の宿直室で届書を預かるだけで、審査は翌開庁日（日曜日を除く）。受付は平日と日曜日の開庁時間外（17:00〜翌8:30、水曜日は 19:00〜翌8:30）と土曜日・祝日の終日。宿直室では母子健康手帳への証明や児童手当などの手続きはできないので、後日、開庁時間に戸籍係か特別出張所へ母子健康手帳を持って行く
+    note: 平日の日中は日本橋・月島・晴海の特別出張所区民係にも出せる。休日・夜間は区役所本庁舎1階の宿直室で届書を預かるだけで、審査は翌開庁日（日曜日を除く）。受付は平日と日曜日の開庁時間外（17:00〜翌8:30、水曜日は 19:00〜翌8:30）と土曜日・祝日の終日。宿直室では母子健康手帳への証明や児童手当などの手続きはできないので、後日、開庁時間に戸籍係か特別出張所へ母子健康手帳を持って行く
     source_url: https://www.city.chuo.lg.jp/documents/4889/10_.pdf#page=1
-    verified_at: 2026-09-25
+    verified_at: 2026-12-10
   - id: chuo.c_kokuho_kyufu
     name: 中央区役所 福祉保健部 保険年金課 給付係
     topics: 出産育児一時金（中央区の国民健康保険の人。直接支払制度の差額・受取代理制度・海外で出産したとき）
@@ -129,17 +129,17 @@ contacts:
     url: https://www.city.chuo.lg.jp/a0024/kurashi/hokennenkin/kokuho/kokuhonitsuite/kyuufu/syussannikujiitijikin.html
     note: 会社の健康保険などに入っている人は、勤務先や健康保険組合に問い合わせる。受取代理制度は出産前に世帯主が申請する（出産後は申請できない）
     source_url: https://www.city.chuo.lg.jp/documents/4889/10_.pdf#page=1
-    verified_at: 2026-09-25
+    verified_at: 2026-12-10
   - id: chuo.c_kokuho_shikaku
     name: 中央区役所 福祉保健部 保険年金課 資格係
     topics: 産前産後期間の国民健康保険料の軽減（免除）の届出・国民健康保険の加入（赤ちゃんの加入）
     phone: "03-3546-5362"
-    hours: 平日 8:30〜17:00。毎週水曜日は 19:00 まで、日曜開庁日は 9:00〜17:00（国民健康保険の加入・喪失届の受付）
+    hours: 平日 8:30〜17:00（区役所の窓口受付時間）
     address: 中央区築地1-1-1 区役所本庁舎4階
     url: https://www.city.chuo.lg.jp/a0024/kurashi/hokennenkin/kokuho/kokuhonitsuite/noufu/sanzensango.html
-    note: 冊子の電話は 03-3546-5362。既存の s06d の detail にある 03-3546-5363 とは末尾が違う（要確認）
+    note: 産前産後の保険料の軽減のページには 03-3546-5363 とも書かれている。どちらでも資格係につながる想定だが、区のページで番号が分かれているため、つながらないときは区役所の代表 03-3543-0211 に聞く
     source_url: https://www.city.chuo.lg.jp/documents/4889/9_.pdf#page=4
-    verified_at: 2026-09-25
+    verified_at: 2026-12-10
   - id: chuo.c_kirara
     name: 子ども家庭支援センター「きらら中央」（子どもと子育て家庭の総合相談）
     topics: 妊娠・出産・子育ての不安や困りごと、どこに相談していいか分からないこと。育児支援ヘルパーの派遣。オンライン相談もある
@@ -147,9 +147,9 @@ contacts:
     hours: 毎日 9:00〜17:00（祝日・年末年始は休み）
     address: 中央区明石町12-1 中央区保健所等複合施設4階
     url: https://www.city.chuo.lg.jp/a0020/kosodate/kosodate/shien/sasshi/kosodateguidebook.html
-    note: 育児支援ヘルパーの派遣は 03-3542-6321。児童虐待情報専用電話「子どもほっとライン」03-3542-6328（月〜金 9:00〜17:00）。オンライン相談 https://logoform.jp/form/CxKB/364806 。夜間・休日の子どもの健康相談は東京都「子供の健康相談室」03-5285-8898（平日 18:00〜翌8:00、土日休日・年末年始 8:00〜翌8:00）
+    note: 代表電話は 03-3542-6321。18歳未満の子ども本人からの相談も受け付けている
     source_url: https://www.city.chuo.lg.jp/documents/4889/7_.pdf#page=1
-    verified_at: 2026-09-25
+    verified_at: 2026-12-10
 
 steps:
   - id: chuo.s03
@@ -157,7 +157,7 @@ steps:
     phase: notification
     sort_order: 30
     title: 妊娠届を出し、「母と子の保健バッグ」（母子健康手帳入り）を受け取る
-    detail: 窓口は、保健所・保健センター（中央区保健所、日本橋・月島・晴海の各保健センター）、区役所、特別出張所。医師か助産師の診察を受けてから届け出る。持ち物は、本人確認書類、マイナンバーカードまたは通知カード。診察券など（病院名、妊娠週数、出産予定日などを書くので、あるとスムーズ。必須ではない）。代理人のときは委任状などもいる。マイナポータルで電子申請もできるが、その場合は中央区役所と日本橋・月島の特別出張所では受け取れず、申請から3日後以降に、住所を担当する保健所・保健センターへ行く。問い合わせ 03-3541-5930（中央区保健所健康推進課健康係）。妊娠して不安なことは、住所地を担当する保健所・保健センターの母子保健コーディネーター（助産師など）と保健師に相談できる（子育てガイドブック）。
+    detail: 窓口は、保健所・保健センター（中央区保健所、日本橋・月島・晴海の各保健センター）、区役所、特別出張所。医師か助産師の診察を受けてから届け出る。持ち物は、本人確認書類、マイナンバーカードまたは通知カード。診察券など（病院名、妊娠週数、出産予定日などを書くので、あるとスムーズ。必須ではない）。代理人のときは委任状などもいる。マイナポータルで電子申請もできるが、その場合は中央区役所と日本橋・月島の特別出張所では受け取れず、申請から3日後以降に、住所を担当する保健所・保健センターへ行く。問い合わせ 03-3541-5930（中央区保健所健康推進課健康係）。
     trigger_document_id: jp.heartbeat_confirmed
     produces_document_id: chuo.hoken_bag
     channel: 保健所・保健センター / 区役所 / 特別出張所（電子申請のあとは保健所・保健センターへ来所）
@@ -167,14 +167,23 @@ steps:
     apply_from_offset_days: 0
     apply_from_note: "心拍を確認した日から（医療機関で妊娠が確認されたら、なるべく早く）"
     contact_id: chuo.c_hoken
+    apply_guide:
+      submit_to: 中央区保健所・日本橋/月島/晴海の保健センター・区役所・特別出張所の窓口（医師か助産師の診察を受けてから）
+      documents:
+        - {name: 本人確認書類, from: self}
+        - {name: マイナンバーカードまたは通知カード, from: self}
+        - {name: 診察券など（病院名・妊娠週数・出産予定日がわかるもの。必須ではない）, from: hospital}
+        - {name: 委任状（代理人が届け出るとき。委任者が自書する）, from: self}
+      form: {from: window, note: 窓口で記入する。マイナポータルから電子申請もできる}
+      how_to: 窓口で妊娠届を出すと、母子健康手帳と「母と子の保健バッグ」を受け取る。マイナポータルで届け出た人は、申請から3日後以降に、住所を担当する保健所か保健センターで受け取る（区役所と日本橋・月島の特別出張所では受け取れない）。
     source_url: https://www.city.chuo.lg.jp/a0031/kosodate/shussan/tetyokohu.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: chuo.s03b
     phase: pregnancy
     sort_order: 35
     title: 妊婦面談（母子保健コーディネーターとの面談）を受ける
-    detail: 専門職（母子保健コーディネーター）との面談で、予約制。「ちゅうおう子育てナビアプリ」の中の妊婦面談予約システムで日時を予約する。区役所・特別出張所で妊娠届を出した人は、届出から3日後以降に予約する。オンライン面談を希望する人は、予約の前に、住所を担当する保健所・保健センターに電話する。面談のときに、妊婦支援給付金（1回目）の「案内通知」を受け取る。面談でもらえる品物があるかどうかは、区のページに記載なし。
+    detail: 専門職（母子保健コーディネーター）との面談で、予約制。「ちゅうおう子育てナビアプリ」の中の妊婦面談予約システムで日時を予約する。区役所・特別出張所で妊娠届を出した人は、届出から3日後以降に予約する。オンライン面談を希望する人は、予約の前に、住所を担当する保健所・保健センターに電話する。面談のときに、妊婦支援給付金（1回目）の「案内通知」を受け取る。
     trigger_document_id: chuo.hoken_bag
     produces_document_id: chuo.shien_kyufu_annai_1
     channel: 保健所・保健センター（オンライン面談は事前に電話）
@@ -184,24 +193,37 @@ steps:
     apply_from_offset_days: 0
     apply_from_note: "母子健康手帳を受け取ってから（妊娠中）"
     contact_id: chuo.c_hoken
+    apply_guide:
+      submit_to: 住所を担当する保健所・保健センター（面談の予約は、ちゅうおう子育てナビアプリの妊婦面談予約システム）
+      online_url: http://t-chuo.city-ca.jp
+      form: {from: online, note: 用紙は要らない。予約制}
+      how_to: ちゅうおう子育てナビアプリの予約システムで日時を予約する。区役所・特別出張所で妊娠届を出した人は、届出から3日後以降に予約する。オンライン面談を希望する人は、予約の前に保健所か保健センターに電話する。区は妊娠15週以降をすすめている。
     source_url: https://www.city.chuo.lg.jp/a0031/kosodate/shussan/tetyokohu.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: chuo.s03c
     phase: pregnancy
     sort_order: 36
     title: 出産支援祝品（タクシー利用券1万2千円分）を申請する
-    detail: 産婦人科への通院などの負担を軽くするための、タクシー利用券1万2千円分（多胎児を妊娠している人は2万4千円分）。申請日に中央区に住所があり、母子健康手帳などで妊娠が確認できる人が対象。本人か同居の親族が、窓口・オンライン（ぴったりサービス）・郵送のどれかで申請する。窓口は区役所6階の子育て給付係、日本橋・月島・晴海の特別出張所、中央区保健所健康推進課、日本橋・月島・晴海の保健センター。持ち物は、妊娠がわかるもの（母子健康手帳など。多胎は手帳を複数冊）と本人確認書類。窓口なら原則その日に受け取れる。利用券の有効期限は発行から約1年。
+    detail: 産婦人科への通院などの負担を軽くするための、タクシー利用券1万2千円分（多胎児を妊娠している人は2万4千円分）。申請日に中央区に住所があり、母子健康手帳などで妊娠が確認できる人が対象。本人か同居の親族が、窓口・オンライン（マイナポータル）・郵送のどれかで申請する（それ以外の人は委任状がいる）。窓口は区役所6階の子育て給付係、日本橋・月島・日の出の特別出張所、中央区保健所健康推進課、日本橋・月島・晴海の保健センター。持ち物は、妊娠がわかるもの（母子健康手帳など。多胎は手帳を複数冊）と、窓口では本人確認書類。書類がそろっていれば窓口で原則その日に受け取れる。オンラインと郵送は、約1週間後に利用券が郵送される。利用券の有効期限は発行から約1年。
     trigger_document_id: chuo.hoken_bag
-    channel: 窓口 / オンライン（ぴったりサービス） / 郵送
+    channel: 窓口 / オンライン（マイナポータル） / 郵送
     action_url: https://www.city.chuo.lg.jp/a0020/kosodate/shussan/shussanshien/taxi.html
     deadline_note: 出産日の前日まで
     apply_from_base: notification_date
     apply_from_offset_days: 0
     apply_from_note: "母子健康手帳を受け取ってから（妊娠中）"
     contact_id: chuo.c_teate
+    apply_guide:
+      submit_to: 区役所6階の子育て給付係、日本橋・月島・日の出の特別出張所、保健所、日本橋・月島・晴海の保健センター（窓口）。郵送は区役所の子ども子育て支援課子育て給付係（〒104-8404 中央区築地1-1-1）
+      by_mail: true
+      documents:
+        - {name: 妊娠がわかるもの（母子健康手帳の表紙と医療機関記入のページ、受診票の写し、診断書の写しなど。多胎は手帳を複数冊分）, from: self}
+        - {name: 本人確認書類（窓口で申請するとき）, from: self}
+      form: {from: download, url: https://www.city.chuo.lg.jp/documents/4554/taxisinseisyo.pdf, note: 出産支援祝品支給申請書兼受領書。郵送のときに使う}
+      how_to: 窓口は、書類がそろっていれば原則その日に利用券を受け取れる。オンライン（マイナポータル）と郵送は、約1週間後に利用券が郵送される。申請は出産日の前日まで。
     source_url: https://www.city.chuo.lg.jp/a0020/kosodate/shussan/shussanshien/taxi.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: chuo.s05
     overrides_step_id: jp.s05
@@ -218,14 +240,20 @@ steps:
     apply_from_offset_days: 0
     apply_from_note: "心拍を確認した日から"
     contact_id: chuo.c_hoken_kyufu
+    apply_guide:
+      submit_to: 案内通知に書かれた専用の申請サイト（オンライン）
+      documents:
+        - {name: 案内通知（二次元コードとURLが書いてある。他人に渡したりSNSに載せたりしない）, from: ward, note: 妊婦面談のときに受け取る}
+      form: {from: online, note: 用紙は要らない}
+      how_to: 面談でもらった案内通知の二次元コードかURLから申請する。申請は毎月末日で締め切られ、不備がなければ原則、申請日の2か月後の24日に振り込まれる。使い方の問い合わせは専用コールセンター 050-3821-1200。
     source_url: https://www.city.chuo.lg.jp/a0031/kosodate/shussan/shussanshien/ninpunotamenoshienkyufu.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: chuo.s05b
     phase: pregnancy
     sort_order: 55
     title: 「妊娠8か月頃の方へのアンケート」に回答する（希望者は面談）
-    detail: 妊娠7か月ごろに保健所からアンケートが届く。電子申請（LoGoフォーム）で回答する。「妊娠8か月頃の面談」を希望する人は、設問に「はい」と答えると、後日、保健所・保健センターから連絡が来る。面談は希望する人だけ。妊娠8か月ごろになっても届かないときは、保健所に連絡する。
+    detail: 妊娠7か月ごろに保健所からアンケートが届く。電子申請（フォーム）で回答する。回答は、面談を希望しない人もする。「妊娠8か月頃の面談」を希望する人は、設問に「はい」と答えると、後日、保健所・保健センターから連絡が来る。面談は希望する人だけ。妊娠8か月ごろになっても届かないときは、保健所に連絡する。
     trigger_document_id: chuo.hoken_bag
     channel: オンライン（LoGoフォーム）
     action_url: https://www.city.chuo.lg.jp/a0031/kosodate/shussan/shussanshien/ninpunotamenoshienkyufu.html
@@ -234,8 +262,13 @@ steps:
     apply_from_week: 24
     apply_from_note: "妊娠7か月ごろ（区からアンケートが届いてから）"
     contact_id: chuo.c_hoken
+    apply_guide:
+      submit_to: 保健所から届くアンケート（オンラインのフォーム）
+      online_url: https://logoform.jp/form/CxKB/564158
+      form: {from: online, note: 用紙は要らない}
+      how_to: 妊娠7か月ごろに保健所からアンケートが届く。8か月ごろの面談を希望する人は「はい」と答えると、後日、保健所・保健センターから連絡が来る。面談を希望しない人も、アンケートには答える。妊娠8か月ごろになっても届かないときは保健所に連絡する。
     source_url: https://www.city.chuo.lg.jp/a0031/kosodate/shussan/shussanshien/ninpunotamenoshienkyufu.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: chuo.s05c
     phase: pregnancy
@@ -250,14 +283,22 @@ steps:
     apply_from_offset_days: 0
     apply_from_note: "母子健康手帳を受け取ってから（妊娠中）"
     contact_id: chuo.c_hoken
+    apply_guide:
+      submit_to: 区内の産前産後歯科健康診査の実施医療機関（事前に予約）
+      documents:
+        - {name: 産前産後歯科健康診査受診票, from: ward, note: 産前は母と子の保健バッグに入っている}
+        - {name: 母子健康手帳, from: ward}
+        - {name: ふだん使っている歯ブラシ, from: self}
+      form: {from: none}
+      how_to: 協力医療機関に電話で予約し、受診票・母子健康手帳・歯ブラシを持って行く。費用は無料（治療や歯石除去は自己負担）。小さい子を連れて行くときは、予約のときに医療機関に相談する。
     source_url: https://www.city.chuo.lg.jp/a0031/kosodate/shussan/kenshin/sanzensango.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: chuo.s06d
     phase: pregnancy
     sort_order: 66
     title: （中央区の国民健康保険の人）産前産後期間の国民健康保険料の軽減を届け出る
-    detail: 出産予定日の月の前月から翌々月までの4か月分（多胎は3か月前から6か月分）の、出産する本人の保険料（所得割と均等割）が免除される。妊娠85日以上の出産が対象で、死産・流産・人工妊娠中絶も含む。届出先は区役所4階の保険年金課資格係。郵送でもよい。必要なものは、届出書と母子健康手帳など。問い合わせ 03-3546-5363。世帯の保険料が最高限度額に達している場合や、保険料の期間制限に当たる場合は免除できないことがある（子育てガイドブック）。
+    detail: 出産予定日の月の前月から翌々月までの4か月分（多胎は3か月前から6か月分）の、出産する本人の保険料（所得割と均等割）が免除される。妊娠85日以上の出産が対象で、死産・流産・人工妊娠中絶も含む。届出先は区役所4階の保険年金課資格係。郵送でもよい。必要なものは、届出書と母子健康手帳など。問い合わせは保険年金課資格係（区のページには 03-3546-5363 と書かれている）。令和5年11月1日以降に出産予定か出産した国民健康保険の人が対象で、会社の健康保険などの人は対象外。
     trigger_document_id: chuo.hoken_bag
     channel: 窓口（区役所4階 保険年金課資格係） / 郵送
     action_url: https://www.city.chuo.lg.jp/a0024/kurashi/hokennenkin/kokuho/kokuhonitsuite/noufu/sanzensango.html
@@ -266,14 +307,23 @@ steps:
     apply_from_offset_days: -182
     apply_from_note: "出産予定日の6か月前から"
     contact_id: chuo.c_kokuho_shikaku
+    apply_guide:
+      eligibility: [insurance_national]
+      submit_to: 区役所4階 保険年金課資格係（窓口または郵送）
+      by_mail: true
+      documents:
+        - {name: 届出書, from: download}
+        - {name: 母子健康手帳など, from: self}
+      form: {from: download, note: 届出書（記入例つき）が区のページにある}
+      how_to: 出産予定日の6か月前から届け出られる（出産後でもよい）。会社の健康保険などに入っている人は対象外。
     source_url: https://www.city.chuo.lg.jp/a0024/kurashi/hokennenkin/kokuho/kokuhonitsuite/noufu/sanzensango.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: chuo.s08c
     phase: birth
     sort_order: 71
     title: 新生児聴覚検査を受ける
-    detail: 赤ちゃんの耳のきこえの検査。都内の契約医療機関に「新生児聴覚検査受診票」を出すと、上限3,000円（1人につき検査1回）が公費で負担される。対象は、生後50日に達する日までに初めて受ける自動ABRまたはOAEの検査。区は、原則として出生後の入院中か、できるだけ生後1か月ごろまでに受けるよう案内している。
+    detail: 赤ちゃんの耳のきこえの検査。都内の契約医療機関に「新生児聴覚検査受診票」を出すと、上限3,000円（1人につき検査1回）が公費で負担される。対象は生後50日に達する日までの赤ちゃん。区は、原則として出生後の入院中か、できるだけ生後1か月ごろまでに受けるよう案内している。
     trigger_document_id: chuo.shinseiji_choukaku_ticket
     channel: 医療機関
     deadline_base: birth_date
@@ -283,8 +333,14 @@ steps:
     apply_from_offset_days: 0
     apply_from_note: "生まれた日から（原則は出産で入院しているあいだ）"
     contact_id: chuo.c_hoken
+    apply_guide:
+      submit_to: 都内の契約医療機関（受診票を出す）
+      documents:
+        - {name: 新生児聴覚検査受診票, from: ward, note: 母と子の保健バッグに入っている}
+      form: {from: none}
+      how_to: 受診票を契約医療機関に出す。上限3,000円（1人につき検査1回）。原則、出産の入院中か、できるだけ生後1か月ごろまでに受ける。遅くとも生後50日に達するまで。
     source_url: https://www.city.chuo.lg.jp/a0031/kosodate/shussan/kodomonokenkou/kenshin/sinseijichokaku.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: chuo.s07c
     phase: postpartum
@@ -302,41 +358,72 @@ steps:
     apply_from_note: "出産した日から"
     contact_id: chuo.c_hoken
     requires: satogaeri
+    apply_guide:
+      eligibility: [satogaeri]
+      submit_to: 保健所・保健センターの窓口
+      by_mail: false
+      documents:
+        - {name: 使っていない受診票（産婦健診は、結果の記入と医療機関の押印かサインがあるもの）, from: ward}
+        - {name: 領収書か明細書の原本, from: hospital}
+        - {name: 母子健康手帳, from: ward}
+        - {name: 振込先の口座がわかるもの（通帳かキャッシュカード）, from: self}
+        - {name: 本人確認書類（マイナンバーカード、運転免許証など）, from: self}
+        - {name: 産婦健康診査実施のお願い（産婦健診のときに必要）, from: download, url: https://www.city.chuo.lg.jp/documents/4558/sanpukensinnoonegai.pdf}
+      form: {from: window, note: 窓口で申請書を書く。受け取る人が申請者と違うときは、窓口で委任状を書く}
+      how_to: 審査のあと、指定の口座に振り込まれる。受診票は再発行できないので大切に持っておく。
     source_url: https://www.city.chuo.lg.jp/a0031/kosodate/shussan/josei/ninpukennshin.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: chuo.s07d
     phase: postpartum
     sort_order: 76
     title: 新生児誕生祝品（区内共通買物・食事券）を申請する
-    detail: 区内共通買物・食事券3万円分。いまは物価高騰への追加支援2万円分と合わせて、合計5万円分がもらえる（1枚の申請書で両方を申請できる）。出生日に保護者と赤ちゃんの住所が区内にある家庭が対象（申請日に区内に住所がない人は除く）。申請できるのは、赤ちゃんと同じ世帯の保護者か親族。窓口は区役所6階の子ども子育て支援課と、日本橋・月島・晴海の特別出張所。郵送と「ぴったりサービス」でも申請できる。申請した時期によって、受け取る時期と券の有効期限が変わる。大規模小売店では使えない。海外で出産するときは、出産前に子ども子育て支援課に相談する。同居する保護者・親族以外の人が申請するときは委任状がいる（子育てガイドブック）。
+    detail: 区内共通買物・食事券3万円分。いまは追加支援2万円分と合わせて、合計5万円分がもらえる（1枚の申請書で両方を申請できる。追加支援がいつまでかは区のページに書かれていないので、申請前に窓口で確かめる）。出生日に保護者と赤ちゃんの住所が区内にある家庭が対象（申請日に区内に住所がない人は除く）。申請できるのは、赤ちゃんと同じ世帯の保護者か親族。窓口は区役所6階の子ども子育て支援課と、日本橋・月島・晴海の特別出張所。郵送とマイナポータルでも申請できる。申請した時期によって、券の有効期限が変わる。同居する保護者・親族以外の人が申請するときは委任状がいる。
     trigger_document_id: null
-    channel: 窓口 / 郵送 / オンライン（ぴったりサービス）
+    channel: 窓口 / 郵送 / オンライン（マイナポータル）
     action_url: https://www.city.chuo.lg.jp/a0020/kosodate/shussan/shussanshien/kaimonokenn.html
     deadline_note: 子どもが1歳になる前日まで
     apply_from_base: birth_date
     apply_from_offset_days: 0
     apply_from_note: "出産した日から"
     contact_id: chuo.c_teate
+    apply_guide:
+      submit_to: 区役所6階の子ども子育て支援課、日本橋・月島・晴海の特別出張所（窓口）。郵送は〒104-8404 中央区築地1-1-1 子ども子育て支援課子育て給付係
+      online_url: http://app.oss.myna.go.jp/Application/procdetail/initGet?kc9XUt9I8/CU41afS8P1Oaf64EW3ACzegLmG639cHxfpf/BJ7uJK687Od4cUCenxqsJH+BqkHSvAqk8IqGuArUcBK3tcwuyEWLqmHIzsujqin9XBiFrQHAxdtYMF2h4xagXG/KYF37cCp+WD9A7bGw==
+      by_mail: true
+      documents:
+        - {name: 申請書（3万円分と追加支援2万円分を1枚で申請できる）, from: download, url: https://www.city.chuo.lg.jp/documents/4553/20211224_1.pdf}
+        - {name: 申請する人の本人確認書類（運転免許証、パスポート、在留カードなど）, from: self}
+        - {name: 委任状（同じ世帯の保護者・親族以外が申請するとき）, from: self}
+      form: {from: download, url: https://www.city.chuo.lg.jp/documents/4553/20211224_1.pdf}
+      how_to: 出生日に保護者と赤ちゃんの住所が区内にあることが条件。申請できるのは赤ちゃんと同じ世帯の保護者か親族。子どもが1歳になる前日まで申請できる。
     source_url: https://www.city.chuo.lg.jp/a0020/kosodate/shussan/shussanshien/kaimonokenn.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: chuo.s07e
     phase: postpartum
     sort_order: 78
     title: 出生通知書（はがき）か電子申請で、新生児訪問（赤ちゃん訪問）を申し込む
-    detail: 保健師・助産師などが家に来て、赤ちゃんの体重測定や健康状態の確認、育児やお母さんの体調の相談、子育てサービスの紹介をしてくれる。対象は、生後4か月までの赤ちゃんがいるすべての家庭（里帰り出産の人も相談できる）。「母と子の保健バッグ」に入っている出生通知書（赤ちゃん訪問連絡はがき）を郵送するか、電子申請で申し込む。申し込みから日程の連絡まで10日〜2週間ほどかかる。妊婦支援給付金（2回目）の「案内通知」は、この訪問のときに受け取る。
+    detail: 保健師・助産師などが家に来て、赤ちゃんの体重測定や健康状態の確認、育児やお母さんの体調の相談、子育てサービスの紹介をしてくれる。対象は、生後4か月までの赤ちゃんがいるすべての家庭（里帰り出産の人も相談できる）。はがきは母と子の保健バッグに入っている。「母と子の保健バッグ」に入っている出生通知書（赤ちゃん訪問連絡はがき）を郵送するか、電子申請で申し込む。申し込みから日程の連絡まで10日〜2週間ほどかかる。妊婦支援給付金（2回目）の「案内通知」は、この訪問のときに受け取る。
     trigger_document_id: chuo.shussei_tsuchisho
     produces_document_id: chuo.shien_kyufu_annai_2
-    channel: 郵送（はがき） / オンライン（電子申請）
+    channel: 郵送（はがき） / オンライン（フォーム）
     action_url: https://www.city.chuo.lg.jp/a0031/kosodate/shussan/shussanshien/homonsido.html
     deadline_note: 対象は生後4か月まで
     apply_from_base: birth_date
     apply_from_offset_days: 0
     apply_from_note: "出産した日から（なるべく早く）"
     contact_id: chuo.c_hoken
+    apply_guide:
+      submit_to: 出生通知書（はがき）を郵送、またはオンラインのフォーム
+      online_url: https://logoform.jp/f/ob6c1
+      by_mail: true
+      documents:
+        - {name: 出生通知書（赤ちゃん訪問連絡はがき）, from: ward, note: 母と子の保健バッグに入っている}
+      form: {from: online, note: はがきに記入して郵送するか、フォームから申し込む}
+      how_to: 申し込みから日程の連絡まで10日〜2週間ほどかかる。里帰り先で受けたいときは、はがきかフォームに書く（里帰り先の自治体によっては受けられない）。
     source_url: https://www.city.chuo.lg.jp/a0031/kosodate/shussan/shussanshien/homonsido.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: chuo.s08
     overrides_step_id: jp.s08
@@ -353,8 +440,14 @@ steps:
     apply_from_offset_days: -56
     apply_from_note: "出産予定日の8週間前から（それより前に出産した場合はその日から）"
     contact_id: chuo.c_hoken_kyufu
+    apply_guide:
+      submit_to: 案内通知に書かれた専用の申請サイト（オンライン）
+      documents:
+        - {name: 案内通知（2回目）, from: ward, note: 新生児訪問のときに受け取る}
+      form: {from: online, note: 用紙は要らない}
+      how_to: 訪問でもらった案内通知から、1回目と同じ専用サイトで申請する。申請は毎月末日で締め切られ、不備がなければ原則、申請日の2か月後の24日に振り込まれる。問い合わせは専用コールセンター 050-3821-1200。
     source_url: https://www.city.chuo.lg.jp/a0031/kosodate/shussan/shussanshien/ninpunotamenoshienkyufu.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: chuo.s08b
     phase: postpartum
@@ -368,8 +461,14 @@ steps:
     apply_from_offset_days: 0
     apply_from_note: "出産した日から（1回目は産後2週間ごろ）"
     contact_id: chuo.c_hoken
+    apply_guide:
+      submit_to: 都内の契約医療機関（受診票を出す）
+      documents:
+        - {name: 産婦健康診査受診票, from: ward, note: 令和8年4月以降に妊娠届を出した人は母と子の保健バッグに入っている。それ以前に届け出て出産予定日が令和8年8月15日以降の人は、妊娠7か月ごろに郵送される}
+      form: {from: none}
+      how_to: 1回5,000円まで、2回まで。令和8年10月以降の受診が対象。他の都道府県から転入した人は、使っていない受診票・母子健康手帳・本人確認書類を持って保健所・保健センターで交換する。
     source_url: https://www.city.chuo.lg.jp/a0031/kosodate/shussan/kenshin/sanpukenshin.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: chuo.s08d
     phase: postpartum
@@ -385,8 +484,14 @@ steps:
     apply_from_offset_days: 28
     apply_from_note: "生後28日から"
     contact_id: chuo.c_hoken
+    apply_guide:
+      submit_to: 都内の契約医療機関（受診票を出す）
+      documents:
+        - {name: 1か月児健康診査受診票, from: ward, note: 令和8年4月以降に妊娠届を出した人は母と子の保健バッグに入っている。それ以前に届け出て出産予定日が令和8年8月15日以降の人は、妊娠7か月ごろに郵送される}
+      form: {from: none}
+      how_to: 1回6,000円まで。生後28日から41日（出生日を0日目と数える）に受ける。令和8年10月以降の受診が対象。
     source_url: https://www.city.chuo.lg.jp/a0031/kosodate/shussan/kodomonokenkou/kenshin/01kagetu.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
 subsidies:
   - id: chuo.shien_kyufu_1
@@ -401,8 +506,14 @@ subsidies:
     apply_from_base: confirmation_date
     apply_from_offset_days: 0
     apply_from_note: "心拍を確認した日から（区の面接・面談のあと）"
+    apply_guide:
+      submit_to: 案内通知に書かれた専用の申請サイト（オンライン）
+      documents:
+        - {name: 案内通知（二次元コードとURL）, from: ward, note: 妊婦面談のときに受け取る}
+      form: {from: online, note: 用紙は要らない}
+      how_to: 申請日に中央区に住民登録があることが条件。申請は毎月末日で締め切られ、原則、申請日の2か月後の24日に振り込まれる。申請は、医療機関で妊娠が確認された日から2年間。
     source_url: https://www.city.chuo.lg.jp/a0031/kosodate/shussan/shussanshien/ninpunotamenoshienkyufu.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: chuo.shien_kyufu_2
     name: 妊婦支援給付金（2回目）
@@ -416,8 +527,14 @@ subsidies:
     apply_from_base: due_date
     apply_from_offset_days: -56
     apply_from_note: "出産予定日の8週間前から（それより前に出産した場合はその日から）"
+    apply_guide:
+      submit_to: 案内通知に書かれた専用の申請サイト（オンライン）
+      documents:
+        - {name: 案内通知（2回目）, from: ward, note: 新生児訪問のときに受け取る}
+      form: {from: online, note: 用紙は要らない}
+      how_to: 申請は、出産予定日の8週間前の日から2年間。双子なら10万円。
     source_url: https://www.city.chuo.lg.jp/a0031/kosodate/shussan/shussanshien/ninpunotamenoshienkyufu.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: chuo.kouketsuatsu
     name: 妊娠高血圧症候群等医療費助成
@@ -426,5 +543,13 @@ subsidies:
     conditions: 妊娠高血圧症候群・糖尿病・貧血・産科出血・心疾患とその続発症で入院が必要な妊産婦。前年分の総所得税額が30,000円以下の世帯の人、または入院見込み期間が26日以上の人。
     apply_via: 申請の窓口と期限は区のページに記載なし。問い合わせは中央区保健所健康推進課給付係 03-3541-5930、または日本橋・月島・晴海の各保健センター
     apply_from_note: "入院治療を受けたあと（区のページで手続きを確認）"
+    apply_guide:
+      submit_to: 中央区保健所 健康推進課 給付係（問い合わせ 03-3541-5930）。日本橋・月島・晴海の保健センターでも問い合わせできる
+      documents:
+        - {name: 区が指定する診断書, from: hospital}
+        - {name: 住民票, from: ward}
+        - {name: 健康保険に入っていることがわかる書類, from: insurer}
+      form: {from: window, note: 医療費助成の申請書。区のページに申請の窓口・期限の記載はない}
+      how_to: 必要書類は、申請書、区指定の診断書、住民票、世帯の申立書、所得税額の証明など、健康保険の加入がわかる書類。退院後に申請するときは遅延証明書もいる。
     source_url: https://www.city.chuo.lg.jp/a0031/kosodate/shussan/josei/nyuinzyosei.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10

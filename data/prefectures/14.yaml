@@ -1,0 +1,64 @@
+# 神奈川県  確認日: 2026-12-10
+# 横浜市（14100）に住む人にも当てはまる、県の相談窓口と助成だけを入れている。
+# 妊娠届・妊婦健診・出産費用などの手続きは市町村ごとなので、市町村ファイルに書く（県のページ「妊娠・出産・子育てに関する保健情報」も「各市町村の問い合わせ先に確認」としている）。
+# 出典と引用は docs/research/14100.md。
+
+region:
+  code: "14"
+  level: prefecture
+  name: 神奈川県
+  parent_code: JP
+  status: in_progress
+  verified_at: 2026-12-10
+
+documents: []
+
+contacts:
+  - id: kanagawa.c_sos
+    name: 妊娠SOSかながわ（神奈川県）
+    topics: 予期しない妊娠などの悩みを、専門の相談員に電話・LINEで相談（匿名でもよい）
+    phone: "0120-212-818"
+    hours: 電話は月曜・水曜・金曜の16時〜21時、LINEは毎日16時〜21時（どちらも祝日・休日も相談できる。年末年始を除く）
+    url: https://www.pref.kanagawa.jp/docs/cz6/cnt/f533186/index.html
+    note: フリーダイヤルでつながらないときは 045-212-1051。相談の内容や住んでいる地域によっては、相談員が会って話を聞いたり、産科の初回受診に付き添ったりする（付き添う場合は、初回の妊娠判定と初回受診の費用を県が助成する）
+    source_url: https://www.pref.kanagawa.jp/docs/cz6/cnt/f533186/index.html
+    verified_at: 2026-12-10
+  - id: kanagawa.c_8000
+    name: かながわ小児救急ダイヤル（#8000）
+    topics: 休日・夜間に子どもの体調で迷ったとき。看護師などが家での対処や受診の目安を教える（診断はしない）
+    phone: "#8000"
+    hours: 月曜〜金曜（祝日を除く）18時〜翌朝8時、土曜・日曜・祝日 8時〜翌朝8時
+    url: https://www.pref.kanagawa.jp/docs/t3u/cnt/f952/index.html
+    note: ダイヤル回線・IP電話など、または市外局番が042の固定電話からは 045-345-8865。携帯電話からの #8000 は、基地局によって東京都や近くの県につながることがある
+    source_url: https://www.pref.kanagawa.jp/docs/t3u/cnt/f952/index.html
+    verified_at: 2026-12-10
+  - id: kanagawa.c_7119
+    name: かながわ救急相談センター（#7119）
+    topics: 急な病気やけがで、救急車を呼ぶか・すぐ病院に行くか迷ったとき。受診できる医療機関の案内も
+    phone: "#7119"
+    hours: 24時間365日
+    url: https://www.pref.kanagawa.jp/docs/t3u/kksc7119.html
+    note: 直通は 045-232-7119 または 045-523-7119（042の固定電話からは直通へ）。電話通訳で英語・中国語・韓国語・ロシア語など14言語に対応。緊急のときは迷わず119番
+    source_url: https://www.pref.kanagawa.jp/docs/t3u/kksc7119.html
+    verified_at: 2026-12-10
+
+steps: []
+
+subsidies:
+  - id: kanagawa.fukuyaku_soudan
+    name: 妊産婦等の服薬相談（妊娠と薬外来）の費用助成（神奈川県）
+    kind: conditional
+    amount_yen: 7700
+    amount_note: 相談費用1回13,000円のうち、7,700円を県が助成する（令和8年度）。県の助成枠には限りがある（各拠点病院50回）。予約の申し込みのときに事務手数料1,100円（クレジット決済）がかかる。
+    conditions: 基礎疾患などがある県内在住の妊産婦など（妊娠を希望している人を含む）で、「妊娠と薬情報センター」の「妊娠と薬の相談Web問診」から申し込み、県の拠点病院（横浜市立大学附属病院・横浜市立大学附属市民総合医療センター）で相談を受ける人。Web問診以外から申し込んだ相談は対象外。
+    apply_via: 「妊娠と薬情報センター」のホームページの「妊娠と薬の相談Web問診」から予約する。問い合わせは県の健康増進課母子保健グループ 045-210-4786
+    apply_from_note: "妊娠を考えているときから・妊娠中（服薬の影響が心配なとき）"
+    apply_guide:
+      submit_to: 妊娠と薬情報センターの「妊娠と薬の相談Web問診」（予約）。相談は県の拠点病院2か所
+      online_url: https://www.ncchd.go.jp/kusuri/
+      form:
+        from: online
+        url: https://www.ncchd.go.jp/kusuri/
+      how_to: 1. 妊娠と薬情報センターのホームページの「妊娠と薬の相談Web問診」から予約を申し込む（事務手数料1,100円）  2. 横浜市立大学附属病院（水・木曜）か、横浜市立大学附属市民総合医療センター（木曜）で相談を受ける
+    source_url: https://www.pref.kanagawa.jp/documents/12309/tirashi.pdf
+    verified_at: 2026-12-10

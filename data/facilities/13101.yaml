@@ -13,9 +13,9 @@ facilities:
     lat: 35.6992439
     lng: 139.7759687
     facility_type: 病院
-    has_epidural: true   # 出産なび「希望による無痛分娩可能」
+    has_epidural: true # 出産なび「希望による無痛分娩可能」
     epidural_24h: false
-    tokyo_epidural_subsidy_target: true   # 都の対象医療機関一覧（令和8年7月31日時点）に掲載あり
+    tokyo_epidural_subsidy_target: true # 都の対象医療機関一覧（令和8年7月31日時点）に掲載あり
     booking_policy: 分娩予定日がまだ決まっていない人は妊娠10週までに、予定日が決まっている人は妊娠12週までに受診する（12週を過ぎた人は産婦人科外来に相談）。合併症などにより分娩予約を受けられない場合がある。当院で分娩しない人の妊婦健診は行っていない。
     booking_deadline_week_official: 12
     booking_source_url: https://www.mitsuihosp.or.jp/division/department/gynecology/syussannogoannai/
@@ -23,17 +23,17 @@ facilities:
     birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/10350
     website_url: "https://www.mitsuihosp.or.jp/"
     source_url: https://birth-navi.mhlw.go.jp/facilities/10350
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
     costs:
       - as_of: 2025-09-30
         period: 2025年4月〜2025年9月
-        total_avg_yen: 610000
-        total_median_yen: 595000
-        basic_avg_yen: 537000
-        basic_median_yen: 530000
-        room_diff_avg_yen: 43300
+        total_avg_yen: 613000
+        total_median_yen: 597000
+        basic_avg_yen: 536000
+        basic_median_yen: 545000
+        room_diff_avg_yen: 47000
         room_diff_median_yen: 0
-        stay_days_avg: 7
+        stay_days_avg: 7.4
         stay_days_median: 7
         source_url: https://birth-navi.mhlw.go.jp/facilities/10350
-        verified_at: 2026-09-20
+        verified_at: 2026-12-10

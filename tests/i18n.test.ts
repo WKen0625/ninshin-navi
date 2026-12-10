@@ -103,6 +103,8 @@ describe("制度データの訳（data/i18n）", () => {
         if (typeof t !== "string" || !t.trim()) { problems.push(`訳が無い: ${rel} ${section}.${id}.${k}`); continue; }
         const lost = numbersOf(v).filter((n) => !numbersOf(t).some((x) => x.includes(n)));
         if (lost.length) problems.push(`数字: ${rel} ${section}.${id}.${k} (${lost.join(",")})`);
+        // 和暦の書き換え（令和8年 → 2026年）が合っているか。令和N年 = 2018+N 年
+        for (const m of t.matchAll(/(?:Reiwa|레이와|Рэйва|令和)\s*(\d+)\D{0,6}?(\d{4})/g)) if (Number(m[1]) + 2018 !== Number(m[2])) problems.push(`和暦: ${rel} ${section}.${id}.${k} (${m[0]})`);
       }
     }
     expect(problems.slice(0, 20)).toEqual([]);

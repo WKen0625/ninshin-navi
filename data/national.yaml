@@ -24,7 +24,7 @@ documents:
     phase: pre_notification
     description: 多くの自治体で「妊娠」の定義。妊娠届と支援給付の前提。
     source_url: https://www.city.setagaya.lg.jp/02244/20413.html
-    verified_at: 2026-09-18
+    verified_at: 2026-12-10
   - id: jp.boshi_techo
     name: 母子健康手帳
     aliases: [親子健康手帳, 母子手帳]
@@ -54,7 +54,7 @@ documents:
     description: 出産育児一時金（原則50万円）を、健康保険から分娩施設に直接払ってもらうための書類。施設が用意し、本人が署名する。
     what_to_do: 署名して施設に出し、控えを保管する。退院時の請求から一時金が引かれる。費用が50万円より少なかったときは、控えを使って差額を健康保険に申請する。
     source_url: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/shussan/index.html
-    verified_at: 2026-10-01
+    verified_at: 2026-12-10
   - id: jp.booking_form
     name: 分娩予約の申込書・予約金の案内
     aliases: [分娩予約申込書, 分娩予約金, 予約金の振込用紙]
@@ -134,7 +134,7 @@ steps:
     produces_document_id: jp.heartbeat_confirmed
     channel: 医療機関
     source_url: https://www.city.setagaya.lg.jp/02244/20413.html
-    verified_at: 2026-09-18
+    verified_at: 2026-12-10
 
   - id: jp.s02
     phase: pre_notification
@@ -162,7 +162,7 @@ steps:
     apply_from_offset_days: 0
     apply_from_note: "心拍を確認した日から（医療機関で妊娠が確認されたら）"
     source_url: https://www.city.setagaya.lg.jp/02244/1189.html
-    verified_at: 2026-09-18
+    verified_at: 2026-12-10
 
   - id: jp.s04
     phase: pregnancy
@@ -208,7 +208,7 @@ steps:
     phase: pregnancy
     sort_order: 60
     title: 出産育児一時金の「直接支払制度」の書類を分娩施設で書く
-    detail: 原則50万円が施設に直接支払われ、窓口で払うのは差額のみ。手続きの時期は施設ごと（例：36週頃の分娩入院予約時）。
+    detail: 原則50万円が施設に直接支払われ、窓口で払うのは差額のみ。費用が一時金より少ないときは、差額を加入している健康保険から受け取れる。施設が合意文書を用意し、入院のときに保険資格を確認する。手続きの時期は施設ごとに違うので、施設に聞く。
     trigger_document_id: jp.boshi_techo
     channel: 医療機関
     deadline_base: facility
@@ -223,8 +223,8 @@ steps:
           from: self
       form:
         from: hospital
-    source_url: https://birth-navi.mhlw.go.jp/assets/leaflet-CWn72mWw.pdf
-    verified_at: 2026-09-18
+    source_url: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/shussan/index.html
+    verified_at: 2026-12-10
 
   - id: jp.s06b
     phase: pregnancy
@@ -274,7 +274,7 @@ steps:
         note: 年金事務所・区の国民年金窓口にも用紙がある
       how_to: 出産予定日の6か月前から届け出られる。出産後でも届け出られる
     source_url: https://www.nenkin.go.jp/service/kokunen/menjo/20180810.html
-    verified_at: 2026-09-19
+    verified_at: 2026-12-10
 
   - id: jp.s07
     phase: birth
@@ -391,7 +391,7 @@ steps:
       form:
         from: employer
     source_url: https://www.nenkin.go.jp/service/kounen/hokenryo/menjo/ikuji-menjo/20140327-05.html
-    verified_at: 2026-09-19
+    verified_at: 2026-12-10
 
   - id: jp.s06e
     phase: pregnancy
@@ -441,7 +441,7 @@ steps:
     phase: postpartum
     sort_order: 94
     title: （会社員など）育児休業給付金を申請する（原則、勤務先を通じてハローワークへ）
-    detail: 雇用保険に入っている人が育児休業を取ると、育児休業給付金を受け取れる。申請先は事業所の所在地を管轄するハローワークで、原則として勤務先を通して出す。厚労省の案内（令和8年8月1日改訂版 https://www.mhlw.go.jp/content/11600000/001461102.pdf）では、休業開始から180日までは休業開始時賃金日額の67%、181日目からは50%。産後パパ育休の期間の「出生時育児休業給付金」と、夫婦ともに14日以上休んだときの「出生後休業支援給付金」（13%上乗せ・28日まで）も同じ窓口。制度の問い合わせは育児休業等給付コールセンター 0570-200-406（平日8時30分〜17時15分）。
+    detail: 雇用保険に入っている人が育児休業を取ると、育児休業給付金を受け取れる。申請先は事業所の所在地を管轄するハローワークで、原則として勤務先を通して出す。厚労省の案内（令和8年8月1日改訂版 https://www.mhlw.go.jp/content/11600000/001461102.pdf）では、休業開始から180日までは休業開始時賃金日額の67%、181日目からは50%。産後パパ育休の期間の「出生時育児休業給付金」と、夫婦ともに14日以上休んだときの「出生後休業支援給付金」（13%上乗せ・28日まで）も同じ窓口。制度の問い合わせは雇用保険コールセンター 0570-783-744（平日8時30分〜17時15分。12月29日〜1月3日を除く）。以前の育児休業等給付コールセンターは2026年11月30日に終了した。
     channel: 勤務先を通じて、事業所の所在地を管轄するハローワーク
     action_url: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000135090_00001.html
     apply_from_base: birth_date
@@ -463,7 +463,7 @@ steps:
         note: 雇用保険に入っているかは勤務先に確認する（パート・派遣でも入っていれば対象）
       how_to: 1. 育児休業の申出のときに、勤務先に給付金の手続きも頼む  2. 勤務先から申請書を受け取り、本人の欄を書く  3. 母子手帳の写しと口座を渡す  4. 2回目以降は勤務先が2か月ごとに申請する
     source_url: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000135090_00001.html
-    verified_at: 2026-10-09
+    verified_at: 2026-12-10
 
   - id: jp.s10
     phase: postpartum
@@ -495,8 +495,7 @@ steps:
     apply_from_offset_days: 0
     apply_from_note: "出産した日から（出生届のあと）"
     source_url: https://www.kifjp.org/child/threeprocedure
-    verified_at: 2026-09-25
-    needs_review: true
+    verified_at: 2026-12-10
 
   # ---- 流産・死産で妊娠を終えた家族のための手続き（requires: loss）。該当する家族にはこれだけを出す。確認日: 2026-10-01 ----
   - id: jp.l01
@@ -519,13 +518,13 @@ steps:
     phase: postpartum
     sort_order: 91
     title: 出産育児一時金を請求する（妊娠85日＝12週以後の流産・死産も対象）
-    detail: 健康保険の出産育児一時金は、妊娠85日（4か月）以後なら流産・死産・人工妊娠中絶も対象（1児につき50万円。産科医療補償制度の対象外なら48.8万円）。病院で「直接支払制度」を使えば施設への支払いに充てられ、使わなければあとから加入している健康保険に請求する。国民健康保険の人は区役所の窓口へ。
+    detail: 健康保険の出産育児一時金は、妊娠85日（4か月）以後なら流産・死産・人工妊娠中絶も対象（1児につき、産科医療補償制度に入っている施設で妊娠22週以降なら50万円、22週未満なら48.8万円）。病院で「直接支払制度」を使えば施設への支払いに充てられ、使わなければあとから加入している健康保険に請求する。国民健康保険の人は区役所の窓口へ。
     channel: 加入している健康保険（勤務先の健康保険組合・協会けんぽ）か、国民健康保険なら区役所
     requires: loss
     apply_from_base: birth_date
     apply_from_offset_days: 0
     apply_from_note: "妊娠が終わった日から"
-    deadline_note: 請求できる日の翌日から2年以内（健康保険の時効）
+    deadline_note: 出産（妊娠が終わった日）から2年以内
     apply_guide:
       eligibility: [insurance_any]
       submit_to: 加入している健康保険（勤務先の健保組合・協会けんぽ）。国民健康保険の人は区役所
@@ -540,7 +539,7 @@ steps:
         from: download
         url: https://www.kyoukaikenpo.or.jp/g2/cat230/r127/
     source_url: https://www.kyoukaikenpo.or.jp/benefit/childbirth/002/index.html
-    verified_at: 2026-10-01
+    verified_at: 2026-12-10
 
   - id: jp.l03
     phase: postpartum
@@ -609,7 +608,7 @@ subsidies:
         note: 直接支払制度を使わず自分で請求するときは、健康保険の申請書（協会けんぽはダウンロード。健保組合は組合の用紙）
       how_to: 1. 分娩施設で合意書に署名する  2. 退院のとき、費用から一時金を引いた残りを払う  3. 費用が一時金より少なかったときは、差額を健康保険に申請する
     source_url: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/shussan/index.html
-    verified_at: 2026-09-19
+    verified_at: 2026-12-10
 
   - id: jp.jidou_fuyou
     name: 児童扶養手当（ひとり親）

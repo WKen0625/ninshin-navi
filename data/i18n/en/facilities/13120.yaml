@@ -5,6 +5,7 @@ facilities:
     address: "1-35-12 Nakamuraminami, Nerima-ku, Tokyo"
     facility_type: "Midwife clinic without beds"
     booking_policy: "If you know you are pregnant and are considering a home birth, contact the midwife to consult about the birth (you can consult at whatever time suits you). From early pregnancy to 30 weeks, have check-ups at a nearby medical institution or the contracted doctor, and from 32 weeks, at a partner medical institution."
+    costs.0.period: "April 2025 – September 2025"
   bn-10077:
     name: "Kubota Obstetrics and Gynecology Hospital (Medical Corporation)"
     address: "3-29-10 Higashioizumi, Nerima-ku, Tokyo"

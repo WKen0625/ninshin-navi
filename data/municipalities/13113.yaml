@@ -1,14 +1,13 @@
-# 渋谷区（全国地方公共団体コード 13113）  確認日: 2026-09-20
-# 区の公式サイト（city.shibuya.tokyo.jp）で読めた内容だけを入れている。全行が人の承認待ち（needs_review: true）。
-# 1か月児健康診査の助成は、区のサイトで確かなページが見つからなかった（入れていない）。
+# 渋谷区（全国地方公共団体コード 13113）  確認日: 2026-12-10
+# 区の公式サイト（city.shibuya.tokyo.jp）と区のネウボラ子育てハンドブック（令和8年度）で確認した内容だけを入れている。
 
 region:
   code: "13113"
   level: municipality
   name: 渋谷区
   parent_code: "13"
-  status: in_progress
-  verified_at: 2026-09-20
+  status: verified
+  verified_at: 2026-12-10
 
 documents:
   - id: shibuya.hoken_bag
@@ -20,42 +19,49 @@ documents:
       - jp.kenshin_ticket
       - shibuya.kenshin_ticket
       - shibuya.shika_kenshin_ticket
-      - shibuya.sanpu_kenshin_ticket      # 令和8年4月1日以降に妊娠届を出した人。それより前の人には郵送
+      - shibuya.sanpu_kenshin_ticket
+      - shibuya.ikkagetsuji_kenshin_ticket
     phase: notification
-    description: 妊娠届を出すと、母子健康手帳と一緒に受け取る。妊婦健康診査受診票や各種サービスの案内などが入っている。
+    description: 妊娠届を出すと、母子健康手帳と一緒に受け取る。ネウボラ子育てハンドブック、妊婦健康診査・超音波検査・子宮頸がん検診の受診票、新生児聴覚検査受診票、妊婦歯科健康診査票、産婦健康診査と1か月児健康診査の受診票、RSウイルスワクチンの受診票と案内などが入っている。
     source_url: https://www.city.shibuya.tokyo.jp/kodomo/ninshin/ninshin-todoke/ninshin_todoke.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: shibuya.kenshin_ticket
     name: 妊婦健康診査受診票（渋谷区）
     aliases: [受診票, 補助券]
     phase: notification
-    description: 妊婦健康診査14回、妊婦超音波検査4回、妊婦子宮頸がん検診1回。「母と子の保健バッグ」に入っている。助産所や、里帰りなどで東京都外の医療機関で受けた人は、出産後に「里帰り等妊婦健康診査費用助成金」を申請する。
+    description: 妊婦健康診査14回（1回目は水色、2回目以降は黄色）、妊婦超音波検査4回、妊婦子宮頸がん検診1回。「母と子の保健バッグ」に入っている。受診票に書かれた検査項目だけが公費の対象。助産所や、里帰りなどで東京都外の医療機関で受けた人は、出産後に「里帰り等妊婦健康診査費用助成金」を申請する。
     source_url: https://www.city.shibuya.tokyo.jp/kodomo/ninshin/nimpu-kenshin/ninpu_kenshin.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: shibuya.shika_kenshin_ticket
     name: 渋谷区妊婦歯科健康診査票
     phase: pregnancy
-    description: 「母と子の保健バッグ」に入っている。
+    description: 「母と子の保健バッグ」に入っている。区内の契約歯科医療機関で、妊娠中に1回の健診に使う。
     source_url: https://www.city.shibuya.tokyo.jp/kodomo/ninshin/nimpu-kenshin/ninpu_shika.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: shibuya.sanpu_kenshin_ticket
     name: 産婦健康診査受診票（渋谷区）
     phase: postpartum
     description: 令和8年10月1日以降の受診から使える（9月30日までの受診は、受診票を持っていても助成の対象にならない）。令和8年4月1日以降に妊娠届を出した人は母子健康手帳と一緒に受け取る。3月31日までに届け出た人には9月3日に発送。
     source_url: https://www.city.shibuya.tokyo.jp/kodomo/ninshin/nimpu-kenshin/sanpu_kenshin.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: shibuya.shien_kyufu_annai_1
     name: 渋谷区妊婦支援給付金（1回目）の案内（妊婦給付認定申請の案内）
     phase: pregnancy
     description: 妊娠届を出した翌月の下旬ごろまでに、区から送られてくる。
     source_url: https://www.city.shibuya.tokyo.jp/kodomo/ninshin/ninshin-teate/ninpu_kyuhu.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: shibuya.shien_kyufu_annai_2
     name: 渋谷区妊婦支援給付金（2回目）の案内
     phase: postpartum
     description: 出産予定日の翌月の下旬ごろまでに、区から送られてくる。
     source_url: https://www.city.shibuya.tokyo.jp/kodomo/ninshin/ninshin-teate/ninpu_kyuhu.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
+  - id: shibuya.ikkagetsuji_kenshin_ticket
+    name: 1か月児健康診査受診票（渋谷区）
+    phase: postpartum
+    description: 令和8年10月1日以降の受診から使える（9月30日以前の受診は助成の対象外）。令和8年4月1日以降に妊娠届を出した人は「母と子の保健バッグ」に入っている。3月31日までに妊娠届を出した人には9月3日に郵送された。
+    source_url: https://www.city.shibuya.tokyo.jp/kodomo/kodomo-teate-josei/iryo-josei/1kagetsuji_kenshin.html
+    verified_at: 2026-12-10
 
 contacts:
   # 出典: 渋谷区「令和8年度ネウボラ子育てハンドブック」（令和8年4月1日発行、区の公式PDF）。#page= はPDFのページ番号（冊子のページ+2）。番号は市外局番 03
@@ -66,9 +72,9 @@ contacts:
     hours: 8時30分〜17時（土曜日・日曜日・祝・休日・年末年始（12月29日〜1月3日）は休み。中央保健相談所の施設案内ページによる）
     address: 渋谷区宇田川町5-6 渋谷区子育てネウボラ4階
     url: https://www.city.shibuya.tokyo.jp/shisetsu/iryo-fukushi-shisetsu/iryo-shisetsu/hks_cyuo.html
-    note: 渋谷区公式LINE（＠shibuyacity）の登録・申請についての問い合わせ先もここ
+    note: FAX 03-5458-4944。中央保健相談所の代表は区役所と同じ 03-3463-1211
     source_url: https://files.city.shibuya.tokyo.jp/assets/12995aba8b194961be709ba879857f70/71273d2bb29940ce87f4f7b6d1a8bf31/neuvola_childcare_handbook8.pdf#page=10
-    verified_at: 2026-09-25
+    verified_at: 2026-12-10
   - id: shibuya.c_hokensodan
     name: お住まいを受け持つ保健相談所（中央・恵比寿・幡ヶ谷）の地区担当保健師
     topics: 妊婦面接・育児パッケージ・パパ・ママ入門学級・母乳相談・育児学級・赤ちゃんショートステイ。健診や育児のことで困ったときの相談
@@ -76,48 +82,49 @@ contacts:
     url: https://shibuya-city-neuvola.tokyo/
     note: 中央保健相談所 03-3463-2439（宇田川町・渋谷・代々木・神南・代々木神園町・西原・南平台町・道玄坂・猿楽町・桜丘町・代官山町・鉢山町・鶯谷町・松濤・大山町・千駄ヶ谷・富ヶ谷・神山町・初台・元代々木町・上原・円山町・神泉町・神宮前）／恵比寿保健相談所 03-3443-6251（東・広尾・恵比寿・恵比寿西・恵比寿南）／幡ヶ谷保健相談所 03-3374-7591（幡ヶ谷・本町・笹塚）
     source_url: https://files.city.shibuya.tokyo.jp/assets/12995aba8b194961be709ba879857f70/71273d2bb29940ce87f4f7b6d1a8bf31/neuvola_childcare_handbook8.pdf#page=31
-    verified_at: 2026-09-25
+    verified_at: 2026-12-10
   - id: shibuya.c_koseki
     name: 住民戸籍課 戸籍係（出生届）
     topics: 出生届・出生届と同時のマイナンバーカード特急発行
     phone: "03-3463-1801"
-    hours: 区役所本庁舎3階 月曜日〜金曜日 8時30分〜17時（祝日・休日・年末年始を除く。出生届のページによる）
-    address: 渋谷区宇田川町1-1 渋谷区役所本庁舎3階
+    hours: 月曜日〜金曜日 8時30分〜17時（祝日・休日・年末年始を除く）
+    address: 渋谷区役所本庁舎3階
     url: https://www.city.shibuya.tokyo.jp/kurashi/koseki/koseki-todokede/shussho_todoke.html
-    note: 出張所（月〜金 8時30分〜16時）、区民サービスセンター（月〜金 11時〜19時、土 9時〜17時）でも出せる。本庁舎1階の夜間・休日窓口と、区民サービスセンターの夜間（月〜金 17時〜19時）・土曜日は届書の預かりのみで、審査は翌開庁日以降。夜間・休日窓口では母子手帳の証明や手当・助成の受付はしていない（出生届のページによる）。マイナンバーカード特急発行の問い合わせは住民戸籍課マイナンバーカード管理主査 03-3463-1785
+    note: 出張所（月〜金 8時30分〜16時）、区民サービスセンターでも出せる（住民登録のある人の届出のみ。受け付けられない届出もある）。本庁舎の夜間・休日窓口と、区民サービスセンターの夜間（月〜金 17時〜19時）・土曜日は届書の預かりのみで、審査は翌開庁日以降。夜間・休日窓口では母子健康手帳の証明や手当・助成の受付はしていない。FAX 03-5458-4930。マイナンバーカードの特急発行の問い合わせは住民戸籍課マイナンバーカード管理主査 03-3463-1785
     source_url: https://files.city.shibuya.tokyo.jp/assets/12995aba8b194961be709ba879857f70/71273d2bb29940ce87f4f7b6d1a8bf31/neuvola_childcare_handbook8.pdf#page=18
-    verified_at: 2026-09-25
+    verified_at: 2026-12-10
   - id: shibuya.c_kyufu
     name: 子ども青少年課 子育て給付係
     topics: 児童手当・子ども医療費助成（医療証の交付申請）
     phone: "03-3463-2558"
     source_url: https://files.city.shibuya.tokyo.jp/assets/12995aba8b194961be709ba879857f70/71273d2bb29940ce87f4f7b6d1a8bf31/neuvola_childcare_handbook8.pdf#page=19
-    verified_at: 2026-09-25
+    verified_at: 2026-12-10
   - id: shibuya.c_kokuho_shikaku
     name: 国民健康保険課 資格賦課係
     topics: 産前産後期間の国民健康保険料免除・国民健康保険の加入
     phone: "03-3463-1781"
     address: 渋谷区役所本庁舎3階 国民健康保険課窓口
     source_url: https://files.city.shibuya.tokyo.jp/assets/12995aba8b194961be709ba879857f70/71273d2bb29940ce87f4f7b6d1a8bf31/neuvola_childcare_handbook8.pdf#page=17
-    verified_at: 2026-09-25
+    verified_at: 2026-12-10
   - id: shibuya.c_kokuho_kyufu
     name: 国民健康保険課 給付係
     topics: ハッピーマザー出産助成金
     phone: "03-3463-1776"
+    note: FAX 03-5458-4940
     source_url: https://files.city.shibuya.tokyo.jp/assets/12995aba8b194961be709ba879857f70/71273d2bb29940ce87f4f7b6d1a8bf31/neuvola_childcare_handbook8.pdf#page=21
-    verified_at: 2026-09-25
+    verified_at: 2026-12-10
   - id: shibuya.c_callcenter
     name: 渋谷区妊婦支援給付金コールセンター
     topics: 妊婦のための支援給付金（1回目・2回目）・バースデーサポート事業
     phone: "03-3463-3589"
     source_url: https://files.city.shibuya.tokyo.jp/assets/12995aba8b194961be709ba879857f70/71273d2bb29940ce87f4f7b6d1a8bf31/neuvola_childcare_handbook8.pdf#page=14
-    verified_at: 2026-09-25
+    verified_at: 2026-12-10
   - id: shibuya.c_yobou
     name: 地域保健課 予防接種係
     topics: 妊婦のRSウイルスワクチン定期接種・子どもの予防接種・東京23区外で接種するときの予防接種依頼書
     phone: "03-3463-1412"
     source_url: https://files.city.shibuya.tokyo.jp/assets/12995aba8b194961be709ba879857f70/71273d2bb29940ce87f4f7b6d1a8bf31/neuvola_childcare_handbook8.pdf#page=13
-    verified_at: 2026-09-25
+    verified_at: 2026-12-10
 
 steps:
   - id: shibuya.s03
@@ -125,7 +132,7 @@ steps:
     phase: notification
     sort_order: 30
     title: 妊娠届を出し、母子健康手帳と「母と子の保健バッグ」を受け取る
-    detail: 窓口は、各保健相談所（中央保健相談所母子保健係・恵比寿保健相談所・幡ヶ谷保健相談所）、区役所3階の住民戸籍課窓口、出張所、区民サービスセンター。持ち物は、妊婦の本人確認書類、個人番号（マイナンバー）確認書類、妊娠の診断を受けた医療機関の情報（診察券など）。代理人が届け出るときは、委任状、代理人の身元確認書類、妊婦本人の番号確認書類が必要。オンラインでの届出は区のページに記載なし。「母と子の保健バッグ」には、ネウボラ子育てハンドブックのほか、新生児聴覚検査受診票、RSウイルスワクチンの受診票、産婦健康診査と1か月児健康診査の受診票、都外の医療機関で受ける人向けの案内なども入っている（ハンドブックによる）。
+    detail: 窓口は、各保健相談所（中央保健相談所母子保健係・恵比寿保健相談所・幡ヶ谷保健相談所）、区役所3階の住民戸籍課窓口、出張所、区民サービスセンター。保健師との面接も受けたいときは、保健相談所で届け出る。持ち物は、妊婦の本人確認書類（マイナンバーカードなど1点、または保険証・社員証など2点）、妊婦のマイナンバーがわかるもの、妊娠の診断を受けた医療機関の情報（診察券など）。オンラインでの届出は区のページに記載なし。「母と子の保健バッグ」には、ネウボラ子育てハンドブックのほか、各種の受診票（妊婦健診・超音波・子宮頸がん・新生児聴覚・妊婦歯科・産婦健診・1か月児健診）、RSウイルスワクチンの受診票、都外の医療機関で受ける人向けの案内なども入っている。
     trigger_document_id: jp.heartbeat_confirmed
     produces_document_id: shibuya.hoken_bag
     channel: 各保健相談所・区役所3階住民戸籍課・出張所・区民サービスセンター
@@ -134,14 +141,24 @@ steps:
     apply_from_offset_days: 0
     apply_from_note: "心拍を確認した日から（医療機関で妊娠が確認されたら、なるべく早く）"
     contact_id: shibuya.c_boshi
+    apply_guide:
+      submit_to: 各保健相談所（中央・恵比寿・幡ヶ谷）、区役所3階の住民戸籍課窓口、出張所、区民サービスセンター
+      documents:
+        - name: 妊婦本人の本人確認書類（マイナンバーカードなど1点、または健康保険証・社員証など2点）
+          from: self
+        - name: 妊婦本人のマイナンバーがわかるもの（マイナンバーカード・通知カード・番号入りの住民票など）
+          from: self
+        - name: 妊娠の診断を受けた医療機関の名前と所在地がわかるもの（診察券など）
+          from: hospital
+      how_to: 窓口で妊娠届を出すと、母子健康手帳と「母と子の保健バッグ」を受け取れる。保健師の面接を受けたい人は保健相談所で届け出る。
     source_url: https://www.city.shibuya.tokyo.jp/kodomo/ninshin/ninshin-todoke/ninshin_todoke.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: shibuya.s03b
     phase: pregnancy
     sort_order: 35
     title: 妊婦面接を受ける（妊娠16〜32週）
-    detail: 保健師が、区内に住むすべての妊婦と会って話を聞く。場所は住所地を受け持つ保健相談所（中央・恵比寿・幡ヶ谷）。平日9〜17時、30分ほど。予約は渋谷区LINE公式アカウント（24時間受付）か電話で、希望日の30日前から。来所が難しいときはオンラインの相談もある。面接を受けると、育児パッケージ（肌着・ベビー服などの衣類、スタイ、体温計、ガーゼ、バスタオル、おもちゃ、爪切りなど）を受け取る。
+    detail: 保健師が、区内に住むすべての妊婦と会って話を聞く。場所は住所地を受け持つ保健相談所（中央・恵比寿・幡ヶ谷）。平日9〜17時、30分ほど。予約は渋谷区公式LINE（24時間受付）か、保健相談所への電話（平日8時30分〜17時）で、希望日の30日前から。来所が難しいときはオンラインの相談もある（電話で申し込む）。妊娠33週目に渋谷区に住民登録があれば、面接を受けた人に育児パッケージ（肌着・ベビー服などの衣類、スタイ、体温計、ガーゼ、バスタオル、おもちゃ、爪切りなど）が36週ごろに送られてくる。
     trigger_document_id: shibuya.hoken_bag
     channel: 住所地を受け持つ保健相談所（オンライン相談も可）
     action_url: https://www.city.shibuya.tokyo.jp/kodomo/ninshin/ninshin-sodan/ninpu.html
@@ -152,15 +169,18 @@ steps:
     apply_from_week: 16
     apply_from_note: "妊娠16週から"
     contact_id: shibuya.c_hokensodan
+    apply_guide:
+      submit_to: 住所地を受け持つ保健相談所（中央・恵比寿・幡ヶ谷）
+      how_to: 渋谷区公式LINE（24時間）か、保健相談所への電話（平日8時30分〜17時）で予約する。予約は希望日の30日前から。面接は平日9〜17時で30分ほど。来所が難しいときはオンライン相談もある（電話で申し込む）。
     source_url: https://www.city.shibuya.tokyo.jp/kodomo/ninshin/ninshin-sodan/ninpu.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: shibuya.s05
     overrides_step_id: jp.s05
     phase: pregnancy
     sort_order: 50
     title: 渋谷区妊婦支援給付金（1回目・5万円）を申請する
-    detail: 妊娠届を出した翌月の下旬ごろまでに、区から案内が送られてくる。届いたら早めに、原則としてLINEでオンライン申請する。現金（口座振込）か、同じ額のギフトを申請のときに選ぶ。対象は渋谷区に住所があり、妊婦給付認定を受けた妊婦。流産・死産の場合も対象。問い合わせは渋谷区妊婦支援給付金コールセンター 03-3463-3589。
+    detail: 妊娠届を出した翌月の下旬ごろまでに、区から案内が送られてくる。届いたら早めに、原則としてLINEでオンライン申請する。現金（口座振込）か、同じ額のギフトを申請のときに選ぶ。現金は申請した本人の口座にだけ振り込める。対象は渋谷区に住所があり、妊婦給付認定を受けた妊婦。医療機関で胎児の心拍が確認されたあとに認定を受けられる。流産・死産の場合も対象。問い合わせは渋谷区妊婦支援給付金コールセンター 03-3463-3589。
     trigger_document_id: shibuya.shien_kyufu_annai_1
     channel: オンライン（LINE）
     deadline_base: confirmation_date
@@ -170,14 +190,20 @@ steps:
     apply_from_offset_days: 0
     apply_from_note: "心拍を確認した日から"
     contact_id: shibuya.c_callcenter
+    apply_guide:
+      submit_to: 区から届く案内に沿って、渋谷区公式LINEからオンラインで申請
+      form:
+        from: online
+        note: 紙の申請書はない。申請の方法は原則LINE
+      how_to: 妊娠届を出した翌月の下旬ごろまでに区から案内が届く。案内に沿ってLINEで申請し、現金（口座振込）かギフトを選ぶ。申請の期限は、医療機関で妊娠が確認された日から2年間。
     source_url: https://www.city.shibuya.tokyo.jp/kodomo/ninshin/ninshin-teate/ninpu_kyuhu.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: shibuya.s05c
     phase: pregnancy
     sort_order: 57
     title: 妊婦歯科健診を受ける（妊娠中に1回）
-    detail: 区内の契約歯科医療機関に前もって連絡し、「渋谷区妊婦歯科健康診査票」と母子健康手帳を持って受ける。費用は区のページに記載なし。問い合わせは中央保健相談所母子保健係 03-3463-2409。ハンドブックでは「区内協力歯科医院で無料歯科健診が受けられる」と書かれている。利用できる歯科医院の一覧は区ホームページにある。
+    detail: 区内の契約歯科医療機関に前もって連絡し、「渋谷区妊婦歯科健康診査票」と母子健康手帳を持って受ける。受診票は「母と子の保健バッグ」に入っている。費用は区のページに記載がないが、区の案内（ネウボラ子育てハンドブック）では「無料」とされている。利用できる歯科医療機関の一覧は区のホームページにある。問い合わせは中央保健相談所母子保健係 03-3463-2409。
     trigger_document_id: shibuya.shika_kenshin_ticket
     channel: 区内の契約歯科医療機関
     deadline_note: 妊娠中に1回
@@ -185,14 +211,26 @@ steps:
     apply_from_offset_days: 0
     apply_from_note: "母子健康手帳を受け取ってから（妊娠中）"
     contact_id: shibuya.c_boshi
+    apply_guide:
+      submit_to: 区内の契約歯科医療機関
+      documents:
+        - name: 渋谷区妊婦歯科健康診査票
+          from: ward
+          note: 「母と子の保健バッグ」に入っている
+        - name: 母子健康手帳
+          from: self
+      form:
+        from: none
+        note: 申請書は要らない。受診票を医療機関に出す
+      how_to: 契約歯科医療機関に前もって電話などで連絡し、受診票と母子健康手帳を持って行く。妊娠中に1回受けられる。
     source_url: https://www.city.shibuya.tokyo.jp/kodomo/ninshin/nimpu-kenshin/ninpu_shika.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: shibuya.s06d
     phase: pregnancy
     sort_order: 66
     title: （渋谷区の国民健康保険の人）産前産後期間の国民健康保険料の免除を届け出る
-    detail: 妊娠85日（4か月）以上で出産する（した）国民健康保険の加入者が対象。出産月の前月から4か月分（多胎は出産月の3か月前から6か月分）の保険料が免除される。届出は、区役所3階3番窓口（国民健康保険課資格賦課係）、オンライン申請、LINE申請、郵送のどれか。顔写真つきの本人確認書類と、出産予定日か出産日がわかる母子健康手帳が必要。出産後の届出もできる。問い合わせ 03-3463-1781。
+    detail: 妊娠85日（4か月）以上で出産する（した）国民健康保険の加入者が対象。死産・流産・早産も含む。出産月の前月から4か月分（多胎は出産月の3か月前から6か月分）の保険料が免除される。届出は、区役所3階3番窓口（国民健康保険課資格賦課係）、オンライン申請、LINE申請、郵送のどれか。顔写真つきの本人確認書類と、出産予定日か出産日がわかる母子健康手帳が必要。出産後の届出もできる。保険料がすでに限度額の世帯は、免除しても金額が変わらないことがある。問い合わせ 03-3463-1781。
     trigger_document_id: shibuya.hoken_bag
     channel: 窓口 / オンライン / LINE / 郵送
     action_url: https://www.city.shibuya.tokyo.jp/kurashi/kokuho/kenkohokenryo/sanzensangokokuho.html
@@ -201,14 +239,30 @@ steps:
     apply_from_offset_days: -182
     apply_from_note: "出産予定日の6か月前から"
     contact_id: shibuya.c_kokuho_shikaku
+    apply_guide:
+      eligibility:
+        - insurance_national
+      submit_to: 区役所3階3番窓口（国民健康保険課資格賦課係）
+      online_url: https://ttzk.graffer.jp/ward-shibuya/smart-apply/apply-procedure-alias/sanzensango-kokuho
+      by_mail: true
+      documents:
+        - name: 顔写真つきの本人確認書類
+          from: self
+        - name: 母子健康手帳（出産予定日または出産日がわかるページ）
+          from: self
+      form:
+        from: download
+        url: https://files.city.shibuya.tokyo.jp/assets/12995aba8b194961be709ba879857f70/5805dc837eae4f6983fd7f208581b8b3/sanzensango-kokuho-todoke.pdf
+        note: 産前産後期間に係る国保料軽減の届出書
+      how_to: 窓口、オンライン、LINE、郵送のどれかで届け出る。郵送は〒150-8010 渋谷区役所 国民健康保険課資格賦課係あて（番地は不要）。原本は返ってこず、書類がそろっていないと返送される。
     source_url: https://www.city.shibuya.tokyo.jp/kurashi/kokuho/kenkohokenryo/sanzensangokokuho.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: shibuya.s07b
     phase: postpartum
     sort_order: 72
     title: ハッピーマザー出産助成金（上限10万円）を申請する
-    detail: 渋谷区が独自に出す助成金。1人の出産につき上限10万円で、加入している健康保険から付加給付（出産育児一時金への上乗せ）が出るときは、その額が引かれる。窓口（区役所6階国民健康保険課給付係・出張所・区民サービスセンター）、郵送、LINEで申請できる。出産の事実がわかるもの（母子健康手帳の「出生届出済証明」のページなど）、健康保険がわかる書類、付加給付の額がわかる書類（渋谷区の国保・全国健保の人は不要）が必要。助成金は所得税の課税対象（一時所得）。問い合わせは国民健康保険課給付係 03-3463-1776。LINEで申請する人だけ、セブン銀行ATMでの受け取りを申し込める（ハンドブックによる）。
+    detail: 渋谷区が独自に出す助成金。1人の出産につき上限10万円で、加入している健康保険から付加給付（出産育児一時金への上乗せ）が出るときは、その額が引かれる。窓口（区役所6階国民健康保険課給付係・出張所・区民サービスセンター）、郵送、LINEで申請できる。出産の事実がわかるもの（母子健康手帳の「出生届出済証明」のページのコピーなど）、健康保険がわかる書類、付加給付の額がわかる書類（渋谷区の国保・全国健康保険協会の人は不要）が必要。助成金は所得税の課税対象（一時所得）。問い合わせは国民健康保険課給付係 03-3463-1776。LINEで申請する人だけ、セブン銀行ATMでの受け取りを申し込める。
     trigger_document_id: jp.hospital_receipt
     channel: 窓口 / 郵送 / オンライン（LINE）
     action_url: https://www.city.shibuya.tokyo.jp/kodomo/ninshin/ninshin-teate/happy_josei.html
@@ -220,24 +274,52 @@ steps:
     apply_from_offset_days: 0
     apply_from_note: "出産した日から"
     contact_id: shibuya.c_kokuho_kyufu
+    apply_guide:
+      eligibility:
+        - insurance_any
+      submit_to: 区役所6階 国民健康保険課給付係、出張所、区民サービスセンター
+      online_url: https://line.me/R/app/1496310592-AqKmKeJR/?page=survey_launcher&channel_id=1496310592&liff_id=1496310592-AqKmKeJR&survey_id=a0O2j000000Qp8D
+      by_mail: true
+      documents:
+        - name: 出産したことがわかるもの（母子健康手帳の「出生届出済証明」のページのコピー、または出生証明書のコピー。流産・死産のときは母子健康手帳の「出産の状態」のページか死産証明書のコピー）
+          from: self
+        - name: 健康保険に入っていることがわかる書類（マイナポータルの資格情報・資格確認書・保険証のコピーなど）
+          from: insurer
+          note: 渋谷区の国民健康保険の人は不要
+        - name: 出産育児一時金の付加給付の額がわかる書類（支給決定通知書のコピーなど）
+          from: insurer
+          note: 渋谷区の国民健康保険・全国健康保険協会の人は不要
+      form:
+        from: download
+        url: https://files.city.shibuya.tokyo.jp/assets/12995aba8b194961be709ba879857f70/17b4a239f7a74d63aa2c764fef9fcd1f/happy_josei_1.pdf
+        note: ハッピーマザー出産助成金支給申請書兼請求書。もう1つの様式（出産助成金支給申請書兼請求書）でもよく、窓口や出張所にも置いてある
+      how_to: 申請書に書き、必要書類を添えて窓口・郵送（〒150-8010 渋谷区役所 国民健康保険課給付係あて）・LINEのどれかで出す。出産日から1年以内。助成金は申請した月の翌月末ごろまでに、本人の口座に振り込まれる。
     source_url: https://www.city.shibuya.tokyo.jp/kodomo/ninshin/ninshin-teate/happy_josei.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: shibuya.s07c
     phase: postpartum
     sort_order: 75
     title: 「出生通知票」を出し、こんにちは赤ちゃん訪問を受ける
-    detail: 子どもが生まれたら「出生通知票」を出す。渋谷区LINE公式アカウント、郵送、窓口（区役所3階住民戸籍課、出張所・区民サービスセンター、各保健相談所）で出せる。生後4か月までの赤ちゃんのいるすべての家庭を、保健師・助産師・看護師が訪問する（生後2か月に入ると訪問の手紙が届く）。生後28日までの新生児には、必要に応じて保健師か助産師の新生児訪問もある。問い合わせは中央保健相談所母子保健係 03-3463-2409。出生通知票は低体重児届を兼ねているので、赤ちゃんの体重が小さいときは速やかに出す。里帰り中などに区外で訪問を受けたいときは、滞在先の自治体に問い合わせる（ハンドブックによる）。
+    detail: 子どもが生まれたら、おおむね1か月以内に「出生通知票」を出す。渋谷区公式LINE、郵送、窓口（区役所3階住民戸籍課、出張所・区民サービスセンター、各保健相談所）で出せ、入院中の人は電話連絡でもよい。生後4か月までの赤ちゃんのいるすべての家庭を、保健師・助産師・看護師が訪問する（生後2か月に入ると訪問の手紙が届く）。生後28日までの新生児には、必要に応じて保健師か助産師の新生児訪問もある。問い合わせは中央保健相談所母子保健係 03-3463-2409。出生通知票は低体重児届を兼ねているので、赤ちゃんの体重が2,500g未満のときは速やかに出す。里帰り中などに区外で訪問を受けたいときは、滞在先の自治体に問い合わせる。
     trigger_document_id: shibuya.hoken_bag
     channel: LINE / 郵送 / 窓口（そのあと自宅で訪問を受ける）
     action_url: https://www.city.shibuya.tokyo.jp/kodomo/ninshin/ninshin-todoke/shussho_tsuchi.html
-    deadline_note: 出生通知票の期限は区のページに記載なし。訪問の対象は生後4か月まで
+    deadline_note: 出生通知票は出産後おおむね1か月以内に出す。訪問の対象は生後4か月まで
     apply_from_base: birth_date
     apply_from_offset_days: 0
     apply_from_note: "出産した日から（なるべく早く）"
     contact_id: shibuya.c_boshi
+    apply_guide:
+      submit_to: 渋谷区公式LINE、または窓口（区役所3階住民戸籍課、出張所・区民サービスセンター、各保健相談所）
+      by_mail: true
+      form:
+        from: download
+        url: https://files.city.shibuya.tokyo.jp/assets/12995aba8b194961be709ba879857f70/b239405b1ac84b2fad6f1ff7957593ba/assets_detail_files_katei_children_syussan_pdf_shussho_tsuchi.pdf
+        note: 出生通知票。LINEから出す場合は用紙は要らない
+      how_to: 生まれたら出生通知票を出す（LINE・郵送・窓口。入院中は電話連絡でもよい）。訪問の手紙は生後2か月に入ると届く。
     source_url: https://www.city.shibuya.tokyo.jp/kodomo/kodomo-sodan/shinseiji-sodan/homon_baby.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: shibuya.s08
     overrides_step_id: jp.s08
@@ -254,14 +336,20 @@ steps:
     apply_from_offset_days: -56
     apply_from_note: "出産予定日の8週間前から（それより前に出産した場合はその日から）"
     contact_id: shibuya.c_callcenter
+    apply_guide:
+      submit_to: 区から届く案内に沿って、渋谷区公式LINEからオンラインで申請
+      form:
+        from: online
+        note: 紙の申請書はない。申請の方法は原則LINE
+      how_to: 出産予定日の翌月の下旬ごろまでに区から案内が届く。案内に沿ってLINEで胎児の数を届け出て、現金（口座振込）かギフトを選ぶ。申請の期限は、出産予定日の8週間前から2年間。
     source_url: https://www.city.shibuya.tokyo.jp/kodomo/ninshin/ninshin-teate/ninpu_kyuhu.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: shibuya.s08b
     phase: postpartum
     sort_order: 82
     title: 産婦健康診査を受ける（産後2週間ごろと1か月ごろの2回まで）
-    detail: 受診した日に渋谷区に住民登録がある、出産後2か月以内の産婦が対象（流産・死産も対象）。受診票に書かれた項目は公費で受けられる。受診票は令和8年10月1日以降の受診から使える（9月30日までの受診は対象にならない）。都内の委託医療機関以外で受けたときは、1回5,000円を上限に2回まで、あとから払い戻しを申請できる（手続きのページは9月下旬ごろ公開予定）。問い合わせは中央保健相談所母子保健係 03-3463-2409。都外の医療機関で産婦健康診査・1か月児健康診査を受ける人向けの案内が「母と子の保健バッグ」に入っている。
+    detail: 受診した日に渋谷区に住民登録がある、出産後2か月以内の産婦が対象（流産・死産も対象）。受診票に書かれた項目は公費で受けられる。受診票は令和8年10月1日以降の受診から使える（9月30日以前の受診は受診票があっても助成の対象にならない）。都内の契約医療機関以外（都外の医療機関など）で受けたときは、1回5,000円を上限に2回まで、あとから「里帰り等妊産婦健康診査等費用助成金」で払い戻しを申請できる。海外での受診は対象外。問い合わせは中央保健相談所母子保健係 03-3463-2409。
     trigger_document_id: shibuya.sanpu_kenshin_ticket
     channel: 医療機関
     deadline_note: 原則、出産後2か月以内（1回目は産後2週間ごろ、2回目は産後1か月ごろ）
@@ -269,14 +357,24 @@ steps:
     apply_from_offset_days: 0
     apply_from_note: "出産した日から（1回目は産後2週間ごろ）"
     contact_id: shibuya.c_boshi
+    apply_guide:
+      submit_to: 都内の契約医療機関（受診票を窓口に出す）
+      form:
+        from: none
+        note: 受診票を使うときは申請書は要らない
+      documents:
+        - name: 産婦健康診査受診票
+          from: ward
+          note: 「母と子の保健バッグ」に入っている。3月31日までに妊娠届を出した人には9月3日に郵送された
+      how_to: 産後2週間ごろと1か月ごろに、受診票を医療機関の窓口に出して受ける。都外で受けたときは、費用をいったん自分で払い、あとから里帰り等の助成金を申請する。
     source_url: https://www.city.shibuya.tokyo.jp/kodomo/ninshin/nimpu-kenshin/sanpu_kenshin.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: shibuya.s08e
     phase: postpartum
     sort_order: 84
-    title: （助産所や東京都外で健診を受けた人）里帰り等妊婦健康診査費用助成金・新生児聴覚検査費用助成金を申請する
-    detail: 受診した日に渋谷区に住民登録があり、受診票が使えない国内の機関（都内の一部の助産所、里帰りなどでの都外の医療機関・助産所）で受けた人が対象。令和8年4月1日以降の受診分の上限は、妊婦健康診査1回目11,670円、2〜14回目各5,460円、超音波検査5,300円（4回）、子宮頸がん検診3,400円、新生児聴覚検査3,000円（生後50日までの初回検査）。申請書兼請求書、使わなかった受診票、領収書と診療費明細書のコピー、母子健康手帳のコピーを、原則として郵送で出す。問い合わせは中央保健相談所母子保健係 03-3463-2409。区から転出した場合は、分娩前でも申請できる。指定の口座への振込までには時間がかかる（ハンドブックによる）。
+    title: （助産所や東京都外で健診を受けた人）里帰り等妊婦健康診査費用助成金などを申請する
+    detail: 受診した日に渋谷区に住民登録があり、受診票が使えない国内の機関（都内の一部の助産所、里帰りなどでの都外の医療機関・助産所）で受けた人が対象。海外での受診は対象外。上限は、妊婦健康診査1回目11,670円、2〜14回目各5,460円、超音波検査5,300円（4回）、子宮頸がん検診3,400円、新生児聴覚検査3,000円（生後50日までの初回検査）。令和8年10月1日以降の受診分は、産婦健康診査（各5,000円、2回まで）と1か月児健康診査（6,000円）も対象。助産所での超音波検査・子宮頸がん検診・新生児聴覚検査・1か月児健診は対象外。申請書兼請求書、使わなかった受診票（産婦・1か月児健診は結果が書かれたもの）、領収書と診療費明細書のコピー、母子健康手帳のコピーを、原則として郵送で出す。窓口でも出せるが、オンライン・LINE・メール・FAXでの申請はできない。問い合わせは中央保健相談所母子保健係 03-3463-2409。区から転出した場合は、分娩前でも申請できる（妊婦健診の分のみ）。
     trigger_document_id: shibuya.hoken_bag
     channel: 郵送（窓口も可）
     action_url: https://www.city.shibuya.tokyo.jp/kodomo/ninshin/ninshin-teate/ninpukensin.html
@@ -288,8 +386,54 @@ steps:
     apply_from_note: "生まれた日から（原則は出産で入院しているあいだ）"
     contact_id: shibuya.c_boshi
     requires: satogaeri
+    apply_guide:
+      eligibility:
+        - satogaeri
+      submit_to: 中央保健相談所 母子保健係（〒150-0042 渋谷区宇田川町5-6 渋谷区子育てネウボラ4階）
+      by_mail: true
+      documents:
+        - name: 使わなかった受診票（産婦健診・1か月児健診は、医療機関が結果を書いたもの）
+          from: ward
+          note: 白紙の受診票では申請できない
+        - name: 領収書のコピー（診療費明細書が出たときはそのコピーも）
+          from: hospital
+        - name: 母子健康手帳のコピー（表紙・1ページ目のほか、受けた健診のページ）
+          from: self
+      form:
+        from: download
+        url: https://files.city.shibuya.tokyo.jp/assets/12995aba8b194961be709ba879857f70/b5471f7efe88492fbafac9b459986ed9/R8_10_satogaerishi_boshi_1.pdf
+        note: 申請書兼請求書。記入の手引きは https://files.city.shibuya.tokyo.jp/assets/12995aba8b194961be709ba879857f70/3a67c8f1e4fd438ab2c668cb75573d88/R8_10_satogaerian_boshi.pdf
+      how_to: 原則郵送で出す（窓口でも可）。分娩日または出生日から1年以内（消印有効）。郵送代とコピー代は自己負担で、出した書類は基本的に返ってこない。
     source_url: https://www.city.shibuya.tokyo.jp/kodomo/ninshin/ninshin-teate/ninpukensin.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
+  - id: shibuya.s08d
+    phase: postpartum
+    sort_order: 83
+    title: 1か月児健康診査を受ける
+    detail: 令和8年10月1日以降の受診から使える受診票で、生後28日から41日まで（生まれた日を0日として数える）に1回受ける。受診日に渋谷区に住民登録がある赤ちゃんが対象。早産の赤ちゃんは修正月齢で数えられる。事前に医療機関で実施しているかと予約の要否を確認し、受診票の太枠を書いて、受付で出す（母子健康手帳も持って行く）。受診票がないと全額自己負担になり、あとから払い戻しも受けられない。助産所では受診票を使えない。都外の医療機関などで受けたときは、費用をいったん自分で払い、あとから1回6,000円を上限に里帰り等の助成金を申請できる。受診票は、令和8年4月1日以降に妊娠届を出した人は「母と子の保健バッグ」に入っている。3月31日までに妊娠届を出した人には9月3日に郵送された。問い合わせは中央保健相談所母子保健係 03-3463-2409。
+    trigger_document_id: shibuya.ikkagetsuji_kenshin_ticket
+    channel: 医療機関
+    deadline_base: birth_date
+    deadline_offset_days: 41
+    deadline_note: 生後28日から生後41日まで（生まれた日を0日として数える）
+    apply_from_base: birth_date
+    apply_from_offset_days: 28
+    apply_from_note: 生後28日から
+    contact_id: shibuya.c_boshi
+    apply_guide:
+      submit_to: 医療機関（受診票を受付に出す）
+      form:
+        from: none
+        note: 受診票を使うときは申請書は要らない
+      documents:
+        - name: 1か月児健康診査受診票
+          from: ward
+          note: 「母と子の保健バッグ」に入っている
+        - name: 母子健康手帳
+          from: self
+      how_to: 生後28日から41日の間に、実施している医療機関に予約して受診票と母子健康手帳を持って行く。
+    source_url: https://www.city.shibuya.tokyo.jp/kodomo/kodomo-teate-josei/iryo-josei/1kagetsuji_kenshin.html
+    verified_at: 2026-12-10
 
 subsidies:
   - id: shibuya.shien_kyufu_1
@@ -304,8 +448,14 @@ subsidies:
     apply_from_base: confirmation_date
     apply_from_offset_days: 0
     apply_from_note: "心拍を確認した日から"
+    apply_guide:
+      submit_to: 区から届く案内に沿って、渋谷区公式LINEからオンラインで申請
+      form:
+        from: online
+        note: 紙の申請書はない
+      how_to: 妊娠届を出した翌月の下旬ごろまでに区から案内が届く。案内に沿ってLINEで申請し、現金か同額のギフトを選ぶ。
     source_url: https://www.city.shibuya.tokyo.jp/kodomo/ninshin/ninshin-teate/ninpu_kyuhu.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: shibuya.shien_kyufu_2
     name: 渋谷区妊婦支援給付金（2回目）
@@ -319,8 +469,14 @@ subsidies:
     apply_from_base: due_date
     apply_from_offset_days: -56
     apply_from_note: "出産予定日の8週間前から（それより前に出産した場合はその日から）"
+    apply_guide:
+      submit_to: 区から届く案内に沿って、渋谷区公式LINEからオンラインで申請
+      form:
+        from: online
+        note: 紙の申請書はない
+      how_to: 出産予定日の翌月の下旬ごろまでに区から案内が届く。案内に沿ってLINEで胎児の数を届け出て、現金かギフトを選ぶ。
     source_url: https://www.city.shibuya.tokyo.jp/kodomo/ninshin/ninshin-teate/ninpu_kyuhu.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: shibuya.happy_mother
     name: ハッピーマザー出産助成金（渋谷区）
@@ -328,7 +484,7 @@ subsidies:
     amount_yen: 100000
     amount_is_upper_limit: true
     amount_note: 1人の出産につき上限10万円。加入している健康保険から付加給付が出るときは、その額を引いた金額になる。
-    conditions: 妊娠12週以上（85日以上）で出産した人（流産・死産を含む）。出産日の3か月前から申請のときまで続けて渋谷区に住民登録があり、健康保険に入っていること。
+    conditions: 妊娠12週を超えて（85日以上）出産した人（流産・死産を含む）。出産日の3か月前から申請のときまで続けて渋谷区に住民登録があり、健康保険に入っていること。
     apply_via: 窓口（区役所6階国民健康保険課給付係・出張所・区民サービスセンター）/ 郵送 / LINE。問い合わせ 03-3463-1776
     deadline_base: birth_date
     deadline_offset_days: 365
@@ -337,16 +493,43 @@ subsidies:
     apply_from_offset_days: 0
     apply_from_note: "出産した日から"
     apply_guide:
-      eligibility: [insurance_any]
+      eligibility:
+        - insurance_any
+      submit_to: 区役所6階 国民健康保険課給付係、出張所、区民サービスセンター
+      online_url: https://line.me/R/app/1496310592-AqKmKeJR/?page=survey_launcher&channel_id=1496310592&liff_id=1496310592-AqKmKeJR&survey_id=a0O2j000000Qp8D
+      by_mail: true
+      form:
+        from: download
+        url: https://files.city.shibuya.tokyo.jp/assets/12995aba8b194961be709ba879857f70/17b4a239f7a74d63aa2c764fef9fcd1f/happy_josei_1.pdf
+        note: ハッピーマザー出産助成金支給申請書兼請求書
+      how_to: 窓口・郵送（〒150-8010 渋谷区役所 国民健康保険課給付係あて）・LINEのどれかで申請する。出産日から1年以内。
     source_url: https://www.city.shibuya.tokyo.jp/kodomo/ninshin/ninshin-teate/happy_josei.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: shibuya.kouketsuatsu
     name: 妊娠高血圧症候群医療費助成（渋谷区）
     kind: conditional
     amount_note: 入院治療にかかった医療費のうち、医療保険がきく診療の自己負担額を助成（食事療養費を除く）。
     conditions: 渋谷区に住民登録があり、妊娠高血圧症候群とその関連疾患、糖尿病・妊娠糖尿病、貧血、産科出血（1000cc以上）、心疾患で入院治療を受ける人。前年分の世帯の総所得税額が30,000円以下、または対象の病気での入院期間が26日以上。生活保護を受けている人は除く。
-    apply_via: 前もって地域保健課地域医療係（03-3463-1211）に問い合わせ、入院（見込み）期間が決まったらすぐに窓口か郵送で申請する。退院後はなるべく早めに。
+    apply_via: 前もって地域保健課地域医療係（03-3463-2433）に問い合わせ、入院（見込み）期間が決まったらすぐに窓口か郵送で申請する。退院後はなるべく早めに。
     apply_from_note: "入院治療を受けたあと（区のページで手続きを確認）"
+    apply_guide:
+      submit_to: 地域保健課 地域医療係（区役所）
+      by_mail: true
+      documents:
+        - name: 医師が書いた診断書（3か月以内のもの）
+          from: hospital
+          note: 対象になるか、先に主治医に確認する
+        - name: 健康保険に入っていることがわかる書類
+          from: insurer
+        - name: 世帯調書
+          from: self
+        - name: 所得税額証明書など
+          from: self
+      form:
+        from: download
+        url: https://files.city.shibuya.tokyo.jp/assets/12995aba8b194961be709ba879857f70/702fb52e43dd49769b561729c3f8302b/ninshiniryo.pdf
+        note: 申請の手引き（申請書の様式を含む）
+      how_to: 前もって電話で問い合わせ、入院（見込み）期間が決まったらすぐ窓口か郵送で申請する。オンライン・FAXなどでは受け付けていない。
     source_url: https://www.city.shibuya.tokyo.jp/kodomo/ninshin/ninshin-teate/ninshiniryo.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10

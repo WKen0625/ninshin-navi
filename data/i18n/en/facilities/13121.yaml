@@ -5,10 +5,12 @@ facilities:
     address: "1-22-15 Hokima, Adachi-ku, Tokyo"
     facility_type: "Clinic with beds"
     booking_policy: "By 24 weeks 0 days of pregnancy, book the birth and pay part of the birth cost, 200,000 yen (cash or credit card, single payment). Even before 24 weeks, the clinic may be full and unable to accept you, and even after 24 weeks you may still be able to book, so check with the reception. If you want to give birth here in your home town, have a check-up once at around 20 weeks (book the first check-up by phone)."
+    costs.0.period: "April 2025 – September 2025"
   bn-10703:
     name: "Tokyo Women's Medical University Adachi Medical Center"
     address: "4-33-1 Kohoku, Adachi-ku, Tokyo"
     facility_type: "Hospital"
+    booking_policy: "Outpatient care is fully by booking. For a first visit, bring a referral letter issued within the last 3 months and first book at the Booking Center (by phone or web). Prenatal check-ups alone for people who do not want to give birth here are not accepted. There is a \"semi-open system\" where you have prenatal check-ups at a nearby clinic and give birth at this hospital, applied for through the Booking Center. The week by which the birth booking closes, the birth booking deposit, and the handling of births in your home town are not stated on the official page, so ask the hospital."
     costs.0.period: "April 2025 – September 2025"
   bn-11787:
     name: "Hina Midwife Clinic"

@@ -8,7 +8,7 @@ import sitemap from "../app/sitemap";
 import { amountText, subsidyForStep, windowText, type PublicModel } from "../lib/public-model";
 import { getPublicModel } from "../lib/rules";
 import { topicOf } from "../lib/topics";
-import { WARDS } from "../lib/wards";
+import { AREAS, WARDS } from "../lib/wards";
 import { ROOT } from "./helpers/db";
 
 let m: PublicModel;
@@ -19,11 +19,11 @@ beforeAll(async () => {
 describe("23区の英字の名前", () => {
   it("対象地域の区と1対1で、区のファイルの名前・id の頭と一致する", () => {
     const area = parse(readFileSync(join(ROOT, "data", "service-area.yaml"), "utf8")) as { municipalities: string[] };
-    expect(WARDS.map((w) => w.code)).toEqual(area.municipalities);
+    expect(AREAS.map((w) => w.code)).toEqual(area.municipalities);
     expect(new Set(WARDS.map((w) => w.slug)).size).toBe(23);
     for (const f of readdirSync(join(ROOT, "data", "municipalities"))) {
       const d = parse(readFileSync(join(ROOT, "data", "municipalities", f), "utf8")) as { region: { code: string; name: string }; steps: { id: string }[] };
-      const w = WARDS.find((x) => x.code === d.region.code)!;
+      const w = AREAS.find((x) => x.code === d.region.code)!;
       expect(w.name).toBe(d.region.name);
       for (const s of d.steps) expect(s.id.split(".")[0], s.id).toBe(w.slug);
     }

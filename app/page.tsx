@@ -126,7 +126,7 @@ export default async function Home(props: PageProps) {
       </section>
 
       <p className="text-base text-slate-600">
-        {rich(t("対応している地域は{area}（{n}区）です。ほかの市区町村は準備中です。リクエストは <0>{contact}</0> へ。", { area: area.label === "東京23区" ? t("東京23区") : area.label, n: area.municipalities.length, contact: area.contact }), [(s) => <a key="0" href={`mailto:${area.contact}`} className="link-inline">{s}</a>])}
+        {rich(t("対応している地域は{area}です。ほかの市区町村は準備中です。リクエストは <0>{contact}</0> へ。", { area: t(area.label), contact: area.contact }), [(s) => <a key="0" href={`mailto:${area.contact}`} className="link-inline">{s}</a>])}
       </p>
     </div>
   );

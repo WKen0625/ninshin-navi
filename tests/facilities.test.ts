@@ -100,7 +100,9 @@ describe("記録の集計と出典", () => {
 
   it("費用は出産なびの中央値（無ければ平均値）", () => {
     const byId = new Map(list(family(6)).map((i) => [i.facility.id, i.facility.cost]));
-    expect(byId.get("ncchd")).toMatchObject({ yen: 976000, basis: "median" });
-    expect(byId.get("mukaiyachi-josanjo")).toMatchObject({ yen: 515000, basis: "average" });
+    // 値は出産なびの公表値（データを確かめ直すと変わる）。中央値があれば中央値、無ければ平均値
+    expect(byId.get("ncchd")).toMatchObject({ basis: "median" });
+    expect(byId.get("ncchd")!.yen).toBeGreaterThan(500000);
+    expect(byId.get("mukaiyachi-josanjo")).toMatchObject({ basis: "average" });
   });
 });

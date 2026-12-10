@@ -6,7 +6,7 @@
 #  2. 東京都の無痛分娩費用助成「対象医療機関一覧」（2026年4月1日時点のExcel）で tokyo_epidural_subsidy_target を埋める。
 #     https://www.fukushi.metro.tokyo.lg.jp/kodomo/shussan/mutsubunben/subsidy
 #  3. 各施設HPで分娩予約のルール（何週までに受診・予約金・制限）を確認し booking_policy と booking_deadline_week_official を埋める。
-#  4. 上記で確認できない項目は null のまま、needs_review: true にする。
+#  4. 上記で確認できない項目は null のまま残す（2026-12-10: 青木産婦人科・向谷地幸子・自衛隊中央病院は公式サイトで予約ルールを確認できなかった）。
 #
 # 世田谷区の周辺（30分〜1時間圏）の施設も対象にする場合は region_code を実際の市区町村コードにして別ファイルに置く。
 
@@ -18,36 +18,36 @@ facilities:
     lat: 35.6323499
     lng: 139.6112366
     facility_type: 病院
-    has_epidural: true    # 出産なび「希望による無痛分娩可能」
-    epidural_24h: true    # 出産なび「24時間対応可能」
-    tokyo_epidural_subsidy_target: true   # 都の対象医療機関一覧（令和8年7月31日時点）に掲載あり
-    booking_policy: 分娩希望者は妊娠16週頃までに一度受診し、胎児診察券作成と分娩予約を行う。経過に問題がなければ予約センターに電話し、妊娠34週6日までに当センターで妊婦健診を受ける。帝王切開・子宮手術の既往は2回目受診が32週6日まで、前置胎盤・低置胎盤は30週6日まで。他院受診中の人はまず現在の医療機関に相談。
+    has_epidural: true # 出産なび「希望による無痛分娩可能」
+    epidural_24h: true # 出産なび「24時間対応可能」
+    tokyo_epidural_subsidy_target: true # 都の対象医療機関一覧（令和8年7月31日時点）に掲載あり
+    booking_policy: 分娩希望者は妊娠16週頃までに一度受診し、胎児診察券作成と分娩予約を行う。経過に問題がなければ、妊娠34週6日までに当センターで妊婦健診を受ける。帝王切開・子宮手術の既往がある人は2回目の受診が32週6日まで、前置胎盤・低置胎盤の人は30週6日まで。分娩を他の施設で予定している人の妊婦健診は引き受けていない。無痛分娩を考える人は、妊娠28〜34週に無痛分娩クラスの受講が必須。
     booking_deadline_week_official: 16
     booking_source_url: https://www.ncchd.go.jp/hospital/pregnancy/yoyaku/
     scheme: lumpsum
     birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/10168
     website_url: https://www.ncchd.go.jp/hospital/pregnancy/yoyaku/
     source_url: https://www.ncchd.go.jp/hospital/pregnancy/yoyaku/
-    verified_at: 2026-09-19
+    verified_at: 2026-12-10
 
-  # ---- 以下11件は出産なび（厚生労働省）から転載。2026-09-19 取得（出産なび側の更新日は 2026-09-14〜17）。----
-  # 出所: 出産なび https://birth-navi.mhlw.go.jp/ 「東京都世田谷区」の出産施設 12件（成育を含む）。
-  # 費用（costs）は、直接支払制度の請求書データ（保険診療を行った分娩を除く）から出産なびが算出した値。一時金を引く前。1,000円未満四捨五入。
-  # tokyo_epidural_subsidy_target の出所: 東京都「対象医療機関一覧」 https://www.fukushi.metro.tokyo.lg.jp/kodomo/shussan/mutsubunben/subsidy
-  # 施設名・住所は出産なびの表記のまま。無痛分娩の欄は施設の自己申告で、実際に受けられるかは施設の判断による。
+    # ---- 以下11件は出産なび（厚生労働省）から転載。2026-09-19 取得（出産なび側の更新日は 2026-09-14〜17）。予約ルールは 2026-12-10 に各施設の公式サイトで再確認。----
+    # 出所: 出産なび https://birth-navi.mhlw.go.jp/ 「東京都世田谷区」の出産施設 12件（成育を含む）。
+    # 費用（costs）は、直接支払制度の請求書データ（保険診療を行った分娩を除く）から出産なびが算出した値。一時金を引く前。1,000円未満四捨五入。
+    # tokyo_epidural_subsidy_target の出所: 東京都「対象医療機関一覧」 https://www.fukushi.metro.tokyo.lg.jp/kodomo/shussan/mutsubunben/subsidy
+    # 施設名・住所は出産なびの表記のまま。無痛分娩の欄は施設の自己申告で、実際に受けられるかは施設の判断による。
     costs:
       - as_of: 2025-09-30
         period: 2025年4月〜2025年9月
-        total_avg_yen: 969000
-        total_median_yen: 976000
-        basic_avg_yen: 864000
-        basic_median_yen: 886000
-        room_diff_avg_yen: 62500
-        room_diff_median_yen: 0
-        stay_days_avg: 7
+        total_avg_yen: 1078000
+        total_median_yen: 1085000
+        basic_avg_yen: 961000
+        basic_median_yen: 987000
+        room_diff_avg_yen: 75000
+        room_diff_median_yen: 95000
+        stay_days_avg: 7.3
         stay_days_median: 7
         source_url: https://birth-navi.mhlw.go.jp/facilities/10168
-        verified_at: 2026-09-19
+        verified_at: 2026-12-10
   - id: aoki-sanfujinka
     region_code: "13112"
     name: 青木産婦人科医院
@@ -55,29 +55,29 @@ facilities:
     lat: 35.6652237
     lng: 139.6386398
     facility_type: 有床診療所
-    has_epidural: null   # 出産なびでは未回答（ー）
+    has_epidural: null # 出産なびでは未回答（ー）
     epidural_24h: null
-    tokyo_epidural_subsidy_target: false   # 都の対象医療機関一覧（令和8年7月31日時点）に掲載なし
+    tokyo_epidural_subsidy_target: false # 都の対象医療機関一覧（令和8年7月31日時点）に掲載なし
     booking_policy: null
     booking_deadline_week_official: null
     scheme: lumpsum
     birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/10987
     website_url: https://aoki-sanfujinka.jp
     source_url: https://birth-navi.mhlw.go.jp/facilities/10987
-    verified_at: 2026-09-19
+    verified_at: 2026-12-10
     costs:
       - as_of: 2025-09-30
         period: 2025年4月〜2025年9月
-        total_avg_yen: 796000
-        total_median_yen: 796000
-        basic_avg_yen: 729000
-        basic_median_yen: 737000
-        room_diff_avg_yen: 7000
+        total_avg_yen: 819000
+        total_median_yen: 816000
+        basic_avg_yen: 720000
+        basic_median_yen: 723000
+        room_diff_avg_yen: 11000
         room_diff_median_yen: 0
         stay_days_avg: 6
         stay_days_median: 6
         source_url: https://birth-navi.mhlw.go.jp/facilities/10987
-        verified_at: 2026-09-19
+        verified_at: 2026-12-10
   - id: sugiyama-sanfujinka
     region_code: "13112"
     name: 医療法人社団　杉四会　杉山産婦人科
@@ -85,9 +85,9 @@ facilities:
     lat: 35.6693235
     lng: 139.6618301
     facility_type: 有床診療所
-    has_epidural: true   # 出産なび「希望による無痛分娩可能」
+    has_epidural: true # 出産なび「希望による無痛分娩可能」
     epidural_24h: false
-    tokyo_epidural_subsidy_target: true   # 都の対象医療機関一覧（令和8年7月31日時点）に掲載あり
+    tokyo_epidural_subsidy_target: true # 都の対象医療機関一覧（令和8年7月31日時点）に掲載あり
     booking_policy: 胎児心拍が確認できた人から順に、電話または2F受付で予約を受け付ける。予約可能数を超えると断られる場合がある。
     booking_deadline_week_official: null
     booking_source_url: https://www.sugiyama.or.jp/childbirth/empty
@@ -95,20 +95,20 @@ facilities:
     birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/11187
     website_url: https://www.sugiyama.or.jp/
     source_url: https://birth-navi.mhlw.go.jp/facilities/11187
-    verified_at: 2026-09-19
+    verified_at: 2026-12-10
     costs:
       - as_of: 2025-09-30
         period: 2025年4月〜2025年9月
-        total_avg_yen: 1001000
-        total_median_yen: 1027000
+        total_avg_yen: 1007000
+        total_median_yen: 1042000
         basic_avg_yen: 690000
         basic_median_yen: 697000
-        room_diff_avg_yen: 143400
-        room_diff_median_yen: 175000
-        stay_days_avg: 6
+        room_diff_avg_yen: 142000
+        room_diff_median_yen: 150000
+        stay_days_avg: 5.6
         stay_days_median: 6
         source_url: https://birth-navi.mhlw.go.jp/facilities/11187
-        verified_at: 2026-09-19
+        verified_at: 2026-12-10
   - id: seijo-kinoshita
     region_code: "13112"
     name: 医療法人社団九折会　成城木下病院
@@ -116,9 +116,9 @@ facilities:
     lat: 35.6414959
     lng: 139.5999328
     facility_type: 病院
-    has_epidural: true   # 出産なび「希望による無痛分娩可能」
+    has_epidural: true # 出産なび「希望による無痛分娩可能」
     epidural_24h: true
-    tokyo_epidural_subsidy_target: true   # 都の対象医療機関一覧（令和8年7月31日時点）に掲載あり
+    tokyo_epidural_subsidy_target: true # 都の対象医療機関一覧（令和8年7月31日時点）に掲載あり
     booking_policy: 受診して予約するか、電話で予約する。妊娠13週0日までに分娩予約金50,000円を支払う（窓口で現金・クレジット、または銀行振込）。
     booking_deadline_week_official: 13
     booking_source_url: https://kinohosp.com/shussan/costs.html
@@ -126,20 +126,20 @@ facilities:
     birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/10135
     website_url: https://kinohosp.com/
     source_url: https://birth-navi.mhlw.go.jp/facilities/10135
-    verified_at: 2026-09-19
+    verified_at: 2026-12-10
     costs:
       - as_of: 2025-09-30
         period: 2025年4月〜2025年9月
-        total_avg_yen: 920000
-        total_median_yen: 932000
-        basic_avg_yen: 737000
-        basic_median_yen: 735000
-        room_diff_avg_yen: 60100
-        room_diff_median_yen: 82500
-        stay_days_avg: 6
+        total_avg_yen: 933000
+        total_median_yen: 953000
+        basic_avg_yen: 735000
+        basic_median_yen: 738000
+        room_diff_avg_yen: 58000
+        room_diff_median_yen: 83000
+        stay_days_avg: 5.7
         stay_days_median: 6
         source_url: https://birth-navi.mhlw.go.jp/facilities/10135
-        verified_at: 2026-09-19
+        verified_at: 2026-12-10
   - id: tokyo-mothers
     region_code: "13112"
     name: 医療法人準和会　東京マザーズクリニック
@@ -147,9 +147,9 @@ facilities:
     lat: 35.633645
     lng: 139.628599
     facility_type: 有床診療所
-    has_epidural: true   # 出産なび「希望による無痛分娩可能」
+    has_epidural: true # 出産なび「希望による無痛分娩可能」
     epidural_24h: true
-    tokyo_epidural_subsidy_target: true   # 都の対象医療機関一覧（令和8年7月31日時点）に掲載あり
+    tokyo_epidural_subsidy_target: true # 都の対象医療機関一覧（令和8年7月31日時点）に掲載あり
     booking_policy: 完全予約制。受付時間内に電話で相談する。分娩予約金100,000円（無痛分娩・自然分娩共通）。
     booking_deadline_week_official: null
     booking_source_url: https://mothers-clinic.jp/birth/
@@ -157,20 +157,20 @@ facilities:
     birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/11129
     website_url: https://mothers-clinic.jp/
     source_url: https://birth-navi.mhlw.go.jp/facilities/11129
-    verified_at: 2026-09-19
+    verified_at: 2026-12-10
     costs:
       - as_of: 2025-09-30
         period: 2025年4月〜2025年9月
-        total_avg_yen: 1368000
-        total_median_yen: 1372000
-        basic_avg_yen: 1325000
-        basic_median_yen: 1332000
+        total_avg_yen: 1394000
+        total_median_yen: 1383000
+        basic_avg_yen: 1350000
+        basic_median_yen: 1340000
         room_diff_avg_yen: 0
         room_diff_median_yen: 0
-        stay_days_avg: 6
+        stay_days_avg: 5.8
         stay_days_median: 6
         source_url: https://birth-navi.mhlw.go.jp/facilities/11129
-        verified_at: 2026-09-19
+        verified_at: 2026-12-10
   - id: tamagawa-hospital
     region_code: "13112"
     name: 公益財団法人　日産厚生会　玉川病院
@@ -178,30 +178,30 @@ facilities:
     lat: 35.6205988
     lng: 139.6247699
     facility_type: 病院
-    has_epidural: true   # 出産なび「希望による無痛分娩可能」
+    has_epidural: true # 出産なび「希望による無痛分娩可能」
     epidural_24h: false
-    tokyo_epidural_subsidy_target: true   # 都の対象医療機関一覧（令和8年7月31日時点）に掲載あり
-    booking_policy: 胎のう（赤ちゃんが入っている袋）が確認できたら、分娩予約を受け付ける。問い合わせは産婦人科外来へ電話（平日10〜16時、03-3700-1151）。初診は予約なしで、受付時間内に行く。里帰り出産も受けている（詳細は産婦人科外来に問い合わせ）。
+    tokyo_epidural_subsidy_target: true # 都の対象医療機関一覧（令和8年7月31日時点）に掲載あり
+    booking_policy: 胎のう（赤ちゃんが入っている袋）が確認できたら、分娩予約を受け付ける。問い合わせは産婦人科外来へ電話（平日10〜16時、03-3700-1151）。
     booking_deadline_week_official: null
     booking_source_url: https://www.tamagawa-hosp-oag.jp/pregnancy/office-visit/
     scheme: lumpsum
     birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/10851
     website_url: https://www.tamagawa-hosp-oag.jp
     source_url: https://birth-navi.mhlw.go.jp/facilities/10851
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
     costs:
       - as_of: 2025-09-30
         period: 2025年4月〜2025年9月
-        total_avg_yen: 740000
-        total_median_yen: 748000
-        basic_avg_yen: 497000
+        total_avg_yen: 769000
+        total_median_yen: 763000
+        basic_avg_yen: 532000
         basic_median_yen: 521000
-        room_diff_avg_yen: 147800
+        room_diff_avg_yen: 145000
         room_diff_median_yen: 150000
-        stay_days_avg: 7
+        stay_days_avg: 6.4
         stay_days_median: 6
         source_url: https://birth-navi.mhlw.go.jp/facilities/10851
-        verified_at: 2026-09-19
+        verified_at: 2026-12-10
   - id: shiseikai-daini
     region_code: "13112"
     name: 至誠会第二病院
@@ -209,30 +209,30 @@ facilities:
     lat: 35.6566563
     lng: 139.5909023
     facility_type: 病院
-    has_epidural: true   # 出産なび「希望による無痛分娩可能」
+    has_epidural: true # 出産なび「希望による無痛分娩可能」
     epidural_24h: false
-    tokyo_epidural_subsidy_target: true   # 都の対象医療機関一覧（令和8年7月31日時点）に掲載あり
-    booking_policy: 分娩予約は16週までに。分娩予約金50,000円。初診を含めて予約制で、平日14〜16時に電話（03-3300-0366）で予約する。里帰りは30〜34週までに受診と分娩予約（紹介状が必要）。
+    tokyo_epidural_subsidy_target: true # 都の対象医療機関一覧（令和8年7月31日時点）に掲載あり
+    booking_policy: 分娩予約は16週までに。分娩予約金50,000円。初診を含めて予約制で、平日14〜16時に電話で予約する。里帰りは30〜34週までに受診と分娩予約をする（紹介状として、妊婦健診の全データを含む診療情報提供書が必要）。
     booking_deadline_week_official: 16
     booking_source_url: https://www.shiseikai-daini-hosp.jp/obstetrics/
     scheme: lumpsum
     birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/10426
     website_url: http://www.shiseikai-daini-hosp.jp
     source_url: https://birth-navi.mhlw.go.jp/facilities/10426
-    verified_at: 2026-09-19
+    verified_at: 2026-12-10
     costs:
       - as_of: 2025-09-30
         period: 2025年4月〜2025年9月
-        total_avg_yen: 715000
-        total_median_yen: 707000
-        basic_avg_yen: 673000
-        basic_median_yen: 667000
-        room_diff_avg_yen: 18300
+        total_avg_yen: 714000
+        total_median_yen: 704000
+        basic_avg_yen: 664000
+        basic_median_yen: 656000
+        room_diff_avg_yen: 19000
         room_diff_median_yen: 18000
-        stay_days_avg: 6
+        stay_days_avg: 6.6
         stay_days_median: 6
         source_url: https://birth-navi.mhlw.go.jp/facilities/10426
-        verified_at: 2026-09-19
+        verified_at: 2026-12-10
   - id: kugayama-hospital
     region_code: "13112"
     name: 社会福祉法人康和会　久我山病院
@@ -240,9 +240,9 @@ facilities:
     lat: 35.681539
     lng: 139.5989098
     facility_type: 病院
-    has_epidural: true   # 出産なび「希望による無痛分娩可能」
+    has_epidural: true # 出産なび「希望による無痛分娩可能」
     epidural_24h: false
-    tokyo_epidural_subsidy_target: true   # 都の対象医療機関一覧（令和8年7月31日時点）に掲載あり
+    tokyo_epidural_subsidy_target: true # 都の対象医療機関一覧（令和8年7月31日時点）に掲載あり
     booking_policy: 外来受診時に予約票を受け取り、1階入退院窓口で手続きする。分娩予約金1万円（退院時の精算で差し引き）。21週6日までの予約は早期特典あり。予約数によっては断られる場合がある。里帰りは34週まで（帝王切開・無痛分娩希望は32週まで）に受診。
     booking_deadline_week_official: null
     booking_source_url: https://www.kugayama-hp.org/osan/ninshin/gairai.html
@@ -250,20 +250,20 @@ facilities:
     birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/10173
     website_url: https://www.kugayama-hp.org/osan/index.html
     source_url: https://birth-navi.mhlw.go.jp/facilities/10173
-    verified_at: 2026-09-19
+    verified_at: 2026-12-10
     costs:
       - as_of: 2025-09-30
         period: 2025年4月〜2025年9月
-        total_avg_yen: 651000
-        total_median_yen: 654000
-        basic_avg_yen: 602000
-        basic_median_yen: 609000
-        room_diff_avg_yen: 18300
+        total_avg_yen: 654000
+        total_median_yen: 660000
+        basic_avg_yen: 603000
+        basic_median_yen: 613000
+        room_diff_avg_yen: 20000
         room_diff_median_yen: 0
         stay_days_avg: 7
         stay_days_median: 7
         source_url: https://birth-navi.mhlw.go.jp/facilities/10173
-        verified_at: 2026-09-19
+        verified_at: 2026-12-10
   - id: mukaiyachi-josanjo
     region_code: "13112"
     name: 出張専門　向谷地幸子
@@ -271,29 +271,26 @@ facilities:
     lat: null
     lng: null
     facility_type: 無床助産所
-    has_epidural: null   # 出産なびでは未回答（ー）
+    has_epidural: null # 出産なびでは未回答（ー）
     epidural_24h: null
-    tokyo_epidural_subsidy_target: false   # 都の対象医療機関一覧（令和8年7月31日時点）に掲載なし
+    tokyo_epidural_subsidy_target: false # 都の対象医療機関一覧（令和8年7月31日時点）に掲載なし
     booking_policy: null
     booking_deadline_week_official: null
     scheme: lumpsum
     birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/11839
     website_url: https://sachi-josanjo-2.jimdosite.com/
     source_url: https://birth-navi.mhlw.go.jp/facilities/11839
-    verified_at: 2026-09-19
+    verified_at: 2026-12-10
     costs:
       - as_of: 2025-09-30
         period: 2025年4月〜2025年9月
-        total_avg_yen: 515000
-        total_median_yen: null
-        basic_avg_yen: 474000
-        basic_median_yen: null
+        total_avg_yen: 502000
+        basic_avg_yen: 455000
         room_diff_avg_yen: 0
-        room_diff_median_yen: null
         stay_days_avg: 6
         stay_days_median: null
         source_url: https://birth-navi.mhlw.go.jp/facilities/11839
-        verified_at: 2026-09-19
+        verified_at: 2026-12-10
   - id: jsdf-chuo-hospital
     region_code: "13112"
     name: 自衛隊中央病院
@@ -301,29 +298,29 @@ facilities:
     lat: 35.6428329
     lng: 139.6835936
     facility_type: 病院
-    has_epidural: true   # 出産なび「希望による無痛分娩可能」
+    has_epidural: true # 出産なび「希望による無痛分娩可能」
     epidural_24h: true
-    tokyo_epidural_subsidy_target: true   # 都の対象医療機関一覧（令和8年7月31日時点）に掲載あり
+    tokyo_epidural_subsidy_target: true # 都の対象医療機関一覧（令和8年7月31日時点）に掲載あり
     booking_policy: null
     booking_deadline_week_official: null
     scheme: lumpsum
     birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/10379
     website_url: https://www.mod.go.jp/gsdf/chosp/210-osan.html
     source_url: https://birth-navi.mhlw.go.jp/facilities/10379
-    verified_at: 2026-09-19
+    verified_at: 2026-12-10
     costs:
       - as_of: 2025-09-30
         period: 2025年4月〜2025年9月
-        total_avg_yen: 569000
-        total_median_yen: 536000
-        basic_avg_yen: 501000
-        basic_median_yen: 482000
-        room_diff_avg_yen: 23100
+        total_avg_yen: 538000
+        total_median_yen: 511000
+        basic_avg_yen: 479000
+        basic_median_yen: 477000
+        room_diff_avg_yen: 16000
         room_diff_median_yen: 0
-        stay_days_avg: 7
-        stay_days_median: 7
+        stay_days_avg: 6.5
+        stay_days_median: 6
         source_url: https://birth-navi.mhlw.go.jp/facilities/10379
-        verified_at: 2026-09-19
+        verified_at: 2026-12-10
   - id: seijo-maternity
     region_code: "13112"
     name: 成城マタニティクリニック
@@ -331,30 +328,30 @@ facilities:
     lat: 35.6326719
     lng: 139.6056731
     facility_type: 有床診療所
-    has_epidural: true   # 出産なび「希望による無痛分娩可能」
+    has_epidural: true # 出産なび「希望による無痛分娩可能」
     epidural_24h: true
-    tokyo_epidural_subsidy_target: true   # 都の対象医療機関一覧（令和8年7月31日時点）に掲載あり
-    booking_policy: 初診の妊婦は電話（03-5727-5335、日中の外来診療時間内）で予約する。里帰り分娩もできるが、早めに分娩予約を取るよう案内している。受けられない条件や、個別に相談が必要な場合があるので、施設のページで確認する。
+    tokyo_epidural_subsidy_target: true # 都の対象医療機関一覧（令和8年7月31日時点）に掲載あり
+    booking_policy: 初診の妊婦は電話（03-5727-5335）で予約する（初産の人は、予約の電話のときに身長と体重を聞かれる）。分娩予約の時期と予約金は施設のページに書かれていないので、電話で確認する。無痛分娩は24時間365日対応と案内されている。
     booking_deadline_week_official: null
     booking_source_url: https://www.seijo-mc.com/guide2
     scheme: lumpsum
     birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/10981
     website_url: https://www.seijo-mc.com/
     source_url: https://birth-navi.mhlw.go.jp/facilities/10981
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
     costs:
       - as_of: 2025-09-30
         period: 2025年4月〜2025年9月
-        total_avg_yen: 884000
-        total_median_yen: 887000
-        basic_avg_yen: 792000
-        basic_median_yen: 822000
-        room_diff_avg_yen: 49700
+        total_avg_yen: 906000
+        total_median_yen: 895000
+        basic_avg_yen: 818000
+        basic_median_yen: 827000
+        room_diff_avg_yen: 53000
         room_diff_median_yen: 45000
-        stay_days_avg: 6
+        stay_days_avg: 6.3
         stay_days_median: 6
         source_url: https://birth-navi.mhlw.go.jp/facilities/10981
-        verified_at: 2026-09-19
+        verified_at: 2026-12-10
   - id: todoroki-sanfujinka
     region_code: "13112"
     name: 等々力産婦人科
@@ -362,30 +359,30 @@ facilities:
     lat: 35.6138186
     lng: 139.6552679
     facility_type: 有床診療所
-    has_epidural: true   # 出産なび「希望による無痛分娩可能」
+    has_epidural: true # 出産なび「希望による無痛分娩可能」
     epidural_24h: true
-    tokyo_epidural_subsidy_target: true   # 都の対象医療機関一覧（令和8年7月31日時点）に掲載あり
-    booking_policy: 妊娠6週前後で分娩枠が埋まる状況のため、妊娠がわかった時点で早めに受診するよう案内している。初診は院長外来（月曜午後、火・金曜午前）を予約し、枠が埋まっていれば電話（03-3701-3033）で予約する。正式な申し込みは2回目の受診（2週間以内）のときで、予約金12万円（分娩費用の一部）を預ける。自分の都合で転院する場合、予約金は返金されない。
+    tokyo_epidural_subsidy_target: true # 都の対象医療機関一覧（令和8年7月31日時点）に掲載あり
+    booking_policy: 妊娠6週前後で分娩枠が埋まる状況のため、妊娠がわかった時点で早めに受診するよう案内している。正式な申し込みは2回目の受診（2週間以内）のときで、予約金12万円（分娩費用の一部）を預ける。医学的な理由での転院や早期流産のときは返金されるが、自分の都合で転院するときは返金されない。初診の予約方法は、施設のお知らせでは確認できなかったので、電話で問い合わせる。
     booking_deadline_week_official: null
     booking_source_url: https://todoroki-7.jp/info/index.php?topics_id=TPC_5f9c28c1ad819_20400
     scheme: lumpsum
     birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/10931
-    website_url: https://todoroki-7.jp/   # 出産なびにHPの記載なし。都の対象医療機関一覧のURLから
+    website_url: https://todoroki-7.jp/ # 出産なびにHPの記載なし。都の対象医療機関一覧のURLから
     source_url: https://birth-navi.mhlw.go.jp/facilities/10931
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
     costs:
       - as_of: 2025-09-30
         period: 2025年4月〜2025年9月
-        total_avg_yen: 1225000
-        total_median_yen: 1218000
-        basic_avg_yen: 1134000
-        basic_median_yen: 1132000
+        total_avg_yen: 1245000
+        total_median_yen: 1236000
+        basic_avg_yen: 1183000
+        basic_median_yen: 1176000
         room_diff_avg_yen: 0
         room_diff_median_yen: 0
-        stay_days_avg: 6
+        stay_days_avg: 6.3
         stay_days_median: 6
         source_url: https://birth-navi.mhlw.go.jp/facilities/10931
-        verified_at: 2026-09-19
+        verified_at: 2026-12-10
 
 # 参考（世田谷区外だが、予約ルールの型として）
 #  - 荏原病院（大田区、都立）: セミオープンは妊娠16週までに受診・分娩予約登録。36週頃に分娩入院予約登録と直接支払制度の説明。

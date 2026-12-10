@@ -33,7 +33,8 @@ describe.each(wards)("区 %s", (code) => {
 
   it("区のファイルがあり、国→都→区の階層になる。妊娠届・支援給付1回目・2回目は区のステップが国を上書きする", () => {
     const r = resolveNextActions({ family: family(code, {}), today: TODAY, ...rules });
-    expect(r.regions.map((x) => x.code)).toEqual([code, "13", "JP"]);
+    // 東京23区は 区→東京都→国、横浜市は 市→神奈川県→国
+    expect(r.regions.map((x) => x.code)).toEqual([code, code.startsWith("13") ? "13" : code.slice(0, 2), "JP"]);
     const overridden = rules.steps.filter((s) => s.region_code === code).map((s) => s.overrides_step_id);
     for (const id of ["jp.s03", "jp.s05", "jp.s08"]) expect(overridden, id).toContain(id);
   });
@@ -41,14 +42,16 @@ describe.each(wards)("区 %s", (code) => {
   it("妊娠6週: 受診が Next Action。ほかの区のステップは混ざらない", () => {
     const r = resolveNextActions({ family: family(code, {}), today: TODAY, ...rules });
     expect(r.current!.step.id).toBe("jp.s01");
-    expect(r.actions.every((a) => ["JP", "13", code].includes(a.step.region_code))).toBe(true);
+    expect(r.actions.every((a) => ["JP", code.slice(0, 2), code].includes(a.step.region_code))).toBe(true);
   });
 
   it("妊娠20週・区の袋だけを選ぶ: 国の妊婦健診と直接支払制度の書類が出る（袋に国の紙が入っている）", () => {
     expect(bag(), "母子手帳と一緒にもらう袋").toBeDefined();
     const f = family(code, { due_date: addDays(TODAY, 140), held_documents: [{ document_id: bag()!.id, held_at: "2026-07-01" }], completed_step_ids: ["jp.s01", "jp.s02", "tokyo.s01"] });
     const ids = resolveNextActions({ family: f, today: TODAY, ...rules }).actions.map((a) => a.step.id);
-    expect(ids).toContain("jp.s04");
+    // 妊婦健診は国の手続き（横浜市は市の手続きが国を上書きする）
+    const kenshin = rules.steps.find((s) => s.region_code === code && s.overrides_step_id === "jp.s04");
+    expect(ids).toContain(kenshin ? kenshin.id : "jp.s04");
     expect(ids).toContain("jp.s06");
     expect(ids).not.toContain("jp.s05"); // 区の支援給付が上書きしている
   });

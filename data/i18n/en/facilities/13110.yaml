@@ -4,15 +4,16 @@ facilities:
     name: "Ikura Clinic (Seikokai Medical Corporation)"
     address: "Nakameguro Atlas Tower 4F and 5F, 1-26-1 Kami-Meguro, Meguro-ku, Tokyo"
     facility_type: "Clinic with beds"
+    booking_policy: "First you are examined at this hospital, and you can book your birth once your due date is set. Bring a booking deposit of 100,000 yen (cash only; not refunded except for medical reasons) and book at the reception on the 4th floor (reception 9:30–17:00, first come first served). For a first visit, book an obstetrics first-visit slot on the web. If you want check-ups from late pregnancy because you are going to your home town or moving, consult by phone (03-3792-4103)."
   bn-10488:
     name: "Kosei Chuo General Hospital"
     address: "1-11-7 Mita, Meguro-ku, Tokyo"
     facility_type: "Hospital"
-    booking_policy: "Book a first birth consultation by phone (03-3716-8124, weekdays 9:00 to 16:00) and visit. After it is decided that you can give birth here, complete the birth booking procedure at the admission booking center. A 100,000 yen birth booking deposit is required (by 20 weeks). People who have check-ups at another facility (semi-open) and people giving birth in their home town also visit once by 20 weeks to make the birth booking. Giving birth in your home town may not be accepted depending on availability, and may not be accepted for high-risk people."
+    booking_policy: "Book a first visit for birth by phone (03-3716-8124, weekdays 9:00–16:00) and visit; after it is judged that you can give birth here, complete the birth booking procedure at the Admission Booking Center. A first visit without a referral letter costs 3,300 yen. A deposit of 100,000 yen is needed. People in the semi-open system, who have check-ups at another clinic, visit once with a referral letter by 20 weeks and book the birth, and take check-ups at this hospital from 32 weeks."
     costs.0.period: "April 2025 – September 2025"
   bn-10724:
     name: "National Hospital Organization Tokyo Medical Center"
     address: "2-5-1 Higashigaoka, Meguro-ku, Tokyo"
     facility_type: "Hospital"
-    booking_policy: "You can book a first visit even without a referral letter, and birth bookings are accepted at any time. There is no limit on births. There is no advance booking deposit, and payment is made after the birth."
+    booking_policy: "You can book a first visit by phone or at the counter if you have a referral letter. Even without a referral letter, people who want to give birth here can book an obstetrics first visit at the Booking Center (without a referral letter, a selected medical care fee of 9,000 yen (tax-exempt) is charged). Birth bookings are accepted at any time and there is no limit on the number of births. There is no advance booking deposit, and payment is after the birth. Pain-relief (epidural) birth costs an additional fee (180,000 yen plus a 20,000 yen test fee); check with the hospital whether it is currently available."
     costs.0.period: "April 2025 – September 2025"

@@ -1,6 +1,5 @@
-# 墨田区（全国地方公共団体コード 13107）  確認日: 2026-09-20
-# 区の公式サイト（city.sumida.lg.jp）で読めた内容だけを入れた。全行が人の承認待ち（needs_review: true）。
-# 根拠の引用は docs/research/13107.md。
+# 墨田区（全国地方公共団体コード 13107）  確認日: 2026-12-10
+# 区の公式サイト（city.sumida.lg.jp）を2026-12-10に開いて確かめた内容だけを入れた。根拠は docs/research/13107.md。
 # 区独自の出産費用の助成・出産祝い金は、区のサイトでは見つからなかった（入れていない）。
 # 墨田区は母子健康手帳を「親子健康手帳（母子健康手帳）」と呼ぶ。
 
@@ -9,8 +8,8 @@ region:
   level: municipality
   name: 墨田区
   parent_code: "13"
-  status: in_progress
-  verified_at: 2026-09-20
+  status: verified
+  verified_at: 2026-12-10
 
 documents:
   - id: sumida.hoken_bag
@@ -28,91 +27,91 @@ documents:
       - sumida.ikkagetsuji_kenshin_ticket
       - sumida.shussei_tsuchihyo             # 親子健康手帳に綴じこまれている
     phase: notification
-    description: 妊娠届を出すと、親子健康手帳（母子健康手帳）と一緒に受け取る。妊婦健康診査受診票、新生児聴覚検査受診票、妊産婦歯科健康診査受診票、マタニティマーク、産前産後に役立つ冊子などが入っている。電子申請で届け出た場合は、1週間ほどでレターパックで届く。
+    description: "妊娠届を出すと、親子健康手帳（母子健康手帳）と一緒に受け取る。妊婦健康診査受診票、新生児聴覚検査受診票、妊産婦歯科健康診査受診票、マタニティマーク、妊娠・出産前後の情報の冊子が入っている。電子申請で届け出た場合は、受付から1週間ほどでレターパックで届く。"
     source_url: https://www.city.sumida.lg.jp/kenko_fukushi/kenko/oyako_kenko/ninshin/ninsintodoke.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: sumida.kenshin_ticket
     name: 妊産婦健康診査等受診票（墨田区）
     aliases: [受診票, 補助券]
     phase: notification
     description: 親子健康手帳を受け取るときに交付される都内共通の受診票。妊婦健康診査14回分、妊婦超音波検査4回分、妊婦子宮頸がん検診1回分、新生児聴覚検査1回分が1冊にまとまっている。令和8年4月からは、産婦健康診査2回分と1か月児健康診査1回分も交付される。原則として再発行できない。
     source_url: https://www.city.sumida.lg.jp/kenko_fukushi/kenko/oyako_kenko/ninshin/ninpu.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: sumida.shika_kenshin_ticket
     name: 墨田区妊産婦歯科健康診査票
     aliases: [歯科の受診票]
     phase: pregnancy
     description: 親子健康手帳を受け取るときに、実施医療機関の一覧表と一緒にもらう。妊娠中に1回、出産後1年未満の間に1回使える。
     source_url: https://www.city.sumida.lg.jp/kenko_fukushi/kenko/kenko_zukuri/ha_kenkou/ninpusikakenkousinsa.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: sumida.shinseiji_choukaku_ticket
     name: 新生児聴覚検査受診票（墨田区）
     phase: birth
     description: 「母と子の保健バッグ」に入っている。原則として都内の委託医療機関で使える。
     source_url: https://www.city.sumida.lg.jp/kenko_fukushi/kenko/oyako_kenko/ninshin/akachan-mimikikoe.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: sumida.sanpu_kenshin_ticket
     name: 産婦健康診査受診票（墨田区）
     phase: postpartum
     description: 2回分。令和8年10月1日以降の受診に使える。令和8年4月から、親子健康手帳を受け取るときに交付。令和8年3月以前に妊娠届を出した人で手元に無い場合は、健康推進課母子健康づくり担当（03-3622-9139）に連絡すると郵送される。
     source_url: https://www.city.sumida.lg.jp/kenko_fukushi/kenko/oyako_kenko/ninshin/ninpu.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: sumida.ikkagetsuji_kenshin_ticket
     name: 1か月児健康診査受診票（墨田区）
     phase: postpartum
     description: 1回分。令和8年10月1日以降の受診に使える。令和8年4月から、親子健康手帳を受け取るときに交付。
     source_url: https://www.city.sumida.lg.jp/kenko_fukushi/kenko/oyako_kenko/ninshin/ninpu.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: sumida.shussei_tsuchihyo
     name: 出生通知票（赤ちゃん訪問連絡票）（墨田区）
     phase: postpartum
     description: 親子健康手帳（母子健康手帳）に綴じこまれているはがき。出生届とは別のもの。
     source_url: https://www.city.sumida.lg.jp/kenko_fukushi/kenko/oyako_kenko/syussan_junbi_class/akatyanhoumon.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: sumida.shien_kyufu_annai_1
     name: 妊婦のための支援給付（出産前・1回目支給）の申請案内（墨田区。郵送で届く）
     phase: pregnancy
     description: ゆりかご・すみだ面接（妊婦面接）を受けたあと、後日郵送で届く。二次元コードから電子申請する。
     source_url: https://www.city.sumida.lg.jp/kenko_fukushi/kenko/oyako_kenko/syussan_junbi_class/skogift.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: sumida.shien_kyufu_annai_2
     name: 妊婦のための支援給付（出産後・2回目支給）の申請案内（墨田区。郵送で届く）
     phase: postpartum
     description: 出生通知票を出して「赤ちゃん訪問」を受けたあと、郵送で届く。二次元コードから電子申請する。
     source_url: https://www.city.sumida.lg.jp/kenko_fukushi/kenko/oyako_kenko/syussan_junbi_class/skogift.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
 contacts:
-  # 出典: 墨田区「すみだいきいき子育てガイドブック 2025・2026」（令和7年4月発行、令和7年4月1日現在の情報。区サイトの分割PDF。#page= は分割PDF内のページ番号、冊子の印刷ページは P28〜35 が 6P28_35…、P36〜47 が 7P36_47…）。
-  # 分割PDFは画像のみで文字層が無いため、本文は電子ブック版（https://ebooks.scinex.co.jp/contents/11747/html/）の検索テキストから読んだ（docs/research/handbook-13107.txt）。受付時間・夜間休日受付など冊子に無い項目は区の公式ページから。
+  # 出典: 各窓口の公式ページ（2026-12-10に確認）。区の「すみだいきいき子育てガイドブック 2025・2026」（令和7年4月発行）は参考にとどめ、現在のページと食い違う項目は載せていない。
   - id: sumida.c_hoken
     name: 健康推進課（すみだ保健子育て総合センター内）母子保健担当
-    topics: 妊娠届・親子健康手帳（母子健康手帳）・母と子の保健バッグ・妊婦健康診査の受診票・「ゆりかご・すみだ」面接・妊婦のための支援給付・都外などで自費で受けた妊婦健診や新生児聴覚検査の費用助成・出生通知票（赤ちゃん訪問連絡票）・こんにちは赤ちゃん訪問・産後ケア事業・乳幼児健診・バースデーサポート事業
+    topics: "妊娠届・親子健康手帳（母子健康手帳）・母と子の保健バッグ・妊婦健康診査の受診票・「ゆりかご・すみだ」面接・妊婦のための支援給付・都外などで自費で受けた妊婦健診や新生児聴覚検査の費用助成・産婦健診と1か月児健診の受診票・出生通知票（赤ちゃん訪問連絡票）・こんにちは赤ちゃん訪問"
     phone: "03-3622-9139"
     address: 墨田区横川5-7-4 すみだ保健子育て総合センター2階
-    url: https://www.city.sumida.lg.jp/kenko_fukushi/kenko/oyako_kenko/ninshin/ninsintodoke.html
-    note: 妊産婦・お子さんの健康相談、妊産婦訪問指導、出産準備クラスは健康相談 03-3622-9152。栄養相談 03-3622-9165。妊産婦歯科健康診査などの歯科相談 03-5608-1462。妊娠高血圧症候群等の医療費助成・未熟児養育医療は地域保健担当 03-3622-9130。押上駅B1出口から徒歩8分、錦糸町駅4番出口から徒歩12分（受付時間は冊子に記載なし）
-    source_url: https://www.city.sumida.lg.jp/kosodate_kyouiku/kosodate_site/ikiikikosodategaido.files/6P28_35kosodatesoudan.pdf#page=5
-    verified_at: 2026-09-25
+    url: "https://www.city.sumida.lg.jp/kenko_fukushi/kenko/oyako_kenko/ninshin/ninsintodoke.html"
+    note: "妊娠・出産・家族の健康の相談、赤ちゃん訪問は 03-3622-9152。妊産婦歯科健康診査の問い合わせは 03-5608-1462。妊娠高血圧症候群等の医療費助成は地域保健担当 03-3622-9130。受診票が手元に無いときは母子健康づくり担当（03-3622-9139）へ"
+    hours: "平日 8:30〜17:00（祝日・年末年始を除く）"
+    source_url: "https://www.city.sumida.lg.jp/kenko_fukushi/kenko/oyako_kenko/ninshin/ninsintodoke.html"
+    verified_at: 2026-12-10
   - id: sumida.c_kosodate_sodan
-    name: 子育て支援総合センター（すみだ保健子育て総合センター内）
-    topics: 子育て支援サービスの案内・子育ての悩み全般・虐待に関すること・いっしょに保育（保育士の家庭訪問）・家事・育児サポーター事業・児童養育家庭ホームヘルプサービス・多胎児家庭支援
+    name: "子育て支援総合センター（すみだ保健子育て総合センター4階）"
+    topics: "子育ての相談（電話・面接）。面接相談を希望するときは、先に電話かメールで連絡する"
     phone: "03-3622-1150"
-    address: 墨田区横川5-7-4 すみだ保健子育て総合センター1階
-    url: https://www.city.sumida.lg.jp/kosodate_kyouiku/kosodate_site/ikiikikosodategaido.html
-    note: 相談専用 03-3622-1154。両国子育てひろば 03-3621-6455（相談専用 03-3621-1314）、文花子育てひろば 03-5630-6027（相談専用 03-3616-0393）でも保育士・助産師などに相談できる。からだやこころの悩みは健康推進課 03-3622-9152
-    source_url: https://www.city.sumida.lg.jp/kosodate_kyouiku/kosodate_site/ikiikikosodategaido.files/6P28_35kosodatesoudan.pdf#page=1
-    verified_at: 2026-09-25
+    address: "墨田区横川5-7-4 すみだ保健子育て総合センター4階"
+    url: "https://www.city.sumida.lg.jp/kosodate_kyouiku/kosodate_site/sodan/sodan.html"
+    note: "相談専用の電話は 03-3622-1154。メールは kosodatesodan@city.sumida.lg.jp。予約専用ダイヤルは 070-1481-3720（平日9〜17時）"
+    hours: "月〜金曜 9:00〜18:00（祝日・年末年始を除く）"
+    source_url: "https://www.city.sumida.lg.jp/kosodate_kyouiku/kosodate_site/sodan/sodan.html"
+    verified_at: 2026-12-10
   - id: sumida.c_teate
     name: 墨田区役所 子育て支援課 児童手当・医療助成係（区役所4階）
-    topics: 児童手当・子ども医療費助成（医療証）・児童扶養手当・児童育成手当・ひとり親家庭等の医療費助成
+    topics: "児童手当・子ども医療費助成（医療証）"
     phone: "03-5608-6160"
-    hours: 平日 8:30〜17:00。第1・3水曜日は 19:00 まで、第2日曜日は 9:00〜16:30 も開く（一部の業務のみ）
     address: 墨田区吾妻橋1-23-20 墨田区役所4階
-    url: https://www.city.sumida.lg.jp/kuseijoho/kunosyoukai/sosiki/kosodate.html
-    note: 子ども医療費助成の問い合わせは 03-5608-1439。児童手当・子ども医療証は「行かない窓口」（電子申請）・「書かない窓口」（区役所の窓口のパソコンで入力）に対応。子ども医療費助成は各出張所でも申請できる
-    source_url: https://www.city.sumida.lg.jp/kosodate_kyouiku/kosodate_site/ikiikikosodategaido.files/7P36_47akachangaumaretara.pdf#page=2
-    verified_at: 2026-09-25
+    url: "https://www.city.sumida.lg.jp/kuseijoho/kunosyoukai/sosiki/kosodate.html"
+    note: "区役所の代表電話は 03-5608-1111。区役所は平日 8:30〜17:00。毎月第1・3水曜日は一部の窓口が 19:00 まで延長される"
+    source_url: "https://www.city.sumida.lg.jp/kuseijoho/kunosyoukai/sosiki/kosodate.html"
+    verified_at: 2026-12-10
   - id: sumida.c_koseki
     name: 墨田区役所 窓口課 戸籍係（区役所1階4番）
     topics: 出生届・戸籍の届出・親子健康手帳（母子健康手帳）への出生届出済証明
@@ -120,19 +119,18 @@ contacts:
     hours: 平日 9:00〜16:30。第1・3水曜日は 19:00 まで、第2日曜日は 9:00〜16:30 も受け付け（17:00 以降と日曜は、他の市町村への照会が必要な場合は預かりのみ）
     address: 墨田区吾妻橋1-23-20 墨田区役所1階
     url: https://www.city.sumida.lg.jp/faq/kurashi/todokede_syoumei/koseki/30.html
-    note: 上記以外の時間（祝日・年末年始を含む）は区役所1階の夜間休日受付（宿直）で届書を預かるだけで、証明書の発行はできない。出張所では戸籍の届出を受け付けていない。戸籍・住民票コールセンター 03-5608-6912
-    source_url: https://www.city.sumida.lg.jp/kosodate_kyouiku/kosodate_site/ikiikikosodategaido.files/7P36_47akachangaumaretara.pdf#page=1
-    verified_at: 2026-09-25
+    note: "平日の 9:00〜16:30 のほか、第1・3水曜日は 19:00 まで、第2日曜日は 9:00〜16:30 も受け付ける。それ以外の時間（祝日・年末年始を含む）は区役所1階の夜間休日受付で届書を預かるだけで、証明書の発行はできない。水曜夜間（17時以降）と第2日曜は、他の自治体への照会が必要な届は預かりのみ。区役所代表 03-5608-1111。出生届は生まれた日を含めて14日以内。母子健康手帳を持って行けないときは、後日貼る届出済証明用のシールを渡される"
+    source_url: "https://www.city.sumida.lg.jp/faq/kurashi/todokede_syoumei/koseki/30.html"
+    verified_at: 2026-12-10
   - id: sumida.c_kokuho
-    name: 墨田区役所 国保年金課 こくほ給付係（区役所2階）
-    topics: 出産育児一時金（墨田区の国民健康保険の人）・出産費資金の貸付
+    name: "墨田区役所 国保年金課 こくほ給付係（区役所2階）"
+    topics: "出産育児一時金（墨田区の国民健康保険の人）"
     phone: "03-5608-6123"
-    hours: 平日 9:00〜16:30。第1・3水曜日は 19:00 まで、第2日曜日は 9:00〜16:30 も開く（一部の業務のみ）
     address: 墨田区吾妻橋1-23-20 墨田区役所2階
     url: https://www.city.sumida.lg.jp/kuseijoho/kunosyoukai/sosiki/kokuho.html
-    note: 産前産後期間の国民健康保険料の免除・国保の加入はこくほ資格係 03-5608-6121（直通）。国民年金第1号の人の産前産後の国民年金保険料の免除は国民年金係 03-5608-6130（直通）。経済的な理由で出産費用に困っている人の入院助産制度は生活福祉課 相談係 03-5608-1295（出産前の申請が必須）
-    source_url: https://www.city.sumida.lg.jp/kosodate_kyouiku/kosodate_site/ikiikikosodategaido.files/6P28_35kosodatesoudan.pdf#page=7
-    verified_at: 2026-09-25
+    note: "電話は 03-5608-6123 か 6124。産前産後期間の国民健康保険料の免除・国保の加入はこくほ資格係 03-5608-6121。国民年金係は 03-5608-6129・6130。経済的な理由で出産費用に困っている人の入院助産制度は、出産前の相談・申請が必要で、窓口は 03-5608-1295（ひとり親・家庭の相談担当）"
+    source_url: "https://www.city.sumida.lg.jp/kuseijoho/kunosyoukai/sosiki/kokuho.html"
+    verified_at: 2026-12-10
 
 steps:
   - id: sumida.s03
@@ -140,7 +138,7 @@ steps:
     phase: notification
     sort_order: 30
     title: 妊娠届を出し、親子健康手帳（母子健康手帳）と「母と子の保健バッグ」を受け取る
-    detail: 医師か助産師に妊娠と診断され（胎児の心拍確認が必要）、届け出る日に墨田区に住民登録がある人が対象。電子申請（マイナポータル、またはLoGoフォーム）で届け出ると、1週間ほどでレターパックで届く。急ぐ人は窓口へ。窓口はすみだ保健子育て総合センター（横川5-7-4）の健康推進課（03-3622-9139）で、その場で受け取れる。持ち物は、妊婦の個人番号（マイナンバー）を確認できるもの、届け出る人の本人確認書類、妊娠届出書（窓口でも書ける）。代理の人は委任状も必要。診断を受けた医療機関の名前・所在地・医師名を書く欄がある。冊子によると、保健バッグには育メン歯科健康診査票（パートナー用）やマタニティマークも入っている。電子申請の方法は区のページの案内から確認する（2025・2026 すみだいきいき子育てガイドブック）。
+    detail: "医師か助産師に妊娠と診断され（胎児の心拍確認が必要）、届け出る日に墨田区に住民登録がある人が対象。電子申請（マイナポータル、またはLoGoフォーム）で届け出ると、受付から1週間ほどでレターパックで届く。急ぐ人は窓口へ。窓口はすみだ保健子育て総合センター（横川5-7-4）の健康推進課（03-3622-9139）で、その場で受け取れる。持ち物は、妊婦の個人番号（マイナンバー）を確認できるもの、届け出る人の本人確認書類、妊娠届出書（窓口でも書ける）。代理の人は委任状も必要。診断を受けた医療機関の名前・所在地・医師名を書く欄がある。"
     trigger_document_id: jp.heartbeat_confirmed
     produces_document_id: sumida.hoken_bag
     channel: オンライン（マイナポータル / LoGoフォーム・郵送で受け取り） / 窓口（すみだ保健子育て総合センター 健康推進課）
@@ -150,14 +148,23 @@ steps:
     apply_from_offset_days: 0
     apply_from_note: "心拍を確認した日から（医療機関で妊娠が確認されたら、なるべく早く）"
     contact_id: sumida.c_hoken
+    apply_guide:
+      submit_to: すみだ保健子育て総合センター2階 健康推進課（横川5-7-4）の窓口。急がなければ電子申請
+      online_url: https://logoform.jp/form/DnDq/411066
+      documents:
+        - {name: 妊婦のマイナンバーを確認できるもの（マイナンバーカードなど）, from: self}
+        - {name: 届け出る人の本人確認書類, from: self}
+        - {name: 診断を受けた医療機関の名前・所在地・医師名がわかるもの, from: hospital}
+      form: {from: online, note: 窓口で行く場合は妊娠届出書をその場でも書ける}
+      how_to: 電子申請（マイナポータルかLoGoフォーム）なら、受付から1週間ほどでレターパックで届く。急ぐ人は窓口で、その場で受け取れる。代理の人が届けるときは委任状が必要。
     source_url: https://www.city.sumida.lg.jp/kenko_fukushi/kenko/oyako_kenko/ninshin/ninsintodoke.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: sumida.s03b
     phase: pregnancy
     sort_order: 35
     title: 「ゆりかご・すみだ」の面接（妊婦面接）を受ける（予約制）
-    detail: 助産師・保健師などとの面接（約45分）。面接日に墨田区に住民登録があり、妊娠届を出した妊娠中の人が対象で、産後は受けられない。会場はすみだ保健子育て総合センター（横川5-7-4。区役所ではない）。平日は9時〜15時15分、土曜日の開催日もある。予約フォーム（LoGoフォーム）から45日前から予約できる。原則は対面なので、里帰り出産の人は里帰りの前に受ける。持ち物は親子健康手帳（忘れると、その日は商品券を受け取れない）と、すみだいきいき子育てガイドブック。面接のあと、その場で「育児パッケージ」（こども商品券2万円分）を受け取り、後日、支援給付（1回目）の申請案内が郵送で届く。面接を受けた人には育児パッケージが渡される。冊子では、面接は妊娠・出産の相談の場として案内されている（2025・2026 すみだいきいき子育てガイドブック）。
+    detail: "助産師・保健師などとの面接（約45分）。面接日に墨田区に住民登録があり、妊娠届を出した妊娠中の人が対象で、産後は受けられない。会場はすみだ保健子育て総合センター（横川5-7-4。区役所ではない）。平日は9時〜15時15分、土曜日の開催日もある。予約フォーム（LoGoフォーム）から、面接日の45日前から予約できる。原則は対面なので、里帰り出産の人は里帰りの前に受ける。持ち物は親子健康手帳（忘れると、その日はこども商品券を受け取れない）と、すみだいきいき子育てガイドブック。面接のあと、その場で「育児パッケージ」（こども商品券2万円分）を受け取り、後日、支援給付（1回目）の申請案内が郵送で届く。令和8年4月以降は予約が埋まりやすいので早めに。"
     trigger_document_id: sumida.hoken_bag
     produces_document_id: sumida.shien_kyufu_annai_1
     channel: すみだ保健子育て総合センター（要予約）
@@ -169,15 +176,23 @@ steps:
     apply_from_offset_days: 0
     apply_from_note: "母子健康手帳を受け取ってから（妊娠中）"
     contact_id: sumida.c_hoken
+    apply_guide:
+      submit_to: すみだ保健子育て総合センター（横川5-7-4）。区役所ではない
+      online_url: https://logoform.jp/form/DnDq/1397602
+      documents:
+        - {name: 親子健康手帳（母子健康手帳）, from: ward, note: 忘れると面接は受けられるが、その日は育児パッケージを受け取れない}
+        - {name: すみだいきいき子育てガイドブック, from: ward, note: 妊娠届のときか転入のときに配られる}
+      form: {from: online, note: 予約フォーム（LoGoフォーム）で面接日の45日前から予約}
+      how_to: 予約フォームで日時を決めて来所する。約45分。面接のあと、その場でこども商品券2万円分の育児パッケージを受け取る。
     source_url: https://www.city.sumida.lg.jp/kenko_fukushi/kenko/oyako_kenko/ninshin/yurikagosumida.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: sumida.s05
     overrides_step_id: jp.s05
     phase: pregnancy
     sort_order: 50
     title: 妊婦のための支援給付（出産前・1回目・5万円）を申請する
-    detail: 申請日に墨田区に住民登録があり、令和7年4月以降に妊娠届を出し、ゆりかご・すみだ面接を受けた人が対象（転入した人は、前の自治体で受け取っていないこと）。面接のあと郵送で届く申請案内の二次元コードから電子申請する。現金5万円（口座振込）か電子クーポン5万円分を選ぶ。流産・死産などの場合や、特別な事情で面接を受けられない場合は、案内が自動では届かないので、専用コールセンター 0120-600-127（平日9〜17時）に連絡する。
+    detail: "申請日に墨田区に住民登録があり、令和7年4月以降に妊娠届を出し、ゆりかご・すみだ面接を受けた人が対象（転入した人は、前の自治体で受け取っていないこと）。面接のあと郵送で届く申請案内の二次元コードから電子申請する。現金5万円（口座振込）か電子クーポン5万円分を選ぶ。流産・死産などの場合や、面接を受けられない特別な事情がある場合も対象になることがある。問い合わせは専用コールセンター 0120-600-127（平日9〜17時）。"
     trigger_document_id: sumida.shien_kyufu_annai_1
     channel: オンライン（郵送で届く案内の二次元コードから）
     action_url: https://www.city.sumida.lg.jp/kenko_fukushi/kenko/oyako_kenko/syussan_junbi_class/skogift.html
@@ -188,8 +203,12 @@ steps:
     apply_from_offset_days: 0
     apply_from_note: "心拍を確認した日から"
     contact_id: sumida.c_hoken
+    apply_guide:
+      submit_to: 面接のあと郵送で届く申請案内の二次元コードから電子申請
+      form: {from: mailed, note: 申請案内が郵送で届く。そこにある二次元コードから電子申請する}
+      how_to: 申請案内の二次元コードを読み取って電子申請する。現金（口座振込）か電子クーポンを選ぶ。困ったときは専用コールセンター 0120-600-127（平日9〜17時）。
     source_url: https://www.city.sumida.lg.jp/kenko_fukushi/kenko/oyako_kenko/syussan_junbi_class/skogift.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: sumida.s05c
     phase: pregnancy
@@ -204,14 +223,21 @@ steps:
     apply_from_offset_days: 0
     apply_from_note: "母子健康手帳を受け取ってから（妊娠中）"
     contact_id: sumida.c_hoken
+    apply_guide:
+      submit_to: 墨田区の実施歯科医療機関（電話などで予約）
+      documents:
+        - {name: 墨田区妊産婦歯科健康診査票, from: ward, note: 親子健康手帳と一緒に、実施医療機関の一覧表とともに渡される}
+        - {name: 親子健康手帳（母子健康手帳）, from: ward}
+      form: {from: none}
+      how_to: 実施医療機関の一覧から選んで電話などで予約し、診査票と親子健康手帳を見せる。費用は無料。妊娠中に1回、産後1年未満の間に1回。区外に転出すると受けられない。
     source_url: https://www.city.sumida.lg.jp/kenko_fukushi/kenko/kenko_zukuri/ha_kenkou/ninpusikakenkousinsa.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: sumida.s06d
     phase: pregnancy
     sort_order: 66
     title: （墨田区の国民健康保険の人）産前産後期間の国民健康保険料の免除を届け出る
-    detail: 出産予定日または出産日の月の前月から4か月間（多胎は3か月前から6か月間）の、出産する人の所得割額と均等割額が免除される。妊娠85日以上の分娩が対象。窓口は区役所2階の国保年金課こくほ資格係（03-5608-6121、03-5608-6122）。郵送（〒130-8640 吾妻橋1-23-20 墨田区役所 国保年金課 こくほ資格係）とLoGoフォームの電子申請もできる。必要なものは、免除届出書、親子（母子）健康手帳、出産する人のマイナンバーカードか資格確認書。国民年金の第1号被保険者の人は、産前産後の国民年金保険料の免除も別に届け出る（国保年金課 国民年金係 03-5608-6130 か墨田年金事務所。2025・2026 すみだいきいき子育てガイドブック）。
+    detail: "出産予定日または出産日の月の前月から4か月間（多胎は3か月前から6か月間）の、出産する人の所得割額と均等割額が免除される。妊娠85日以上の分娩が対象（流産・死産も含む）。窓口は区役所2階の国保年金課こくほ資格係（03-5608-6121、03-5608-6122）。郵送（〒130-8640 吾妻橋1-23-20 墨田区役所 国保年金課 こくほ資格係）とLoGoフォームの電子申請もできる。必要なものは、免除届出書、親子（母子）健康手帳、出産する人のマイナンバーカードか資格確認書。郵送のときは、手帳の表紙と出産予定日（出産日）のページのコピーも付ける。"
     trigger_document_id: sumida.hoken_bag
     channel: 窓口 / 郵送 / オンライン（LoGoフォーム）
     action_url: https://www.city.sumida.lg.jp/kurashi/kenkouhoken/kokuminkenkouhoken/genmen/sanzensango.html
@@ -220,8 +246,18 @@ steps:
     apply_from_offset_days: -182
     apply_from_note: "出産予定日の6か月前から"
     contact_id: sumida.c_kokuho
+    apply_guide:
+      eligibility: [insurance_national]
+      submit_to: 区役所2階 国保年金課 こくほ資格係（窓口・郵送・電子申請）
+      online_url: https://logoform.jp/form/DnDq/517746
+      by_mail: true
+      documents:
+        - {name: 親子健康手帳（母子健康手帳）, from: ward, note: 郵送のときは、表紙と出産予定日（出産日）のページのコピー}
+        - {name: マイナンバーカードか資格確認書, from: self, note: 郵送のときは、マイナンバーカードの表面のコピーでもよい}
+      form: {from: download, note: 免除届出書。窓口（区役所1階の戸籍係・出張所・すみだ保健子育て総合センター）にも置いてある}
+      how_to: 出産予定日の6か月前から届け出できる。出産後の届け出もできる。電子申請は、初めての人は区の電子申請サービスへの利用登録が必要。
     source_url: https://www.city.sumida.lg.jp/kurashi/kenkouhoken/kokuminkenkouhoken/genmen/sanzensango.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: sumida.s08c
     phase: birth
@@ -235,14 +271,20 @@ steps:
     apply_from_offset_days: 0
     apply_from_note: "生まれた日から（原則は出産で入院しているあいだ）"
     contact_id: sumida.c_hoken
+    apply_guide:
+      submit_to: 医療機関（都内の委託医療機関で受診票を使う）
+      documents:
+        - {name: 新生児聴覚検査受診票, from: ward, note: 母と子の保健バッグに入っている}
+      form: {from: none}
+      how_to: 受診票は生後1か月ごろまでに使う。事情があるときは生後50日に達するまで使える。都外などで自費で受けた人は、あとから助成を申請できる。
     source_url: https://www.city.sumida.lg.jp/kenko_fukushi/kenko/oyako_kenko/ninshin/akachan-mimikikoe.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: sumida.s07c
     phase: postpartum
     sort_order: 75
     title: 出生通知票を郵送し、こんにちは赤ちゃん事業（新生児訪問）を受ける
-    detail: 生後120日になるまでのすべての赤ちゃんを、保健師・助産師が訪問する。赤ちゃんが生まれたら、親子健康手帳に綴じこまれている「出生通知票（赤ちゃん訪問連絡票）」を書いて、できるだけ早く郵送する（名前が決まっていなければ空欄でよい。出生届とは別のもの）。届くと健康推進課から日程調整の電話が来る。里帰り先で受けたいときは「訪問してほしい場所」の欄に書く。訪問を受けると、支援給付（2回目）の申請案内が郵送で届く。問い合わせは健康推進課 03-3622-9152。出生通知票は電話でも受け付けている。里帰り先での訪問を希望する人は早めに健康推進課へ連絡する（2025・2026 すみだいきいき子育てガイドブック）。
+    detail: "生後120日になるまでのすべての赤ちゃんを、保健師・助産師が訪問する。赤ちゃんが生まれたら、親子健康手帳に綴じこまれている「出生通知票（赤ちゃん訪問連絡票）」を書いて、できるだけ早く郵送する（名前が決まっていなければ空欄でよい。出生届とは別のもの）。郵送先は区のページに載っていないので、健康推進課に確認する。届くと健康推進課から日程調整の電話が来る。里帰り先で受けたいときは、出生通知票にその場所を書く（市町村によっては訪問していないところもある）。訪問を受けると、支援給付（2回目）の申請案内が郵送で届く。問い合わせは健康推進課 03-3622-9152。"
     trigger_document_id: sumida.shussei_tsuchihyo
     produces_document_id: sumida.shien_kyufu_annai_2
     channel: 郵送（出生通知票）→ 自宅に訪問
@@ -252,8 +294,15 @@ steps:
     apply_from_offset_days: 0
     apply_from_note: "出産した日から（なるべく早く）"
     contact_id: sumida.c_hoken
+    apply_guide:
+      submit_to: 出生通知票（赤ちゃん訪問連絡票）を郵送する。郵送先は健康推進課に確認
+      by_mail: true
+      documents:
+        - {name: 出生通知票（赤ちゃん訪問連絡票）, from: ward, note: 親子健康手帳に綴じこまれているはがき}
+      form: {from: none}
+      how_to: 赤ちゃんが生まれたら、できるだけ早く出生通知票を書いて郵送する。健康推進課から日程調整の電話が来て、生後120日になるまでに自宅を訪問する。
     source_url: https://www.city.sumida.lg.jp/kenko_fukushi/kenko/oyako_kenko/syussan_junbi_class/akatyanhoumon.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: sumida.s08
     overrides_step_id: jp.s08
@@ -271,14 +320,18 @@ steps:
     apply_from_offset_days: -56
     apply_from_note: "出産予定日の8週間前から（それより前に出産した場合はその日から）"
     contact_id: sumida.c_hoken
+    apply_guide:
+      submit_to: 赤ちゃん訪問のあと郵送で届く申請案内の二次元コードから電子申請
+      form: {from: mailed, note: 申請案内が郵送で届く。そこにある二次元コードから電子申請する}
+      how_to: 申請案内の二次元コードを読み取って電子申請する。現金（口座振込）か電子クーポンを子ども1人あたり5万円分で選ぶ。困ったときは専用コールセンター 0120-600-127（平日9〜17時）。
     source_url: https://www.city.sumida.lg.jp/kenko_fukushi/kenko/oyako_kenko/syussan_junbi_class/skogift.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: sumida.s08b
     phase: postpartum
     sort_order: 82
     title: 産婦健康診査を受ける（2回まで）
-    detail: 出産後2か月以内の健診（おもに産後2週間前後と1か月前後）が対象で、1回あたり上限5,000円、2回まで。令和8年10月1日以降は、都内の契約医療機関・助産所で都内共通の受診票を出して受ける（使える医療機関で受診票を使わずに自費で受けると、払い戻しの対象外）。令和8年4月〜9月の受診と、10月以降に都外で自費で受けた分は、区の助成（あとから払い戻し）を電子申請できる。受診日に産婦が墨田区に住民登録があること。
+    detail: "出産後2か月以内の健診（おもに産後2週間前後と1か月前後）が対象で、1回あたり上限5,000円、2回まで。令和8年10月1日以降は、都内の契約医療機関・助産所で都内共通の受診票を出して受ける（受診票が使えるのに自費で受けると、払い戻しの対象外）。令和8年4月〜9月の受診と、10月以降に都外で自費で受けた分は、区の助成（あとから払い戻し）を電子申請できる。受診日に産婦が墨田区に住民登録があること。申請は産婦本人が行い、口座も本人名義にする。"
     trigger_document_id: sumida.sanpu_kenshin_ticket
     channel: 医療機関・助産所
     deadline_note: 出産後2か月以内。払い戻しの申請は出産した日から1年以内
@@ -286,14 +339,21 @@ steps:
     apply_from_offset_days: 0
     apply_from_note: "出産した日から（1回目は産後2週間ごろ）"
     contact_id: sumida.c_hoken
+    apply_guide:
+      submit_to: 令和8年10月以降は、都内の契約医療機関・助産所で受診票を出す。自費で受けた分の払い戻しは電子申請
+      online_url: https://logoform.jp/form/DnDq/1418389
+      documents:
+        - {name: 産婦健康診査受診票, from: ward, note: 親子健康手帳を受け取るときに渡される。手元に無いときは健康推進課母子健康づくり担当（03-3622-9139）へ}
+      form: {from: online, note: 払い戻しの申請に必要な書類は、区のページの「受診費用助成のお知らせ」で確認する}
+      how_to: 払い戻しの申請は出産した日から1年以内に、産婦本人が行う。口座は本人名義にする。
     source_url: https://www.city.sumida.lg.jp/kenko_fukushi/kenko/oyako_kenko/teatejyosei/sannpu1kagetujyosei.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: sumida.s08d
     phase: postpartum
     sort_order: 83
     title: 1か月児健康診査を受ける（1回）
-    detail: 上限6,000円、1回まで。令和8年10月1日以降は、都内の契約医療機関で都内共通の受診票を出して受ける（助産所で受けた1か月児健診は対象外）。令和8年4月〜9月の受診と、10月以降に都外で自費で受けた分は、区の助成（あとから払い戻し）を電子申請できる。受診日に子どもが墨田区に住民登録があること。
+    detail: "上限6,000円、1回まで。令和8年10月1日以降は、都内の契約医療機関で都内共通の受診票を出して受ける（助産所で受けた1か月児健診は対象外）。令和8年4月〜9月の受診と、10月以降に都外で自費で受けた分は、区の助成（あとから払い戻し）を電子申請できる。受診日に子どもが墨田区に住民登録があること。申請は産婦本人が行い、口座も本人名義にする。"
     trigger_document_id: sumida.ikkagetsuji_kenshin_ticket
     channel: 医療機関
     deadline_base: birth_date
@@ -303,14 +363,21 @@ steps:
     apply_from_offset_days: 28
     apply_from_note: "生後28日から"
     contact_id: sumida.c_hoken
+    apply_guide:
+      submit_to: 令和8年10月以降は、都内の契約医療機関で受診票を出す。自費で受けた分の払い戻しは電子申請
+      online_url: https://logoform.jp/form/DnDq/1418389
+      documents:
+        - {name: 1か月児健康診査受診票, from: ward, note: 親子健康手帳を受け取るときに渡される。手元に無いときは健康推進課母子健康づくり担当（03-3622-9139）へ}
+      form: {from: online, note: 払い戻しの申請に必要な書類は、区のページの「受診費用助成のお知らせ」で確認する}
+      how_to: 生後28日から41日までに受ける。払い戻しの申請は出産した日から1年以内に、産婦本人が行う。助産所で受けた1か月児健診は対象外。
     source_url: https://www.city.sumida.lg.jp/kenko_fukushi/kenko/oyako_kenko/teatejyosei/sannpu1kagetujyosei.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: sumida.s08e
     phase: postpartum
     sort_order: 84
     title: （都外や契約外の医療機関・助産所で健診を自費で受けた人）妊婦健診・新生児聴覚検査の費用の助成を申請する
-    detail: 受診票が使えない都外の医療機関や、都と契約していない医療機関・助産所で、自費で受けた妊婦健診・検査の費用の一部が、口座に振り込まれる。上限は、妊婦健診1回目11,670円、2〜14回目各5,460円（どちらも令和8年4月1日以降の受診）、超音波検査各5,300円、子宮頸がん検診3,400円、新生児聴覚検査3,000円。費用が上限より少ないときは、その費用が助成額になる。助産所での1回目の健診・超音波検査・子宮頸がん検診は対象外。申請書と、親子健康手帳の該当ページのコピー、未使用の受診票、口座のわかるもののコピー、領収書と明細書のコピーを、すみだ保健子育て総合センター2階 健康推進課（横川5-7-4、03-3622-9139）の窓口に持っていくか、郵送する。振り込みまで2〜3か月ほどかかる。
+    detail: "受診票が使えない都外の医療機関や、都と契約していない医療機関・助産所で、自費で受けた妊婦健診・検査の費用の一部が、口座に振り込まれる。上限は、妊婦健診1回目11,670円、2〜14回目各5,460円（どちらも令和8年4月1日以降の受診）、超音波検査各5,300円、子宮頸がん検診3,400円、新生児聴覚検査3,000円。費用が上限より少ないときは、その費用が助成額になる。申請書と、親子健康手帳の該当ページのコピー（1ページ目、8〜9ページ、聴覚検査は18ページ）、未使用の受診票、口座のわかるもののコピー、領収書と明細書のコピーを、すみだ保健子育て総合センター2階 健康推進課（横川5-7-4、03-3622-9139）の窓口に持っていくか、郵送する（明細書だけでは受け付けない）。振り込みまで2〜3か月ほどかかる。"
     trigger_document_id: sumida.kenshin_ticket
     channel: 窓口 / 郵送
     action_url: https://www.city.sumida.lg.jp/kenko_fukushi/kenko/oyako_kenko/teatejyosei/ninpukenshinjosei.html
@@ -322,25 +389,47 @@ steps:
     apply_from_note: "生まれた日から（原則は出産で入院しているあいだ）"
     contact_id: sumida.c_hoken
     requires: satogaeri
+    apply_guide:
+      eligibility: [satogaeri]
+      submit_to: すみだ保健子育て総合センター2階 健康推進課（横川5-7-4）の窓口か郵送
+      by_mail: true
+      documents:
+        - {name: 親子健康手帳の該当ページのコピー, from: self, note: 1ページ目、8〜9ページ。聴覚検査は18ページ}
+        - {name: 使わなかった受診票, from: ward, note: 記入しなくてよい}
+        - {name: 口座がわかるもののコピー（通帳・キャッシュカード）, from: self}
+        - {name: 領収書と明細書のコピー, from: hospital, note: 明細書だけでは受け付けない。原本を窓口に持っていけば、その場でコピーしてもらえる}
+      form: {from: window, note: 申請書。窓口でもらう}
+      how_to: 出産日から1年以内に申請する。申請書を受け付けてから、2〜3か月ほどで決定通知が届き、口座に振り込まれる。郵送の宛先は 〒130-8628 墨田区横川5-7-4 すみだ保健子育て総合センター2階 健康推進課。
     source_url: https://www.city.sumida.lg.jp/kenko_fukushi/kenko/oyako_kenko/teatejyosei/ninpukenshinjosei.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: sumida.s04m
     phase: pregnancy
     sort_order: 46
-    title: （双子以上）15回目以降の妊婦健康診査の費用助成（最大5回分・償還払い）を申請する
-    detail: 多胎妊娠のときは、15回目以上の一般健康診査を対象に、最大5回分の費用の一部を償還払い（あとから払い戻し）で助成する（すみだいきいき子育てガイドブック P34）。申請の方法と期限は健康推進課に確認する。
+    title: "（双子以上）15〜19回目の妊婦健康診査を自費で受けた費用の助成を申請する"
+    detail: "多胎妊娠で、都内の医療機関で受診票14回分をすべて使ったあとに自費で受けた15〜19回目（最大5回分）の妊婦健診が対象。都外の医療機関で受ける場合は、1〜19回目を自費で受けた分が対象（1回目は都外の医療機関のみ）。助成額の上限は区のページに書かれていない。申請書、親子健康手帳の該当ページのコピー、領収書と明細書のコピーなどを、すみだ保健子育て総合センター2階 健康推進課（横川5-7-4、03-3622-9139）の窓口に持っていくか、郵送する。"
     trigger_document_id: sumida.hoken_bag
-    channel: 健康推進課
+    channel: "窓口 / 郵送（健康推進課）"
     requires: multiple
     contact_id: sumida.c_hoken
     apply_from_base: notification_date
     apply_from_offset_days: 0
     apply_from_note: "母子健康手帳を受け取ってから（15回目以降の健診を受けたあと）"
-    deadline_note: 期限は冊子に記載なし（健康推進課に確認）
-    source_url: https://www.city.sumida.lg.jp/kosodate_kyouiku/kosodate_site/ikiikikosodategaido.html
-    verified_at: 2026-09-25
-    needs_review: true
+    deadline_note: "出産日から1年以内"
+    deadline_base: birth_date
+    deadline_offset_days: 365
+    apply_guide:
+      eligibility: [multiple]
+      submit_to: すみだ保健子育て総合センター2階 健康推進課（横川5-7-4）の窓口か郵送
+      by_mail: true
+      documents:
+        - {name: 領収書と明細書のコピー, from: hospital, note: 明細書だけでは受け付けない}
+        - {name: 親子健康手帳の該当ページのコピー, from: self}
+        - {name: 口座がわかるもののコピー（通帳・キャッシュカード）, from: self}
+      form: {from: window, note: 申請書。窓口でもらう}
+      how_to: 出産日から1年以内に申請する。受け付けてから2〜3か月ほどで口座に振り込まれる。
+    source_url: "https://www.city.sumida.lg.jp/kenko_fukushi/kenko/oyako_kenko/teatejyosei/ninpukenshinjosei.html"
+    verified_at: 2026-12-10
 
 subsidies:
   - id: sumida.shien_kyufu_1
@@ -349,14 +438,18 @@ subsidies:
     amount_yen: 50000
     amount_note: 現金5万円（口座振込）か電子クーポン5万円分を、申請のときに選ぶ。
     conditions: 申請日に墨田区に住民登録があること。令和7年4月以降に妊娠届を出していること（流産・死産・人工妊娠中絶の場合も対象になることがある）。ゆりかご・すみだ面接（妊婦面接）を受けたこと（特別な事情がある人は省略できる場合がある）。転入した人は、前の自治体で同じ給付を受けていないこと。
-    apply_via: 面接のあと郵送で届く申請案内の二次元コードから電子申請。専用コールセンター 0120-600-127（平日9〜17時）
+    apply_via: "面接のあと郵送で届く申請案内の二次元コードから電子申請。専用コールセンター 0120-600-127（平日9〜17時）"
     deadline_base: confirmation_date
     deadline_offset_days: 730
     apply_from_base: confirmation_date
     apply_from_offset_days: 0
     apply_from_note: "心拍を確認した日から（区の面接・面談のあと）"
+    apply_guide:
+      submit_to: 面接のあと郵送で届く申請案内の二次元コードから電子申請
+      form: {from: mailed}
+      how_to: 現金（口座振込）か電子クーポンを選んで申請する。専用コールセンター 0120-600-127。
     source_url: https://www.city.sumida.lg.jp/kenko_fukushi/kenko/oyako_kenko/syussan_junbi_class/skogift.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: sumida.shien_kyufu_2
     name: 妊婦のための支援給付（出産後・2回目支給）
@@ -370,8 +463,12 @@ subsidies:
     apply_from_base: due_date
     apply_from_offset_days: -56
     apply_from_note: "出産予定日の8週間前から（それより前に出産した場合はその日から）"
+    apply_guide:
+      submit_to: 赤ちゃん訪問のあと郵送で届く申請案内の二次元コードから電子申請
+      form: {from: mailed}
+      how_to: 子ども1人あたり、現金（口座振込）か電子クーポンを選んで申請する。専用コールセンター 0120-600-127。
     source_url: https://www.city.sumida.lg.jp/kenko_fukushi/kenko/oyako_kenko/syussan_junbi_class/skogift.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: sumida.kouketsuatsu
     name: 妊娠高血圧症候群等の医療費助成
@@ -380,5 +477,14 @@ subsidies:
     conditions: 墨田区内に住所があり、妊娠高血圧症候群とその関連疾患・糖尿病・貧血・産科出血・心疾患のいずれかで、認定基準を満たし入院治療が必要な人。前年（1〜6月の申請は前々年）の所得税額が30,000円以下の世帯、または入院見込み期間が26日以上。
     apply_via: 墨田区保健所 健康推進課 地域保健担当（横川5-7-4 すみだ保健子育て総合センター2階、03-3622-9130）。手続きが遅れると助成を受けられないことがある（日数の期限は区のページに記載なし）。
     apply_from_note: "入院治療を受けたあと（区のページで手続きを確認）"
+    apply_guide:
+      submit_to: すみだ保健子育て総合センター2階 健康推進課 地域保健担当（横川5-7-4）
+      documents:
+        - {name: 診断書, from: hospital}
+        - {name: 健康保険証のコピー, from: self}
+        - {name: 世帯調書, from: ward}
+        - {name: 所得税額の証明, from: ward, note: 入院見込み期間が26日以上のときは不要}
+      form: {from: window, note: 医療費助成の申請書}
+      how_to: 手続きが遅れると助成を受けられないことがある。早めに地域保健担当（03-3622-9130）へ。
     source_url: https://www.city.sumida.lg.jp/kenko_fukushi/kenko/josei_hosyou/ninshinkouketuatu.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10

@@ -117,7 +117,7 @@ describe("人が承認するまで「内容を確認中」を保つ（本物の�
   });
 
   it("変更が見つかったあとに seed を流しても、確認日が古い行は「内容を確認中」のまま", async () => {
-    await db.query("insert into source_watch (url, content_hash, changed_at, needs_review, diff_summary) values ($1, 'new', '2026-09-27T23:00:00Z', true, '5万円 → 6万円')", [URL_]);
+    await db.query("insert into source_watch (url, content_hash, changed_at, needs_review, diff_summary) values ($1, 'new', '2026-12-20T23:00:00Z', true, '5万円 → 6万円')", [URL_]);
     const result = await seed(db, join(ROOT, "data"));
     expect(result.kept_in_review).toEqual(["steps:setagaya.s07b", "subsidies:setagaya.shussanhi"]);
     expect(result.watch_cleared).toEqual([]);
@@ -133,8 +133,11 @@ describe("人が承認するまで「内容を確認中」を保つ（本物の�
       cpSync(join(ROOT, "data"), dir, { recursive: true });
       const path = join(dir, "municipalities", "13112.yaml");
       let left = count;
-      // 変更に気づいたのは日本時間の 2026-09-28。その日に確認した、とYAMLに書く
-      const yaml = readFileSync(path, "utf8").replace(/(source_url: https:\/\/www\.city\.setagaya\.lg\.jp\/02413\/1206\.html\n\s+verified_at: )2026-09-18/g, (m, head) => (left-- > 0 ? `${head}2026-09-28` : m));
+      // 変更に気づいたのは日本時間の 2026-12-21。その日に確認した、とYAMLに書く
+      // 窓口（contacts）も同じURLを出典にしているので、手続き（steps）より後ろだけを書き換える
+      const src = readFileSync(path, "utf8");
+      const at = src.indexOf("\nsteps:");
+      const yaml = src.slice(0, at) + src.slice(at).replace(/(source_url: https:\/\/www\.city\.setagaya\.lg\.jp\/02413\/1206\.html\n\s+verified_at: )\d{4}-\d{2}-\d{2}/g, (m, head) => (left-- > 0 ? `${head}2026-12-21` : m));
       writeFileSync(path, yaml);
       return dir;
     };

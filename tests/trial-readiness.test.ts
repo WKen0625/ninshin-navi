@@ -75,14 +75,17 @@ describe("利用規約・プライバシーポリシーの下書き", () => {
 });
 
 describe("対象地域（data/service-area.yaml）", () => {
-  it("いまは東京23区だけ。どの市区町村コードも総務省の一覧にあり、問い合わせ先が書いてある", async () => {
+  it("いまは東京23区と横浜市（2026-12-10 追加）。どの市区町村コードも総務省の一覧にあり、問い合わせ先が書いてある", async () => {
     const { parse } = await import("yaml");
     const area = parse(readFileSync(join(ROOT, "data", "service-area.yaml"), "utf8")) as { contact: string; municipalities: string[] };
     const master = JSON.parse(readFileSync(join(ROOT, "data", "reference", "municipalities.json"), "utf8")) as { prefectures: { code: string; municipalities: { code: string; name: string }[] }[] };
     const tokyo = new Map(master.prefectures.find((p) => p.code === "13")!.municipalities.map((m) => [m.code, m.name]));
-    expect(area.municipalities).toHaveLength(23);
-    expect(new Set(area.municipalities).size).toBe(23);
-    for (const code of area.municipalities) expect(tokyo.get(code), code).toMatch(/区$/);
+    const kanagawa = new Map(master.prefectures.find((p) => p.code === "14")!.municipalities.map((m) => [m.code, m.name]));
+    expect(area.municipalities).toHaveLength(24);
+    expect(new Set(area.municipalities).size).toBe(24);
+    for (const code of area.municipalities.filter((c) => c.startsWith("13"))) expect(tokyo.get(code), code).toMatch(/区$/);
+    expect(kanagawa.get("14100")).toBe("横浜市");
+    expect(area.municipalities).toContain("14100");
     expect(area.municipalities).toContain("13112"); // 世田谷区
     expect(area.municipalities).toContain("13103"); // 港区
     expect(area.contact).toBe("info@tsugiraku.jp");

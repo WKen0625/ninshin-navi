@@ -69,7 +69,7 @@ describe("seed: 出典・確認日が無い行は拒否する（設計原則3）
     [
       "steps の verified_at が無い",
       "municipalities/13112.yaml",
-      (y) => y.replace(/(id: setagaya\.s03b[\s\S]*?20413\.html\n)    verified_at: 2026-09-18\n/, "$1"),
+      (y) => y.replace(/(id: setagaya\.s03b[\s\S]*?source_url: [^\n]*\n)    verified_at: \d{4}-\d{2}-\d{2}\n/, "$1"),
       "steps:setagaya.s03b",
       "verified_at が無い",
     ],
@@ -104,7 +104,7 @@ describe("seed: 出典・確認日が無い行は拒否する（設計原則3）
     [
       "documents に source_url だけあって verified_at が無い",
       "municipalities/13112.yaml",
-      (y) => y.replace(/(shussanhisinseisho\.pdf\n)    verified_at: 2026-09-18\n/, "$1"),
+      (y) => y.replace(/(shussanhisinseisho\.pdf\n)    verified_at: \d{4}-\d{2}-\d{2}\n/, "$1"),
       "documents:setagaya.shussanhi_shinsei",
       "verified_at が無い",
     ],

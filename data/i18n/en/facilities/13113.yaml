@@ -4,7 +4,7 @@ facilities:
     name: "Daikanyama Birth Clinic (Saiyokai Medical Corporation)"
     address: "15-3 Daikanyamacho, Shibuya-ku, Tokyo"
     facility_type: "Hospital"
-    booking_policy: "The number of births per month is limited, so early booking is requested. Outpatient and birth bookings are accepted through the web booking of Daikanyama Women's Clinic. You leave a birth booking deposit of 100,000 yen, which is settled when you pay the hospital bill. If you want to give birth in your home town, contact them once at around 16 weeks of pregnancy and visit with a referral letter."
+    booking_policy: "There is a limit on births each month, so they ask for early booking. Birth bookings are accepted through the official LINE, and outpatient visits through Daikanyama Women's Clinic (phone 03-6416-1358 or LINE). Leave a birth booking deposit of 100,000 yen, which is settled when you pay the hospital bill. If you want to give birth in your home town, contact them once at around 16 weeks of pregnancy, and visit with a referral letter, your Maternal and Child Health Handbook and your health insurance card."
     costs.0.period: "April 2025 – September 2025"
   bn-10666:
     name: "JR Tokyo General Hospital"

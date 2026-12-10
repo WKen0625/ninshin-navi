@@ -4,6 +4,7 @@ facilities:
     name: "Tohto Bunkyo Hospital (Otsubokai Medical Corporation)"
     address: "3-5-7 Yushima, Bunkyo-ku, Tokyo"
     facility_type: "Hospital"
+    booking_policy: "The hospital's website (a notice dated November 2026) announces that it is ending delivery and postpartum care services. Deliveries until December 2026, postpartum care until March 2027. If you are considering giving birth there, check with the hospital (03-3831-2181) about the current situation before booking."
     costs.0.period: "April 2025 – September 2025"
   bn-10244:
     name: "Juntendo Hospital"
@@ -15,6 +16,7 @@ facilities:
     name: "Institute of Science Tokyo Hospital"
     address: "1-5-45 Yushima, Bunkyo-ku, Tokyo"
     facility_type: "Hospital"
+    booking_policy: "You book your birth at the obstetrics outpatient visit (booking required). Outpatient visits are booked at the Booking Center (03-5803-4655). The hospital's page does not say by which week you must make your first visit or whether a referral letter is needed."
     costs.0.period: "April 2025 – September 2025"
   bn-10634:
     name: "The University of Tokyo Hospital"

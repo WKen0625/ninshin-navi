@@ -44,4 +44,5 @@ facilities:
     name: "Tokyo Women's Medical University Hospital"
     address: "8-1 Kawadacho, Shinjuku-ku, Tokyo"
     facility_type: "Hospital"
+    booking_policy: "For a first visit, book through the WEB first-visit booking on the official website or by phone (if you have a referral letter, reception is on weekdays 7:30–14:00). The official website does not state when to book the birth or the booking deposit. Hospital main number: 03-3353-8111."
     costs.0.period: "April 2025 – September 2025"

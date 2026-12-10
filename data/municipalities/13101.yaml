@@ -1,5 +1,5 @@
-# 千代田区（全国地方公共団体コード 13101）  確認日: 2026-09-20
-# 区の公式サイト（city.chiyoda.lg.jp）で読めた内容だけを入れた。全行が人の承認待ち（needs_review: true）。
+# 千代田区（全国地方公共団体コード 13101）  確認日: 2026-12-10
+# 区の公式サイト（city.chiyoda.lg.jp）で読めた内容だけを入れた。2026-12-10 に区のページで全行を確認し直した。
 # 根拠の引用は docs/research/13101.md。
 
 region:
@@ -7,8 +7,8 @@ region:
   level: municipality
   name: 千代田区
   parent_code: "13"
-  status: in_progress
-  verified_at: 2026-09-20
+  status: verified
+  verified_at: 2026-12-10
 
 documents:
   - id: chiyoda.hoken_bag
@@ -25,107 +25,106 @@ documents:
     phase: notification
     description: 妊娠届を出すと、母子健康手帳（千代田区では「親子健康手帳」とも呼ぶ）と一緒に受け取る。妊婦健康診査受診票などが入っている。
     source_url: https://www.city.chiyoda.lg.jp/koho/kosodate/kosodate/ninshin/boshitecho.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: chiyoda.kenshin_ticket
     name: 妊婦健康診査受診票（千代田区）
     aliases: [受診票, 補助券]
     phase: notification
     description: 妊婦健康診査14回分（初回は水色1枚、2〜14回目は黄色13枚）、超音波検査4回分（白4枚）、子宮頸がん検診1回分（ピンク1枚）。都内の指定医療機関と一部の助産所で使える。
     source_url: https://www.city.chiyoda.lg.jp/koho/kosodate/kosodate/ninshin/kenkoshinsa.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: chiyoda.shinseiji_choukaku_ticket
     name: 新生児聴覚検査受診票（千代田区）
     phase: birth
     description: 妊娠届を出すときに配られる。都内の指定医療機関で、生後50日に達する日までの赤ちゃんの聴覚検査に使う。
     source_url: https://www.city.chiyoda.lg.jp/koho/kosodate/kosodate/kenko/chokaku.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: chiyoda.sanpu_kenshin_ticket
     name: 産婦健康診査受診票（千代田区）
     phase: postpartum
     description: 令和8年4月1日以降に妊娠届を出した人は、妊婦健康診査などの受診票と一緒に受け取る。令和8年10月1日以降の受診から使える。持っていない人は区に問い合わせる。
     source_url: https://www.city.chiyoda.lg.jp/koho/kosodate/kosodate/ninshin/sampu-kenshin.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: chiyoda.ikkagetsuji_kenshin_ticket
     name: 1か月児健康診査受診票（千代田区）
     phase: postpartum
     description: 令和8年4月1日以降に妊娠届を出した人は、妊婦健康診査や産婦健康診査の受診票と一緒に受け取る。令和8年10月1日以降の受診から使える。
     source_url: https://www.city.chiyoda.lg.jp/koho/kosodate/kosodate/kenko/kenko1.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: chiyoda.shien_kyufu_annai_1
     name: 妊婦支援給付金（1回目）の申請の案内（千代田区）
     phase: pregnancy
     description: ままぱぱ面談（妊婦の全数面談）のときに、申請のしかたを案内される。
     source_url: https://www.city.chiyoda.lg.jp/koho/kosodate/kosodate/ninshin/ninpu-shienkyufu.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: chiyoda.akachan_homon_annai
     name: 妊婦支援給付金（2回目）の申請の案内（千代田区。乳児家庭訪問のときに受ける）
     phase: postpartum
     description: 乳児家庭訪問（赤ちゃん訪問）のときに、2回目の申請のしかたを案内される。
     source_url: https://www.city.chiyoda.lg.jp/koho/kosodate/kosodate/ninshin/ninpu-shienkyufu.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
 contacts:
-  # 出典: 千代田区「2026 千代田区子育て応援!! ガイドブック」（令和8年8月発行、区の公式PDF。#page= はPDFのページ番号）。冊子に無い窓口（国保・夜間休日窓口）は区の公式ページから。
+  # 出典: 各行の source_url（区の公式ページ）。2026-12-10 に開いて確認した。
   - id: chiyoda.c_hoken_service
     name: 千代田保健所 保健サービス課 保健サービス係
-    topics: 妊娠届・母子健康手帳（親子健康手帳）・母と子の保健バッグ・妊婦健康診査の受診票・里帰り出産などで自費で受けた妊婦健診・新生児聴覚検査・産婦健診・1か月児健診の費用助成・不妊治療の助成
+    topics: 妊娠届・母子健康手帳（親子健康手帳）・母と子の保健バッグ・妊婦健康診査の受診票・里帰り出産などで自費で受けた妊婦健診・新生児聴覚検査・産婦健診・1か月児健診の費用助成・妊娠高血圧症候群等の医療費助成
     phone: "03-6256-8477"
-    hours: 平日 8:30〜17:00（祝日・年末年始を除く）
+    hours: 平日 8:30〜17:00（祝日・年末年始を除く。窓口によって異なる場合がある）
     address: 千代田区九段北1-2-14 千代田保健所6階
-    url: https://www.city.chiyoda.lg.jp/shisetsu/hokenjo/chiyoda-hokenjo.html
-    note: 妊娠届は千代田保健所・区役所2階総合窓口課・各出張所で出せる。歯科健診（妊産婦）は保健サービス係歯科保健担当 03-5211-8178
-    source_url: https://www.city.chiyoda.lg.jp/documents/1250/guidebook2026.pdf#page=6
-    verified_at: 2026-09-25
+    url: https://www.city.chiyoda.lg.jp/koho/kosodate/kosodate/ninshin/boshitecho.html
+    note: 妊娠届は千代田保健所・区役所2階総合窓口課・各出張所で出せる。妊産婦の歯科健診の予約は 03-5211-8178
+    source_url: https://www.city.chiyoda.lg.jp/koho/kosodate/kosodate/ninshin/boshitecho.html
+    verified_at: 2026-12-10
   - id: chiyoda.c_hoken_sodan
     name: 千代田保健所 保健サービス課 保健相談係
-    topics: ままぱぱ面談（妊婦の全数面談）・妊婦のための支援給付・妊娠後期訪問・産後ケア・出生通知票・赤ちゃん訪問（乳児家庭訪問）・乳幼児健診（新生児聴覚検査・1か月児健診など）・妊娠中や育児の相談
+    topics: ままぱぱ面談（妊婦の全数面談）・妊婦のための支援給付・乳児家庭訪問（赤ちゃん訪問）・乳幼児健診・妊娠中や育児の相談
     phone: "03-5211-8175"
-    hours: 平日 8:30〜17:00（祝日・年末年始を除く）。ままぱぱ面談は平日 9:00〜16:30（土曜は保健所のみ、事前予約制）
+    hours: 平日 8:30〜17:00（祝日・年末年始を除く）。ままぱぱ面談の受付は平日 9:00〜12:00・13:00〜16:15（土曜は保健所のみ、予約制）
     address: 千代田区九段北1-2-14 千代田保健所6階
-    url: https://www.city.chiyoda.lg.jp/shisetsu/hokenjo/chiyoda-hokenjo.html
-    note: 妊婦のための支援給付・産後ケア・妊娠後期訪問支援は母子保健係 03-6380-8552 でも受け付け。ままぱぱ面談は区役所2階 児童・家庭支援センター（保健所とオンライン面談）でも受けられる
-    source_url: https://www.city.chiyoda.lg.jp/documents/1250/guidebook2026.pdf#page=7
-    verified_at: 2026-09-25
+    url: https://www.city.chiyoda.lg.jp/koho/kosodate/kosodate/ninshin/chiyomama.html
+    note: 妊婦のための支援給付は母子保健係 03-6380-8552 でも受け付け。ままぱぱ面談は区役所2階 児童・家庭支援センター（保健所とオンライン面談）でも受けられる
+    source_url: https://www.city.chiyoda.lg.jp/koho/kosodate/kosodate/ninshin/chiyomama.html
+    verified_at: 2026-12-10
   - id: chiyoda.c_teate
     name: 千代田区役所 子育て推進課 手当・医療係
-    topics: 児童手当・こども医療費助成（医療証）・出産費用助成・中高生世代応援手当・ひとり親家庭の手当と医療費助成
+    topics: 出産費用助成
     phone: "03-5211-4230"
-    hours: 平日 8:30〜17:00（第3土曜日も開庁、取り扱い業務は一部異なる）
+    hours: 平日 8:30〜17:00（祝日・年末年始を除く。窓口によって異なる場合がある）
     address: 千代田区九段南1-2-1 千代田区役所2階
     url: https://www.city.chiyoda.lg.jp/koho/kosodate/teate/shussanhiyojosei.html
-    note: 児童手当・こども医療費助成は子育て推進課または出張所の窓口で申請。出産費用助成は千代田区ポータルサイト・郵送・出張所・保健サービス課の窓口でも申請できる
-    source_url: https://www.city.chiyoda.lg.jp/documents/1250/guidebook2026.pdf#page=58
-    verified_at: 2026-09-25
+    note: 出産費用助成は、区役所2階の窓口のほか、千代田保健所の保健サービス課、各出張所、郵送、千代田区ポータルサイトでも申請できる
+    source_url: https://www.city.chiyoda.lg.jp/koho/kosodate/teate/shussanhiyojosei.html
+    verified_at: 2026-12-10
   - id: chiyoda.c_koseki
     name: 千代田区役所 総合窓口課（戸籍係）
-    topics: 出生届・戸籍の届出・母子健康手帳への出生届出済証明
+    topics: 出生届・戸籍の届出
     phone: "03-5211-4198"
-    hours: 平日 8:30〜17:00。毎月第3土曜日 8:30〜17:00 も開庁（第3土曜日が祝日の場合は第4土曜日。取り扱い業務は一部異なる）
+    hours: 平日 8:30〜17:00（祝日・年末年始を除く）
     address: 千代田区九段南1-2-1 千代田区役所2階
     url: https://www.city.chiyoda.lg.jp/koho/kurashi/koseki/koseki/todokede.html
-    note: 夜間・休日は区役所1階の夜間休日窓口で届書を預かるだけで、内容の審査は翌開庁日。母子健康手帳への届出済証明や手当などの手続きも一緒にするなら平日 8:30〜17:00 に来庁する（それ以外の時間に出すと、出生に伴う他の手続きのために再度来庁が必要）
-    source_url: https://www.city.chiyoda.lg.jp/documents/1250/guidebook2026.pdf#page=10
-    verified_at: 2026-09-25
+    note: 出生届は生まれた日から14日以内。夜間・休日は区役所1階の夜間休日窓口で届書を預かるだけで、内容の審査は翌開庁日になる
+    source_url: https://www.city.chiyoda.lg.jp/koho/kurashi/koseki/koseki/todokede.html
+    verified_at: 2026-12-10
   - id: chiyoda.c_kokuho
     name: 千代田区役所 保険年金課 国民健康保険係
     topics: 国民健康保険の加入・産前産後期間の保険料免除・出産育児一時金（千代田区の国民健康保険の人）
     phone: "03-5211-4204"
-    hours: 平日 8:30〜17:00
+    hours: 平日 8:30〜17:00（祝日・年末年始を除く。窓口によって異なる場合がある）
     address: 千代田区九段南1-2-1 千代田区役所2階
     url: https://www.city.chiyoda.lg.jp/koho/kurashi/hoken/kenkohoken/kyuhu/syussanichijikin.html
-    note: ガイドブックには国民健康保険の案内が無く、区の公式ページから転記。出産育児一時金の申請は区役所2階の国民健康保険係の窓口へ直接持参
+    note: 出産育児一時金は、直接支払制度なら出産する医療機関で申し込む。区に請求するときは、区役所2階の国民健康保険係の窓口に持っていくか郵送する
     source_url: https://www.city.chiyoda.lg.jp/koho/kurashi/hoken/kenkohoken/kyuhu/syussanichijikin.html
-    verified_at: 2026-09-25
+    verified_at: 2026-12-10
   - id: chiyoda.c_kodomo_sodan
     name: 児童・家庭支援センター 子ども相談窓口（区役所2階）
-    topics: 妊娠・出産・子育ての不安や困りごと、どこに相談していいか分からないこと。子育てコーディネーターによる子育て支援サービスの案内
+    topics: 妊娠・出産・子育ての相談。ままぱぱ面談を区役所で受けるときの窓口
     phone: "03-5211-4116"
-    hours: 平日 9:00〜17:00（祝日・年末年始を除く。来所は事前に電話で予約）
     address: 千代田区九段南1-2-1 千代田区役所2階
     url: https://www.city.chiyoda.lg.jp/koho/kosodate/kosodate/guidebook.html
-    note: 子どもと家庭に関わる総合相談は子ども家庭相談係 03-5298-5521。24時間相談電話「千代田っこホットライン」03-3256-8150（24時間365日。夜間・休日は委託事業者が応対し、継続相談はできない）
-    source_url: https://www.city.chiyoda.lg.jp/documents/1250/guidebook2026.pdf#page=14
-    verified_at: 2026-09-25
+    note: 千代田区のコールセンター 03-3264-3910（年中無休、8:00〜21:00）でも案内を受けられる
+    source_url: https://www.city.chiyoda.lg.jp/koho/kosodate/kosodate/guidebook.html
+    verified_at: 2026-12-10
 
 steps:
   - id: chiyoda.s03
@@ -133,7 +132,7 @@ steps:
     phase: notification
     sort_order: 30
     title: 妊娠届を出し、母子健康手帳と「母と子の保健バッグ」を受け取る
-    detail: 窓口は、保健サービス課（千代田保健所6階）、総合窓口課（区役所2階）、各出張所。持ち物は、本人確認書類（顔写真つきなら1点、顔写真なしなら2点）、個人番号（マイナンバー）が確認できる書類、診察券など診断を受けた医療機関の名前と所在地がわかるもの、妊婦本人が記入した「妊婦さんへのアンケート」。医療機関の証明書はいらない。マイナポータルの「ぴったりサービス」で電子申請もできるが、その場合も申請の翌日以降10日以内に窓口へ行って受け取る（郵送はしていない）。保健所で届け出ると、その場で「ままぱぱ面談」を受けられる。問い合わせ 03-6256-8477。母と子の保健バッグには、出生通知票（はがき）、妊婦健康診査・妊婦超音波検査・子宮頸がん検診・新生児聴覚検査・産婦健康診査・1か月児健康診査の各受診票、RSウイルスワクチン接種予診票などが入っている（2026 子育て応援ガイドブック）。
+    detail: 窓口は、保健サービス課（千代田保健所6階）、総合窓口課（区役所2階）、各出張所。持ち物は、本人確認書類（顔写真つきなら1点、顔写真なしなら2点）、個人番号（マイナンバー）が確認できる書類、診察券など診断を受けた医療機関の名前と所在地がわかるもの、妊婦本人が記入した「妊婦さんへのアンケート」。医療機関の証明書はいらない。マイナポータルの「ぴったりサービス」で電子申請もできるが、その場合も申請の翌日以降10日以内に窓口へ行って受け取る（郵送はしていない）。保健所で届け出ると、その場で「ままぱぱ面談」を受けられる。問い合わせ 03-6256-8477。
     trigger_document_id: jp.heartbeat_confirmed
     produces_document_id: chiyoda.hoken_bag
     channel: 千代田保健所6階 保健サービス課 / 区役所2階 総合窓口課 / 各出張所（電子申請のあと来庁）
@@ -143,14 +142,27 @@ steps:
     apply_from_offset_days: 0
     apply_from_note: "心拍を確認した日から（医療機関で妊娠が確認されたら、なるべく早く）"
     contact_id: chiyoda.c_hoken_service
+    apply_guide:
+      submit_to: 千代田保健所6階 保健サービス課、区役所2階 総合窓口課、各出張所の窓口
+      online_url: "https://app.oss.myna.go.jp/Application/procdetail/initGet?kc9XUt9I8/CU41afS8P1OZdgBzPfxzWFQuIqHzoRGlFoonC5Gc7SjBsLAOAwV8d5BgxJhWt2uZ8+Ft6xSgH1XTf7nRh9IinUPSG26S9M1xDOkdha2d3xkKMBrVwrpmPdf8u5Q2G9XkOtGe1Go/+O0w=="
+      by_mail: false
+      documents:
+        - {name: 本人確認書類（顔写真つきなら1点、顔写真なしなら2点）, from: self}
+        - {name: 個人番号（マイナンバー）が確認できる書類, from: self}
+        - {name: 診察券など、診断を受けた医療機関がわかるもの, from: self, note: 医療機関の証明書はいらない}
+        - {name: 妊婦さんへのアンケート, from: download, note: 妊婦本人が記入して届出のときに持っていく}
+      form:
+        from: window
+        note: 妊娠届出書は窓口で書く。電子申請をした場合も、翌日以降10日以内に本人確認書類を持って窓口へ行く
+      how_to: 窓口で妊娠届を出すと、母子健康手帳と「母と子の保健バッグ」を受け取れる。母子健康手帳の郵送はしていない。保健所で出すと、その場でままぱぱ面談も受けられる。
     source_url: https://www.city.chiyoda.lg.jp/koho/kosodate/kosodate/ninshin/boshitecho.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: chiyoda.s03b
     phase: pregnancy
     sort_order: 35
     title: ままぱぱ面談（妊婦の全数面談）を受ける
-    detail: 区内に住民登録があり、妊娠届を出した妊婦が対象。場所は千代田保健所6階の保健サービス課か、区役所2階の児童・家庭支援センター子ども相談窓口（区役所では保健所とオンラインで面談）。区役所か保健所で妊娠届を出した人は、その場で受けられる。出張所で出した人は、後日、面談場所へ行く。受付は平日の午前9時〜12時と午後1時〜4時15分。保健所は予約制で土曜日もあり、予約は千代田区ポータルサイトか電話 03-5211-8175。持ち物は母子健康手帳。初回の面談を受けると「こども商品券1万円」を受け取れる。このとき妊婦支援給付金（1回目）の申請のしかたも案内される。平日は予約不要だが、ゆっくり相談したい場合は予約を取る（2026 子育て応援ガイドブック）。
+    detail: 区内に住民登録があり、妊娠届を出した妊婦が対象。場所は千代田保健所6階の保健サービス課か、区役所2階の児童・家庭支援センター子ども相談窓口（区役所では保健所とオンラインで面談）。区役所か保健所で妊娠届を出した人は、その場で受けられる。出張所で出した人は、後日、面談場所へ行く。受付は平日の午前9時〜12時と午後1時〜4時15分。保健所は予約制で土曜日もあり、予約は千代田区ポータルサイトか電話 03-5211-8175。持ち物は母子健康手帳。初回の面談を受けると「こども商品券1万円」を受け取れる。このとき妊婦支援給付金（1回目）の申請のしかたも案内される。
     trigger_document_id: chiyoda.hoken_bag
     produces_document_id: chiyoda.shien_kyufu_annai_1
     channel: 千代田保健所6階 保健サービス課 / 区役所2階 児童・家庭支援センター
@@ -160,8 +172,15 @@ steps:
     apply_from_offset_days: 0
     apply_from_note: "母子健康手帳を受け取ってから（妊娠中）"
     contact_id: chiyoda.c_hoken_sodan
+    apply_guide:
+      submit_to: 千代田保健所6階 保健サービス課、または区役所2階 児童・家庭支援センター 子ども相談窓口（保健所とオンラインで面談）
+      online_url: https://www.portal.city.chiyoda.lg.jp/ctz/appMngDef/a042w000011GZohAAG/am000000034
+      documents:
+        - {name: 母子健康手帳, from: ward, note: 妊娠届を出すときに受け取る}
+      form: {from: none}
+      how_to: 千代田区ポータルサイトか電話 03-5211-8175 で予約する。受付は平日 9:00〜12:00 と 13:00〜16:15。保健所では土曜も予約制で受けられる。初回の面談を受けると、こども商品券1万円がもらえる。
     source_url: https://www.city.chiyoda.lg.jp/koho/kosodate/kosodate/ninshin/chiyomama.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: chiyoda.s05
     overrides_step_id: jp.s05
@@ -176,14 +195,19 @@ steps:
     apply_from_offset_days: 0
     apply_from_note: "心拍を確認した日から（区の面接・面談のあと）"
     contact_id: chiyoda.c_hoken_sodan
+    apply_guide:
+      submit_to: 申請のしかたは、ままぱぱ面談のときに案内される
+      documents:
+        - {name: 母子健康手帳, from: ward, note: 妊娠届を出したあとに添える（流産・死産・人工妊娠中絶で電子申請するとき）}
+      how_to: ままぱぱ面談で案内を受けて申請する。本人名義の口座に、申請から2か月ほどで振り込まれる。流産・死産・人工妊娠中絶の場合は区の電子申請フォームから申請する。
     source_url: https://www.city.chiyoda.lg.jp/koho/kosodate/kosodate/ninshin/ninpu-shienkyufu.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: chiyoda.s05c
     phase: pregnancy
     sort_order: 57
     title: 保健所の歯科健診を受ける（無料）
-    detail: 千代田区に住む妊娠中の人と、出産後1年未満の人が対象。場所は千代田保健所4階「歯とお口の相談室」（九段北1-2-14）。費用は無料。実施日は決まっていて（平日の午後や土曜の午前など）、千代田区ポータルサイトか電話 03-5211-8178 で予約する。持ち物は母子健康手帳。
+    detail: 千代田区に住む妊娠中の人と、出産後1年未満の人が対象。場所は千代田保健所4階「歯とお口の相談室」（九段北1-2-14）。費用は無料。実施日は決まっていて（水曜・木曜・土曜の午前または午後）、千代田区ポータルサイトか電話 03-5211-8178 で予約する。持ち物は母子健康手帳。
     trigger_document_id: chiyoda.hoken_bag
     channel: 千代田保健所4階 歯とお口の相談室（予約制）
     action_url: https://www.city.chiyoda.lg.jp/koho/kosodate/kosodate/ninshin/shikakenshin.html
@@ -192,8 +216,14 @@ steps:
     apply_from_offset_days: 0
     apply_from_note: "母子健康手帳を受け取ってから（妊娠中）"
     contact_id: chiyoda.c_hoken_service
+    apply_guide:
+      submit_to: 千代田保健所4階 歯とお口の相談室
+      documents:
+        - {name: 母子健康手帳, from: ward}
+      form: {from: none}
+      how_to: 千代田区ポータルサイトか電話 03-5211-8178 で予約する。費用は無料。
     source_url: https://www.city.chiyoda.lg.jp/koho/kosodate/kosodate/ninshin/shikakenshin.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: chiyoda.s06d
     phase: pregnancy
@@ -208,14 +238,26 @@ steps:
     apply_from_offset_days: -182
     apply_from_note: "出産予定日の6か月前から"
     contact_id: chiyoda.c_kokuho
+    apply_guide:
+      eligibility: [insurance_national]
+      submit_to: 区役所本庁舎2階 国民健康保険窓口（保険年金課 国民健康保険係）
+      by_mail: true
+      documents:
+        - {name: 顔写真つきの本人確認書類（郵送のときはコピー）, from: self}
+        - {name: 母子健康手帳（郵送のときは、表紙と出産日または予定日のページのコピー）, from: ward}
+      form:
+        from: download
+        url: https://www.city.chiyoda.lg.jp/documents/30920/todokedesho.pdf
+        note: 産前産後期間に係る保険料減額届出書（郵送のとき）
+      how_to: 出産予定日の6か月前から届け出できる。窓口は母子健康手帳と本人確認書類を持っていく。郵送もできる。
     source_url: https://www.city.chiyoda.lg.jp/koho/kurashi/hoken/kenkohoken/hokenryo-menjo.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: chiyoda.s08c
     phase: birth
     sort_order: 71
     title: 新生児聴覚検査を受ける
-    detail: 赤ちゃんの耳のきこえの検査。都内の指定医療機関に「新生児聴覚検査受診票」を出して受けると、費用の一部が助成される（助成の上限額は区のページに記載なし）。対象は、受診日に住民登録がある、生後50日に達する日までの赤ちゃん。対象の検査方法は自動ABRとOAE。里帰りなどで都外で受けたときは、いったん全額を払い、あとで申請すると払い戻される（上限あり）。
+    detail: 赤ちゃんの耳のきこえの検査。都内の指定医療機関に「新生児聴覚検査受診票」を出して受けると、費用の一部が助成される。対象は、受診日に住民登録がある、生後50日に達する日までの赤ちゃん。対象の検査方法は自動ABRとOAE。助成の上限額は区のページに記載なし。里帰りなどで都外で受けて受診票が使えなかったときは、いったん全額を払い、あとで申請すると払い戻される（令和8年度の上限は3,000円。子どもの1歳の誕生日の前日までに、千代田区ポータルサイトの電子申請。未使用の受診票、領収書と診療明細書、母子健康手帳の表紙と検査結果のページが要る）。
     trigger_document_id: chiyoda.shinseiji_choukaku_ticket
     channel: 医療機関
     deadline_base: birth_date
@@ -225,14 +267,23 @@ steps:
     apply_from_offset_days: 0
     apply_from_note: "生まれた日から（原則は出産で入院しているあいだ）"
     contact_id: chiyoda.c_hoken_sodan
+    apply_guide:
+      submit_to: 都内の指定医療機関（受診票を出す）。里帰りで都外で受けたときは千代田区ポータルサイトで電子申請
+      online_url: https://www.portal.city.chiyoda.lg.jp/ctz/appMngDef/a04RA00001GrODlYAN/am000001365
+      documents:
+        - {name: 新生児聴覚検査受診票, from: ward, note: 妊娠届を出すときに配られる。都外で受けるときは未使用のものを申請に添える}
+        - {name: 医療機関の領収書と診療明細書, from: hospital, note: 都外で受けたときだけ}
+        - {name: 母子健康手帳の表紙と検査結果のページ, from: ward, note: 都外で受けたときだけ}
+      form: {from: none}
+      how_to: 都内なら受診票を出して受ける。都外で受けたときは、いったん全額を払い、子どもの1歳の誕生日の前日までに電子申請する（上限3,000円）。
     source_url: https://www.city.chiyoda.lg.jp/koho/kosodate/kosodate/kenko/chokaku.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: chiyoda.s07b
     phase: postpartum
     sort_order: 72
     title: 千代田区の出産費用助成（最大31万円）を申請する
-    detail: 出産費用の実費から出産育児一時金を引いた自己負担分が助成される（1度の出産につき最大31万円。双子以上でも最大31万円）。健康保険の付加給付、高額療養費、東京都の無痛分娩費用助成などを受けたときは、その額も実費から引かれる。交通費などは対象外。窓口は区役所2階の子育て推進課、千代田保健所6階の保健サービス課、各出張所。郵送（子育て推進課あて）と千代田区ポータルサイトでも申請できる。必要なものは、申請書、領収書・明細書、出産した人の健康保険がわかる書類、出産育児一時金を受け取ったことがわかる書類（直接支払制度の利用明細書など）。区外へ引っ越す人は、必ず引っ越す前に申請する。問い合わせ 03-5211-4230（子育て推進課手当・医療係）。ガイドブックでは、必要書類として産科機関の領収書、申請者の金融機関情報、出産育児一時金を受け取ったことが分かる書類、出産した人の健康保険情報が分かるものを挙げている（2026 子育て応援ガイドブック）。
+    detail: 出産費用の実費から出産育児一時金を引いた自己負担分が助成される（1度の出産につき最大31万円。双子以上でも最大31万円）。健康保険の付加給付、高額療養費、東京都の無痛分娩費用助成などを受けたときは、その額も実費から引かれる。窓口は区役所2階の子育て推進課、千代田保健所6階の保健サービス課、各出張所。郵送（子育て推進課あて）と千代田区ポータルサイトでも申請できる。必要なものは、申請書、領収書・明細書、出産した人の健康保険がわかる書類、出産育児一時金を受け取ったことがわかる書類（直接支払制度の利用明細書など）。区外へ引っ越す人は、必ず引っ越す前に申請する。問い合わせ 03-5211-4230（子育て推進課手当・医療係）。
     trigger_document_id: jp.hospital_receipt
     channel: 窓口 / 郵送 / オンライン（千代田区ポータルサイト）
     action_url: https://www.city.chiyoda.lg.jp/koho/kosodate/teate/shussanhiyojosei.html
@@ -244,8 +295,22 @@ steps:
     apply_from_offset_days: 0
     apply_from_note: "出産した日から"
     contact_id: chiyoda.c_teate
+    apply_guide:
+      eligibility: [insurance_any]
+      submit_to: 区役所2階 子育て推進課、千代田保健所6階 保健サービス課、区内各出張所の窓口
+      online_url: "https://chiyoda-portal.my.site.com/ctz/searchResult?freeWord=%E5%87%BA%E7%94%A3%E8%B2%BB%E7%94%A8%E5%8A%A9%E6%88%90"
+      by_mail: true
+      documents:
+        - {name: 出産費用を払ったことがわかる領収書・明細書, from: hospital}
+        - {name: 健康保険の加入情報がわかる書類（資格確認書の写し、マイナポータルの資格情報画面の印刷など）, from: insurer}
+        - {name: 出産育児一時金を受け取ったことがわかる書類（直接支払制度利用明細書など）, from: hospital}
+      form:
+        from: download
+        url: https://www.city.chiyoda.lg.jp/documents/32834/shinseisho_1.pdf
+        note: 出産費用助成金交付申請書。Excel版もある
+      how_to: 窓口・郵送（子育て推進課あて）・千代田区ポータルサイトのどれかで申請する。引っ越すときは、必ず引っ越す前に申請する。
     source_url: https://www.city.chiyoda.lg.jp/koho/kosodate/teate/shussanhiyojosei.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: chiyoda.s07c
     phase: postpartum
@@ -263,14 +328,23 @@ steps:
     apply_from_note: "出産した日から"
     contact_id: chiyoda.c_hoken_service
     requires: satogaeri
+    apply_guide:
+      eligibility: [satogaeri]
+      submit_to: 千代田区ポータルサイトの電子申請。窓口・郵送は千代田保健所 03-6256-8477 に連絡
+      documents:
+        - {name: 使っていない妊婦健康診査・超音波検査・子宮頸がん検診の受診票, from: ward}
+        - {name: 領収書と診療明細書, from: hospital, note: 診察日が母子健康手帳の記載と一致していること}
+        - {name: 母子健康手帳の表紙と「妊娠中の経過」のページ, from: ward}
+      form: {from: online}
+      how_to: 受診した分をまとめて1回で申請する。書類は撮影した画像を添付する。入金まで2〜3か月。
     source_url: https://www.city.chiyoda.lg.jp/koho/kosodate/kosodate/ninshin/josanjo.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: chiyoda.s07d
     phase: postpartum
     sort_order: 78
     title: 「出生通知票（はがき）」を送り、乳児家庭訪問（赤ちゃん訪問）を受ける
-    detail: 保健師などが家に来て、赤ちゃんの発育や健康状態を確かめ、育児の相談にのってくれる。対象は生後4か月までのすべての赤ちゃん（里帰り出産の人は相談する）。母子健康手帳にとじ込まれている「出生通知票（はがき）」を千代田保健所に送って申し込む。妊婦支援給付金（2回目）の申請のしかたは、この訪問のときに案内される。問い合わせ 03-5211-8175（保健サービス課保健相談係）。出生通知票（はがき）は千代田区ポータルサイトからも出せる。訪問では保健師などが体重測定や発育状態の確認、育児に関する情報提供を行う（2026 子育て応援ガイドブック）。
+    detail: 保健師などが家に来て、赤ちゃんの発育や健康状態を確かめ、育児の相談にのってくれる。対象は生後4か月までのすべての赤ちゃん（里帰り出産の人は相談する）。母子健康手帳にとじ込まれている「出生通知票（はがき）」を千代田保健所に送って申し込む。妊婦支援給付金（2回目）の申請のしかたは、この訪問のときに案内される。問い合わせ 03-5211-8175（保健サービス課保健相談係）。出生通知票（はがき）の代わりに、千代田区ポータルサイトのフォームからも申し込める。 訪問では、保健師などが赤ちゃんの発育や健康状態を確かめ、千代田区の母子保健サービスを紹介する。
     trigger_document_id: chiyoda.hoken_bag
     produces_document_id: chiyoda.akachan_homon_annai
     channel: 郵送（出生通知票のはがき）
@@ -280,8 +354,15 @@ steps:
     apply_from_offset_days: 0
     apply_from_note: "出産した日から（なるべく早く）"
     contact_id: chiyoda.c_hoken_sodan
+    apply_guide:
+      submit_to: 千代田保健所 保健サービス課 保健相談係
+      online_url: https://www.portal.city.chiyoda.lg.jp/ctz/appMngDef/a042w000011GZoVAAW/am000000022
+      by_mail: true
+      documents:
+        - {name: 出生通知票（はがき）, from: ward, note: 母子健康手帳にとじ込まれている}
+      how_to: 出生通知票（はがき）を千代田保健所に送るか、千代田区ポータルサイトのフォームから申し込む。転入してきた人は電話で申し込む。
     source_url: https://www.city.chiyoda.lg.jp/koho/kosodate/kosodate/kenko/homonshido.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: chiyoda.s08
     overrides_step_id: jp.s08
@@ -291,13 +372,16 @@ steps:
     detail: 申請日に千代田区に住民登録があり、出産日が令和7年4月1日以降で、千代田区で妊婦給付認定を受け、妊娠している子どもの数を区に届け出た人が対象。ほかの自治体で2回目を受け取った人は対象外。申請のしかたは、乳児家庭訪問のときに案内される。本人名義の口座に振り込まれ、申請から振込まで2か月ほどかかる。問い合わせ 03-6380-8552（保健サービス課母子保健係）。
     trigger_document_id: chiyoda.akachan_homon_annai
     channel: 乳児家庭訪問のときの案内に沿って申請
-    deadline_note: 申請期限は区のページに記載なし（訪問のときに確認する）
+    deadline_note: 申請期限は区のページに記載なし（訪問のときに案内を確認する）
     apply_from_base: birth_date
     apply_from_offset_days: 0
     apply_from_note: "出産後、区の訪問のあと"
     contact_id: chiyoda.c_hoken_sodan
+    apply_guide:
+      submit_to: 申請のしかたは、乳児家庭訪問のときに案内される
+      how_to: 訪問で案内を受けて申請する。本人名義の口座に、申請から2か月ほどで振り込まれる。
     source_url: https://www.city.chiyoda.lg.jp/koho/kosodate/kosodate/ninshin/ninpu-shienkyufu.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: chiyoda.s08b
     phase: postpartum
@@ -311,8 +395,14 @@ steps:
     apply_from_offset_days: 0
     apply_from_note: "出産した日から（1回目は産後2週間ごろ）"
     contact_id: chiyoda.c_hoken_sodan
+    apply_guide:
+      submit_to: 都内の指定医療機関・一部の助産所（受診票を出す）
+      documents:
+        - {name: 産婦健康診査受診票, from: ward, note: 令和8年4月1日以降に妊娠届を出した人は妊婦健診の受診票と一緒に受け取る}
+      form: {from: none}
+      how_to: 令和8年10月1日以降の受診から、受診票を出して2回まで助成される。
     source_url: https://www.city.chiyoda.lg.jp/koho/kosodate/kosodate/ninshin/sampu-kenshin.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: chiyoda.s08d
     phase: postpartum
@@ -328,8 +418,14 @@ steps:
     apply_from_offset_days: 28
     apply_from_note: "生後28日から"
     contact_id: chiyoda.c_hoken_sodan
+    apply_guide:
+      submit_to: 都内の指定医療機関（受診票を出す）
+      documents:
+        - {name: 1か月児健康診査受診票, from: ward, note: 令和8年4月1日以降に妊娠届を出した人は妊婦健診の受診票と一緒に受け取る}
+      form: {from: none}
+      how_to: 令和8年10月1日以降の受診から、受診票を出して1回分が助成される。
     source_url: https://www.city.chiyoda.lg.jp/koho/kosodate/kosodate/kenko/kenko1.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
 subsidies:
   - id: chiyoda.shien_kyufu_1
@@ -341,9 +437,14 @@ subsidies:
     apply_via: ままぱぱ面談のときに申請方法が案内される。問い合わせ 03-6380-8552（千代田保健所保健サービス課母子保健係）
     apply_from_base: confirmation_date
     apply_from_offset_days: 0
-    apply_from_note: "1回目は心拍確認後の面接・面談のあと、2回目は出産後の訪問・案内のあと"
+    apply_from_note: "心拍確認後、ままぱぱ面談のあと"
+    apply_guide:
+      submit_to: 申請のしかたは、ままぱぱ面談のときに案内される
+      documents:
+        - {name: 母子健康手帳, from: ward, note: 流産・死産・人工妊娠中絶の申請で、妊娠届を出したあとの人が添える}
+      how_to: 面談で案内を受けて申請する。流産・死産・人工妊娠中絶の場合は、医師が確認した日から2年までに区の電子申請フォームから申請する。
     source_url: https://www.city.chiyoda.lg.jp/koho/kosodate/kosodate/ninshin/ninpu-shienkyufu.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: chiyoda.shien_kyufu_2
     name: 妊婦支援給付金（2回目）
@@ -352,11 +453,14 @@ subsidies:
     amount_note: 現金5万円×妊娠している子どもの数。本人名義の口座に振り込まれる。
     conditions: 申請日に千代田区に住民登録があること。出産日が令和7年4月1日以降であること。千代田区で妊婦給付認定を受け、妊娠している子どもの数を届け出ていること。2回目の給付金を（ほかの自治体も含めて）受け取っていないこと。
     apply_via: 乳児家庭訪問のときに申請方法が案内される。問い合わせ 03-6380-8552（千代田保健所保健サービス課母子保健係）
-    apply_from_base: confirmation_date
+    apply_from_base: birth_date
     apply_from_offset_days: 0
-    apply_from_note: "1回目は心拍確認後の面接・面談のあと、2回目は出産後の訪問・案内のあと"
+    apply_from_note: "出産後、区の訪問・案内のあと"
+    apply_guide:
+      submit_to: 申請のしかたは、乳児家庭訪問のときに案内される
+      how_to: 訪問で案内を受けて申請する。本人名義の口座に、申請から2か月ほどで振り込まれる。
     source_url: https://www.city.chiyoda.lg.jp/koho/kosodate/kosodate/ninshin/ninpu-shienkyufu.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: chiyoda.shussanhi
     name: 千代田区 出産費用助成（区独自制度）
@@ -375,8 +479,20 @@ subsidies:
     apply_from_note: "出産した日から"
     apply_guide:
       eligibility: [insurance_any]
+      submit_to: 区役所2階 子育て推進課、千代田保健所6階 保健サービス課、区内各出張所の窓口
+      online_url: "https://chiyoda-portal.my.site.com/ctz/searchResult?freeWord=%E5%87%BA%E7%94%A3%E8%B2%BB%E7%94%A8%E5%8A%A9%E6%88%90"
+      by_mail: true
+      documents:
+        - {name: 出産費用を払ったことがわかる領収書・明細書, from: hospital}
+        - {name: 健康保険の加入情報がわかる書類（資格確認書の写し、マイナポータルの資格情報画面の印刷など）, from: insurer}
+        - {name: 出産育児一時金を受け取ったことがわかる書類（直接支払制度利用明細書など）, from: hospital}
+      form:
+        from: download
+        url: https://www.city.chiyoda.lg.jp/documents/32834/shinseisho_1.pdf
+        note: 出産費用助成金交付申請書。Excel版もある
+      how_to: 窓口・郵送（子育て推進課あて）・千代田区ポータルサイトのどれかで申請する。引っ越すときは、必ず引っ越す前に申請する。
     source_url: https://www.city.chiyoda.lg.jp/koho/kosodate/teate/shussanhiyojosei.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: chiyoda.kouketsuatsu
     name: 妊娠高血圧症候群等の医療費助成
@@ -385,5 +501,11 @@ subsidies:
     conditions: 千代田区に住所があり、妊娠高血圧症候群と関連疾患・糖尿病と妊娠糖尿病・貧血・産科出血・心疾患（認定基準あり）で入院する人。前年の総所得税額が30,000円以下の世帯の人、または入院見込み期間が26日以上の人。生活保護を受けている人は対象外。
     apply_via: 千代田保健所。入院前か入院中に申請する。退院後は、退院日から3か月以内に遅延理由書などを添えて申請する。問い合わせ 03-6256-8477
     apply_from_note: "入院治療を受けたあと（区のページで手続きを確認）"
+    apply_guide:
+      submit_to: 千代田保健所（保健サービス課 保健サービス係）
+      documents:
+        - {name: 診断書・世帯調書・所得税額の証明書類・健康保険の確認書類など, from: self, note: 必要な書類は保健所で確認する}
+      form: {from: window, note: 指定の用紙は千代田保健所でもらう}
+      how_to: 入院前か入院中に申請する。退院後は、退院日から3か月以内に遅延理由書などを添えて申請する。
     source_url: https://www.city.chiyoda.lg.jp/koho/kosodate/kosodate/ninshin/koketsuatsu.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10

@@ -26,7 +26,7 @@ const field = "field";
 /** 名前の並べ方。日本語は今までどおりの区切り（「、」など）、中国語は「、」、ほかは「, 」（訳の辞書は、日本語の文字を含む文だけを扱うので、区切りは言語で決める） */
 const joinIn = (lang: Lang, items: string[], jaSep = "、") => items.join(lang === "ja" ? jaSep : lang === "zh" ? "、" : ", ");
 /** 対象地域の名前（data/service-area.yaml の label）。訳して出すための表（無い名前はそのまま t に渡す） */
-const AREA_LABEL: Record<string, string> = { 東京23区: tk("東京23区") };
+const AREA_LABEL: Record<string, string> = { 東京23区: tk("東京23区"), 東京23区と横浜市: tk("東京23区と横浜市") };
 
 /** 入力の5段階（東京アプリの本人確認の流れの型: 1画面に1つ、番号つきの進み具合、最後に確認） */
 const STEPS = [

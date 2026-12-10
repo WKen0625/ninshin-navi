@@ -10,7 +10,7 @@ facilities:
     name: "Famille Maternity Hospital Edogawa (Giekai Medical Corporation)"
     address: "8-15-3 Ichinoe, Edogawa-ku, Tokyo"
     facility_type: "Clinic with beds"
-    booking_policy: "If your pregnancy test is positive, apply through the \"dedicated web booking for people who think they may be pregnant\" and visit the outpatient clinic. If you are giving birth in your home town, apply through the same web booking, and return home by 34 weeks."
+    booking_policy: "People visiting for the first time after learning they are pregnant book through the \"dedicated Web booking for people who think they may be pregnant\" or by phone (during consultation hours) and then visit. The status of birth bookings (such as months for which bookings have closed) appears in the official website's notices. The timing of accepting births in your home town (up to which week) is not on the official website, so check by phone (03-3656-5750)."
     costs.0.period: "April 2025 – September 2025"
   bn-11212:
     name: "Saegusa Obstetrics and Gynecology Clinic (Seiikukai Medical Corporation)"

@@ -1,151 +1,225 @@
 # English translation of data/i18n/ja/municipalities/13116.yaml (AI translation)
 region:
   "13116":
-    name: "Toshima City"
+    name: Toshima City
 documents:
   toshima.hoken_bag:
-    name: "Mother and Child Health Bag (Toshima City; a bag received together with the Maternal and Child Health Handbook)"
-    description: "Given to people who file the pregnancy notification. Contains prenatal check-up vouchers (14), prenatal ultrasound exam vouchers (4), a cervical cancer screening voucher, newborn hearing test vouchers (one per child), a prenatal and postpartum dental check-up voucher, postpartum check-up vouchers (2), a one-month check-up voucher for the baby, a notice about congenital metabolic disorder screening, notices about mothers' classes and similar, and the birth notice card (a postcard for the baby visit). It cannot be received by mail."
+    name: Mother and Child Health Bag (Toshima City; a bag received together with the Maternal and Child Health Handbook)
+    description: "Given to people who file the pregnancy notification. Contents: prenatal check-up vouchers (14), prenatal ultrasound vouchers (4), cervical cancer screening voucher, newborn hearing test vouchers (one per baby), dental check-up voucher for pregnant and postpartum women, postpartum check-up vouchers (2), one-month check-up voucher for the baby, notice about the congenital metabolic disorder test, notices about classes for mothers and similar, and the birth notice card (postcard for the newborn home visit). If it is hard to come in person, consult the responsible counter in advance and you can receive it by mail."
   toshima.kenshin_ticket:
-    name: "Prenatal check-up vouchers, prenatal ultrasound exam vouchers and cervical cancer screening vouchers (Toshima City)"
-    description: "14 prenatal check-ups (1 for the 1st, 13 for the 2nd and later), 4 ultrasound exams, and 1 cervical cancer screening. They can be used at contracted medical institutions in Tokyo and similar places. They subsidize up to a set amount, and depending on the tests you may pay part yourself. The visit to confirm the pregnancy, check-ups before the pregnancy notification, and care covered by health insurance are not eligible. In principle, they cannot be reissued."
+    name: Prenatal check-up vouchers, prenatal ultrasound exam vouchers and cervical cancer screening vouchers (Toshima City)
+    description: "Vouchers for 14 prenatal check-ups (1 for the first check-up, 13 for the second and later), 4 ultrasound vouchers, and 1 cervical cancer screening voucher. They can be used at contracted medical institutions in Tokyo and similar. They subsidize costs up to a set amount, so you may pay some yourself depending on the hospital's rules and the tests. Not covered: the examination to confirm pregnancy, check-ups before the pregnancy notification, and care covered by health insurance. In principle, they cannot be reissued."
   toshima.shinseiji_choukaku_ticket:
-    name: "Newborn hearing test voucher (Toshima City)"
-    description: "Given together with the prenatal check-up vouchers when you file the pregnancy notification. Part of the test cost is subsidized."
+    name: Newborn hearing test voucher (Toshima City)
+    description: Given together with the prenatal check-up vouchers when you file the pregnancy notification. Part of the test cost is subsidized.
   toshima.shika_kenshin_ticket:
-    name: "Prenatal and postpartum dental check-up voucher (Toshima City)"
-    description: "Given together with the Mother and Child Health Bag. Can be used at medical institutions in the ward that offer prenatal and postpartum dental check-ups."
+    name: Prenatal and postpartum dental check-up voucher (Toshima City)
+    description: Given together with the Mother and Child Health Bag. Can be used at medical institutions in the ward that offer prenatal and postpartum dental check-ups.
   toshima.sanpu_kenshin_ticket:
-    name: "Postpartum check-up vouchers (Toshima City; voucher shared across Tokyo)"
-    description: "Enclosed in the \"Mother and Child Health Bag\" if you received the Maternal and Child Health Handbook on or after April 1, Reiwa 8 (2026). For people who received it earlier and are likely to have check-ups on or after October 1, Reiwa 8 (2026), they are mailed in early July. They cannot be used up to September 30, Reiwa 8 (2026). They cannot be reissued if lost."
+    name: Postpartum check-up vouchers (Toshima City; voucher shared across Tokyo)
+    description: "Can be used from October 1, Reiwa 8 (2026). If you received your Maternal and Child Health Handbook on or after April 1, Reiwa 8 (2026), it is enclosed in the Mother and Child Health Bag. Those who received it earlier and are likely to have a check-up in October or later were sent one by mail in early July. It cannot be reissued if lost."
   toshima.ikkagetsuji_kenshin_ticket:
-    name: "One-month check-up voucher for the baby (Toshima City; voucher shared across Tokyo)"
-    description: "Enclosed in the \"Mother and Child Health Bag\" if you received the Maternal and Child Health Handbook on or after April 1, Reiwa 8 (2026). For people who received it earlier and are likely to have check-ups on or after October 1, Reiwa 8 (2026), they are mailed in early July. They cannot be used up to September 30, Reiwa 8 (2026). They cannot be reissued if lost."
+    name: One-month check-up voucher for the baby (Toshima City; voucher shared across Tokyo)
+    description: "Can be used from October 1, Reiwa 8 (2026). If you received your Maternal and Child Health Handbook on or after April 1, Reiwa 8 (2026), it is enclosed in the Mother and Child Health Bag. Those who received it earlier and are likely to have a check-up in October or later were sent one by mail in early July. If it does not arrive, contact the office. It cannot be reissued if lost."
   toshima.shien_kyufu_annai_1:
-    name: "Pregnancy Support Benefit guide (1st payment; received at the Yurikago interview; with QR code)"
-    description: "After the pregnancy notification, you apply online from the QR code introduced at the Yurikago interview."
+    name: Pregnancy Support Benefit guide (1st payment; received at the Yurikago interview; with QR code)
+    description: After the pregnancy notification, you apply online from the QR code introduced at the Yurikago interview.
   toshima.akachan_homon_annai:
-    name: "Pregnancy Support Benefit guide (2nd payment; received at the newborn home visit; with QR code)"
-    description: "You apply online (report the number of fetuses) from the QR code introduced at the newborn home visit."
+    name: Pregnancy Support Benefit guide (2nd payment; received at the newborn home visit; with QR code)
+    description: You apply online (report the number of fetuses) from the QR code introduced at the newborn home visit.
 contacts:
   toshima.c_hoken:
-    name: "Toshima City Public Health Center, Health Promotion Division, Administration and Program Group (2nd floor, General Counter)"
-    topics: "Pregnancy notification, Maternal and Child Health Handbook, Mother and Child Health Bag, prenatal check-up vouchers, newborn hearing test, subsidy for check-ups had outside Tokyo when giving birth in your home town and similar cases, Pregnancy Support Benefit, medical cost subsidy for pregnancy-induced hypertension and similar conditions, baby visit postcard (birth notice card)"
-    hours: "Weekdays 8:30-17:00 (except national holidays and the year-end and New Year holidays)"
-    address: "2nd floor, Toshima City Public Health Center, 2-1-1 Minamiikebukuro, Toshima-ku, Tokyo (the division's office is on the 3rd floor)"
-    note: "The covered areas are Komagome, Sugamo, Nishisugamo, Kitaotsuka, Minamiotsuka, Ikebukuro, Kamiikebukuro, Higashiikebukuro, Nishiikebukuro, Minamiikebukuro, Ikebukurohoncho, Zoshigaya, Takada and Mejiro (Nagasaki, Minaminagasaki, Chihaya, Kanamecho, Takamatsu and Senkawa are covered by the Nagasaki Health Consultation Center). For the Yurikago interview, postpartum care, newborn home visits and similar, call the Maternal and Child Continuing Support Group 03-6311-6842. For phone or in-person consultations during pregnancy and after birth (public health nurses and midwives), call the Health Guidance Group 03-3987-4174; for nutrition consultation, 03-3987-4361. You can also file the pregnancy notification at the Eastern Resident Office 03-3915-9961 and the Western Resident Office 03-4566-4021"
+    name: Toshima City Public Health Center, Health Promotion Division, Administration and Program Group (2nd floor, General Counter)
+    topics: Pregnancy notification, Maternal and Child Health Handbook, Mother and Child Health Bag, prenatal check-up vouchers, newborn hearing test, subsidy for check-ups had outside Tokyo when giving birth in your home town and similar cases, Pregnancy Support Benefit, medical cost subsidy for pregnancy-induced hypertension and similar conditions, baby visit postcard (birth notice card)
+    hours: Weekdays 8:30-17:00 (except national holidays and the year-end and New Year holidays)
+    address: 2nd floor, Toshima City Public Health Center, 2-1-1 Minamiikebukuro, Toshima-ku, Tokyo (the division's office is on the 3rd floor)
+    note: "Areas covered: Komagome, Sugamo, Nishisugamo, Kitaotsuka, Minamiotsuka, Ikebukuro, Kamiikebukuro, Higashiikebukuro, Nishiikebukuro, Minamiikebukuro, Ikebukuro Honcho, Zoshigaya, Takada, Mejiro (Nagasaki, Minaminagasaki, Chihaya, Kanamecho, Takamatsu and Senkawa are covered by the Nagasaki Health Consultation Center). For the cradle interview, newborn home visit and similar, contact the Mother and Child Continuous Support Group at 03-6311-6842. For consultations during pregnancy and after birth: 03-3987-4174. You can also file the pregnancy notification at the Eastern Ward Residents Office (03-3915-9961) or the Western Ward Residents Office (03-4566-4021)"
   toshima.c_nagasaki:
-    name: "Nagasaki Health Consultation Center (Administration and Program Group / Maternal and Child Continuing Support Group)"
-    topics: "Pregnancy notification, Maternal and Child Health Handbook, health bag, Yurikago interview (online interviews can also be arranged), Pregnancy Support Benefit, postpartum care, newborn home visits, subsidy for check-ups when giving birth in your home town and similar cases, consultations during pregnancy and after birth (for people living in Nagasaki, Minaminagasaki, Chihaya, Kanamecho, Takamatsu and Senkawa)"
-    hours: "Weekdays 8:30-17:00 (except national holidays and the year-end and New Year holidays)"
-    address: "1st floor, 3-6-24 Nagasaki, Toshima-ku, Tokyo"
-    note: "The same number handles health, midwifery, nutrition and dental hygiene consultations. If you are in the hospital or on bed rest at home for threatened premature labor, or staying in your home town, call here to arrange an online Yurikago interview"
+    name: Nagasaki Health Consultation Center (Administration and Program Group / Maternal and Child Continuing Support Group)
+    hours: Weekdays 8:30-17:00 (except national holidays and the year-end and New Year holidays)
+    address: 1st floor, 3-6-24 Nagasaki, Toshima-ku, Tokyo
+    topics: "Pregnancy notification, Maternal and Child Health Handbook, health bag, cradle interview (including consultation about online interviews), Pregnancy Support Benefit, subsidies for check-ups when giving birth in your home town and similar cases, newborn home visit (for people living in Nagasaki, Minaminagasaki, Chihaya, Kanamecho, Takamatsu and Senkawa)"
+    note: "If you are hospitalized or resting at home because of threatened preterm labor, or are staying in your home town, call here to consult about the online cradle interview"
   toshima.c_teate:
-    name: "Toshima City Office, Child-rearing Support Division, Child Benefits Group (4th floor, city office)"
-    topics: "Child Allowance, children's medical cost subsidy (medical certificate), medical cost subsidy for single-parent families and similar households"
-    hours: "Weekdays 8:30-17:00 (except national holidays and the year-end and New Year holidays)"
-    address: "4th floor, Toshima City Office, 2-45-1 Minamiikebukuro, Toshima-ku, Tokyo"
-    note: "You can do Child Allowance procedures at the counter, by mail, or online (for mail, the day it arrives is the application date). Together with the birth registration, you can also do the child's resident registration, the infant medical certificate and the Child Allowance procedures. For guidance on child-rearing counters, call the Child-rearing Information desk 03-4566-2487 (4th floor; open also on the 2nd and 4th Saturdays)"
+    name: Toshima City Office, Child-rearing Support Division, Child Benefits Group (4th floor, city office)
+    hours: Weekdays 8:30-17:00 (except national holidays and the year-end and New Year holidays)
+    address: 4th floor, Toshima City Office, 2-45-1 Minamiikebukuro, Toshima-ku, Tokyo
+    topics: "Child Allowance"
+    note: "You can handle the Child Allowance procedure at the counter, by mail, or by online application (for mail, the application date is the day the documents arrive). For guidance on child-rearing counters, contact Child-rearing Information at 03-4566-2487 (ward office, 2-45-1 Minamiikebukuro)"
   toshima.c_koseki:
-    name: "Toshima City Office, General Counter Division, Family Register Group (3rd floor, city office, counter 4)"
-    topics: "Birth registration, family register notifications, the child's resident registration done at the same time as the birth registration"
-    hours: "Weekdays 8:30-17:00, Saturdays 9:00-17:00 (closed on Sundays, national holidays and the year-end and New Year holidays. Open on a national holiday that falls on a Saturday. There are Saturdays with temporary closures)"
-    address: "3rd floor, Toshima City Office, 2-45-1 Minamiikebukuro, Toshima-ku, Tokyo"
-    note: "When the counter is closed, the night duty room on the 1st floor of the main building only holds the form. The Resident Offices do not accept birth registrations. People living in Toshima City also need to register the child as a resident, so come by 15:00 on weekdays and by 14:00 on Saturdays. On Saturdays, documents are only held if an inquiry to another municipality is needed. For questions about the reading (furigana) of the child's name, call 03-4566-2335. Families who have done the birth procedures receive the \"Oen Fukuro\" (support owl; a voucher for a commemorative tree and other items) at the General Counter Division on the 3rd floor or the Child-rearing Support Division on the 4th floor"
+    name: Toshima City Office, General Counter Division, Family Register Group (3rd floor, city office, counter 4)
+    topics: Birth registration, family register notifications, the child's resident registration done at the same time as the birth registration
+    address: 3rd floor, Toshima City Office, 2-45-1 Minamiikebukuro, Toshima-ku, Tokyo
+    hours: "Weekdays 8:30–17:00, Saturdays 9:00–17:00 (closed on Sundays, national holidays and the year-end and New Year holidays. The office is sometimes closed on Saturdays without notice)"
+    note: "When the counter is closed, the night duty room on the 1st floor of the main building only holds documents. Ward residents offices do not accept birth registrations. If you live in Toshima City, you also need to register the child as a resident, so come to the ward office by 15:00 on weekdays or by 14:00 on Saturdays"
   toshima.c_kokuho:
-    name: "Toshima City Office, National Health Insurance Division (3rd floor, city office, counter 9)"
-    topics: "National Health Insurance enrollment, premium reduction for the period before and after birth (Eligibility and Premiums Group), Childbirth and Childcare Lump-sum Allowance (Benefits Group)"
-    hours: "Weekdays 8:30-17:00. The 2nd Saturday of each month 9:00-17:00 is also a holiday counter (only eligibility and premium notifications; benefits such as the Childbirth and Childcare Lump-sum Allowance are not handled)"
-    address: "3rd floor, Toshima City Office, 2-45-1 Minamiikebukuro, Toshima-ku, Tokyo"
-    note: "For the Childbirth and Childcare Lump-sum Allowance, call the Benefits Group 03-3981-1296 (applications are at the counter only, not by mail). The reduction for the period before and after birth can also be done by mail (to 171-8422, 2-45-1 Minamiikebukuro, National Health Insurance Division, Eligibility and Premiums Group) or online"
+    name: Toshima City Office, National Health Insurance Division (3rd floor, city office, counter 9)
+    topics: National Health Insurance enrollment, premium reduction for the period before and after birth (Eligibility and Premiums Group), Childbirth and Childcare Lump-sum Allowance (Benefits Group)
+    hours: Weekdays 8:30-17:00. The 2nd Saturday of each month 9:00-17:00 is also a holiday counter (only eligibility and premium notifications; benefits such as the Childbirth and Childcare Lump-sum Allowance are not handled)
+    address: 3rd floor, Toshima City Office, 2-45-1 Minamiikebukuro, Toshima-ku, Tokyo
+    note: "For the Childbirth and Childcare Lump-sum Allowance, contact the Benefits Group at 03-3981-1296 (apply at the counter only, not by mail). The reduction of premiums before and after birth can also be filed by mail (to the National Health Insurance Division, Eligibility and Premiums Group, 2-45-1 Minamiikebukuro, 171-8422)"
   toshima.c_kodomo_katei:
-    name: "Eastern Child and Family Support Center (Child and Family Center)"
-    topics: "All kinds of consultations about children from pregnancy to age 18 and their families (worries about child-rearing, night crying, developmental concerns, and so on). Consultations by phone, email, in person or home visit"
-    hours: "Phone and interview consultations: weekdays 9:00-18:00, Saturdays and Sundays 9:00-17:00. Plaza consultations: every day 10:00-17:00"
-    address: "2-35-22 Kamiikebukuro, Toshima-ku, Tokyo"
-    note: "Western Child and Family Support Center (4-6-14 Chihaya) 03-5966-3131. For consultations about pregnancy and childbirth, call the Health Promotion Division 03-3987-4174 / 03-6311-6842, or the Nagasaki Health Consultation Center 03-3957-1191. For a child's sudden illness:"
+    name: Eastern Child and Family Support Center (Child and Family Center)
+    address: 2-35-22 Kamiikebukuro, Toshima-ku, Tokyo
+    topics: "Consultations about children and families (child-rearing worries and similar). By phone, interview (contact in advance), or at the plaza"
+    hours: "Phone and interview consultations: Mon–Fri 9:00–18:00, Sat and Sun 9:00–17:00. Plaza consultations: every day 10:00–17:00"
+    note: "Western Child and Family Support Center (4-6-14 Chihaya) 03-5966-3131. For consultations about pregnancy and childbirth: Health Promotion Division 03-3987-4174 / 03-6311-6842, Nagasaki Health Consultation Center 03-3957-1191"
 steps:
   toshima.s03:
-    title: "File the pregnancy notification and receive the Maternal and Child Health Handbook and the \"Mother and Child Health Bag\""
-    detail: "The counters are the Health Promotion Division (General Counter, 2nd floor, Toshima City Public Health Center, 2-1-1 Minamiikebukuro, 03-3987-4173), the 1st floor of the Nagasaki Health Consultation Center (3-6-24 Nagasaki, 03-3957-1191), the Eastern Resident Office, and the Western Resident Office. Weekdays 8:30-17:00. Bring your My Number card (with photo), or a residence certificate that includes your My Number together with identity documents (2 or more items if they have no photo). A certificate of pregnancy and similar documents are not needed. An agent needs the agent's identity documents, documents confirming the pregnant person's My Number, and a power of attorney. If you also want to have the \"Yurikago interview\" on the same day, go to the Health Promotion Division or the Nagasaki Health Consultation Center by 16:00. You can also apply electronically through Mynaportal, but it does not end there; you must go later to the Health Promotion Division or the Nagasaki Health Consultation Center to receive the Maternal and Child Health Handbook and the health bag (they cannot be mailed; the ward contacts you by phone or email within 7 days of application, not counting Saturdays, Sundays, national holidays and the year-end and New Year holidays)."
-    channel: "Health Promotion Division / Nagasaki Health Consultation Center / Eastern and Western Resident Offices (online application, then visit)"
-    deadline_note: "File once the pregnancy is diagnosed at a medical institution (no deadline is stated on the city's page). Check-ups before you receive the Maternal and Child Health Handbook are not eligible for the subsidy"
-    apply_from_note: "From the day the heartbeat is confirmed (as soon as possible once the pregnancy is confirmed at a medical institution)"
+    title: File the pregnancy notification and receive the Maternal and Child Health Handbook and the "Mother and Child Health Bag"
+    channel: Health Promotion Division / Nagasaki Health Consultation Center / Eastern and Western Resident Offices (online application, then visit)
+    deadline_note: File once the pregnancy is diagnosed at a medical institution (no deadline is stated on the city's page). Check-ups before you receive the Maternal and Child Health Handbook are not eligible for the subsidy
+    apply_from_note: From the day the heartbeat is confirmed (as soon as possible once the pregnancy is confirmed at a medical institution)
+    detail: "Counters: the Health Promotion Division (general counter, 2nd floor of the Toshima City Public Health Center, 2-1-1 Minamiikebukuro, 03-3987-4173), the Nagasaki Health Consultation Center 1st floor (3-6-24 Nagasaki, 03-3957-1191), the Eastern Ward Residents Office, and the Western Ward Residents Office. Weekdays 8:30–17:00. What to bring: a My Number card (with photo), or a certificate of residence showing your My Number plus identification (2 or more documents if they have no photo). No certificate of pregnancy is needed. A proxy needs the proxy's identification, a document confirming the pregnant woman's My Number, and a letter of proxy (the letter can be omitted for the same household). If you also want the \"cradle interview\" on the same day, go to the Health Promotion Division or the Nagasaki Health Consultation Center by 16:00. You can also apply online through Mynaportal, but that alone does not finish the process: you still go to the Health Promotion Division or the Nagasaki Health Consultation Center later to pick up the Maternal and Child Health Handbook and health bag (the ward contacts you by phone or email within 7 days (excluding Saturdays, Sundays, holidays and the year-end and New Year holidays) of your application). If it is hard to come in person, consult the responsible counter in advance and they can mail you the Maternal and Child Health Handbook and health bag."
+    apply_guide.submit_to: "Health Promotion Division (general counter, 2nd floor of the Toshima City Public Health Center) / Nagasaki Health Consultation Center (1st floor) / counters of the Eastern and Western Ward Residents Offices. Online application through Mynaportal is also possible (you then go to pick up the Maternal and Child Health Handbook and other items)"
+    apply_guide.how_to: "No certificate of pregnancy is needed. Gather what to bring, file the pregnancy notification at the counter, and receive the Maternal and Child Health Handbook and health bag. If you also have the cradle interview the same day, arrive by 16:00. If you apply online, the ward will contact you within 7 days, and you go to pick them up later."
+    apply_guide.documents.0.name: "My Number card (with photo). If you do not have one, a certificate of residence showing your My Number and identification"
+    apply_guide.documents.0.note: "Identification without a photo: 2 or more documents"
   toshima.s03b:
-    title: "Have the Yurikago interview (interview for pregnant women)"
-    detail: "An interview with a midwife or public health nurse, about 30 to 60 minutes. It is for pregnant people who filed the pregnancy notification in Toshima City (people who moved in file the pregnancy notification for people moving in) and are registered as residents of Toshima City on the day of the interview. Your partner can also attend. The place is the Toshima City Public Health Center Health Promotion Division (General Counter, 2nd floor, 03-6311-6842) or the Nagasaki Health Consultation Center (03-3957-1191), depending on the area where you live. Weekdays 9:00-16:00. Appointments take priority; apply through the booking form. You can also have it without an appointment if you check in by 16:00, but you may have to wait. Bring the Maternal and Child Health Handbook (required) and the Yurikago interview ticket (you can have it without it). After the interview, you receive a guide to the Pregnancy Support Benefit (1st payment), and the ward gives you the \"Yurikago support gift\" (an electronic coupon worth 10,000 yen; not cash) (the gift and guide are described on the \"Yurikago Toshima program\" page, https://www.city.toshima.lg.jp/219/kosodate/ninshin/yurikago/1508100918.html). People in the hospital or on bed rest at home for threatened premature labor, and people for whom coming in person is hard because of giving birth in their home town, can have an online interview (call the Nagasaki Health Consultation Center to arrange). Staff in charge depend on your address (Health Promotion Division = Komagome, Sugamo, Nishisugamo, Kitaotsuka, Minamiotsuka, Ikebukuro, Kamiikebukuro, Higashiikebukuro, Nishiikebukuro, Minamiikebukuro, Ikebukurohoncho, Zoshigaya, Takada, Mejiro; Nagasaki Health Consultation Center = Nagasaki, Minaminagasaki, Chihaya, Kanamecho, Takamatsu, Senkawa). People in Nagasaki, Minaminagasaki and similar areas go to the Nagasaki Health Consultation Center (the ward's official page)."
-    channel: "Toshima City Public Health Center Health Promotion Division / Nagasaki Health Consultation Center (online also possible under conditions)"
-    deadline_note: "Have it before the birth. You do not need to push yourself during times when you feel unwell, such as with morning sickness"
-    apply_from_note: "After receiving the Maternal and Child Health Handbook (during pregnancy)"
+    title: Have the Yurikago interview (interview for pregnant women)
+    channel: Toshima City Public Health Center Health Promotion Division / Nagasaki Health Consultation Center (online also possible under conditions)
+    deadline_note: Have it before the birth. You do not need to push yourself during times when you feel unwell, such as with morning sickness
+    apply_from_note: After receiving the Maternal and Child Health Handbook (during pregnancy)
+    detail: "An interview with a midwife or public health nurse, about 30–60 minutes. It is for pregnant women who filed the pregnancy notification in Toshima City (or the pregnancy notification for new arrivals if you moved in) and are registered as residents of Toshima City on the day of the interview. Your partner can join. The place is the Health Promotion Division of the Toshima City Public Health Center (general counter on the 2nd floor, 03-6311-6842) or the Nagasaki Health Consultation Center (03-3957-1191), depending on where you live. Weekdays 9:00–16:00. Appointments are given priority; book through the reservation form. You can also be seen without an appointment if you check in by 16:00, but you may have to wait. What to bring: your Maternal and Child Health Handbook (required) and the cradle interview ticket (you can have the interview without it). After the interview, you receive guidance on the Pregnancy Support Benefit (1st payment), and the ward gives you a \"Cradle Support Gift\" (an electronic coupon worth 10,000 yen, not cash). If you are hospitalized or resting at home because of threatened preterm labor, or find it hard to come because you are giving birth in your home town, an online interview is also possible (consult the Nagasaki Health Consultation Center by phone). The office in charge depends on your address (Health Promotion Division = Komagome, Sugamo, Nishisugamo, Kitaotsuka, Minamiotsuka, Ikebukuro, Kamiikebukuro, Higashiikebukuro, Nishiikebukuro, Minamiikebukuro, Ikebukuro Honcho, Zoshigaya, Takada, Mejiro; Nagasaki Health Consultation Center = Nagasaki, Minaminagasaki, Chihaya, Kanamecho, Takamatsu, Senkawa)."
+    apply_guide.submit_to: "Health Promotion Division (general counter, 2nd floor of the Toshima City Public Health Center) or the Nagasaki Health Consultation Center (depends on where you live)"
+    apply_guide.how_to: "Book through the reservation form (you can also be seen without an appointment if you check in by 16:00). Bring your Maternal and Child Health Handbook on the day. After the interview, you receive guidance on the Pregnancy Support Benefit and the Cradle Support Gift."
+    apply_guide.form.note: "Book through the ward's reservation form (not required; you can also check in on the day). Reservation form for the Health Promotion Division: https://logoform.jp/form/gXWR/979264, for the Nagasaki Health Consultation Center: https://logoform.jp/form/gXWR/975653"
+    apply_guide.documents.0.name: "Maternal and Child Health Handbook"
+    apply_guide.documents.1.name: "Cradle interview ticket"
+    apply_guide.documents.0.note: "Required"
+    apply_guide.documents.1.note: "You can have the interview without it"
   toshima.s05:
-    title: "Apply for the Pregnancy Support Benefit (1st payment, 50,000 yen)"
-    detail: "For pregnant people who filed the pregnancy notification on or after April 1, Reiwa 7 (2025), applied for pregnancy benefit certification and received certification (they must be registered as residents of Toshima City at the time of application). A doctor must have confirmed the fetal heartbeat. After the pregnancy notification, you apply online from the QR code introduced at the Yurikago interview. You can choose cash or a gift (a Tokyo gift card). Cash is transferred to an account in the name of the pregnant or postpartum person. People who experienced a miscarriage, stillbirth, induced abortion or similar are also covered (ectopic pregnancy is not eligible; inquire with the counter in charge before applying). For questions, call the Health Promotion Division 03-3987-4173 or the Nagasaki Health Consultation Center 03-3957-1191."
-    channel: "Online (from the QR code introduced at the interview)"
-    deadline_note: "The application deadline is not stated on the city's page (check at the interview)"
-    apply_from_note: "After the city's interview for pregnant women"
+    title: Apply for the Pregnancy Support Benefit (1st payment, 50,000 yen)
+    channel: Online (from the QR code introduced at the interview)
+    deadline_note: The application deadline is not stated on the city's page (check at the interview)
+    apply_from_note: After the city's interview for pregnant women
+    detail: "For pregnant women who filed the pregnancy notification on or after April 1, Reiwa 7 (2025), applied for pregnancy benefit certification and were certified (you must be registered as a resident of Toshima City at the time of application). A doctor must have confirmed the fetal heartbeat. After the pregnancy notification, apply online using the QR code given at the cradle interview. You can choose cash or a gift (Tokyo gift card). Cash is transferred to an account in the name of the pregnant or postpartum woman. People who experienced miscarriage, stillbirth, induced abortion and similar are also eligible (ectopic pregnancy is not). If you had a miscarriage or similar before the notification or interview, you can apply if a doctor's certificate confirms the pregnancy. For questions, contact the Health Promotion Division at 03-3987-4173 or the Nagasaki Health Consultation Center at 03-3957-1191."
+    apply_guide.submit_to: "Online application (using the QR code given at the cradle interview)"
+    apply_guide.how_to: "File the pregnancy notification and have the cradle interview. Apply online using the QR code given at the interview. Choose cash (an account in your own name) or a gift."
+    apply_guide.form.note: "Apply online using the QR code. No paper form is needed"
   toshima.s05c:
-    title: "Have the prenatal and postpartum dental check-up (once per pregnancy, free)"
-    detail: "For pregnant people registered as residents of Toshima City, and people up to 1 year after birth (or after the pregnancy ended). Book with a participating dental institution and tell them you will use the \"Toshima City prenatal and postpartum dental check-up\" voucher. Bring the Maternal and Child Health Handbook, the voucher, something showing your insurance eligibility (such as a My Number insurance card), and a toothbrush. If you forget the Maternal and Child Health Handbook or the voucher, you cannot have it. It consists of an examination of the mouth and guidance on tooth brushing and similar; no X-ray tests are done. If you have it at a dental clinic not on the list, you will pay the cost."
-    channel: "Medical institution (participating dental clinic in the ward)"
-    deadline_note: "From pregnancy until 1 year after birth or after the end of the pregnancy"
-    apply_from_note: "After receiving the Maternal and Child Health Handbook (during pregnancy)"
+    title: Have the prenatal and postpartum dental check-up (once per pregnancy, free)
+    channel: Medical institution (participating dental clinic in the ward)
+    deadline_note: From pregnancy until 1 year after birth or after the end of the pregnancy
+    apply_from_note: After receiving the Maternal and Child Health Handbook (during pregnancy)
+    detail: "For pregnant women registered as residents of Toshima City, and for people up to 1 year after giving birth (or after the pregnancy ended). Book a participating dental clinic and tell them you will use the \"Toshima City dental check-up for pregnant and postpartum women\" voucher. What to bring: your Maternal and Child Health Handbook, the voucher, proof of insurance eligibility (such as My Number insurance card), and a toothbrush. You cannot be seen if you forget the Maternal and Child Health Handbook or the voucher. The examination is free; tests or treatment you add by request are paid by you. If you go to a dental clinic that is not on the list, you will have to pay."
+    apply_guide.submit_to: "Participating dental clinics in the city for the dental check-up for pregnant and postpartum women (book yourself)"
+    apply_guide.how_to: "Choose a dental clinic from the ward's list of participating clinics and book by phone, saying you will use the Toshima City voucher for the dental check-up for pregnant and postpartum women. On the day, bring the items above and a toothbrush."
+    apply_guide.documents.0.name: "Maternal and Child Health Handbook"
+    apply_guide.documents.1.name: "Dental check-up voucher for pregnant and postpartum women"
+    apply_guide.documents.2.name: "Proof of insurance eligibility (My Number insurance card, certificate of eligibility, etc.)"
+    apply_guide.documents.0.note: "You cannot be seen if you forget it"
+    apply_guide.documents.1.note: "It is in the Mother and Child Health Bag. You cannot be seen if you forget it"
   toshima.s06d:
-    title: "(For people on Toshima City National Health Insurance) Notify the city to get a reduction of National Health Insurance premiums for the period before and after birth"
-    detail: "From the premium for the person giving birth (income-based and per-capita portions), an amount for 4 months from the month before the expected month of birth through the month after next (6 months starting 3 months before for multiple births) is reduced. It applies to births at 85 days (4 months) of pregnancy or later, including stillbirth, miscarriage, premature birth and induced abortion. The counter is the National Health Insurance Division at counter 9 on the 3rd floor of the city office (bring the Maternal and Child Health Handbook, the eligibility certificate or eligibility information notice, and identity documents). You can also do it by mail (the notification form, and copies of the cover of the Maternal and Child Health Handbook and the page showing the due date). If you use the Childbirth and Childcare Lump-sum Allowance of Toshima City National Health Insurance, no notification is needed and the reduction is applied automatically after the birth. If your premium has reached the limit amount, the amount may not change even with the reduction."
-    channel: "Counter / mail"
-    deadline_note: "You can notify from 6 months before the due date"
-    apply_from_note: "From 6 months before the due date"
+    title: (For people on Toshima City National Health Insurance) Notify the city to get a reduction of National Health Insurance premiums for the period before and after birth
+    detail: From the premium for the person giving birth (income-based and per-capita portions), an amount for 4 months from the month before the expected month of birth through the month after next (6 months starting 3 months before for multiple births) is reduced. It applies to births at 85 days (4 months) of pregnancy or later, including stillbirth, miscarriage, premature birth and induced abortion. The counter is the National Health Insurance Division at counter 9 on the 3rd floor of the city office (bring the Maternal and Child Health Handbook, the eligibility certificate or eligibility information notice, and identity documents). You can also do it by mail (the notification form, and copies of the cover of the Maternal and Child Health Handbook and the page showing the due date). If you use the Childbirth and Childcare Lump-sum Allowance of Toshima City National Health Insurance, no notification is needed and the reduction is applied automatically after the birth. If your premium has reached the limit amount, the amount may not change even with the reduction.
+    channel: Counter / mail
+    deadline_note: You can notify from 6 months before the due date
+    apply_from_note: From 6 months before the due date
+    apply_guide.submit_to: "National Health Insurance Division, window 9 on the 3rd floor of the Toshima City Office (by mail: National Health Insurance Division, Eligibility and Premiums Group, 2-45-1 Minamiikebukuro, Toshima-ku, 171-8422)"
+    apply_guide.how_to: "Fill in the notification form and bring it to the counter or mail it. If you use the Childbirth and Childcare Lump-sum Allowance under the city's National Health Insurance, no notification is needed and the premium is reduced automatically after birth. This notification cannot be made by online application."
+    apply_guide.form.note: "Notification form for before and after birth. You can also fill it in at the counter"
+    apply_guide.documents.0.name: "Maternal and Child Health Handbook (by mail, a copy of the cover and the page showing the due date (the birth date after birth))"
+    apply_guide.documents.1.name: "Certificate of eligibility or eligibility information notice"
+    apply_guide.documents.2.name: "Identification (My Number card, etc.)"
+    apply_guide.documents.1.note: "When you go to the counter"
+    apply_guide.documents.2.note: "When you go to the counter"
   toshima.s08c:
-    title: "Have the newborn hearing test"
-    detail: "A test of the hearing of a baby just after birth. If you use the voucher, part of the test cost is subsidized. If you have it at a medical institution outside Tokyo, you pay the full amount first, and if you apply later, it is transferred to your designated account."
-    channel: "Medical institution"
-    apply_from_note: "From the day of birth (in principle, while you are in the hospital for the birth)"
+    title: Have the newborn hearing test
+    channel: Medical institution
+    apply_from_note: From the day of birth (in principle, while you are in the hospital for the birth)
+    detail: "A test of your newborn baby's hearing soon after birth. Using the voucher, part of the test cost is subsidized. If you have the test at a medical institution outside Tokyo, you pay the full amount first and apply later, and the subsidy is transferred to your designated account (the subsidy limit is 3,000 yen per baby, for the first test taken by the day the baby turns 50 days old)."
+    apply_guide.submit_to: "The medical institution where you have the test (hand in the voucher). For tests taken outside Tokyo and paid in full, apply at the Health Promotion Division or the Nagasaki Health Consultation Center"
+    apply_guide.how_to: "Hand in the voucher and have the test at the medical institution where you gave birth. If you had it outside Tokyo and paid yourself, apply through the procedure for the subsidy for people who had check-ups outside Tokyo, such as when giving birth in your home town."
+    apply_guide.documents.0.name: "Newborn hearing test voucher"
+    apply_guide.documents.0.note: "Given to you with the prenatal check-up vouchers when you file the pregnancy notification"
   toshima.s08:
-    title: "Apply for the Pregnancy Support Benefit (2nd payment, number of children multiplied by 50,000 yen)"
-    detail: "For mothers who gave birth on or after April 1, Reiwa 7 (2025) and have a resident record in Toshima City on the day the number of fetuses is reported. You apply online from the QR code introduced at the newborn home visit (a free visit by a public health nurse or midwife). You can choose cash or a gift (a Tokyo gift card). To receive the visit, submit the birth notice card through the application form after your baby is born (it takes about 2 weeks from acceptance to contact). The birth notice card (a postcard guide to the baby visit) is in the Mother and Child Health Bag. If you cannot find it, call the Health Promotion Division or the Nagasaki Health Consultation Center (the ward's official page)."
-    channel: "Online (from the QR code introduced at the visit)"
-    deadline_note: "The application deadline is not stated on the city's page (check at the visit)"
-    apply_from_note: "After birth, after the city's visit"
+    title: Apply for the Pregnancy Support Benefit (2nd payment, number of children multiplied by 50,000 yen)
+    channel: Online (from the QR code introduced at the visit)
+    deadline_note: The application deadline is not stated on the city's page (check at the visit)
+    apply_from_note: After birth, after the city's visit
+    detail: "For women who gave birth on or after April 1, Reiwa 7 (2025) and are registered as residents of Toshima City on the day of the notification of the number of fetuses. Apply online using the QR code given at the newborn home visit (a free visit by a public health nurse or midwife). You can choose cash or a gift (Tokyo gift card). To receive the visit, once your baby is born, submit the birth notice card (guide to the baby home visit) through the application form at https://logoform.jp/form/gXWR/1646324 (it takes several weeks to 1 month before you hear the visit date). The birth notice postcard is in the Mother and Child Health Bag. If you cannot find it, call the Health Promotion Division or the Nagasaki Health Consultation Center."
+    apply_guide.submit_to: "Online application (using the QR code given at the newborn home visit)"
+    apply_guide.how_to: "Once your baby is born, submit the birth notice card through the baby home visit application form at https://logoform.jp/form/gXWR/1646324. Using the QR code given at the visit, notify the number of fetuses and apply for the benefit. Choose cash (an account in your own name) or a gift."
+    apply_guide.form.note: "Apply online using the QR code. No paper form is needed"
   toshima.s08b:
-    title: "Have the postpartum check-up (up to 2 times)"
-    detail: "From October 1, Reiwa 8 (2026), have it at a designated medical institution in Tokyo using the voucher shared across Tokyo. Subsidy of up to 5,000 yen per check-up, up to 2 check-ups per postpartum woman for one birth (if it costs less than the limit, the actual cost). It is for people registered as residents of Toshima City on the day of the check-up. Bring the Maternal and Child Health Handbook and the voucher. Tests not covered and amounts above the limit are paid by you. If you paid for it yourself outside Tokyo, you can apply later and receive a subsidy within the limit."
-    channel: "Medical institution"
-    deadline_note: "1st at about 2 weeks after birth, 2nd at about 1 month after birth"
-    apply_from_note: "From the day of birth (the 1st check-up is around 2 weeks after birth)"
+    title: Have the postpartum check-up (up to 2 times)
+    channel: Medical institution
+    deadline_note: 1st at about 2 weeks after birth, 2nd at about 1 month after birth
+    apply_from_note: From the day of birth (the 1st check-up is around 2 weeks after birth)
+    detail: "Taken at designated medical institutions in Tokyo using the Tokyo-wide voucher (usable from October 1, Reiwa 8 (2026)). Up to 2 times per birth per mother, with a subsidy of up to 5,000 yen each time (actual cost if it is less than the limit). For people registered as residents of Toshima City on the day of the check-up. Bring your Maternal and Child Health Handbook and the voucher. Tests not covered and amounts over the limit are paid by you. If you paid yourself at a place outside Tokyo, you can apply afterwards and be subsidized within the limit."
+    apply_guide.submit_to: "Designated medical institutions in Tokyo (hand in the voucher)"
+    apply_guide.how_to: "Book a designated medical institution in Tokyo and bring your Maternal and Child Health Handbook and the voucher. A lost voucher cannot be reissued."
+    apply_guide.documents.0.name: "Postpartum check-up voucher (valid across Tokyo)"
+    apply_guide.documents.1.name: "Maternal and Child Health Handbook"
+    apply_guide.documents.0.note: "It is in the Mother and Child Health Bag (those who received the handbook on or before March 31, Reiwa 8 (2026) were sent one by mail in early July)"
   toshima.s08d:
-    title: "Have the one-month check-up for the baby"
-    detail: "From October 1, Reiwa 8 (2026), have it at a designated medical institution in Tokyo using the voucher shared across Tokyo. Subsidy of up to 6,000 yen per check-up. It is for people registered as residents of Toshima City on the day of the check-up. Bring the Maternal and Child Health Handbook and the voucher. Tests not covered and amounts above the limit are paid by you. If you paid for it yourself outside Tokyo, you can apply later and receive a subsidy within the limit."
-    channel: "Medical institution"
-    deadline_note: "Once, from day 28 to day 41 after birth (the birth date is counted as day 0)"
-    apply_from_note: "From day 28 after birth"
+    title: Have the one-month check-up for the baby
+    channel: Medical institution
+    deadline_note: Once, from day 28 to day 41 after birth (the birth date is counted as day 0)
+    apply_from_note: From day 28 after birth
+    detail: "Taken at designated medical institutions in Tokyo using the Tokyo-wide voucher (usable from October 1, Reiwa 8 (2026)). The subsidy is up to 6,000 yen per check-up. For people registered as residents of Toshima City on the day of the check-up. Bring your Maternal and Child Health Handbook and the voucher. Tests not covered and amounts over the limit are paid by you. If you paid yourself at a place outside Tokyo, you can apply afterwards and be subsidized within the limit."
+    apply_guide.submit_to: "Designated medical institutions in Tokyo (hand in the voucher)"
+    apply_guide.how_to: "Between 28 and 41 days after birth, hand in the voucher at a designated medical institution in Tokyo. A lost voucher cannot be reissued."
+    apply_guide.documents.0.name: "One-month check-up voucher for the baby (valid across Tokyo)"
+    apply_guide.documents.1.name: "Maternal and Child Health Handbook"
+    apply_guide.documents.0.note: "It is in the Mother and Child Health Bag (those who received the handbook on or before March 31, Reiwa 8 (2026) were sent one by mail in early July. If it does not arrive, contact the office)"
   toshima.s08e:
-    title: "(For people who had check-ups outside Tokyo, for example when giving birth in your home town) Apply for the subsidy for prenatal check-ups, newborn hearing tests and similar services"
-    detail: "Part of the cost you paid yourself is subsidized when the vouchers could not be used at medical institutions outside Tokyo and similar places (check-ups abroad are not eligible). The upper limits for check-ups on or after April 1, Reiwa 8 (2026) are: prenatal check-up 11,670 yen for the 1st and 5,460 yen for the 2nd to 14th; ultrasound exams 5,300 yen for the 1st to 4th; cervical cancer screening 3,400 yen; newborn hearing test 3,000 yen (once per child). For check-ups on or after October 1, Reiwa 8 (2026), the postpartum check-up (1st and 2nd, 5,000 yen each) and the one-month check-up for the baby (6,000 yen) are also covered. If it costs less than the limit, the actual cost. The counter is the Health Promotion Division (2nd floor, Toshima City Public Health Center) or the Nagasaki Health Consultation Center. Bring the Maternal and Child Health Handbook, the original receipts (with itemized statements if you have them), the vouchers you did not use, a seal (one that uses red ink), and something showing the account for the transfer. An agent can also apply. If you want the transfer to an account in a name other than the pregnant or postpartum person, a power of attorney from that person is needed (the ward's official page)."
-    channel: "Counter (Health Promotion Division / Nagasaki Health Consultation Center)"
-    deadline_note: "Within 1 year of the birth date (until the day before the child's 1st birthday), or within 1 year after the end of the pregnancy. Apply for everything at once. People moving out of the ward before the birth can apply even before the birth once the move-out procedure is done"
-    apply_from_note: "From the day of birth (in principle, while you are in the hospital for the birth)"
+    title: (For people who had check-ups outside Tokyo, for example when giving birth in your home town) Apply for the subsidy for prenatal check-ups, newborn hearing tests and similar services
+    channel: Counter (Health Promotion Division / Nagasaki Health Consultation Center)
+    deadline_note: Within 1 year of the birth date (until the day before the child's 1st birthday), or within 1 year after the end of the pregnancy. Apply for everything at once. People moving out of the ward before the birth can apply even before the birth once the move-out procedure is done
+    apply_from_note: From the day of birth (in principle, while you are in the hospital for the birth)
+    detail: "Part of the cost you paid yourself is subsidized when the voucher could not be used, such as at medical institutions outside Tokyo (check-ups abroad are not covered). The limits for check-ups on or after April 1, Reiwa 8 (2026) are: prenatal check-up 1st 11,670 yen, 2nd to 14th 5,460 yen, ultrasound 1st to 4th 5,300 yen, cervical cancer screening 3,400 yen, newborn hearing test 3,000 yen (once per baby, for the first test taken by the day the baby turns 50 days old). For check-ups on or after October 1, Reiwa 8 (2026), the postpartum check-up (1st and 2nd, 5,000 yen each) and the one-month check-up for the baby (6,000 yen) are also covered. If the cost is less than the limit, the actual cost is paid. The counter is the Health Promotion Division (2nd floor of the Toshima City Public Health Center) or the Nagasaki Health Consultation Center. What to bring: your Maternal and Child Health Handbook, the original receipts (with the itemized statement if there is one), unused vouchers, a seal (one that uses red ink), and something showing your bank account. A proxy can apply too. If the account is in someone else's name or has a different family name, you need a letter of proxy written entirely in the person's own handwriting."
+    apply_guide.submit_to: "Counter of the Health Promotion Division (general counter, 2nd floor of the Toshima City Public Health Center) or the Nagasaki Health Consultation Center (1st floor)"
+    apply_guide.how_to: "When you have check-ups outside Tokyo, pay the full amount first and keep the receipts. After giving birth (or within 1 year after the pregnancy ended), bring the items above to the counter and apply for everything at once."
+    apply_guide.documents.0.name: "Maternal and Child Health Handbook"
+    apply_guide.documents.1.name: "Original receipts (with the itemized statement if there is one)"
+    apply_guide.documents.2.name: "Unused vouchers (prenatal check-up, ultrasound, cervical cancer screening. For the newborn hearing test, the unused voucher and something showing the test result)"
+    apply_guide.documents.3.name: "Seal (one that uses red ink)"
+    apply_guide.documents.4.name: "Something showing your bank account"
+    apply_guide.documents.5.name: "Letter of proxy (when the account is in someone else's name, etc.)"
+    apply_guide.documents.5.note: "Written entirely in the person's own handwriting"
   toshima.s08f:
-    title: "Apply for the \"Toshima childbirth support coupon\" (an electronic coupon that can be exchanged for child-rearing support items)"
-    detail: "A program of the ward's own. Not cash, but an electronic coupon worth 50,000 yen that can be exchanged for child-rearing support items. It is for households that live in the ward and are raising a child born on or after April 1, Reiwa 6 (2024). To receive it, you must register for \"Kosodate Yell\" (the watch-over visit program for child-rearing households). If you apply on the dedicated website following the guide you receive, the coupon arrives in your My Page by the next day. It is given only once per child, and for multiple births you apply for each child. For questions, call the Toshima City Call Center for the Watch-over Visit Program for Child-rearing Households at 0570-033100 (weekdays except national holidays, 9:00 a.m. to 5:00 p.m.)."
-    channel: "Online (dedicated website)"
-    deadline_note: "Apply before your child turns 1 year old"
-    apply_from_note: "From the day of birth"
+    title: Apply for the "Toshima childbirth support coupon" (an electronic coupon that can be exchanged for child-rearing support items)
+    detail: A program of the ward's own. Not cash, but an electronic coupon worth 50,000 yen that can be exchanged for child-rearing support items. It is for households that live in the ward and are raising a child born on or after April 1, Reiwa 6 (2024). To receive it, you must register for "Kosodate Yell" (the watch-over visit program for child-rearing households). If you apply on the dedicated website following the guide you receive, the coupon arrives in your My Page by the next day. It is given only once per child, and for multiple births you apply for each child. For questions, call the Toshima City Call Center for the Watch-over Visit Program for Child-rearing Households at 0570-033100 (weekdays except national holidays, 9:00 a.m. to 5:00 p.m.).
+    channel: Online (dedicated website)
+    deadline_note: Apply before your child turns 1 year old
+    apply_from_note: From the day of birth
+    apply_guide.submit_to: "Dedicated website (apply following the guide you receive)"
+    apply_guide.how_to: "First register for \"Kosodate Yell\" (registration guide: https://www.city.toshima.lg.jp/258/2401151435.html ). When you apply on the dedicated site following the guide you receive, the coupon arrives in your My Page by the next day. Once per child before the child turns 1. For multiple births, apply for each child."
+    apply_guide.form.note: "Apply on the dedicated site following the guide you receive. No paper form is needed"
 subsidies:
   toshima.shien_kyufu_1:
-    name: "Pregnancy Support Benefit (1st payment, at pregnancy)"
-    amount_note: "50,000 yen. You can choose cash or a gift (a Tokyo gift card usable for childbirth and child-rearing items, home appliances and similar). Cash is transferred to an account in the name of the pregnant or postpartum person (an account in another name cannot be designated)."
-    conditions: "Pregnant people who filed the pregnancy notification on or after April 1, Reiwa 7 (2025), applied for pregnancy benefit certification and received certification. They must be registered as residents of Toshima City at the time of application. A doctor must have confirmed the fetal heartbeat. People who experienced a miscarriage, stillbirth, induced abortion or similar are also covered (ectopic pregnancy is not eligible)."
-    apply_via: "After the pregnancy notification, apply online from the QR code introduced at the Yurikago interview. For questions, call the Health Promotion Division 03-3987-4173 or the Nagasaki Health Consultation Center 03-3957-1191"
-    apply_from_note: "1st payment: after the interview after the heartbeat is confirmed. 2nd payment: after the visit and guide after birth"
+    name: Pregnancy Support Benefit (1st payment, at pregnancy)
+    amount_note: 50,000 yen. You can choose cash or a gift (a Tokyo gift card usable for childbirth and child-rearing items, home appliances and similar). Cash is transferred to an account in the name of the pregnant or postpartum person (an account in another name cannot be designated).
+    conditions: Pregnant people who filed the pregnancy notification on or after April 1, Reiwa 7 (2025), applied for pregnancy benefit certification and received certification. They must be registered as residents of Toshima City at the time of application. A doctor must have confirmed the fetal heartbeat. People who experienced a miscarriage, stillbirth, induced abortion or similar are also covered (ectopic pregnancy is not eligible).
+    apply_via: After the pregnancy notification, apply online from the QR code introduced at the Yurikago interview. For questions, call the Health Promotion Division 03-3987-4173 or the Nagasaki Health Consultation Center 03-3957-1191
+    apply_from_note: "After the heartbeat is confirmed, you file the pregnancy notification and have the cradle interview"
+    apply_guide.submit_to: "Online application (using the QR code given at the cradle interview)"
+    apply_guide.how_to: "File the pregnancy notification and have the cradle interview. Apply online using the QR code given at the interview. Choose cash (an account in your own name) or a gift."
+    apply_guide.form.note: "Apply online using the QR code. No paper form is needed"
   toshima.shien_kyufu_2:
-    name: "Pregnancy Support Benefit (2nd payment, after birth)"
-    amount_note: "Number of children (fetuses) multiplied by 50,000 yen. You can choose cash or a gift (a Tokyo gift card)."
-    conditions: "Mothers who gave birth on or after April 1, Reiwa 7 (2025) and have a resident record in Toshima City on the day the number of fetuses is reported. They must be registered as residents of Toshima City at the time of application."
-    apply_via: "Apply online from the QR code introduced at the newborn home visit"
-    apply_from_note: "1st payment: after the interview after the heartbeat is confirmed. 2nd payment: after the visit and guide after birth"
+    name: Pregnancy Support Benefit (2nd payment, after birth)
+    amount_note: Number of children (fetuses) multiplied by 50,000 yen. You can choose cash or a gift (a Tokyo gift card).
+    conditions: Mothers who gave birth on or after April 1, Reiwa 7 (2025) and have a resident record in Toshima City on the day the number of fetuses is reported. They must be registered as residents of Toshima City at the time of application.
+    apply_via: Apply online from the QR code introduced at the newborn home visit
+    apply_from_note: "After giving birth, after the newborn home visit"
+    apply_guide.submit_to: "Online application (using the QR code given at the newborn home visit)"
+    apply_guide.how_to: "Once your baby is born, submit the birth notice card through the baby home visit application form at https://logoform.jp/form/gXWR/1646324. Using the QR code given at the visit, notify the number of fetuses and apply for the benefit."
+    apply_guide.form.note: "Apply online using the QR code. No paper form is needed"
   toshima.kouketsuatsu:
-    name: "Medical cost subsidy for pregnancy-induced hypertension and similar conditions (Toshima City)"
-    amount_note: "The city subsidizes your out-of-pocket cost, for the portion covered by health insurance, of the hospital treatment costs for the eligible disease. Meal costs during hospital stays (the standard burden) are paid by you. When certified, a medical ticket is issued and you show it at the medical institution counter together with something showing your insurance eligibility. For amounts you already paid, the payment is made directly to the applicant."
-    conditions: "People registered as residents of Toshima City who need hospital treatment for pregnancy-induced hypertension and related diseases, diabetes and gestational diabetes, anemia, obstetric hemorrhage or heart disease (and their complications) (there are certification criteria for each disease). In addition, the household's total income tax for the previous year is 30,000 yen or less, or the expected hospital stay is 26 days or more. Households receiving public assistance are not eligible."
-    apply_via: "Health Promotion Division (3rd floor, Toshima City Public Health Center, 03-3987-4173) or the Nagasaki Health Consultation Center (03-3957-1191). Weekdays 8:30 a.m. to 5:00 p.m. In principle, apply before admission or during the stay. If it is after discharge, within 3 months after discharge (a written reason for the delay is needed, and only people whose actual hospital stay was 26 days or more are eligible)"
-    apply_from_note: "After hospital treatment (check the procedure on the city's page)"
+    name: Medical cost subsidy for pregnancy-induced hypertension and similar conditions (Toshima City)
+    amount_note: The city subsidizes your out-of-pocket cost, for the portion covered by health insurance, of the hospital treatment costs for the eligible disease. Meal costs during hospital stays (the standard burden) are paid by you. When certified, a medical ticket is issued and you show it at the medical institution counter together with something showing your insurance eligibility. For amounts you already paid, the payment is made directly to the applicant.
+    conditions: People registered as residents of Toshima City who need hospital treatment for pregnancy-induced hypertension and related diseases, diabetes and gestational diabetes, anemia, obstetric hemorrhage or heart disease (and their complications) (there are certification criteria for each disease). In addition, the household's total income tax for the previous year is 30,000 yen or less, or the expected hospital stay is 26 days or more. Households receiving public assistance are not eligible.
+    apply_via: Health Promotion Division (3rd floor, Toshima City Public Health Center, 03-3987-4173) or the Nagasaki Health Consultation Center (03-3957-1191). Weekdays 8:30 a.m. to 5:00 p.m. In principle, apply before admission or during the stay. If it is after discharge, within 3 months after discharge (a written reason for the delay is needed, and only people whose actual hospital stay was 26 days or more are eligible)
+    apply_from_note: After hospital treatment (check the procedure on the city's page)
+    apply_guide.submit_to: "Counter of the Health Promotion Division (3rd floor of the Toshima City Public Health Center) or the Nagasaki Health Consultation Center (weekdays 8:30–17:00)"
+    apply_guide.how_to: "In principle, apply before or during hospitalization. Once certified, you are issued a medical certificate, which you show at the hospital counter together with proof of insurance eligibility. If you apply after discharge, it must be within 3 months of discharge, and only people whose actual hospital stay was 26 days or more are eligible."
+    apply_guide.documents.0.name: "Application form"
+    apply_guide.documents.1.name: "Medical certificate (the medical institution's form)"
+    apply_guide.documents.2.name: "Household record form"
+    apply_guide.documents.3.name: "Copy of certificate of residence"
+    apply_guide.documents.4.name: "Copy of proof of health insurance eligibility (eligibility information notice, certificate of eligibility, etc.)"
+    apply_guide.documents.5.name: "Income certificate"
+    apply_guide.documents.6.name: "Statement of reason for delay (when applying after discharge)"
+    apply_guide.documents.0.note: "Obtained at the Health Promotion Division or the Nagasaki Health Consultation Center"

@@ -108,10 +108,10 @@ describe("今週やること（港区）", () => {
     expect(digest.deadlines.map((a) => a.step.id)).toEqual(["jp.s07", "jp.s09", "minato.s08d"]);
   });
 
-  it("港区も verified ではないので「確認中」を表示する", () => {
+  it("港区は verified（2026-12-10 全行を確認）なので「確認中」を出さない", () => {
     const r = resolveNextActions({ family: family({}), today: TODAY, ...rules });
     expect(r.regions.map((x) => x.code)).toEqual(["13103", "13", "JP"]);
-    expect(r.region_unverified).toBe(true);
+    expect(r.region_unverified).toBe(false);
   });
 });
 
@@ -127,19 +127,24 @@ describe("お金（港区）", () => {
   const facility = (id: string) => money.facilities.find((f) => f.id === id)!;
   const line = (r: ReturnType<typeof calc>, id: string) => r.cash_later.find((l) => l.subsidy.id === id)!;
 
-  it("山王病院（中央値148.7万円）: 助成は上限の31万円。実負担の目安は 148.7 − 50 − (31 + 5 + 5) = 57.7万円", () => {
+  // 費用は出産なびの値（データを確かめ直すと変わる）。式で確かめる: 助成は min(31万円, 費用 − 一時金50万円)、あとから受け取るのは 助成＋支援給付5万＋5万
+  const median = (id: string) => { const c = facility(id).costs?.[0]; return (c?.total_median_yen ?? c?.total_avg_yen)!; };
+  it("山王病院（費用が高い施設）: 助成は上限の31万円。実負担の目安は 費用 − 50 − (31 + 5 + 5)", () => {
     const r = calc(facility("sanno-hospital"));
-    expect(r.cost!.yen).toBe(1487000);
-    expect(r.pay_at_counter_yen).toBe(987000);
+    const cost = median("sanno-hospital");
+    expect(r.cost!.yen).toBe(cost);
+    expect(r.pay_at_counter_yen).toBe(cost - 500000);
     expect(line(r, "minato.shussanhi").amount_yen).toBe(310000);
     expect(r.cash_later_total_yen).toBe(410000);
-    expect(r.net_yen).toBe(577000);
+    expect(r.net_yen).toBe(cost - 500000 - 410000);
   });
 
-  it("済生会中央病院（中央値75万円）: 助成は実費−一時金の25万円。実負担の目安は −10万円（受け取るほうが多い）", () => {
+  it("済生会中央病院: 助成は 実費 − 一時金（31万円より少ない）", () => {
     const r = calc(facility("saiseikai-chuo"));
-    expect(line(r, "minato.shussanhi").amount_yen).toBe(250000);
-    expect(r.net_yen).toBe(750000 - 500000 - 350000);
+    const cost = median("saiseikai-chuo");
+    expect(cost - 500000).toBeLessThan(310000);
+    expect(line(r, "minato.shussanhi").amount_yen).toBe(cost - 500000);
+    expect(r.net_yen).toBe(cost - 500000 - (cost - 500000 + 100000));
   });
 
   it("施設を選ぶ前は、出産費用助成は「施設を選ぶと計算します」になり、合計には入れない", () => {

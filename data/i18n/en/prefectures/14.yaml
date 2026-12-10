@@ -1,0 +1,29 @@
+# English translation of data/i18n/ja/prefectures/14.yaml (AI translation)
+region:
+  "14":
+    name: "Kanagawa Prefecture"
+contacts:
+  kanagawa.c_sos:
+    name: "Pregnancy SOS Kanagawa (Kanagawa Prefecture)"
+    topics: "Consult specialist counselors by phone or LINE about worries such as an unexpected pregnancy (anonymous consultation is fine)"
+    hours: "Phone: Monday, Wednesday and Friday 16:00 to 21:00. LINE: every day 16:00 to 21:00 (both available on national holidays and other holidays too; except the year-end and New Year holidays)"
+    note: "If you cannot get through on the toll-free number, call 045-212-1051. Depending on your situation and where you live, a counselor may meet you to talk or go with you to your first obstetric visit (when a counselor goes with you, the prefecture subsidizes the cost of the first pregnancy test and the first visit)"
+  kanagawa.c_8000:
+    name: "Kanagawa Pediatric Emergency Dial (#8000)"
+    topics: "When you are unsure about your child's condition on a holiday or at night. Nurses and others advise on care at home and whether to see a doctor (no diagnosis is given)"
+    hours: "Monday to Friday (except national holidays) 18:00 to 8:00 the next morning; Saturdays, Sundays and national holidays 8:00 to 8:00 the next morning"
+    note: "From dial-line phones, IP phones and the like, or from landlines with area code 042, call 045-345-8865. From mobile phones"
+  kanagawa.c_7119:
+    name: "Kanagawa Emergency Consultation Center (#7119)"
+    topics: "When you are unsure whether to call an ambulance or go to a hospital right away because of a sudden illness or injury. Also guides you to medical institutions that can see you"
+    hours: "24 hours a day, 365 days a year"
+    note: "Direct lines are 045-232-7119 or 045-523-7119 (from landlines with area code 042, use the direct line). Phone interpretation is available in 14 languages including English, Chinese, Korean and Russian. In an emergency, call 119 without hesitation"
+subsidies:
+  kanagawa.fukuyaku_soudan:
+    name: "Cost subsidy for medication consultations for pregnant and postpartum women (Pregnancy and Medication Outpatient Clinic) (Kanagawa Prefecture)"
+    amount_note: "Of the consultation fee of 13,000 yen per consultation, the prefecture subsidizes 7,700 yen (fiscal year Reiwa 8 (2026)). The prefecture's subsidy quota is limited (50 consultations per base hospital). A handling fee of 1,100 yen (credit card payment) is charged when you apply for an appointment."
+    conditions: "Pregnant or postpartum women living in the prefecture who have an underlying condition or the like (including those hoping to become pregnant), who apply through the \"Pregnancy and Medication Web Questionnaire\" of the Japan Drug Information Institute in Pregnancy and receive a consultation at one of the prefecture's base hospitals (Yokohama City University Hospital, Yokohama City University Medical Center). Consultations applied for by any route other than the Web questionnaire are not eligible."
+    apply_via: "Book through the \"Pregnancy and Medication Web Questionnaire\" on the website of the Japan Drug Information Institute in Pregnancy. Questions: Health Promotion Division, Maternal and Child Health Group of the prefecture, 045-210-4786"
+    apply_from_note: "From when you are considering pregnancy, and during pregnancy (when you are worried about the effects of medication)"
+    apply_guide.submit_to: "\"Pregnancy and Medication Web Questionnaire\" of the Japan Drug Information Institute in Pregnancy (booking). Consultations are held at 2 prefectural base hospitals"
+    apply_guide.how_to: "1. Apply for an appointment through the \"Pregnancy and Medication Web Questionnaire\" on the website of the Japan Drug Information Institute in Pregnancy (handling fee 1,100 yen)  2. Receive a consultation at Yokohama City University Hospital (Wednesdays and Thursdays) or Yokohama City University Medical Center (Thursdays)"

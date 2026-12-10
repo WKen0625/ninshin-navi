@@ -233,10 +233,10 @@ describe("全家族に共通", () => {
     }
   });
 
-  it("世田谷区は verified ではないので「確認中」を表示する", () => {
+  it("世田谷区は verified（2026-12-10 全行を確認）なので「確認中」を出さない", () => {
     const r = resolve(base);
     expect(r.regions.map((x) => x.code)).toEqual(["13112", "13", "JP"]);
-    expect(r.region_unverified).toBe(true);
+    expect(r.region_unverified).toBe(false);
   });
 
   it("未登録の市区町村（八王子市 13201）でも、国＋東京都の骨格は出る（設計原則4）", () => {

@@ -1,158 +1,247 @@
 # English translation of data/i18n/ja/municipalities/13121.yaml (AI translation)
 region:
   "13121":
-    name: "Adachi City"
+    name: Adachi City
 documents:
   adachi.hoken_bag:
-    name: "Mother and Child Health Bag (Adachi City; the bag you receive together with the Maternal and Child Health Handbook)"
-    description: "You receive it together with the Maternal and Child Health Handbook (Adachi City Children's Handbook) when you submit the pregnancy notification. It contains items such as the prenatal check-up vouchers."
+    name: Mother and Child Health Bag (Adachi City; the bag you receive together with the Maternal and Child Health Handbook)
+    description: You receive it together with the Maternal and Child Health Handbook (Adachi City Children's Handbook) when you submit the pregnancy notification. It contains items such as the prenatal check-up vouchers.
   adachi.kenshin_ticket:
-    name: "Prenatal check-up voucher (Adachi City)"
-    description: "For 14 prenatal check-ups, 4 prenatal ultrasound exams and 1 cervical cancer screening. The subsidy amount is not given on the ward's page. If you could not use the vouchers, for example when giving birth in your home town, you can apply for a cost subsidy at the counter of the Public Health and Prevention Division, Public Health and Prevention Section (ward office South Building, 2nd floor) by the day before the child's 1st birthday."
+    name: Prenatal check-up voucher (Adachi City)
+    description: "Covers 14 prenatal check-ups, 4 prenatal ultrasound exams and 1 cervical cancer screening. The subsidized amount is not given on the ward's page (part of the cost is subsidized only for the test items listed on the voucher). It can be used at contracted medical institutions in Tokyo, and at midwifery clinics only the vouchers for the 2nd check-up onward (yellow) can be used. If you could not use the vouchers, for example when giving birth in your home town, you can apply for a subsidy of part of the cost (contact the Public Health Section, Public Health Division 03-3880-5892)."
   adachi.shika_kenshin_ticket:
-    name: "Dental check-up coupon for pregnant women (Adachi City)"
-    description: "You receive it when you submit the pregnancy notification. If you moved in from elsewhere, apply at the Public Health and Prevention Division or a health center."
+    name: Dental check-up coupon for pregnant women (Adachi City)
+    description: You receive it when you submit the pregnancy notification. If you moved in from elsewhere, apply at the Public Health and Prevention Division or a health center.
   adachi.shinseiji_choukaku_ticket:
-    name: "Newborn hearing test voucher (Adachi City)"
-    description: "You receive it when you submit the pregnancy notification. It is in the \"Mother and Child Health Bag\"."
+    name: Newborn hearing test voucher (Adachi City)
+    description: You receive it when you submit the pregnancy notification. It is in the "Mother and Child Health Bag".
   adachi.sanpu_kenshin_ticket:
-    name: "Postpartum check-up voucher (Adachi City)"
-    description: "You receive it inside the \"Mother and Child Health Bag\" when you submit the pregnancy notification. If you submitted your pregnancy notification by March 31, Reiwa 8 (2026), it is issued when you apply. If you moved in from outside Tokyo, apply at a health center or similar office (online application is also possible)."
+    name: Postpartum check-up voucher (Adachi City)
+    description: You receive it inside the "Mother and Child Health Bag" when you submit the pregnancy notification. If you submitted your pregnancy notification by March 31, Reiwa 8 (2026), it is issued when you apply. If you moved in from outside Tokyo, apply at a health center or similar office (online application is also possible).
   adachi.ikkagetsuji_kenshin_ticket:
-    name: "One-month check-up voucher for the baby (Adachi City)"
-    description: "You receive it inside the \"Mother and Child Health Bag\" when you submit the pregnancy notification. If you moved in from outside Tokyo or have lost it, apply at the counter of a health center or online."
+    name: One-month check-up voucher for the baby (Adachi City)
+    description: You receive it inside the "Mother and Child Health Bag" when you submit the pregnancy notification. If you moved in from outside Tokyo or have lost it, apply at the counter of a health center or online.
   adachi.shien_kyufu_annai_1:
-    name: "Guide sheet for the Adachi Childbirth and Child-rearing Support Benefit (1st payment) (Adachi City)"
-    description: "You receive it at the Smile Mama interview. You apply online using the QR code on the sheet."
+    name: Guide sheet for the Adachi Childbirth and Child-rearing Support Benefit (1st payment) (Adachi City)
+    description: You receive it at the Smile Mama interview. You apply online using the QR code on the sheet.
   adachi.akachan_homon_annai:
-    name: "Guide sheet for the Adachi Childbirth and Child-rearing Support Benefit (2nd payment) (Adachi City)"
-    description: "You receive it at the newborn home visit. You apply online using the QR code on the sheet."
+    name: Guide sheet for the Adachi Childbirth and Child-rearing Support Benefit (2nd payment) (Adachi City)
+    description: You receive it at the newborn home visit. You apply online using the QR code on the sheet.
 contacts:
   adachi.c_hoken:
-    name: "Public Health Department, Public Health and Prevention Division, Public Health and Prevention Section (Adachi City Ward Office South Building, 2nd floor) and the health centers"
-    topics: "Pregnancy notification, Maternal and Child Health Handbook (Adachi City Children's Handbook), Mother and Child Health Bag, Smile Mama interview (interview for all pregnant women), prenatal check-up vouchers, dental check-up for pregnant women, newborn hearing test, postpartum check-up, one-month check-up for the baby, newborn home visit, Adachi Childbirth and Child-rearing Support Benefit, subsidies for giving birth in your home town and similar cases"
-    hours: "Weekdays 8:30–17:00"
-    address: "Adachi City Ward Office South Building, 2nd floor, 1-17-1 Chuohoncho, Adachi-ku, Tokyo"
-    note: "You can also submit at the health center for the area where you live (Chuohoncho Area Health and Comprehensive Support Division 03-3880-5351 / Takenotsuka Health Center 03-3855-5082 / Kohoku Health Center 03-3896-4004 / Senju Health Center 03-3888-4277 / Tobu Health Center 03-3606-4171. Reception is Monday to Friday 8:30–17:00, excluding national holidays and the year-end and New Year holidays). FAX 03-3880-5602"
+    name: Public Health Department, Public Health and Prevention Division, Public Health and Prevention Section (Adachi City Ward Office South Building, 2nd floor) and the health centers
+    topics: Pregnancy notification, Maternal and Child Health Handbook (Adachi City Children's Handbook), Mother and Child Health Bag, Smile Mama interview (interview for all pregnant women), prenatal check-up vouchers, dental check-up for pregnant women, newborn hearing test, postpartum check-up, one-month check-up for the baby, newborn home visit, Adachi Childbirth and Child-rearing Support Benefit, subsidies for giving birth in your home town and similar cases
+    hours: Weekdays 8:30–17:00
+    address: Adachi City Ward Office South Building, 2nd floor, 1-17-1 Chuohoncho, Adachi-ku, Tokyo
+    note: "You can also apply at the health center in your area (Chuohoncho Area and Health General Support Division 03-3880-5351 / Takenotsuka Health Center 03-3855-5082 / Kohoku Health Center 03-3896-4004 / Senju Health Center 03-3888-4277 / Tobu Health Center 03-3606-4171. Reception is Monday–Friday 8:30–17:00, closed on national holidays and the year-end and New Year holidays. Because of rebuilding work, the Senju Health Center has moved to 18-7 Senjunakacho from March 23, Reiwa 8 (2026) until around May Reiwa 10 (2028). Wrong phone numbers are increasing, so check the ward's page before calling). FAX 03-3880-5602"
   adachi.c_ninsanpu:
-    name: "Public Health and Prevention Division, Pregnant and Postpartum Women Support Section (Child and Family Center)"
-    topics: "Consultation about pregnancy, childbirth, child-rearing and health check-ups for infants and young children"
-    note: "You can also get consultation at the health centers."
+    name: Public Health and Prevention Division, Pregnant and Postpartum Women Support Section (Child and Family Center)
+    topics: Consultation about pregnancy, childbirth, child-rearing and health check-ups for infants and young children
+    note: You can also get consultation at the health centers.
   adachi.c_koseki:
-    name: "Resident Affairs Department, Family Register and Resident Division, Family Register Notification Section (Adachi City Ward Office South Building, 1st floor)"
-    topics: "Birth registration, express issuance of the My Number card (together with the birth registration)"
-    hours: "Weekdays 8:30–17:00 (excluding weekends, national holidays, December 29 to 31, and January 2 and 3)"
-    address: "Adachi City Ward Office South Building, 1st floor, 1-17-1 Chuohoncho, Adachi-ku, Tokyo"
-    note: "Birth registrations cannot be submitted at the ward residents' offices. Outside counter hours (at night, on weekends and national holidays, and during the year-end and New Year holidays), the ward office's after-hours reception (Central Building basement 1st floor, night duty) keeps the form (provisional reception), and the contents are checked on the next business day or later. My Number card issuing staff 03-3880-5698, Resident Records Section 03-3880-5724"
+    name: Resident Affairs Department, Family Register and Resident Division, Family Register Notification Section (Adachi City Ward Office South Building, 1st floor)
+    topics: Birth registration, express issuance of the My Number card (together with the birth registration)
+    hours: Weekdays 8:30–17:00 (excluding weekends, national holidays, December 29 to 31, and January 2 and 3)
+    address: Adachi City Ward Office South Building, 1st floor, 1-17-1 Chuohoncho, Adachi-ku, Tokyo
+    note: "Birth registrations cannot be filed at Resident Offices. Outside counter hours (nights, weekends, national holidays, year-end and New Year), the ward office after-hours reception (basement 1st floor, Central Building) only holds them (provisional reception), and documents such as an acceptance certificate cannot be issued. The contents are checked on the next business day or later; if there is a problem you will get a call in the daytime, so write a phone number that you can be reached on in the daytime. A birth registration must be filed within 14 days of the day of birth. My Number Card issuing staff 03-3880-5698, Residence Records Section 03-3880-5724"
   adachi.c_jido:
-    name: "Welfare Department, Parent and Child Support Division, Child Allowance Section"
-    topics: "Child Allowance"
-    note: "Apply at the Child Allowance Section of the Parent and Child Support Division or at the welfare sections of the Adachi Welfare Office. Bring the Maternal and Child Health Handbook, a savings passbook in the applicant's name, and something showing the health insurance information of the applicant and the child. Public employees apply through their employer. FAX 03-3880-5573"
+    name: Welfare Department, Parent and Child Support Division, Child Allowance Section
+    topics: Child Allowance
+    note: Apply at the Child Allowance Section of the Parent and Child Support Division or at the welfare sections of the Adachi Welfare Office. Bring the Maternal and Child Health Handbook, a savings passbook in the applicant's name, and something showing the health insurance information of the applicant and the child. Public employees apply through their employer. FAX 03-3880-5573
   adachi.c_iryo:
-    name: "Welfare Department, Parent and Child Support Division, Children's Medical Expense Benefits Section"
-    topics: "Children's medical expense subsidy (medical certificate), childbirth cost subsidy"
-    note: "Apply at the Children's Medical Expense Benefits Section of the Parent and Child Support Division or at the welfare sections of the Adachi Welfare Office. FAX 03-3880-5573"
+    name: Welfare Department, Parent and Child Support Division, Children's Medical Expense Benefits Section
+    topics: Children's medical expense subsidy (medical certificate), childbirth cost subsidy
+    note: Apply at the Children's Medical Expense Benefits Section of the Parent and Child Support Division or at the welfare sections of the Adachi Welfare Office. FAX 03-3880-5573
   adachi.c_kokuho:
-    name: "National Health Insurance Division, Eligibility and Premium Assessment Staff (Adachi City Ward Office North Building, 2nd floor)"
-    topics: "Enrolling in National Health Insurance, exemption of premiums for the period before and after birth, reduction of the per capita portion for children under school age"
-    note: "For the Childbirth and Childcare Lump-sum Allowance, contact the National Health Insurance Division, Benefits Staff 03-3880-5241 (bring your My Number health insurance card or National Health Insurance certificate of eligibility, the receipt, the itemized statement, the Maternal and Child Health Handbook, and the household head's savings passbook. Depending on the medical institution where you gave birth, no procedure may be needed). FAX 03-3880-5618"
+    name: National Health Insurance Division, Eligibility and Premium Assessment Staff (Adachi City Ward Office North Building, 2nd floor)
+    topics: Enrolling in National Health Insurance, exemption of premiums for the period before and after birth, reduction of the per capita portion for children under school age
+    note: For the Childbirth and Childcare Lump-sum Allowance, contact the National Health Insurance Division, Benefits Staff 03-3880-5241 (bring your My Number health insurance card or National Health Insurance certificate of eligibility, the receipt, the itemized statement, the Maternal and Child Health Handbook, and the household head's savings passbook. Depending on the medical institution where you gave birth, no procedure may be needed). FAX 03-3880-5618
   adachi.c_kodomo_soudan:
-    name: "Child and Family Consultation Division (Child and Family Consultation Room)"
-    topics: "Consultation about child-rearing worries and anxieties. Reporting when you are worried about child abuse"
-    note: "FAX 03-3889-3400. The nationwide common dial for child guidance centers is 189"
+    name: Child and Family Consultation Division (Child and Family Consultation Room)
+    topics: Consultation about child-rearing worries and anxieties. Reporting when you are worried about child abuse
+    note: FAX 03-3889-3400. The nationwide common dial for child guidance centers is 189
   adachi.c_yobou:
-    name: "Public Health and Prevention Division, Vaccination Section"
-    topics: "Children's vaccinations, cost subsidy for vaccinations when giving birth in your home town and similar cases, vaccination records when the Maternal and Child Health Handbook is reissued"
-    note: "FAX 03-3880-5602"
+    name: Public Health and Prevention Division, Vaccination Section
+    topics: Children's vaccinations, cost subsidy for vaccinations when giving birth in your home town and similar cases, vaccination records when the Maternal and Child Health Handbook is reissued
+    note: FAX 03-3880-5602
 steps:
   adachi.s03:
-    title: "Submit your pregnancy notification and receive the Maternal and Child Health Handbook and the \"Mother and Child Health Bag\""
-    detail: "The counters are the health centers and similar offices (Chuohoncho Area Health and Comprehensive Support Division, and the Takenotsuka, Kohoku, Senju and Tobu Health Centers) and the Public Health and Prevention Section of the Public Health and Prevention Division (Adachi City Ward Office South Building, 2nd floor). You can also submit at the ward residents' offices. Bring a document showing the pregnant woman's individual number (My Number) and identification (1 item if it has a face photo, 2 items such as health insurance cards). You can also apply online through Mynaportal, but in that case you can pick up the items only at the Public Health and Prevention Division. For inquiries, 03-3880-5892. According to the guidebook, reception is on weekdays 8:30–17:00, and when you fill in the pregnancy notification form at the counter, be ready to write the due date, the medical institution and the name of the attending doctor. The counter can be crowded after 16:00."
-    channel: "Health center / Public Health and Prevention Section / ward residents' office (online application also possible)"
-    deadline_note: "Submit it once a medical institution has diagnosed your pregnancy"
-    apply_from_note: "From the day the heartbeat is confirmed (as soon as possible after a medical institution confirms the pregnancy)"
+    title: Submit your pregnancy notification and receive the Maternal and Child Health Handbook and the "Mother and Child Health Bag"
+    channel: Health center / Public Health and Prevention Section / ward residents' office (online application also possible)
+    apply_from_note: From the day the heartbeat is confirmed (as soon as possible after a medical institution confirms the pregnancy)
+    detail: "Counters are the health centers and similar facilities (Chuohoncho Area and Health General Support Division, and the Takenotsuka, Kohoku, Senju and Tobu Health Centers) and the Public Health Section, Public Health Division (2nd floor, Adachi Ward Office South Building). You can also file at Resident Offices. Bring a document showing the pregnant woman's individual number (My Number) and an identity document (1 item if it has a photo, 2 items such as a health insurance card if not). You can also apply online through Mynaportal. In that case, either have the Public Health Division send it to you by specified-record mail, or pick it up at the Public Health Division counter (weekdays 8:30–17:15) (it cannot be picked up at health centers or Resident Offices). For inquiries, call 03-3880-5892. Counter reception hours are weekdays from 8:30 a.m. to 5:00 p.m. On the pregnancy notification form you write the due date (or weeks of pregnancy), the medical institution and the doctor's name, so have them ready. The counters get crowded after 4:00 p.m."
+    deadline_note: "File after a medical institution diagnoses your pregnancy. The ward's page gives no date by which you must file"
+    apply_guide.submit_to: "A health center or similar facility (Chuohoncho Area and Health General Support Division, or the Takenotsuka, Kohoku, Senju or Tobu Health Centers) or the Public Health Section, Public Health Division (2nd floor, ward office South Building). If it is difficult to go, you can also file at a Resident Office"
+    apply_guide.how_to: "Counters are open on weekdays 8:30–17:00. They get crowded after 4:00 p.m. If you applied online through Mynaportal, you receive it by specified-record mail from the Public Health Division, or pick it up at the Public Health Division counter (weekdays 8:30–17:15) by saying that you have applied online."
+    apply_guide.form.note: "Fill in the pregnancy notification form at the counter. Write the due date (or weeks of pregnancy), the name of the medical institution and the doctor's name"
+    apply_guide.documents.0.name: "Document showing the pregnant woman's My Number"
+    apply_guide.documents.1.name: "Identity document"
+    apply_guide.documents.2.name: "Power of attorney"
+    apply_guide.documents.0.note: "Any of a My Number Card, a notification card (with no changes to the entries), or a residence certificate showing the My Number. You can also file without the My Number"
+    apply_guide.documents.1.note: "1 item if it has a photo (driver's license, passport, residence card, My Number Card). If not, 2 items such as a health insurance card or pension handbook"
+    apply_guide.documents.2.note: "When someone other than the pregnant woman files. For a legal representative, a copy of the family register, etc."
   adachi.s03b:
-    title: "Have the Smile Mama interview (interview for pregnant women)"
-    detail: "It is for pregnant women themselves who have an address in Adachi City. The place is a health center in the ward or the Public Health and Prevention Division of the Adachi City Ward Office. You can have it on the same day as the pregnancy notification. If you could not have it that day, the health center in charge calls you about 2 to 3 months after the notification. When you have the interview, you receive a \"child gift voucher\" worth 10,000 yen (20,000 yen for twins) as a childcare package, and the guide sheet for the Adachi Childbirth and Child-rearing Support Benefit (1st payment). People who submitted the pregnancy notification online need the pregnant woman herself to go to the health center in charge later to receive the voucher. For inquiries, 03-3880-5892."
-    channel: "Health center / Public Health and Prevention Division"
-    deadline_note: "The ward's page gives no deadline for when to have it"
-    apply_from_note: "After receiving the Maternal and Child Health Handbook (during pregnancy)"
+    title: Have the Smile Mama interview (interview for pregnant women)
+    channel: Health center / Public Health and Prevention Division
+    apply_from_note: After receiving the Maternal and Child Health Handbook (during pregnancy)
+    detail: "For pregnant women who are residents of Adachi City. It is held at a health center in the ward or at the Public Health Division of the ward office. You can have it on the same day as the pregnancy notification (about 30 minutes). If you could not have it that day, the health center in charge calls you about 2–3 months after your notification. After the interview you receive, as a child-rearing package, \"Kodomo gift vouchers\" worth 10,000 yen (20,000 yen for twins) and the guide form for the Adachi Childbirth and Child-rearing Support Benefit (1st payment). If you filed the pregnancy notification at a Resident Office, you have the interview later at a health center. For inquiries, call 03-3880-5892."
+    deadline_note: "The ward's page does not say by when you must have it (it covers those who have it during pregnancy)"
+    apply_guide.submit_to: "A health center, or the Public Health Division of the ward office (you can have it on the same day as the pregnancy notification; if you could not, book with the health center in charge)"
+    apply_guide.how_to: "An interview of about 30 minutes. At the interview you receive Kodomo gift vouchers worth 10,000 yen (per baby; 20,000 yen for twins) and the guide form for the Childbirth and Child-rearing Support Benefit (1st payment). The conditions are that you live in Adachi City on the day of the interview and have it during pregnancy. If you could not have it that day, the health center calls you about 2–3 months after your notification."
   adachi.s05:
-    title: "Apply for the Adachi Childbirth and Child-rearing Support Benefit (Pregnancy Support Benefit, 1st payment, 50,000 yen)"
-    detail: "It is for people who were pregnant on or after April 1, Reiwa 7 (2025) (with the fetal heartbeat confirmed at a medical institution) and are registered as residents of Adachi City on the application date. Apply online using the QR code on the guide sheet you receive at the Smile Mama interview. The money is paid into the pregnant woman's own account (an account of your husband or partner is not allowed). Payment is about 2 months after the application is accepted. Cases such as miscarriage or stillbirth may also be covered (contact a health center or the Public Health and Prevention Section of the Public Health and Prevention Division 03-3880-5892)."
-    channel: "Online application (from the QR code on the guide sheet)"
-    deadline_note: "The ward's page gives no application deadline (check at the interview)"
-    apply_from_note: "After the ward's interview for pregnant women"
+    title: Apply for the Adachi Childbirth and Child-rearing Support Benefit (Pregnancy Support Benefit, 1st payment, 50,000 yen)
+    channel: Online application (from the QR code on the guide sheet)
+    apply_from_note: After the ward's interview for pregnant women
+    detail: "For people who are pregnant on or after April 1, Reiwa 7 (2025) (with the baby's heartbeat confirmed at a medical institution) and who are registered as residents of Adachi City on the application date. Apply online with the QR code on the guide form you receive at the Smile Mama interview. The money is transferred to the pregnant woman's own account (not to her husband's or partner's account). The transfer is about 2 months after your application is accepted, and a decision notice with the transfer date and amount is sent first. People who miscarry or have a stillbirth may also be eligible (contact a health center or the Public Health Section, Public Health Division 03-3880-5892)."
+    deadline_note: "2 years from the day (the day of the visit) a medical institution confirmed the baby's heartbeat"
+    apply_guide.submit_to: "Apply online with the QR code on the guide form you receive at the Smile Mama interview"
+    apply_guide.how_to: "The application deadline is 2 years from the day (the day of the visit) the baby's heartbeat was confirmed. The money is transferred only to the pregnant woman's own account (not to her husband's or partner's account). It is transferred about 2 months after your application is accepted, and the decision notice arrives first."
   adachi.s05c:
-    title: "Have the Adachi City dental check-up for pregnant women (once during pregnancy, free)"
-    detail: "It is for pregnant women who are registered as residents of Adachi City. Book in advance with a designated medical institution in the ward (a dental clinic on the list on the ward's page) and bring the check-up coupon and the Maternal and Child Health Handbook. The check-up is free, but if treatment is needed, you pay the out-of-pocket portion of insured treatment. For inquiries, 03-3880-5892."
-    channel: "Designated medical institution in the ward (dental clinic)"
-    deadline_note: "Once during pregnancy. The ward's page recommends a time when you feel well, around weeks 16 to 28 of pregnancy"
-    apply_from_note: "After receiving the Maternal and Child Health Handbook (during pregnancy)"
+    title: Have the Adachi City dental check-up for pregnant women (once during pregnancy, free)
+    channel: Designated medical institution in the ward (dental clinic)
+    deadline_note: Once during pregnancy. The ward's page recommends a time when you feel well, around weeks 16 to 28 of pregnancy
+    apply_from_note: After receiving the Maternal and Child Health Handbook (during pregnancy)
+    detail: "For pregnant women registered as residents of Adachi City. Book in advance at a designated medical institution in the ward (a dental clinic on the list on the ward's page) and bring the check-up voucher and the Maternal and Child Health Handbook. The check-up is free, but if treatment is needed, you pay the out-of-pocket share for insured treatment. Check-ups at dental clinics outside the ward are paid in full by you, with no refund. The voucher cannot be used after giving birth or after moving out of the ward. For inquiries, call 03-3880-5892."
+    apply_guide.submit_to: "A designated medical institution (dental clinic) in the ward. Choose one from the list on the ward's page (https://www.city.adachi.tokyo.jp/documents/35405/r8hp.pdf) and book in advance"
+    apply_guide.how_to: "Free, once during pregnancy. We recommend a time when you feel well, around 16–28 weeks of pregnancy. If treatment is needed, you pay the out-of-pocket share for insured treatment."
+    apply_guide.documents.0.name: "Prenatal dental check-up voucher"
+    apply_guide.documents.1.name: "Maternal and Child Health Handbook"
+    apply_guide.documents.0.note: "You receive it when you file the pregnancy notification. If you moved in and your handbook has no dental check-up record, apply with your Maternal and Child Health Handbook at the Public Health Division, a health center, or the Chuohoncho Area and Health General Support Division"
   adachi.s06d:
-    title: "(For people on Adachi City's National Health Insurance) Notify the ward to exempt National Health Insurance premiums for the period before and after birth"
-    detail: "Premiums (per capita portion and income-based portion) are exempted for 4 months starting from the month before the month of the birth (or expected birth) (for multiple births such as twins, 6 months starting 3 months before). If pregnancy is 85 days or more, premature birth, miscarriage and stillbirth are also covered. The counter is the National Health Insurance Division, Eligibility and Premium Assessment Staff (ward office North Building, 2nd floor, counter 2), and you can also submit by post. You need the \"National Health Insurance premium reduction notification form (before and after birth)\", identification of the notifying person, and documents showing the pregnancy and birth such as the Maternal and Child Health Handbook. For inquiries, 03-3880-5240. According to the guidebook, you can notify the ward even after the birth."
-    channel: "Counter / post"
-    deadline_note: "You can notify the ward from 6 months before the due date"
-    apply_from_note: "From 6 months before the due date"
+    title: (For people on Adachi City's National Health Insurance) Notify the ward to exempt National Health Insurance premiums for the period before and after birth
+    channel: Counter / post
+    deadline_note: You can notify the ward from 6 months before the due date
+    apply_from_note: From 6 months before the due date
+    detail: "Premiums (per-capita and income-based portions) are waived for 4 months starting from the month before the month of birth (for multiple births such as twins, 6 months starting 3 months before). Premature birth, miscarriage and stillbirth are also covered from 85 days of pregnancy. The counter is the National Health Insurance Division, Eligibility and Assessment Staff (ward office North Building 2nd floor, counter 2), and you can also send it by mail. You need the \"National Health Insurance premium reduction notification (before and after birth)\", an identity document of the person filing, and a document showing the pregnancy and birth such as the Maternal and Child Health Handbook. For inquiries, call 03-3880-5240. You can also file after the birth."
+    apply_guide.submit_to: "National Health Insurance Division, Eligibility and Assessment Staff, ward office North Building 2nd floor, counter 2 (Resident Offices do not accept it)"
+    apply_guide.how_to: "Mail to National Health Insurance Division, Eligibility and Assessment Staff, Adachi City Office, 1-17-1 Chuohoncho, Adachi-ku, Tokyo 120-8510 (postage, printing and copy costs are paid by you). You can file from 6 months before the due date, and the ward's page gives no deadline."
+    apply_guide.form.note: "A sample entry is also available"
+    apply_guide.documents.0.name: "National Health Insurance premium reduction notification (before and after birth)"
+    apply_guide.documents.1.name: "Identity document"
+    apply_guide.documents.2.name: "Document showing the pregnancy and birth and the parent-child relationship"
+    apply_guide.documents.3.name: "Power of attorney"
+    apply_guide.documents.1.note: "My Number Card, driver's license, etc."
+    apply_guide.documents.2.note: "For example, the Maternal and Child Health Handbook. For miscarriage, stillbirth or induced abortion, the \"state of birth (date of delivery)\" page of the handbook"
+    apply_guide.documents.3.note: "Only when someone from another household files"
   adachi.s08c:
-    title: "Have the newborn hearing test (hand in the voucher)"
-    detail: "The cost of the first test is subsidized up to 3,000 yen. The voucher cannot be used at medical institutions outside Tokyo, but such tests are covered by the subsidy for giving birth in your home town and similar cases (apply by the day before the child's 1st birthday)."
-    channel: "Medical institution"
-    deadline_note: "The first test taken by the day the baby reaches 50 days old is covered"
-    apply_from_note: "From the day of birth (in principle, while the mother is in the hospital after the birth)"
+    title: Have the newborn hearing test (hand in the voucher)
+    channel: Medical institution
+    deadline_note: The first test taken by the day the baby reaches 50 days old is covered
+    apply_from_note: From the day of birth (in principle, while the mother is in the hospital after the birth)
+    detail: "The cost of the initial test (either automated ABR or OAE) is subsidized up to 3,000 yen. The voucher can be used at medical institutions in Tokyo, such as Nagato Clinic, Yokogawa Ladies Clinic, Machiki Clinic and Majima Clinic in the ward. It cannot be used at medical institutions outside Tokyo, but you are eligible for the subsidy for giving birth in your home town and similar cases (overseas is not covered). Ask the Public Health Division how to apply."
+    apply_guide.submit_to: "Have it at a medical institution in Tokyo (in the ward, Nagato Clinic, Yokogawa Ladies Clinic, Machiki Clinic, Majima Clinic and others), by handing in the voucher"
+    apply_guide.how_to: "The initial test (automated ABR or OAE) taken by the day the baby reaches 50 days old is covered, up to 3,000 yen. The voucher cannot be used at medical institutions outside Tokyo, but you are eligible for the subsidy for giving birth in your home town and similar cases."
+    apply_guide.documents.0.name: "Newborn hearing test voucher"
+    apply_guide.documents.0.note: "You receive it in the \"Mother and Child Health Bag\" with the pregnancy notification. Keep it safe until your baby is born"
   adachi.s07b:
-    title: "Apply for Adachi City's childbirth cost subsidy"
-    detail: "The part of the total childbirth cost that you paid, after subtracting the Childbirth and Childcare Lump-sum Allowance and similar payments, is subsidized up to 100,000 yen per child. Covered costs include hospitalization fees, delivery fees (including epidural births and planned births), costs of tests and medicines, a private room, and the mother's meals during hospitalization; prenatal check-ups, outpatient treatment fees and postpartum care costs are not covered. Apply by post (Adachi City Welfare Department, Parent and Child Support Division, Children's Medical Expense Benefits Section) or through the Adachi City online application system. You need the application form, copies of the receipt and itemized statement, and documents showing that you received the Childbirth and Childcare Lump-sum Allowance. For inquiries, 03-3880-5923."
-    channel: "Post / online (Adachi City online application system)"
-    deadline_note: "Within 1 year from the day of birth (by post, it must arrive by then)"
-    apply_from_note: "From the day of birth"
+    title: Apply for Adachi City's childbirth cost subsidy
+    channel: Post / online (Adachi City online application system)
+    deadline_note: Within 1 year from the day of birth (by post, it must arrive by then)
+    apply_from_note: From the day of birth
+    detail: "The part you paid, after subtracting the Childbirth and Childcare Lump-sum Allowance and similar amounts from the total cost of childbirth, is subsidized up to 100,000 yen per child. Hospitalization fees, delivery fees (including epidural and planned births), costs of tests and medicines, private room charges, the mother's hospital meals and similar are covered; prenatal check-ups, outpatient treatment costs, postpartum care costs and similar are not. Apply by mail (Children's Medical Expense Benefit Staff, Parent and Child Support Division, Welfare Department, Adachi City) or through the Adachi City online application system. You need the application form, copies of the receipt and itemized statement, a document showing that you received the Childbirth and Childcare Lump-sum Allowance, and similar. For epidural birth costs, first apply for the Tokyo Metropolitan Government subsidy, and apply to the ward after you are approved. The transfer is 1–2 months after you apply. For inquiries, call 03-3880-5923."
+    apply_guide.submit_to: "By mail: Children's Medical Expense Benefit Staff, Parent and Child Support Division, Welfare Department, Adachi City, 1-17-1 Chuohoncho, Adachi-ku, Tokyo 120-8510. Online: Adachi City online application system"
+    apply_guide.how_to: "The required documents and notes are written in the subsidy item below."
+    apply_guide.form.note: "Childbirth cost subsidy application form. No form is needed for online applications"
   adachi.s07c:
-    title: "Apply for the newborn home visit (submit the baby visit contact form)"
-    detail: "It is for all households with babies up to 3 months old. A public health nurse or midwife visits and gives health consultation and child-rearing advice. To apply, submit or mail the postcard bound into the Maternal and Child Health Handbook (baby visit contact form, which is the birth notification form) together with the birth registration. You can also apply through the Adachi City online application system. Within about 1 month after it is accepted, you are contacted about the visit date. The guide sheet for the Adachi Childbirth and Child-rearing Support Benefit (2nd payment) is given at this visit. For inquiries, 03-3880-5892."
-    channel: "Postcard (submit with the birth registration / by post) / online"
-    deadline_note: "For households with babies up to 3 months old"
-    apply_from_note: "From the day of birth (as soon as possible)"
+    title: Apply for the newborn home visit (submit the baby visit contact form)
+    detail: It is for all households with babies up to 3 months old. A public health nurse or midwife visits and gives health consultation and child-rearing advice. To apply, submit or mail the postcard bound into the Maternal and Child Health Handbook (baby visit contact form, which is the birth notification form) together with the birth registration. You can also apply through the Adachi City online application system. Within about 1 month after it is accepted, you are contacted about the visit date. The guide sheet for the Adachi Childbirth and Child-rearing Support Benefit (2nd payment) is given at this visit. For inquiries, 03-3880-5892.
+    channel: Postcard (submit with the birth registration / by post) / online
+    deadline_note: For households with babies up to 3 months old
+    apply_from_note: From the day of birth (as soon as possible)
+    apply_guide.submit_to: "Hand it in at the ward office counter together with the birth registration, or mail it"
+    apply_guide.how_to: "Within about 1 month after your application is accepted, a public health nurse or midwife calls or sends a text message to arrange the visit date. If you are outside the ward, such as when giving birth in your home town, tell them when you apply, or contact the health center in charge of the address where you are staying."
+    apply_guide.documents.0.name: "Baby home visit contact card (birth notification form) postcard"
+    apply_guide.documents.0.note: "It is bound into the Maternal and Child Health Handbook. If you do not have it, you can get one at the Public Health Division or a health center"
   adachi.s08:
-    title: "Apply for the Adachi Childbirth and Child-rearing Support Benefit (Pregnancy Support Benefit, 2nd payment, 50,000 yen per child)"
-    detail: "It is for women who gave birth on or after April 1, Reiwa 7 (2025) and are registered as residents of Adachi City on the application date. Apply online using the QR code on the guide sheet you receive at the newborn home visit. The money is paid into the account of the woman who gave birth. People who could not have the baby visit should consult at the 3 to 4-month check-up for the baby."
-    channel: "Online application (from the QR code on the guide sheet)"
-    deadline_note: "The ward's page gives no application deadline (check at the visit)"
-    apply_from_note: "After the birth, after the ward's visit"
+    title: Apply for the Adachi Childbirth and Child-rearing Support Benefit (Pregnancy Support Benefit, 2nd payment, 50,000 yen per child)
+    channel: Online application (from the QR code on the guide sheet)
+    apply_from_note: After the birth, after the ward's visit
+    detail: "For mothers who gave birth on or after April 1, Reiwa 7 (2025) and are registered as residents of Adachi City on the application date. Apply online with the QR code on the guide form you receive at the newborn home visit. The money is transferred to the mother's own account (not to her husband's or partner's account), about 2–3 months after your application is accepted, and the decision notice is sent first. If you received the baby home visit where you stay when giving birth in your home town, or if you could not receive a visit, ask at the health center's 3–4 month check-up for the baby and you will get the guide form."
+    deadline_note: "2 years from the day 8 weeks before the due date (for miscarriage and similar cases, 2 years from the day a medical institution confirmed it)"
+    apply_guide.submit_to: "Apply online with the QR code on the guide form you receive at the newborn home visit"
+    apply_guide.how_to: "The application deadline is 2 years from the day 8 weeks before the due date. The money is transferred only to the mother's own account, about 2–3 months after your application is accepted. If you received the visit where you stay when giving birth in your home town, or could not receive a visit, get the guide form at the health center's 3–4 month check-up for the baby."
   adachi.s08b:
-    title: "Have the postpartum check-up (up to 2 times)"
-    detail: "2 check-ups within 2 months after the birth (as a guide, around 2 weeks and 1 month after the birth). Subsidized with a ceiling of 5,000 yen per check-up. On or after October 1, Reiwa 8 (2026), hand in the Tokyo-wide common voucher at a contracted medical institution or midwife clinic in Tokyo. For check-ups taken by September 30 by people who gave birth on or after April 1, Reiwa 8 (2026), a refund is made afterward (application deadline March 31, Reiwa 9 (2027)). For inquiries, 03-3880-5892."
-    channel: "Medical institution / midwife clinic"
-    deadline_note: "Up to 2 months after the birth"
-    apply_from_note: "From the day of birth"
+    title: Have the postpartum check-up (up to 2 times)
+    channel: Medical institution / midwife clinic
+    deadline_note: Up to 2 months after the birth
+    apply_from_note: From the day of birth
+    detail: "2 times within 2 months after birth (about 2 weeks and 1 month after birth). Subsidized up to 5,000 yen each time. From October 1, Reiwa 8 (2026), have it at a contracted medical institution or midwifery clinic in Tokyo by handing in the voucher common to all of Tokyo. If you gave birth on or after April 1, Reiwa 8 (2026) and had it by September 30, you can apply afterward for a refund no matter which medical institution or midwifery clinic in Japan you used (up to 5,000 yen each time; the deadline is March 31, Reiwa 9 (2027)). For check-ups outside Tokyo on or after October 1, you can also apply for a refund within 1 year of the birth (until the day before the baby's 1st birthday). You cannot receive the subsidy unless you bring the voucher. For inquiries, call 03-3880-5892."
+    apply_guide.submit_to: "Have it at a contracted medical institution or midwifery clinic in Tokyo by handing in the voucher. You cannot receive the subsidy unless you bring the voucher"
+    apply_guide.how_to: "2 times within 2 months after birth (about 2 weeks and 1 month after birth). For refunds for check-ups from April 1 to September 30, Reiwa 8 (2026), use the online application above (deadline March 31, Reiwa 9 (2027)). For check-ups outside Tokyo from October Reiwa 8 (2026), apply at https://shinsei.city.adachi.tokyo.jp/apply/guide/6091 within 1 year of the birth (until the day before the baby's 1st birthday)."
+    apply_guide.documents.0.name: "Postpartum check-up voucher (common to Tokyo)"
+    apply_guide.documents.1.name: "Receipt and itemized medical statement"
+    apply_guide.documents.2.name: "Document showing your bank account and identity document"
+    apply_guide.documents.0.note: "You receive it in the \"Mother and Child Health Bag\" with the pregnancy notification. If you filed the notification by March 31, Reiwa 8 (2026), lost it, or moved in from outside Tokyo, apply with your Maternal and Child Health Handbook at a health center or the Public Health Division, or online (https://shinsei.city.adachi.tokyo.jp/apply/guide/5156)"
+    apply_guide.documents.1.note: "Only when applying for a refund"
+    apply_guide.documents.2.note: "Only when applying for a refund"
   adachi.s08d:
-    title: "Have the one-month check-up for the baby"
-    detail: "Subsidized with a ceiling of 6,000 yen. From October, Reiwa 8 (2026), hand in the voucher when you have the check-up. If you could not use the voucher, apply for a refund within 1 year from the day of birth (for check-ups up to September 30, Reiwa 8 (2026), by March 31, Reiwa 9 (2027)). You need the receipt, the itemized medical statement, the Maternal and Child Health Handbook, bank account information and identification. For inquiries, 03-3880-5892."
-    channel: "Medical institution"
-    deadline_note: "From 28 days to 41 days after birth (the day of birth is counted as day 0)"
-    apply_from_note: "From 28 days after birth"
+    title: Have the one-month check-up for the baby
+    channel: Medical institution
+    deadline_note: From 28 days to 41 days after birth (the day of birth is counted as day 0)
+    apply_from_note: From 28 days after birth
+    detail: "Subsidized up to 6,000 yen. From October Reiwa 8 (2026), have it by handing in the voucher. The voucher is used at contracted medical institutions in Tokyo (you cannot receive the subsidy unless you bring it). If you could not use the voucher, apply for a refund within 1 year of the date of birth (for check-ups up to September 30, Reiwa 8 (2026), anywhere in Japan until March 31, Reiwa 9 (2027); from October, only for check-ups outside Tokyo). You need the receipt and itemized medical statement, the Maternal and Child Health Handbook, bank account information and an identity document. For inquiries, call 03-3880-5892."
+    apply_guide.submit_to: "Have it at a contracted medical institution in Tokyo by handing in the voucher. You cannot receive the subsidy unless you bring the voucher"
+    apply_guide.how_to: "Have it from 28 days to 41 days after birth (counting the day of birth as day 0). For refunds for check-ups from April to September Reiwa 8 (2026), use the online application above (deadline March 31, Reiwa 9 (2027)). For check-ups outside Tokyo from October Reiwa 8 (2026), apply at https://shinsei.city.adachi.tokyo.jp/apply/guide/6091 within 1 year of the date of birth."
+    apply_guide.documents.0.name: "One-month check-up voucher for the baby (common to Tokyo)"
+    apply_guide.documents.1.name: "Receipt and itemized medical statement"
+    apply_guide.documents.2.name: "Maternal and Child Health Handbook"
+    apply_guide.documents.3.name: "Document showing your bank account and identity document"
+    apply_guide.documents.0.note: "You receive it in the \"Mother and Child Health Bag\" with the pregnancy notification. If you filed the notification by March 31, Reiwa 8 (2026), lost it, or moved in from outside Tokyo, apply with your Maternal and Child Health Handbook at a health center or the Public Health Division, or online (https://shinsei.city.adachi.tokyo.jp/apply/guide/5156)"
+    apply_guide.documents.1.note: "Only when applying for a refund"
+    apply_guide.documents.2.note: "Show the page with the check-up record. Only when applying for a refund"
+    apply_guide.documents.3.note: "Only when applying for a refund"
 subsidies:
   adachi.shien_kyufu_1:
-    name: "Adachi Childbirth and Child-rearing Support Benefit (Pregnancy Support Benefit, 1st payment)"
-    amount_note: "50,000 yen in cash per pregnant woman. Paid into the pregnant woman's own account (an account of your husband or partner is not allowed)."
-    conditions: "People who were pregnant on or after April 1, Reiwa 7 (2025) (with the fetal heartbeat confirmed at a medical institution). Registered as a resident of Adachi City as of the application date. Have not received the \"childbirth support gift\" under the former program."
-    apply_via: "Apply online using the QR code on the guide sheet you receive at the Smile Mama interview. For inquiries, contact the Public Health and Prevention Section of the Public Health and Prevention Division 03-3880-5892"
-    apply_from_note: "For the 1st payment, after the interview following the heartbeat confirmation; for the 2nd payment, after the visit or guidance following the birth"
+    name: Adachi Childbirth and Child-rearing Support Benefit (Pregnancy Support Benefit, 1st payment)
+    amount_note: 50,000 yen in cash per pregnant woman. Paid into the pregnant woman's own account (an account of your husband or partner is not allowed).
+    apply_via: Apply online using the QR code on the guide sheet you receive at the Smile Mama interview. For inquiries, contact the Public Health and Prevention Section of the Public Health and Prevention Division 03-3880-5892
+    apply_from_note: For the 1st payment, after the interview following the heartbeat confirmation; for the 2nd payment, after the visit or guidance following the birth
+    conditions: "People who are pregnant on or after April 1, Reiwa 7 (2025) (with the baby's heartbeat confirmed at a medical institution). Registered as a resident of Adachi City on the application date. Not receiving a similar benefit from another municipality."
+    apply_guide.submit_to: "Apply online with the QR code on the guide form you receive at the Smile Mama interview"
+    apply_guide.how_to: "The application deadline is 2 years from the day (the day of the visit) the baby's heartbeat was confirmed. The money is transferred only to the pregnant woman's own account, about 2 months after your application is accepted."
   adachi.shien_kyufu_2:
-    name: "Adachi Childbirth and Child-rearing Support Benefit (Pregnancy Support Benefit, 2nd payment)"
-    amount_note: "50,000 yen in cash per child carried in the pregnancy (100,000 yen for twins). Paid into the account of the woman who gave birth."
-    conditions: "Women who gave birth on or after April 1, Reiwa 7 (2025). Registered as a resident of Adachi City as of the application date."
-    apply_via: "Apply online using the QR code on the guide sheet you receive at the newborn home visit"
-    apply_from_note: "For the 1st payment, after the interview following the heartbeat confirmation; for the 2nd payment, after the visit or guidance following the birth"
+    name: Adachi Childbirth and Child-rearing Support Benefit (Pregnancy Support Benefit, 2nd payment)
+    amount_note: 50,000 yen in cash per child carried in the pregnancy (100,000 yen for twins). Paid into the account of the woman who gave birth.
+    conditions: Women who gave birth on or after April 1, Reiwa 7 (2025). Registered as a resident of Adachi City as of the application date.
+    apply_via: Apply online using the QR code on the guide sheet you receive at the newborn home visit
+    apply_from_note: For the 1st payment, after the interview following the heartbeat confirmation; for the 2nd payment, after the visit or guidance following the birth
+    apply_guide.submit_to: "Apply online with the QR code on the guide form you receive at the newborn home visit"
+    apply_guide.how_to: "The application deadline is 2 years from the day 8 weeks before the due date. The money is transferred only to the mother's own account, about 2–3 months after your application is accepted."
   adachi.shussanhi:
-    name: "Adachi City childbirth cost subsidy"
-    amount_note: "The guardian's share of the total childbirth cost after subtracting the Childbirth and Childcare Lump-sum Allowance and similar payments is subsidized up to 100,000 yen per child (in the ward's example, for twins with a childbirth cost of 1,200,000 yen, 200,000 yen). Here the calculation uses the costs from Shussan Navi as a guide. People who received a supplementary benefit, the High-cost Medical Expense Benefit or Tokyo's subsidy for epidural birth costs also submit those documents. The subsidized portion is not eligible for the medical expense deduction."
-    conditions: "The mother has had an address in Adachi City since before the date of birth and has lived there continuously for at least 1 year as of the application date. The child's address has been in Adachi City since the day of birth and the child lives with the mother. Enrolled in health insurance and received the Childbirth and Childcare Lump-sum Allowance. Miscarriage and stillbirth at 85 days of pregnancy or later are also covered. Households receiving public assistance are not eligible."
-    apply_via: "Post (Adachi City Welfare Department, Parent and Child Support Division, Children's Medical Expense Benefits Section) / Adachi City online application system. For inquiries, 03-3880-5923"
-    apply_from_note: "From the day of birth"
+    name: Adachi City childbirth cost subsidy
+    amount_note: The guardian's share of the total childbirth cost after subtracting the Childbirth and Childcare Lump-sum Allowance and similar payments is subsidized up to 100,000 yen per child (in the ward's example, for twins with a childbirth cost of 1,200,000 yen, 200,000 yen). Here the calculation uses the costs from Shussan Navi as a guide. People who received a supplementary benefit, the High-cost Medical Expense Benefit or Tokyo's subsidy for epidural birth costs also submit those documents. The subsidized portion is not eligible for the medical expense deduction.
+    conditions: The mother has had an address in Adachi City since before the date of birth and has lived there continuously for at least 1 year as of the application date. The child's address has been in Adachi City since the day of birth and the child lives with the mother. Enrolled in health insurance and received the Childbirth and Childcare Lump-sum Allowance. Miscarriage and stillbirth at 85 days of pregnancy or later are also covered. Households receiving public assistance are not eligible.
+    apply_via: Post (Adachi City Welfare Department, Parent and Child Support Division, Children's Medical Expense Benefits Section) / Adachi City online application system. For inquiries, 03-3880-5923
+    apply_from_note: From the day of birth
+    apply_guide.submit_to: "By mail: Children's Medical Expense Benefit Staff, Parent and Child Support Division, Welfare Department, Adachi City, 1-17-1 Chuohoncho, Adachi-ku, Tokyo 120-8510. Online: Adachi City online application system"
+    apply_guide.how_to: "The deadline is within 1 year of the day of birth (for mail, it must arrive by the deadline; the ward recommends a trackable method such as registered mail). For miscarriage or stillbirth at 85 days of pregnancy or later, and when the mother has died, you cannot apply online, only by mail or at the counter."
+    apply_guide.form.note: "Childbirth cost subsidy application form. No form is needed for online applications; attach photos of the receipt and itemized statement"
+    apply_guide.documents.0.name: "Copy of the receipt for childbirth costs"
+    apply_guide.documents.1.name: "Copy of the itemized medical statement"
+    apply_guide.documents.2.name: "Document showing you received the Childbirth and Childcare Lump-sum Allowance"
+    apply_guide.documents.3.name: "Decision notice for the supplementary benefit"
+    apply_guide.documents.4.name: "Decision notice for the High-cost Medical Expense Benefit"
+    apply_guide.documents.5.name: "Approval notice for the Tokyo Metropolitan Government epidural birth cost subsidy"
+    apply_guide.documents.2.note: "The agreement document for the direct payment system. If you did not use the system, the payment decision notice or the notice for the receipt agent system"
+    apply_guide.documents.3.note: "Only for those who received it"
+    apply_guide.documents.4.note: "Only for those who received it"
+    apply_guide.documents.5.note: "Only for those who received the metropolitan subsidy for an epidural birth. Apply to the metropolitan government first and get approval"
   adachi.kouketsuatsu:
-    name: "Medical expense subsidy for pregnancy-induced hypertension and related conditions (Adachi City)"
-    amount_note: "Subsidizes your out-of-pocket cost for hospital treatment of the covered conditions (the insured portion). When the High-cost Medical Expense Benefit system applies, up to its ceiling. Meal therapy costs and private room charges are not covered."
-    conditions: "Pregnant and postpartum women registered as residents of the ward who need hospitalization for pregnancy-induced hypertension and related diseases, diabetes and gestational diabetes, anemia, obstetric hemorrhage or heart disease. Households whose total income tax for the previous year is 30,000 yen or less, or expected hospitalization of 26 days or more. Households receiving public assistance are not eligible."
-    apply_via: "Public Health and Prevention Section of the Public Health and Prevention Division, Chuohoncho Area Health and Comprehensive Support Division, or the health centers. In principle, apply before or during hospitalization. If you cannot apply during hospitalization, applications are accepted only within 3 months of the discharge date. For inquiries, 03-3880-5892"
-    apply_from_note: "After receiving hospital treatment (check the procedure on the ward's page)"
+    name: Medical expense subsidy for pregnancy-induced hypertension and related conditions (Adachi City)
+    amount_note: Subsidizes your out-of-pocket cost for hospital treatment of the covered conditions (the insured portion). When the High-cost Medical Expense Benefit system applies, up to its ceiling. Meal therapy costs and private room charges are not covered.
+    conditions: Pregnant and postpartum women registered as residents of the ward who need hospitalization for pregnancy-induced hypertension and related diseases, diabetes and gestational diabetes, anemia, obstetric hemorrhage or heart disease. Households whose total income tax for the previous year is 30,000 yen or less, or expected hospitalization of 26 days or more. Households receiving public assistance are not eligible.
+    apply_via: Public Health and Prevention Section of the Public Health and Prevention Division, Chuohoncho Area Health and Comprehensive Support Division, or the health centers. In principle, apply before or during hospitalization. If you cannot apply during hospitalization, applications are accepted only within 3 months of the discharge date. For inquiries, 03-3880-5892
+    apply_from_note: After receiving hospital treatment (check the procedure on the ward's page)
+    apply_guide.submit_to: "Any of the Public Health Section, Public Health Division (ward office South Building 2nd floor), the Chuohoncho Area and Health General Support Division, or the health centers"
+    apply_guide.how_to: "In principle, apply before or during hospitalization. If that is not possible, apply within 3 months of the discharge date; after that it will not be accepted. If you apply before or during hospitalization at a contracted hospital, the medical care voucher is mailed to you in about 3 weeks. At non-contracted hospitals, or if you apply after discharge, you pay first and are refunded afterward."
+    apply_guide.form.note: "You can also get it at the counters of the Public Health Division and the health centers"
+    apply_guide.documents.0.name: "Application form"
+    apply_guide.documents.1.name: "Doctor's certificate"
+    apply_guide.documents.2.name: "Household statement"
+    apply_guide.documents.3.name: "Income tax certificate"
+    apply_guide.documents.4.name: "Document showing your health insurance eligibility"
+    apply_guide.documents.5.name: "Statement of reason for delay"
+    apply_guide.documents.1.note: "Have your attending doctor write it"
+    apply_guide.documents.3.note: "Needed only when the expected hospitalization is less than 26 days"
+    apply_guide.documents.4.note: "A copy of the eligibility confirmation certificate or the eligibility information notice (not a cut-out part), or a printout of the eligibility information screen of Mynaportal"
+    apply_guide.documents.5.note: "Only when applying after discharge"

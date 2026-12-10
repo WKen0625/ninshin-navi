@@ -1,0 +1,1512 @@
+# 横浜市の分娩施設  確認日: 2026-12-10
+# 出所: 出産なび（厚生労働省） https://birth-navi.mhlw.go.jp/ 「横浜市」18区の出産施設 51件（出産なびの地域検索で分娩取扱ありの施設）。
+# 施設名・住所・緯度経度は出産なびの表記・値のまま（住所の表記ゆれ・欠けもそのまま）。出産なび側の更新日は 2026-10 ごろ。
+# 費用（costs）は、直接支払制度の請求書データ（保険診療を行った分娩を除く）から出産なびが算出した値。一時金を引く前。1,000円未満四捨五入。
+# 無痛分娩の欄は施設の自己申告で、実際に受けられるかは施設の判断による。
+# tokyo_epidural_subsidy_target は東京都の制度なので横浜市の施設には設定しない。
+# 予約ルール（booking_policy）が null の施設は、公式サイトで確認できなかったもの（画面では「電話で確認」と出る）。
+
+facilities:
+
+  - id: saiseikai-yokohama-tobu
+    region_code: "14100"
+    name: 社会福祉法人恩賜財団　済生会横浜市東部病院
+    address: 神奈川県横浜市鶴見区3-6-1
+    lat: 35.5005774
+    lng: 139.6887613
+    facility_type: 病院
+    has_epidural: true # 出産なび「希望による無痛分娩可能」
+    epidural_24h: false # 出産なび「24時間は対応していない」
+    booking_policy: "産科初診は完全予約制で、初診時の妊娠週数が20週未満であれば分娩予約を取っている。産科初診外来予約を取った時点で（20週未満なら）原則として分娩予約が内定となる。初診予約は平日9:00～17:00に予約専用電話0570-00-7500へ。里帰り分娩は早めに受診して分娩予約をするよう案内。"
+    booking_deadline_week_official: null
+    booking_source_url: "https://www.tobu.saiseikai.or.jp/clinical-department/214/"
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/10522
+    website_url: "https://www.tobu.saiseikai.or.jp/"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/10522
+    verified_at: 2026-12-10
+    costs:
+      - as_of: 2025-09-30
+        period: 2025年4月〜2025年9月
+        total_avg_yen: 643000
+        total_median_yen: 617000
+        basic_avg_yen: 574000
+        basic_median_yen: 583000
+        room_diff_avg_yen: 25000
+        room_diff_median_yen: 0
+        stay_days_avg: 6.3
+        stay_days_median: 6
+        source_url: https://birth-navi.mhlw.go.jp/facilities/10522
+        verified_at: 2026-12-10
+
+  - id: megumi-josanin
+    region_code: "14100"
+    name: めぐみ助産院
+    address: 神奈川県横浜市鶴見区寺谷２－１５－１８
+    lat: 35.5139892
+    lng: 139.6703726
+    facility_type: 有床助産所
+    has_epidural: null # 出産なびでは未回答（ー）
+    epidural_24h: null
+    booking_policy: 分娩予約時に預かり金（分娩予約金）として10万円が必要（分割払いは相談可）。出産の流れは相談→見学→妊婦健診→出産。
+    booking_deadline_week_official: null
+    booking_source_url: "https://megumi-jyosanin.com/childbirth.html"
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/11701
+    website_url: "https://megumi-jyosanin.com/"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/11701
+    verified_at: 2026-12-10
+    costs:
+      - as_of: 2025-09-30
+        period: 2025年4月〜2025年9月
+        total_avg_yen: 559000
+        total_median_yen: 559000
+        basic_avg_yen: 541000
+        basic_median_yen: 543000
+        room_diff_avg_yen: 0
+        room_diff_median_yen: 0
+        stay_days_avg: 4.5
+        stay_days_median: 5
+        source_url: https://birth-navi.mhlw.go.jp/facilities/11701
+        verified_at: 2026-12-10
+
+  - id: towa-josanin
+    region_code: "14100"
+    name: 神奈川県助産師会立とわ助産院
+    address: 神奈川県助産師会立とわ助産院横浜市鶴見区鶴見中央1⁻10⁻20
+    lat: 35.5092189
+    lng: 139.6774704
+    facility_type: 有床助産所
+    has_epidural: null # 出産なびでは未回答（ー）
+    epidural_24h: null
+    booking_policy: 妊娠12週ごろ（妊娠4か月）に、申込書と予約金3万円で分娩予約をする流れ。診察は完全予約制。
+    booking_deadline_week_official: null
+    booking_source_url: "http://www.towa-jyosanin.com/birth.html"
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/11774
+    website_url: "http://www.towa-jyosanin.com/"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/11774
+    verified_at: 2026-12-10
+    costs:
+      - as_of: 2025-09-30
+        period: 2025年4月〜2025年9月
+        total_avg_yen: 554000
+        total_median_yen: 545000
+        basic_avg_yen: 501000
+        basic_median_yen: 498000
+        room_diff_avg_yen: 0
+        room_diff_median_yen: 0
+        stay_days_avg: 5
+        stay_days_median: 5
+        source_url: https://birth-navi.mhlw.go.jp/facilities/11774
+        verified_at: 2026-12-10
+
+  - id: oi-womens-clinic
+    region_code: "14100"
+    name: 医療法人BIGWELLおおいウィメンズクリニック
+    address: 神奈川県横浜市鶴見区馬場7-16-14
+    lat: 35.5099744
+    lng: 139.6432764
+    facility_type: 有床診療所
+    has_epidural: true # 出産なび「希望による無痛分娩可能」
+    epidural_24h: true # 出産なび「24時間対応可能」
+    booking_policy: 妊娠12～14週頃に分娩申込をする。予約数が上限に達すると締め切り。分娩予約は電話で問い合わせ（他の予約の空き状況から取るため希望に添えない場合あり）。分娩予約金10万円は20週健診までに（遅くとも30週まで）支払う。里帰り分娩は電話で分娩予約し、転院は妊娠34週までに来院。
+    booking_deadline_week_official: null
+    booking_source_url: "https://oi-wcl.com/obstetrics/"
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/12015
+    website_url: "http://www.oi-wcl.com/"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/12015
+    verified_at: 2026-12-10
+    costs:
+      - as_of: 2025-09-30
+        period: 2025年4月〜2025年9月
+        total_avg_yen: 717000
+        total_median_yen: 712000
+        basic_avg_yen: 676000
+        basic_median_yen: 667000
+        room_diff_avg_yen: 19000
+        room_diff_median_yen: 26000
+        stay_days_avg: 5.1
+        stay_days_median: 5
+        source_url: https://birth-navi.mhlw.go.jp/facilities/12015
+        verified_at: 2026-12-10
+
+  - id: midori-ladies-clinic
+    region_code: "14100"
+    name: 医療法人社団みどり　みどりレディースクリニック
+    address: 神奈川県横浜市鶴見区矢向6-14-16
+    lat: 35.5376548
+    lng: 139.6786991
+    facility_type: 無床診療所
+    has_epidural: true # 出産なび「希望による無痛分娩可能」
+    epidural_24h: null
+    booking_policy: null
+    booking_deadline_week_official: null
+    booking_source_url: null
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/12226
+    website_url: "https://www.midori-ic-tsurumi.com"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/12226
+    verified_at: 2026-12-10
+
+  - id: yokohama-shimin-hospital
+    region_code: "14100"
+    name: 横浜市立市民病院
+    address: 神奈川県横浜市神奈川区三ツ沢西町１－１
+    lat: 35.4690502
+    lng: 139.6051892
+    facility_type: 病院
+    has_epidural: true # 出産なび「希望による無痛分娩可能」
+    epidural_24h: false # 出産なび「24時間は対応していない」
+    booking_policy: "令和6年4月1日から初診は「初診時紹介予約制」で、紹介状と事前予約が必要。予約は予約センター（045-316-6541、平日9:00～17:00）。セミオープンシステム利用の場合も妊娠初期と32週に当院を受診。里帰り分娩は32週以降当院での健診。"
+    booking_deadline_week_official: null
+    booking_source_url: "https://yokohama-shiminhosp.jp/obstetrics/outpatient.html"
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/10711
+    website_url: "https://yokohama-shiminhosp.jp/index.html"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/10711
+    verified_at: 2026-12-10
+    costs:
+      - as_of: 2025-09-30
+        period: 2025年4月〜2025年9月
+        total_avg_yen: 653000
+        total_median_yen: 633000
+        basic_avg_yen: 549000
+        basic_median_yen: 530000
+        room_diff_avg_yen: 42000
+        room_diff_median_yen: 30000
+        stay_days_avg: 6.3
+        stay_days_median: 6
+        source_url: https://birth-navi.mhlw.go.jp/facilities/10711
+        verified_at: 2026-12-10
+
+  - id: keiyu-hospital
+    region_code: "14100"
+    name: 一般財団法人神奈川県警友会けいゆう病院
+    address: 神奈川県横浜市西区みなとみらい３丁目７番３号
+    lat: 35.4594719
+    lng: 139.6335705
+    facility_type: 病院
+    has_epidural: true # 出産なび「希望による無痛分娩可能」
+    epidural_24h: false # 出産なび「24時間は対応していない」
+    booking_policy: "分娩予約は妊娠初期より受け付け。分娩予約の受付は外来受診後で、紹介状がある場合は平日13〜17時に地域医療連携課（045-221-8292）へ「分娩予約希望」と伝えて初診予約を取る。紹介状がない場合は午前8:30〜11:30に来院して初診窓口で受診手続き。分娩予約金は2万円（現金）で、分娩費用支払い時に精算。"
+    booking_deadline_week_official: null
+    booking_source_url: "https://www.keiyu-hospital.com/departments/sanfujin/"
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/10088
+    website_url: "https://www.keiyu-hospital.com"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/10088
+    verified_at: 2026-12-10
+    costs:
+      - as_of: 2025-09-30
+        period: 2025年4月〜2025年9月
+        total_avg_yen: 792000
+        total_median_yen: 773000
+        basic_avg_yen: 708000
+        basic_median_yen: 687000
+        room_diff_avg_yen: 0
+        room_diff_median_yen: 0
+        stay_days_avg: 7.1
+        stay_days_median: 7
+        source_url: https://birth-navi.mhlw.go.jp/facilities/10088
+        verified_at: 2026-12-10
+
+  - id: yokohama-minato-red-cross
+    region_code: "14100"
+    name: 横浜市立みなと赤十字病院
+    address: 神奈川県横浜市中区新山下三丁目１２番１号
+    lat: 35.4364151
+    lng: 139.6639953
+    facility_type: 病院
+    has_epidural: true # 出産なび「希望による無痛分娩可能」
+    epidural_24h: false # 出産なび「24時間は対応していない」
+    booking_policy: "当院で初診を受診した方は自動的に分娩予約となる（里帰り出産など当院で出産しない場合は予約時に伝える）。新患外来の予約は患者さん予約ダイヤル045-628-6786（平日9:00～16:00）またはweb。分娩予約に制限は設けていないが、34週までには受診するよう依頼。無痛分娩希望の方は基本的に妊娠20週までに初診を、セミオープンの方は妊娠28、29週で予約の電話連絡を。"
+    booking_deadline_week_official: 34
+    booking_source_url: "https://www.yokohama.jrc.or.jp/perinatal/checkup.html"
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/10162
+    website_url: "https://www.yokohama.jrc.or.jp/"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/10162
+    verified_at: 2026-12-10
+    costs:
+      - as_of: 2025-09-30
+        period: 2025年4月〜2025年9月
+        total_avg_yen: 642000
+        total_median_yen: 608000
+        basic_avg_yen: 411000
+        basic_median_yen: 380000
+        room_diff_avg_yen: 43000
+        room_diff_median_yen: 0
+        stay_days_avg: 6.4
+        stay_days_median: 6
+        source_url: https://birth-navi.mhlw.go.jp/facilities/10162
+        verified_at: 2026-12-10
+
+  - id: fureai-yokohama-hospital
+    region_code: "14100"
+    name: 医療法人回生会　ふれあい横浜ホスピタル
+    address: 神奈川県横浜市中区万代町２－３－３
+    lat: 35.4420827
+    lng: 139.6355961
+    facility_type: 病院
+    has_epidural: null # 出産なびでは未回答（ー）
+    epidural_24h: null
+    booking_policy: null
+    booking_deadline_week_official: null
+    booking_source_url: null
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/10583
+    website_url: null
+    source_url: https://birth-navi.mhlw.go.jp/facilities/10583
+    verified_at: 2026-12-10
+    costs:
+      - as_of: 2025-09-30
+        period: 2025年4月〜2025年9月
+        total_avg_yen: 588000
+        total_median_yen: 579000
+        basic_avg_yen: 517000
+        basic_median_yen: 525000
+        room_diff_avg_yen: 18000
+        room_diff_median_yen: 0
+        stay_days_avg: 6.6
+        stay_days_median: 6.5
+        source_url: https://birth-navi.mhlw.go.jp/facilities/10583
+        verified_at: 2026-12-10
+
+  - id: kanagawa-kodomo-medical-center
+    region_code: "14100"
+    name: 神奈川県立こども医療センター
+    address: 神奈川県横浜市南区六ツ川２丁目１３８－４
+    lat: 35.4212271
+    lng: 139.5789104
+    facility_type: 病院
+    has_epidural: true # 出産なび「希望による無痛分娩可能」
+    epidural_24h: false # 出産なび「24時間は対応していない」
+    booking_policy: 妊婦さんの受診（胎児診療・産婦人科）には紹介状が必要で、かかりつけ医から当センターへ電話連絡のうえ紹介状を書いてもらい、受け取ったらご自身で母性外来（045-711-2351 内線2391、午後2時～4時30分）に電話して初診予約を取る。
+    booking_deadline_week_official: null
+    booking_source_url: "https://kcmc.kanagawa-pho.jp/outpatient/obstetrical.html"
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/10215
+    website_url: "https://kcmc.kanagawa-pho.jp/"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/10215
+    verified_at: 2026-12-10
+    costs:
+      - as_of: 2025-09-30
+        period: 2025年4月〜2025年9月
+        total_avg_yen: 604000
+        total_median_yen: 592000
+        basic_avg_yen: 509000
+        basic_median_yen: 507000
+        room_diff_avg_yen: 31000
+        room_diff_median_yen: 16000
+        stay_days_avg: 7.1
+        stay_days_median: 7
+        source_url: https://birth-navi.mhlw.go.jp/facilities/10215
+        verified_at: 2026-12-10
+
+  - id: yokohama-cu-medical-center
+    region_code: "14100"
+    name: 横浜市立大学附属市民総合医療センター
+    address: 神奈川県横浜市南区浦舟町４－５７
+    lat: 35.4336526
+    lng: 139.6250798
+    facility_type: 病院
+    has_epidural: true # 出産なび「希望による無痛分娩可能」
+    epidural_24h: false # 出産なび「24時間は対応していない」
+    booking_policy: "分娩予約枠は2020年8月より撤廃。分娩を希望する場合は妊娠に気づき次第早期の受診を依頼しており、電話での分娩予約は対応していない。初診受付は平日8:30～10:30、紹介状がなくても受診可能（初診時選定療養費7,700円）。他院で健診の場合も妊娠32週以降の健診は当院。医師の特別な指示がない限り里帰り分娩の妊婦健診のみは行っていない。"
+    booking_deadline_week_official: null
+    booking_source_url: "http://www.yokohama-cu.ac.jp/urahp/section/mother/birth.html"
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/10325
+    website_url: "http://www.yokohama-cu.ac.jp/urahp/"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/10325
+    verified_at: 2026-12-10
+    costs:
+      - as_of: 2025-09-30
+        period: 2025年4月〜2025年9月
+        total_avg_yen: 624000
+        total_median_yen: 620000
+        basic_avg_yen: 554000
+        basic_median_yen: 554000
+        room_diff_avg_yen: 0
+        room_diff_median_yen: 0
+        stay_days_avg: 6.3
+        stay_days_median: 6
+        source_url: https://birth-navi.mhlw.go.jp/facilities/10325
+        verified_at: 2026-12-10
+
+  - id: miyashita-josanin
+    region_code: "14100"
+    name: みやした助産院
+    address: 神奈川県横浜市南区三春台１２６
+    lat: 35.4421133
+    lng: 139.613961
+    facility_type: 有床助産所
+    has_epidural: null # 出産なびでは未回答（ー）
+    epidural_24h: null
+    booking_policy: "分娩の予約はでき、予約金30,000円をいただいた時点で分娩予約となる（初診時に申し受ける。初診までは流産などやむを得ない理由なら返金可、初診以降は転院・搬送でも返金不可）。出産を考える方は妊娠判定後、できるだけ早い段階で一度見学（要予約・500円）に来るよう案内。里帰り出産は相談可。"
+    booking_deadline_week_official: null
+    booking_source_url: "https://miyashita.gr.jp/qa/"
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/11716
+    website_url: "https://miyashita.gr.jp/"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/11716
+    verified_at: 2026-12-10
+    costs:
+      - as_of: 2025-09-30
+        period: 2025年4月〜2025年9月
+        total_avg_yen: 724000
+        total_median_yen: 712000
+        basic_avg_yen: 691000
+        basic_median_yen: 680000
+        room_diff_avg_yen: 0
+        room_diff_median_yen: 0
+        stay_days_avg: 4.7
+        stay_days_median: 5
+        source_url: https://birth-navi.mhlw.go.jp/facilities/11716
+        verified_at: 2026-12-10
+
+  - id: shiomidai-hospital
+    region_code: "14100"
+    name: 康心会汐見台病院
+    address: 神奈川県横浜市磯子区汐見台1-6-5
+    lat: 35.4014022
+    lng: 139.6078907
+    facility_type: 有床診療所
+    has_epidural: null # 出産なび「医学的適応のみ対応可能」（希望による無痛分娩ではない）
+    epidural_24h: null
+    booking_policy: "分娩予約は医事課（045-761-3581 内線838、月～土8:30～17:30）へ電話で行う。電話予約は仮予約で、後日本人または家族が本予約として外来受診する。市外からの里帰り分娩も受け付け。入院保証金10万円を妊娠31～32週に現金で納める。"
+    booking_deadline_week_official: null
+    booking_source_url: "https://www.fg-kshp.jp/obstetrics-and-gynecology/procedure/"
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/10863
+    website_url: "https://www.fg-kshp.jp/"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/10863
+    verified_at: 2026-12-10
+    costs:
+      - as_of: 2025-09-30
+        period: 2025年4月〜2025年9月
+        total_avg_yen: 560000
+        total_median_yen: 559000
+        basic_avg_yen: 230000
+        basic_median_yen: 233000
+        room_diff_avg_yen: 14000
+        room_diff_median_yen: 0
+        stay_days_avg: 6.8
+        stay_days_median: 7
+        source_url: https://birth-navi.mhlw.go.jp/facilities/10863
+        verified_at: 2026-12-10
+
+  - id: sun-maternity-clinic
+    region_code: "14100"
+    name: サンマタニティクリニック
+    address: 神奈川県横浜市磯子区洋光台６－１－１０
+    lat: 35.3722567
+    lng: 139.5986295
+    facility_type: 有床診療所
+    has_epidural: null # 出産なびでは未回答（ー）
+    epidural_24h: null
+    booking_policy: 通院中の方は外来で分娩予約の案内を受ける。他院からの転院・里帰り分娩を希望する方は診療時間内に電話する。分娩予約金のお預かりはない。初診は原則予約不要だが妊娠16週以降は電話予約が必要。
+    booking_deadline_week_official: null
+    booking_source_url: "https://www.sanmata.jp/clinic-introduction/frequently-asked-question"
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/10916
+    website_url: "https://www.sanmata.jp/"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/10916
+    verified_at: 2026-12-10
+    costs:
+      - as_of: 2025-09-30
+        period: 2025年4月〜2025年9月
+        total_avg_yen: 710000
+        total_median_yen: 710000
+        basic_avg_yen: 692000
+        basic_median_yen: 692000
+        room_diff_avg_yen: 0
+        room_diff_median_yen: 0
+        stay_days_avg: 6
+        stay_days_median: 6
+        source_url: https://birth-navi.mhlw.go.jp/facilities/10916
+        verified_at: 2026-12-10
+
+  - id: yokohama-minami-kyosai
+    region_code: "14100"
+    name: 横浜南共済病院
+    address: 神奈川県横浜市金沢区六浦東１－２１－１
+    lat: 35.3205734
+    lng: 139.6227363
+    facility_type: 病院
+    has_epidural: null # 出産なびでは未回答（ー）
+    epidural_24h: null
+    booking_policy: 分娩は予約制だが予約制限はなく、当院で管理できる方は基本的に全て受け入れる。分娩希望者には妊娠20週までに分娩予約金(約10万円)を預かる。セミオープンシステム利用の場合は妊娠初期に分娩予約で来院し、妊娠32〜33週で当院に戻る。
+    booking_deadline_week_official: 20
+    booking_source_url: "https://minamikyousai.kkr.or.jp/service/obstetrics_gynecology/childbirth/"
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/10288
+    website_url: "https://minamikyousai.kkr.or.jp/"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/10288
+    verified_at: 2026-12-10
+    costs:
+      - as_of: 2025-09-30
+        period: 2025年4月〜2025年9月
+        total_avg_yen: 736000
+        total_median_yen: 736000
+        basic_avg_yen: 597000
+        basic_median_yen: 590000
+        room_diff_avg_yen: 51000
+        room_diff_median_yen: 54000
+        stay_days_avg: 7.1
+        stay_days_median: 7
+        source_url: https://birth-navi.mhlw.go.jp/facilities/10288
+        verified_at: 2026-12-10
+
+  - id: yokohama-cu-hospital
+    region_code: "14100"
+    name: 公立大学法人横浜市立大学附属病院
+    address: 神奈川県横浜市金沢区福浦３－９
+    lat: 35.3435667
+    lng: 139.6520986
+    facility_type: 病院
+    has_epidural: true # 出産なび「希望による無痛分娩可能」
+    epidural_24h: false # 出産なび「24時間は対応していない」
+    booking_policy: 妊娠(分娩)は紹介状不要。分娩予定月ごとに分娩予約枠があるため、事前に患者サポートセンターへ電話で確認する。
+    booking_deadline_week_official: null
+    booking_source_url: "https://www.yokohama-cu.ac.jp/fukuhp/section/depts/gynecology/institution.html"
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/10387
+    website_url: "https://www.yokohama-cu.ac.jp/fukuhp/"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/10387
+    verified_at: 2026-12-10
+    costs:
+      - as_of: 2025-09-30
+        period: 2025年4月〜2025年9月
+        total_avg_yen: 685000
+        total_median_yen: 698000
+        basic_avg_yen: 607000
+        basic_median_yen: 590000
+        room_diff_avg_yen: 23000
+        room_diff_median_yen: 0
+        stay_days_avg: 7.6
+        stay_days_median: 7
+        source_url: https://birth-navi.mhlw.go.jp/facilities/10387
+        verified_at: 2026-12-10
+
+  - id: yamamoto-josanin
+    region_code: "14100"
+    name: 山本助産院
+    address: 神奈川県横浜市金沢区六浦2−１４−１２
+    lat: 35.3330506
+    lng: 139.6123771
+    facility_type: 有床助産所
+    has_epidural: null # 出産なびでは未回答（ー）
+    epidural_24h: null
+    booking_policy: "初めての方は助産師による初回相談・施設見学（要予約）を電話で予約する。分娩予約時に分娩予約金20,000円が必要（分娩費用には含まれない）。妊婦健診は妊娠13週頃、産婦人科クリニックで初期血液検査を受けた後に開始する。"
+    booking_deadline_week_official: null
+    booking_source_url: "https://yamamotojyosanin.com/service-01.html"
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/11702
+    website_url: "https://yamamotojyosanin.com"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/11702
+    verified_at: 2026-12-10
+    costs:
+      - as_of: 2025-09-30
+        period: 2025年4月〜2025年9月
+        total_avg_yen: 665000
+        total_median_yen: 658000
+        basic_avg_yen: 591000
+        basic_median_yen: 589000
+        room_diff_avg_yen: 0
+        room_diff_median_yen: 0
+        stay_days_avg: 5
+        stay_days_median: 5
+        source_url: https://birth-navi.mhlw.go.jp/facilities/11702
+        verified_at: 2026-12-10
+
+  - id: shin-yokohama-hahatoko
+    region_code: "14100"
+    name: 医療法人社団ワンアンドオンリー　新横浜母と子の病院
+    address: 神奈川県横浜市港北区鳥山町６５０－１
+    lat: 35.5030065
+    lng: 139.6056696
+    facility_type: 病院
+    has_epidural: true # 出産なび「希望による無痛分娩可能」
+    epidural_24h: true # 出産なび「24時間対応可能」
+    booking_policy: 分娩希望者は受付で入院申込書を受け取り、必要事項を記入のうえ入院予約金16万円を添えて受付に申し込む。入院予約は出産の病室確保であり、予約後は妊婦健診料金が割引になる。里帰り出産希望の方はまず電話で相談する。
+    booking_deadline_week_official: null
+    booking_source_url: "https://www.hahatoko.jp/hospital/childbirth/reservation/"
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/10188
+    website_url: "https://www.hahatoko.jp"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/10188
+    verified_at: 2026-12-10
+
+  - id: yokohama-rosai-hospital
+    region_code: "14100"
+    name: 独立行政法人労働者健康安全機構　横浜労災病院
+    address: 神奈川県横浜市港北区小机町３２１１
+    lat: 35.5113147
+    lng: 139.609859
+    facility_type: 病院
+    has_epidural: true # 出産なび「希望による無痛分娩可能」
+    epidural_24h: false # 出産なび「24時間は対応していない」
+    booking_policy: 妊娠確定後、紹介状を持参のうえ受診予約をし、分娩予約枠の状況を確認して初診の予約を取る(妊娠初診はWEB予約または予約センター)。里帰り分娩は分娩制限を行っておらず早めの分娩予約は不要だが、32週の健診までに紹介状を持って来院し、その際に分娩予約を取る。里帰りで健診だけの受診は不可。
+    booking_deadline_week_official: null
+    booking_source_url: "https://yokohama-osan.com/pregnancy.html"
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/10219
+    website_url: "https://yokohama-osan.com"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/10219
+    verified_at: 2026-12-10
+    costs:
+      - as_of: 2025-09-30
+        period: 2025年4月〜2025年9月
+        total_avg_yen: 654000
+        total_median_yen: 657000
+        basic_avg_yen: 589000
+        basic_median_yen: 587000
+        room_diff_avg_yen: 24000
+        room_diff_median_yen: 21000
+        stay_days_avg: 7.1
+        stay_days_median: 7
+        source_url: https://birth-navi.mhlw.go.jp/facilities/10219
+        verified_at: 2026-12-10
+
+  - id: mothers-takata
+    region_code: "14100"
+    name: マザーズ高田産医院
+    address: 神奈川県横浜市港北区高田西２－５－２７
+    lat: 35.5515018
+    lng: 139.6201914
+    facility_type: 有床診療所
+    has_epidural: null # 出産なびでは未回答（ー）
+    epidural_24h: null
+    booking_policy: "まず電話(月〜土 9:00-17:30)で妊娠の可能性、最終月経日、何人目の出産か、氏名・生年月日・連絡先・住所などを伝えて分娩予約の相談をし、その後初診来院する。ハイリスクに該当する場合は受け入れ不可(総合病院での分娩を勧める)。無痛分娩は行っていない。"
+    booking_deadline_week_official: null
+    booking_source_url: "https://www.mors-takata.jp/appointoment/"
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/11167
+    website_url: "https://www.mors-takata.jp/"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/11167
+    verified_at: 2026-12-10
+    costs:
+      - as_of: 2025-09-30
+        period: 2025年4月〜2025年9月
+        total_avg_yen: 730000
+        total_median_yen: 719000
+        basic_avg_yen: 695000
+        basic_median_yen: 684000
+        room_diff_avg_yen: 1000
+        room_diff_median_yen: 0
+        stay_days_avg: 5.8
+        stay_days_median: 6
+        source_url: https://birth-navi.mhlw.go.jp/facilities/11167
+        verified_at: 2026-12-10
+
+  - id: yoshikata-sanfujinka
+    region_code: "14100"
+    name: 医療法人社団善方会　よしかた産婦人科
+    address: 神奈川県横浜市港北区小机町２４３０
+    lat: 35.5093813
+    lng: 139.5975711
+    facility_type: 有床診療所
+    has_epidural: null # 出産なび「医学的適応のみ対応可能」（希望による無痛分娩ではない）
+    epidural_24h: null
+    booking_policy: "分娩の予約は医師の診察後に可能になる。遠方で里帰りを希望する方や特別な事情がある方は、問診表・リスク自己評価表を記入のうえ電話(平日9:00-17:30)で相談する。"
+    booking_deadline_week_official: null
+    booking_source_url: "https://www.yoshikata.or.jp/first"
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/11173
+    website_url: "https://www.yoshikata.or.jp/"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/11173
+    verified_at: 2026-12-10
+    costs:
+      - as_of: 2025-09-30
+        period: 2025年4月〜2025年9月
+        total_avg_yen: 646000
+        total_median_yen: 631000
+        basic_avg_yen: 628000
+        basic_median_yen: 612000
+        room_diff_avg_yen: 0
+        room_diff_median_yen: 0
+        stay_days_avg: 5.1
+        stay_days_median: 5
+        source_url: https://birth-navi.mhlw.go.jp/facilities/11173
+        verified_at: 2026-12-10
+
+  - id: tsunashima-yumemi
+    region_code: "14100"
+    name: 綱島ゆめみ産婦人科
+    address: 神奈川県横浜市港北区綱島西３－２ー２３
+    lat: 35.5375034
+    lng: 139.631025
+    facility_type: 有床診療所
+    has_epidural: true # 出産なび「希望による無痛分娩可能」
+    epidural_24h: true # 出産なび「24時間対応可能」
+    booking_policy: 初診は完全予約制で、24時間WEB予約で診察予約を取る（電話予約は現在受け付けていない）。他院通院中・通院歴のある方は紹介状が必要。出産に伴うリスクにより受け入れできない場合がある。
+    booking_deadline_week_official: null
+    booking_source_url: "https://www.yumemi-sanfujinka.com/30sub1flow/"
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/11563
+    website_url: "https://www.yumemi-sanfujinka.com/"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/11563
+    verified_at: 2026-12-10
+    costs:
+      - as_of: 2025-09-30
+        period: 2025年4月〜2025年9月
+        total_avg_yen: 691000
+        total_median_yen: 699000
+        basic_avg_yen: 653000
+        basic_median_yen: 664000
+        room_diff_avg_yen: 0
+        room_diff_median_yen: 0
+        stay_days_avg: 4.5
+        stay_days_median: 4
+        source_url: https://birth-navi.mhlw.go.jp/facilities/11563
+        verified_at: 2026-12-10
+
+  - id: hagukumi-shin-yokohama
+    region_code: "14100"
+    name: はぐくみ母子クリニック 新横浜
+    address: 神奈川県横浜市港北区大豆戸町１１８０－１
+    lat: 35.5081171
+    lng: 139.6190774
+    facility_type: 有床診療所
+    has_epidural: true # 出産なび「希望による無痛分娩可能」
+    epidural_24h: true # 出産なび「24時間対応可能」
+    booking_policy: "妊娠反応陽性確認後、速やかに来院・電話・分娩予約ページから申し込む。予約は非常に早く埋まり、初産の場合は妊娠5週台で埋まることもある。妊娠10週までの間に予約金100,000円(税別)を預かって分娩予約完了となる。医学的理由以外のキャンセルは30,000円(税別)。"
+    booking_deadline_week_official: 10
+    booking_source_url: "https://hagukumi-cl.com/faq/"
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/11652
+    website_url: "https://hagukumi-cl.com/"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/11652
+    verified_at: 2026-12-10
+    costs:
+      - as_of: 2025-09-30
+        period: 2025年4月〜2025年9月
+        total_avg_yen: 860000
+        total_median_yen: 870000
+        basic_avg_yen: 697000
+        basic_median_yen: 708000
+        room_diff_avg_yen: 1000
+        room_diff_median_yen: 0
+        stay_days_avg: 4.7
+        stay_days_median: 5
+        source_url: https://birth-navi.mhlw.go.jp/facilities/11652
+        verified_at: 2026-12-10
+
+  - id: yokohama-medical-center
+    region_code: "14100"
+    name: 独立行政法人国立病院機構横浜医療センター
+    address: 神奈川県横浜市戸塚区原宿３丁目６０－２
+    lat: 35.381129
+    lng: 139.5046914
+    facility_type: 病院
+    has_epidural: true # 出産なび「希望による無痛分娩可能」
+    epidural_24h: false # 出産なび「24時間は対応していない」
+    booking_policy: "他院を受診していない方は平日8:30-10:30に初診窓口へ直接来院(予約不可)。他院受診中で当院での出産を希望する方は紹介状を用意し初回予約フォームから予約する。妊娠11週以降の方は予約センターに問い合わせて予約方法の案内を受ける。里帰り分娩は妊娠初期に一度受診し、妊娠34週頃から当院で健診を受ける。"
+    booking_deadline_week_official: null
+    booking_source_url: "https://yokohama.hosp.go.jp/outpatient_guidance/sanka_josanshi.html"
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/10660
+    website_url: "https://yokohama.hosp.go.jp/index.html"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/10660
+    verified_at: 2026-12-10
+    costs:
+      - as_of: 2025-09-30
+        period: 2025年4月〜2025年9月
+        total_avg_yen: 587000
+        total_median_yen: 571000
+        basic_avg_yen: 454000
+        basic_median_yen: 450000
+        room_diff_avg_yen: 27000
+        room_diff_median_yen: 0
+        stay_days_avg: 7.7
+        stay_days_median: 7
+        source_url: https://birth-navi.mhlw.go.jp/facilities/10660
+        verified_at: 2026-12-10
+
+  - id: ogawa-clinic
+    region_code: "14100"
+    name: 医療法人小川クリニック
+    address: 神奈川県横浜市戸塚区舞岡町２９番地
+    lat: 35.4109977
+    lng: 139.5427699
+    facility_type: 有床診療所
+    has_epidural: true # 出産なび「希望による無痛分娩可能」
+    epidural_24h: false # 出産なび「24時間は対応していない」
+    booking_policy: 一次予約(分娩予約)は12週までに2万円を添えて申し込み、二次予約(入院予約)は20週までに5万円を添えて申し込む。一次予約金は返金不可、二次予約金は医学的理由で当院が転院を指示した場合を除き返金不可。月ごとの分娩予約状況が公開されている。
+    booking_deadline_week_official: 12
+    booking_source_url: "https://ogawaclinic.com/time/reserve_bunben-2/"
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/11377
+    website_url: "http://ogawaclinic.com"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/11377
+    verified_at: 2026-12-10
+    costs:
+      - as_of: 2025-09-30
+        period: 2025年4月〜2025年9月
+        total_avg_yen: 654000
+        total_median_yen: 628000
+        basic_avg_yen: 620000
+        basic_median_yen: 571000
+        room_diff_avg_yen: 23000
+        room_diff_median_yen: 20000
+        stay_days_avg: 5.8
+        stay_days_median: 5
+        source_url: https://birth-navi.mhlw.go.jp/facilities/11377
+        verified_at: 2026-12-10
+
+  - id: totsuka-kyoritsu-ladies
+    region_code: "14100"
+    name: 医療法人横浜未来ヘルスケアシステム　戸塚共立レディースクリニック
+    address: 神奈川県横浜市戸塚区１５７－３
+    lat: 35.3842194
+    lng: 139.5203781
+    facility_type: 有床診療所
+    has_epidural: true # 出産なび「希望による無痛分娩可能」
+    epidural_24h: false # 出産なび「24時間は対応していない」
+    booking_policy: "外来受診(定期健診)時に渡される分娩予約申込書を記入・提出すると仮予約となり、分娩予約金50,000円(12週までに)の入金確認後に予約完了。転医・里帰り分娩は分娩予約フォームから申し込み、予約が一定数を超えると受けられない場合があるため早めの予約を勧めている。"
+    booking_deadline_week_official: 12
+    booking_source_url: "https://www.ofa-yokohama.com/ladies/obstetrics/childbirth.html"
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/11579
+    website_url: "https://www.ofa-yokohama.com/ladies/"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/11579
+    verified_at: 2026-12-10
+    costs:
+      - as_of: 2025-09-30
+        period: 2025年4月〜2025年9月
+        total_avg_yen: 634000
+        total_median_yen: 634000
+        basic_avg_yen: 585000
+        basic_median_yen: 589000
+        room_diff_avg_yen: 0
+        room_diff_median_yen: 0
+        stay_days_avg: 6.1
+        stay_days_median: 6
+        source_url: https://birth-navi.mhlw.go.jp/facilities/11579
+        verified_at: 2026-12-10
+
+  - id: st-maria-clinic
+    region_code: "14100"
+    name: 聖マリアクリニック本院
+    address: 神奈川県横浜市戸塚区品濃町５０９－３
+    lat: 35.4259321
+    lng: 139.5593658
+    facility_type: 有床診療所
+    has_epidural: true # 出産なび「希望による無痛分娩可能」
+    epidural_24h: true # 出産なび「24時間対応可能」
+    booking_policy: 分娩予約・分娩初診は電話（045-820-6303）で受け付けている。診察予約は電話の自動音声（045-828-4892）またはWebから24時間可能で、来院時にも受付で予約できる。
+    booking_deadline_week_official: null
+    booking_source_url: "https://stmc.jp/reserved"
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/11983
+    website_url: "https://stmc.jp/"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/11983
+    verified_at: 2026-12-10
+    costs:
+      - as_of: 2025-09-30
+        period: 2025年4月〜2025年9月
+        total_avg_yen: 858000
+        total_median_yen: 835000
+        basic_avg_yen: 823000
+        basic_median_yen: 805000
+        room_diff_avg_yen: 1000
+        room_diff_median_yen: 0
+        stay_days_avg: 4.8
+        stay_days_median: 5
+        source_url: https://birth-navi.mhlw.go.jp/facilities/11983
+        verified_at: 2026-12-10
+
+  - id: aono-womens-clinic
+    region_code: "14100"
+    name: あおのウイメンズクリニック
+    address: 神奈川県横浜市戸塚区戸塚町４２１１
+    lat: 35.3965355
+    lng: 139.5300899
+    facility_type: 有床診療所
+    has_epidural: true # 出産なび「希望による無痛分娩可能」
+    epidural_24h: true # 出産なび「24時間対応可能」
+    booking_policy: "分娩予約は必ず公式ページの注意事項を読んだうえで電話で問い合わせる。予約金として80,000円を預かる。ハイリスク（BMI等の基準に該当）の場合は原則受け入れ不可で、サイト上で月ごとの分娩予約状況（余裕あり/予約完了済み）を公開している。里帰り出産は専用の問い合わせフォームがある。"
+    booking_deadline_week_official: null
+    booking_source_url: "https://aono-womens.clinic/bunben/"
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/12023
+    website_url: "https://aono-womens.clinic/"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/12023
+    verified_at: 2026-12-10
+    costs:
+      - as_of: 2025-09-30
+        period: 2025年4月〜2025年9月
+        total_avg_yen: 718000
+        total_median_yen: 744000
+        basic_avg_yen: 677000
+        basic_median_yen: 704000
+        room_diff_avg_yen: 0
+        room_diff_median_yen: 0
+        stay_days_avg: 6
+        stay_days_median: 6
+        source_url: https://birth-navi.mhlw.go.jp/facilities/12023
+        verified_at: 2026-12-10
+
+  - id: saiseikai-yokohama-nanbu
+    region_code: "14100"
+    name: 恩賜財団済生会横浜市南部病院
+    address: 神奈川県横浜市港南区港南台３－２－１０
+    lat: 35.3753937
+    lng: 139.5786722
+    facility_type: 病院
+    has_epidural: true # 出産なび「希望による無痛分娩可能」
+    epidural_24h: false # 出産なび「24時間は対応していない」
+    booking_policy: "他院未受診で分娩希望の場合は、紹介状・保険証等を持って平日8:30〜11:00に新患受付で初診し、過去1年以内に産婦人科受診歴がある人は再来受付後、診察後に分娩予約を取る。里帰り・セミオープンは分娩予約時に紹介状を持参して受診し、30〜32週からは紹介状と検査データを持って当院で妊婦健診を受ける。遠方の里帰りは分娩予約として来院（家族による予約取得も可）、事前に産婦人科外来0570-033-222へ問い合わせる。"
+    booking_deadline_week_official: null
+    booking_source_url: "https://www.nanbu.saiseikai.or.jp/gynecology/reservation/"
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/10008
+    website_url: "https://www.nanbu.saiseikai.or.jp/"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/10008
+    verified_at: 2026-12-10
+    costs:
+      - as_of: 2025-09-30
+        period: 2025年4月〜2025年9月
+        total_avg_yen: 636000
+        total_median_yen: 617000
+        basic_avg_yen: 594000
+        basic_median_yen: 588000
+        room_diff_avg_yen: 13000
+        room_diff_median_yen: 0
+        stay_days_avg: 6.5
+        stay_days_median: 6
+        source_url: https://birth-navi.mhlw.go.jp/facilities/10008
+        verified_at: 2026-12-10
+
+  - id: tojo-womens-hospital
+    region_code: "14100"
+    name: 東條ウイメンズホスピタル
+    address: 神奈川県横浜市港南区丸山台2-34-7
+    lat: 35.3953313
+    lng: 139.5664133
+    facility_type: 病院
+    has_epidural: true # 出産なび「希望による無痛分娩可能」
+    epidural_24h: false # 出産なび「24時間は対応していない」
+    booking_policy: 妊娠20週までに分娩申込書（持参・郵送）と分娩予約金10万円（持参・クレジット可・振込。分娩入院費に充当）の提出を求めている。当院で健診中の方は妊娠10週前後に分娩書類を渡される。他院健診・里帰りの方は里帰り出産申込フォームまたはFAXで申し込む。BMI30以上・多胎は受け入れ不可。初診はWeb予約のみ（電話不可）。
+    booking_deadline_week_official: 20
+    booking_source_url: "https://www.tojowomens.com/birth/reserve_delivery/"
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/10178
+    website_url: "https://www.tojowomens.com/"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/10178
+    verified_at: 2026-12-10
+    costs:
+      - as_of: 2025-09-30
+        period: 2025年4月〜2025年9月
+        total_avg_yen: 812000
+        total_median_yen: 832000
+        basic_avg_yen: 702000
+        basic_median_yen: 733000
+        room_diff_avg_yen: 34000
+        room_diff_median_yen: 28000
+        stay_days_avg: 6.9
+        stay_days_median: 7
+        source_url: https://birth-navi.mhlw.go.jp/facilities/10178
+        verified_at: 2026-12-10
+
+  - id: marianna-seibu
+    region_code: "14100"
+    name: 聖マリアンナ医科大学横浜市西部病院
+    address: 神奈川県横浜市旭区矢指町１１９７－１
+    lat: 35.4766896
+    lng: 139.5015598
+    facility_type: 病院
+    has_epidural: true # 出産なび「希望による無痛分娩可能」
+    epidural_24h: false # 出産なび「24時間は対応していない」
+    booking_policy: 公式サイトの産婦人科ページには、当院での出産を考える患者は胎児心拍が確認されてからの紹介を求め、現在分娩数の制限は行っていない旨のみ記載。
+    booking_deadline_week_official: null
+    booking_source_url: "https://seibu.marianna-u.ac.jp/medical/departments/gynecology/"
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/10169
+    website_url: "https://seibu.marianna-u.ac.jp/"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/10169
+    verified_at: 2026-12-10
+    costs:
+      - as_of: 2025-09-30
+        period: 2025年4月〜2025年9月
+        total_avg_yen: 553000
+        total_median_yen: 536000
+        basic_avg_yen: 488000
+        basic_median_yen: 481000
+        room_diff_avg_yen: 19000
+        room_diff_median_yen: 0
+        stay_days_avg: 7.5
+        stay_days_median: 7
+        source_url: https://birth-navi.mhlw.go.jp/facilities/10169
+        verified_at: 2026-12-10
+
+  - id: platanus-nagatsuta
+    region_code: "14100"
+    name: プラタナス産婦人科クリニックながつた
+    address: 神奈川県横浜市緑区長津田町３１６２
+    lat: 35.5245291
+    lng: 139.4943584
+    facility_type: 有床診療所
+    has_epidural: true # 出産なび「希望による無痛分娩可能」
+    epidural_24h: true # 出産なび「24時間対応可能」
+    booking_policy: 分娩予約は妊娠16週までに、分娩予約金10万円と分娩予約申込書を添えて受付に提出する（予約状況により締切時期が変わる可能性があり、その都度確認が必要）。予約金は医学的理由で当院から転院を勧めた場合は全額返金。里帰り出産は、分娩予約と合併症確認のため妊娠20週ごろまでに一度受診し、33週までに紹介状をもらって里帰りする。
+    booking_deadline_week_official: 16
+    booking_source_url: "https://platanus-clinic.jp/medicalA/medical01.html"
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/11306
+    website_url: "https://platanus-clinic.jp/"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/11306
+    verified_at: 2026-12-10
+    costs:
+      - as_of: 2025-09-30
+        period: 2025年4月〜2025年9月
+        total_avg_yen: 760000
+        total_median_yen: 768000
+        basic_avg_yen: 637000
+        basic_median_yen: 654000
+        room_diff_avg_yen: 75000
+        room_diff_median_yen: 75000
+        stay_days_avg: 6
+        stay_days_median: 6
+        source_url: https://birth-navi.mhlw.go.jp/facilities/11306
+        verified_at: 2026-12-10
+
+  - id: midori-josanin
+    region_code: "14100"
+    name: みどり助産院
+    address: 神奈川県横浜市緑区三保町２２４２
+    lat: 35.5160643
+    lng: 139.5310912
+    facility_type: 有床助産所
+    has_epidural: null # 出産なびでは未回答（ー）
+    epidural_24h: null
+    booking_policy: 助産院でのお産を考えたら、まず電話または問い合わせフォームで連絡し、見学の日時を相談する（見学は電話予約）。妊娠判定など初期の妊婦健診は近隣の医療機関か連携医療機関（あおばウィメンズホスピタル）で受ける。里帰り出産は正常経過が条件で、電話で相談のうえ、できるだけ早めに来院し紹介状と検査結果を持参する。
+    booking_deadline_week_official: null
+    booking_source_url: "https://midori-midwifehouse.com/faq/"
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/11741
+    website_url: "https://midori-midwifehouse.com/"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/11741
+    verified_at: 2026-12-10
+    costs:
+      - as_of: 2025-09-30
+        period: 2025年4月〜2025年9月
+        total_avg_yen: 528000
+        total_median_yen: 526000
+        basic_avg_yen: 497000
+        basic_median_yen: 491000
+        room_diff_avg_yen: 0
+        room_diff_median_yen: 0
+        stay_days_avg: 5
+        stay_days_median: 5
+        source_url: https://birth-navi.mhlw.go.jp/facilities/11741
+        verified_at: 2026-12-10
+
+  - id: hori-hospital
+    region_code: "14100"
+    name: 医療法人産育会　堀病院
+    address: 神奈川県横浜市瀬谷区二ツ橋町292
+    lat: 35.4684578
+    lng: 139.4991174
+    facility_type: 病院
+    has_epidural: true # 出産なび「希望による無痛分娩可能」
+    epidural_24h: false # 出産なび「24時間は対応していない」
+    booking_policy: 分娩を希望する場合は16週までに受診し、20週までに分娩予約金10万円、32週までに30万円（計40万円）を預かる。出産育児一時金の直接支払制度利用の場合は20週までに10万円、32週までに10万円。持ち物は母子手帳・保険証・紹介状・検査結果。前回他院で2回帝王切開、保険証なし、BMI32以上の初産婦は出産できない場合がある。
+    booking_deadline_week_official: 16
+    booking_source_url: "https://www.hori-h.or.jp/hospitalization/index.html"
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/10097
+    website_url: "https://www.hori-h.or.jp/"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/10097
+    verified_at: 2026-12-10
+    costs:
+      - as_of: 2025-09-30
+        period: 2025年4月〜2025年9月
+        total_avg_yen: 725000
+        total_median_yen: 704000
+        basic_avg_yen: 670000
+        basic_median_yen: 652000
+        room_diff_avg_yen: 0
+        room_diff_median_yen: 0
+        stay_days_avg: 6.8
+        stay_days_median: 7
+        source_url: https://birth-navi.mhlw.go.jp/facilities/10097
+        verified_at: 2026-12-10
+
+  - id: angel-birth-yamagata
+    region_code: "14100"
+    name: エンジェルバース山方助産院
+    address: 神奈川県横浜市瀬谷区本郷１－６－２
+    lat: 35.4740961
+    lng: 139.476045
+    facility_type: 有床助産所
+    has_epidural: null # 出産なびでは未回答（ー）
+    epidural_24h: null
+    booking_policy: "妊婦健診は完全予約制で、予約はTEL 090-1552-4803（平日10:00〜15:00）。妊娠〜11週に分娩準備・予約の説明と院内見学を行い、里帰りや12週までに受診できない場合は相談する。分娩予約金5万円は20週位までに納入（納入しない場合は他院分娩料金での健診も可能）。20週以降の転院・搬送等では返金なし。"
+    booking_deadline_week_official: null
+    booking_source_url: "http://angelbirth.info/%e5%87%ba%e7%94%a3/"
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/11834
+    website_url: "http://angelbirth.info"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/11834
+    verified_at: 2026-12-10
+
+  - id: yokohama-sakae-kyosai
+    region_code: "14100"
+    name: 国家公務員共済組合連合会横浜栄共済病院
+    address: 神奈川県横浜市栄区桂町１３２
+    lat: 35.3625817
+    lng: 139.5511824
+    facility_type: 病院
+    has_epidural: true # 出産なび「希望による無痛分娩可能」
+    epidural_24h: false # 出産なび「24時間は対応していない」
+    booking_policy: "当院での分娩を検討する場合は産婦人科外来へ電話で問い合わせる（045-891-2171、内線231、土日祝除く8:30〜17:00）。分娩希望・妊娠確認は土日祝を除く8:30〜11:00に産婦人科外来を受診する。里帰り出産希望の場合はまず電話で連絡する。ハイリスク妊娠は対応不可。"
+    booking_deadline_week_official: null
+    booking_source_url: "https://yokohamasakae.kkr.or.jp/department/obstetrics/"
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/10001
+    website_url: "https://www.yokohamasakae.jp/index.html"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/10001
+    verified_at: 2026-12-10
+    costs:
+      - as_of: 2025-09-30
+        period: 2025年4月〜2025年9月
+        total_avg_yen: 649000
+        total_median_yen: 684000
+        basic_avg_yen: 543000
+        basic_median_yen: 579000
+        room_diff_avg_yen: 62000
+        room_diff_median_yen: 60000
+        stay_days_avg: 6.9
+        stay_days_median: 7
+        source_url: https://birth-navi.mhlw.go.jp/facilities/10001
+        verified_at: 2026-12-10
+
+  - id: kokusai-shinzen-hospital
+    region_code: "14100"
+    name: 国際親善総合病院
+    address: 神奈川県横浜市泉区西が岡１－２８－１
+    lat: 35.4256224
+    lng: 139.5100099
+    facility_type: 病院
+    has_epidural: true # 出産なび「希望による無痛分娩可能」
+    epidural_24h: true # 出産なび「24時間対応可能」
+    booking_policy: 医療機関からの紹介の場合、妊娠成立確認後に代表電話（045-813-0221）で分娩予約を取る。セミオープン・里帰り希望の場合も同様の案内で、連絡時に名前・年齢・予定日・セミオープン/里帰りの有無・無痛分娩希望・既往歴等を聞かれ、受け入れ可否を確認される。FAXでの診察予約も可能。
+    booking_deadline_week_official: null
+    booking_source_url: "https://shinzen.jp/maternity/obstetric-appointment/"
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/10834
+    website_url: "http://shinzen.jp/"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/10834
+    verified_at: 2026-12-10
+    costs:
+      - as_of: 2025-09-30
+        period: 2025年4月〜2025年9月
+        total_avg_yen: 670000
+        total_median_yen: 688000
+        basic_avg_yen: 615000
+        basic_median_yen: 639000
+        room_diff_avg_yen: 22000
+        room_diff_median_yen: 0
+        stay_days_avg: 6.3
+        stay_days_median: 6
+        source_url: https://birth-navi.mhlw.go.jp/facilities/10834
+        verified_at: 2026-12-10
+
+  - id: toyokura-josanin
+    region_code: "14100"
+    name: 豊倉助産院
+    address: 神奈川県横浜市泉区緑園２－１９－２４
+    lat: 35.4390806
+    lng: 139.5177678
+    facility_type: 有床助産所
+    has_epidural: null # 出産なびでは未回答（ー）
+    epidural_24h: null
+    booking_policy: "お産を考える場合はまず電話またはメールで見学を予約する（見学は診療時間内・予約制）。分娩予約金として30,000円を預かる（出産費用に含む）。妊婦健診は初期検査後、12〜20週ころ（目安）から助産院で開始。里帰り分娩や20週以降の転院希望は相談する。"
+    booking_deadline_week_official: null
+    booking_source_url: "https://www.e-osan.com/birth/"
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/11722
+    website_url: "https://www.e-osan.com"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/11722
+    verified_at: 2026-12-10
+    costs:
+      - as_of: 2025-09-30
+        period: 2025年4月〜2025年9月
+        total_avg_yen: 628000
+        total_median_yen: 631000
+        basic_avg_yen: 594000
+        basic_median_yen: 597000
+        room_diff_avg_yen: 0
+        room_diff_median_yen: 0
+        stay_days_avg: 5
+        stay_days_median: 5
+        source_url: https://birth-navi.mhlw.go.jp/facilities/11722
+        verified_at: 2026-12-10
+
+  - id: showa-fujigaoka
+    region_code: "14100"
+    name: 昭和医科大学藤が丘病院
+    address: 神奈川県横浜市青葉区藤が丘１丁目３０
+    lat: 35.5452057
+    lng: 139.5297944
+    facility_type: 病院
+    has_epidural: null # 出産なびでは未回答（ー）
+    epidural_24h: null
+    booking_policy: 当院での分娩を希望する場合は妊娠初期に分娩予約が必要と記載。妊婦健診は月〜金の完全予約制で、予約変更は予約センター（045-974-6650）。合併症等のない方は原則セミオープンシステム（健診は連携クリニック、分娩は当院）での管理をお願いしており、帝王切開予定の方は32週頃までに当院に戻る。
+    booking_deadline_week_official: null
+    booking_source_url: "https://www.showa-u.ac.jp/SUHF/department/list/surgery/obstgyne/obstetrics/checkup.html"
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/10039
+    website_url: "https://www.showa-u.ac.jp/SUHF/"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/10039
+    verified_at: 2026-12-10
+    costs:
+      - as_of: 2025-09-30
+        period: 2025年4月〜2025年9月
+        total_avg_yen: 529000
+        total_median_yen: 518000
+        basic_avg_yen: 450000
+        basic_median_yen: 480000
+        room_diff_avg_yen: 0
+        room_diff_median_yen: 0
+        stay_days_avg: 7.3
+        stay_days_median: 7
+        source_url: https://birth-navi.mhlw.go.jp/facilities/10039
+        verified_at: 2026-12-10
+
+  - id: wakita-sanfujinka
+    region_code: "14100"
+    name: ワキタ産婦人科
+    address: 神奈川県横浜市青葉区藤が丘２ー６ー１
+    lat: 35.5430762
+    lng: 139.5272008
+    facility_type: 有床診療所
+    has_epidural: true # 出産なび「希望による無痛分娩可能」
+    epidural_24h: true # 出産なび「24時間対応可能」
+    booking_policy: 分娩予約の申込みは妊娠12週頃に行い、その際に予約金3万円（分娩費用に充当）を支払う。自己都合でキャンセルした場合は予約金は返金されない。里帰り出産の妊婦健診は受け付けているが、お断りする場合もある。
+    booking_deadline_week_official: null
+    booking_source_url: "https://wakita-sanfujinka.com/%e5%88%86%e5%a8%a9%e3%83%bb%e5%85%a5%e9%99%a2%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6"
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/10888
+    website_url: "https://wakita-sanfujinka.com"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/10888
+    verified_at: 2026-12-10
+    costs:
+      - as_of: 2025-09-30
+        period: 2025年4月〜2025年9月
+        total_avg_yen: 631000
+        total_median_yen: 639000
+        basic_avg_yen: 531000
+        basic_median_yen: 532000
+        room_diff_avg_yen: 31000
+        room_diff_median_yen: 30000
+        stay_days_avg: 5.1
+        stay_days_median: 5
+        source_url: https://birth-navi.mhlw.go.jp/facilities/10888
+        verified_at: 2026-12-10
+
+  - id: tomo-sanfujinka
+    region_code: "14100"
+    name: 医療法人社団健志會　知産婦人科
+    address: 神奈川県横浜市青葉区美しが丘５－３－２
+    lat: 35.5754621
+    lng: 139.5545947
+    facility_type: 有床診療所
+    has_epidural: true # 出産なび「希望による無痛分娩可能」
+    epidural_24h: true # 出産なび「24時間対応可能」
+    booking_policy: 分娩予定日が決定したら分娩予約を受け付ける。申込用紙に記入し予約金5万円（税込）を支払う（家族・代理可、電話・口頭のみは不可）。出産予定日の月ごとに先着順で、定員を満たした月は断られる場合がある。患者都合の解約では予約金は返金されない。
+    booking_deadline_week_official: null
+    booking_source_url: "https://yokohama-tomoobgy.com/reservation/"
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/10950
+    website_url: "https://yokohama-tomoobgy.com/"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/10950
+    verified_at: 2026-12-10
+    costs:
+      - as_of: 2025-09-30
+        period: 2025年4月〜2025年9月
+        total_avg_yen: 741000
+        total_median_yen: 731000
+        basic_avg_yen: 629000
+        basic_median_yen: 622000
+        room_diff_avg_yen: 0
+        room_diff_median_yen: 0
+        stay_days_avg: 4.5
+        stay_days_median: 4
+        source_url: https://birth-navi.mhlw.go.jp/facilities/10950
+        verified_at: 2026-12-10
+
+  - id: kodomonokuni-ladies-clinic
+    region_code: "14100"
+    name: こどもの国レディスクリニック
+    address: 神奈川県横浜市青葉区奈良１－１８－１０
+    lat: 35.5537285
+    lng: 139.4842579
+    facility_type: 有床診療所
+    has_epidural: true # 出産なび「希望による無痛分娩可能」
+    epidural_24h: true # 出産なび「24時間対応可能」
+    booking_policy: 受診は原則予約診療で、初めて受診する方は電話で予約等を相談する。分娩予約の時期の明記はないが、妊娠16週までに入院保証金10万円が必要（会計精算時に充当）。
+    booking_deadline_week_official: null
+    booking_source_url: "https://www.kodomonokuni-ladiesclinic.com/index.html"
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/11645
+    website_url: "https://www.kodomonokuni-ladiesclinic.com/"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/11645
+    verified_at: 2026-12-10
+    costs:
+      - as_of: 2025-09-30
+        period: 2025年4月〜2025年9月
+        total_avg_yen: 622000
+        total_median_yen: 617000
+        basic_avg_yen: 574000
+        basic_median_yen: 567000
+        room_diff_avg_yen: 0
+        room_diff_median_yen: 0
+        stay_days_avg: 5.8
+        stay_days_median: 6
+        source_url: https://birth-navi.mhlw.go.jp/facilities/11645
+        verified_at: 2026-12-10
+
+  - id: birth-harmony-utsukushigaoka
+    region_code: "14100"
+    name: バースハーモニー美しが丘助産院
+    address: 神奈川県横浜市青葉区美しが丘西３－３－７
+    lat: 35.5860558
+    lng: 139.5362308
+    facility_type: 有床助産所
+    has_epidural: null # 出産なびでは未回答（ー）
+    epidural_24h: null
+    booking_policy: 当院での分娩予約が必要で、希望者はまず院長面談を申し込む。分娩予約は妊娠16週程度で行い、その際に分娩予約金11万円（クラスフリーパス付き）が必要。10週以降いつでも相談可。当院で出産できるのは37週0日から40週6日まで。
+    booking_deadline_week_official: null
+    booking_source_url: "http://birth-harmony.com/menu/cost/"
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/11732
+    website_url: "http://birth-harmony.com"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/11732
+    verified_at: 2026-12-10
+    costs:
+      - as_of: 2025-09-30
+        period: 2025年4月〜2025年9月
+        total_avg_yen: 699000
+        total_median_yen: 700000
+        basic_avg_yen: 641000
+        basic_median_yen: 641000
+        room_diff_avg_yen: 0
+        room_diff_median_yen: 0
+        stay_days_avg: 5.1
+        stay_days_median: 5
+        source_url: https://birth-navi.mhlw.go.jp/facilities/11732
+        verified_at: 2026-12-10
+
+  - id: josanin-birth-aoba
+    region_code: "14100"
+    name: 助産院バースあおば
+    address: 神奈川県横浜市青葉区鴨志田５０９－１中谷都第３ビル１階
+    lat: 35.5602994
+    lng: 139.5062622
+    facility_type: 有床助産所
+    has_epidural: null # 出産なびでは未回答（ー）
+    epidural_24h: null
+    booking_policy: 助産院の見学・相談は予約制。入院案内は32週前後に行い、出産前の入院予約金等のお預かりはない。
+    booking_deadline_week_official: null
+    booking_source_url: "https://www.birthaoba.com/information/"
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/11907
+    website_url: "https://www.birthaoba.com"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/11907
+    verified_at: 2026-12-10
+
+  - id: maternity-house-sato
+    region_code: "14100"
+    name: マタニティハウスＳAＴO
+    address: 神奈川県横浜市青葉区田奈町７８－３８
+    lat: 35.536213
+    lng: 139.5055536
+    facility_type: 有床助産所
+    has_epidural: null # 出産なびでは未回答（ー）
+    epidural_24h: null
+    booking_policy: null
+    booking_deadline_week_official: null
+    booking_source_url: null
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/12070
+    website_url: "https://matanity-hsato.jimdo.com/"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/12070
+    verified_at: 2026-12-10
+
+  - id: aoba-womens-hospital
+    region_code: "14100"
+    name: あおばウィメンズホスピタル
+    address: 神奈川県横浜市青葉区青葉台1-29-15
+    lat: 35.5496081
+    lng: 139.517468
+    facility_type: 病院
+    has_epidural: true # 出産なび「希望による無痛分娩可能」
+    epidural_24h: false # 出産なび「24時間は対応していない」
+    booking_policy: 出産予定が決まったら入院予約を早めにする（入院予約状況を月ごとに掲載）。入院予約金・入院保証金の預り証が入院時に必要。2026年11月16日付で、2027年5月1日以降が分娩予定日の妊婦の分娩予約受付は終了（2027年5月末頃に診療終了予定）。
+    booking_deadline_week_official: null
+    booking_source_url: "https://www.aobahospital.com/childbirth/"
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/12180
+    website_url: "https://www.aobahospital.com"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/12180
+    verified_at: 2026-12-10
+    costs:
+      - as_of: 2025-09-30
+        period: 2025年4月〜2025年9月
+        total_avg_yen: 772000
+        total_median_yen: 776000
+        basic_avg_yen: 669000
+        basic_median_yen: 671000
+        room_diff_avg_yen: 36000
+        room_diff_median_yen: 40000
+        stay_days_avg: 5.6
+        stay_days_median: 5
+        source_url: https://birth-navi.mhlw.go.jp/facilities/12180
+        verified_at: 2026-12-10
+
+  - id: showa-yokohama-hokubu
+    region_code: "14100"
+    name: 昭和医科大学横浜市北部病院
+    address: 神奈川県横浜市都筑区茅ケ崎中央３５－１
+    lat: 35.5467173
+    lng: 139.5698561
+    facility_type: 病院
+    has_epidural: true # 出産なび「希望による無痛分娩可能」
+    epidural_24h: false # 出産なび「24時間は対応していない」
+    booking_policy: null
+    booking_deadline_week_official: null
+    booking_source_url: null
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/10539
+    website_url: "https://www.showa-u.ac.jp/SUHY/"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/10539
+    verified_at: 2026-12-10
+    costs:
+      - as_of: 2025-09-30
+        period: 2025年4月〜2025年9月
+        total_avg_yen: 690000
+        total_median_yen: 662000
+        basic_avg_yen: 670000
+        basic_median_yen: 644000
+        room_diff_avg_yen: 0
+        room_diff_median_yen: 0
+        stay_days_avg: 6.6
+        stay_days_median: 7
+        source_url: https://birth-navi.mhlw.go.jp/facilities/10539
+        verified_at: 2026-12-10
+
+  - id: otome-clinic
+    region_code: "14100"
+    name: おとめクリニック
+    address: 神奈川県横浜市都筑区茅ヶ崎中央６－１９
+    lat: 35.5431761
+    lng: 139.5742408
+    facility_type: 有床診療所
+    has_epidural: true # 出産なび「希望による無痛分娩可能」
+    epidural_24h: true # 出産なび「24時間対応可能」
+    booking_policy: 分娩予約金4万円が必要で、退院時に分娩費用に充当して精算される。
+    booking_deadline_week_official: null
+    booking_source_url: "https://otomeclinic.jp/charges"
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/10945
+    website_url: "https://otomeclinic.jp"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/10945
+    verified_at: 2026-12-10
+    costs:
+      - as_of: 2025-09-30
+        period: 2025年4月〜2025年9月
+        total_avg_yen: 896000
+        total_median_yen: 877000
+        basic_avg_yen: 874000
+        basic_median_yen: 853000
+        room_diff_avg_yen: 1000
+        room_diff_median_yen: 0
+        stay_days_avg: 6
+        stay_days_median: 6
+        source_url: https://birth-navi.mhlw.go.jp/facilities/10945
+        verified_at: 2026-12-10
+
+  - id: foresta-verde
+    region_code: "14100"
+    name: 医療法人社団　メディカルクリエイティヴ　レディスクリニック　フォレスタヴェルデ
+    address: 神奈川県横浜市都筑区中川中央２ー５ー１１
+    lat: 35.5492802
+    lng: 139.5749476
+    facility_type: 有床診療所
+    has_epidural: true # 出産なび「希望による無痛分娩可能」
+    epidural_24h: true # 出産なび「24時間対応可能」
+    booking_policy: 医師が分娩予定日を決定した方（多くは妊娠10週前後）から分娩予約を受け付け、分娩予約金20万円を納めた時点で予約完了。先着順で上限に達すると締め切り。分娩予約は原則妊娠15週6日までで、16週を過ぎても相談可。自己都合のキャンセルは予約金の払い戻しなし。
+    booking_deadline_week_official: 15
+    booking_source_url: "https://foresta-verde.jp/course/childbirth"
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/11135
+    website_url: "https://foresta-verde.jp/"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/11135
+    verified_at: 2026-12-10
+    costs:
+      - as_of: 2025-09-30
+        period: 2025年4月〜2025年9月
+        total_avg_yen: 994000
+        total_median_yen: 1012000
+        basic_avg_yen: 653000
+        basic_median_yen: 661000
+        room_diff_avg_yen: 137000
+        room_diff_median_yen: 140000
+        stay_days_avg: 5.9
+        stay_days_median: 6
+        source_url: https://birth-navi.mhlw.go.jp/facilities/11135
+        verified_at: 2026-12-10
+
+  - id: nakamachidai-ladies-clinic
+    region_code: "14100"
+    name: 仲町台レディースクリニック
+    address: 神奈川県横浜市都筑区仲町台3-7-21
+    lat: 35.5349946
+    lng: 139.5945753
+    facility_type: 有床診療所
+    has_epidural: null # 出産なびでは未回答（ー）
+    epidural_24h: null
+    booking_policy: 当院で分娩を希望する方は医師の診療を受け、20週までに分娩予約をする。予約時に予約金5万円を現金で預かる（分娩費の一部）。里帰り出産は分娩予約と合併症確認のため妊娠20週頃までに一度受診し、34週までに紹介状持参で来院（合併症等がある方は32週まで）。
+    booking_deadline_week_official: 20
+    booking_source_url: "https://nakamachidai-lc.com/childbirth/"
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/11591
+    website_url: "https://nakamachidai-lc.com"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/11591
+    verified_at: 2026-12-10
+
+  - id: sola-clinic
+    region_code: "14100"
+    name: Sola clinic
+    address: 神奈川県横浜市都筑区北山田２－２－１
+    lat: 35.5605558
+    lng: 139.5913286
+    facility_type: 有床診療所
+    has_epidural: null # 出産なびでは未回答（ー）
+    epidural_24h: null
+    booking_policy: null
+    booking_deadline_week_official: null
+    booking_source_url: null
+    scheme: lumpsum
+    birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/11666
+    website_url: "https://sola-clinic.jp/"
+    source_url: https://birth-navi.mhlw.go.jp/facilities/11666
+    verified_at: 2026-12-10
+    costs:
+      - as_of: 2025-09-30
+        period: 2025年4月〜2025年9月
+        total_avg_yen: 575000
+        total_median_yen: 575000
+        basic_avg_yen: 558000
+        basic_median_yen: 558000
+        room_diff_avg_yen: 0
+        room_diff_median_yen: 0
+        stay_days_avg: 5
+        stay_days_median: 5
+        source_url: https://birth-navi.mhlw.go.jp/facilities/11666
+        verified_at: 2026-12-10

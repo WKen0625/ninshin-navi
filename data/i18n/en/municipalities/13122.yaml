@@ -1,156 +1,230 @@
 # English translation of data/i18n/ja/municipalities/13122.yaml (AI translation)
 region:
   "13122":
-    name: "Katsushika City"
+    name: Katsushika City
 documents:
   katsushika.hoken_bag:
-    name: "Mother and Child Health Bag (Katsushika City; what you receive together with the Oyako Health Handbook)"
-    description: "You receive it when you submit the pregnancy notification. It includes the Oyako Health Handbook (Maternal and Child Health Handbook), the prenatal check-up and newborn hearing test vouchers, the child-rearing support guidebook, Baby and Child-rearing Info, and a guide to the dental check-up for pregnant women."
+    name: Mother and Child Health Bag (Katsushika City; what you receive together with the Oyako Health Handbook)
+    description: "You receive it when you file the pregnancy notification. It contains the Oyako Health Handbook (Maternal and Child Health Handbook), check-up vouchers for prenatal check-ups and the newborn hearing test, a child-rearing support guidebook, Baby & Child-rearing Info, and a guide to the prenatal dental check-up. For twins or more, you receive a handbook and newborn hearing test voucher for each baby."
   katsushika.kenshin_ticket:
-    name: "Prenatal check-up voucher (Katsushika City)"
-    description: "14 prenatal check-ups (subsidized in Reiwa 8 (2026): 11,670 yen for the 1st, 5,460 yen each for the 2nd to 14th), 4 ultrasound exams (5,300 yen each; 6 for multiples) and 1 cervical cancer screening (3,400 yen). If you submitted your pregnancy notification on or after October 1, Reiwa 6 (2024), you can also use them at midwife clinics in Tokyo. For check-ups you could not use them for, such as when giving birth in your home town, part of the cost is subsidized if you apply within 1 year after the birth."
+    name: Prenatal check-up voucher (Katsushika City)
+    description: "Vouchers for 14 prenatal check-ups (in fiscal year Reiwa 8 (2026), the subsidy is 11,670 yen for the 1st and 5,460 yen each for the 2nd to 14th), 4 ultrasound exams (5,300 yen each; 6 for multiple births), and 1 cervical cancer screening (3,400 yen). If you filed the pregnancy notification on or after October 1, Reiwa 6 (2024), you can also use them at midwife clinics in Tokyo. The vouchers can be used only at contracted medical institutions in Tokyo. For check-ups you paid for yourself at medical institutions outside Tokyo, such as when giving birth in your home town, part of the cost is subsidized if you apply by the day before your child's 1st birthday."
   katsushika.shika_kenshin_ticket:
-    name: "Dental check-up coupon for pregnant women (Katsushika City)"
-    description: "It is handed out when you receive the Maternal and Child Health Handbook."
+    name: Dental check-up coupon for pregnant women (Katsushika City)
+    description: "It is in the Mother and Child Health Bag handed out when you receive the Maternal and Child Health Handbook. You can have 1 check-up during pregnancy free of charge at a participating dental clinic in the ward."
   katsushika.shinseiji_choukaku_ticket:
-    name: "Newborn hearing test voucher (Katsushika City)"
-    description: "It is handed to you when the Maternal and Child Health Handbook is issued."
+    name: Newborn hearing test voucher (Katsushika City)
+    description: "Handed to you when you receive the Maternal and Child Health Handbook. Subsidy of up to 3,000 yen, once per child."
   katsushika.sanpu_kenshin_ticket:
-    name: "Postpartum check-up voucher (Katsushika City)"
-    description: "If you submitted your pregnancy notification on or after September 1, Reiwa 8 (2026), it is enclosed in the \"Mother and Child Health Bag\" when the Oyako Health Handbook is issued. People who submitted the notification by August 31, Reiwa 8 (2026) and people who had the Yurikago (Cradle) interview are sent it by post together with the one-month check-up voucher for the baby, in order starting around early September."
+    name: Postpartum check-up voucher (Katsushika City)
+    description: "If you filed the pregnancy notification on or after September 1, Reiwa 8 (2026), it is enclosed in the Mother and Child Health Bag when you receive the Oyako Health Handbook. If you filed by August 31, Reiwa 8 (2026) or had the Cradle interview, it was mailed in a pink envelope from late August to late September, together with the one-month check-up voucher for the baby."
   katsushika.ikkagetsuji_kenshin_ticket:
-    name: "One-month check-up voucher for the baby (Katsushika City)"
-    description: "If you submitted your pregnancy notification on or after September 1, Reiwa 8 (2026), it is enclosed in the \"Mother and Child Health Bag\" when the Oyako Health Handbook is issued. People who submitted the notification by August 31, Reiwa 8 (2026) are sent it by post to the address on their resident record starting around early September."
+    name: One-month check-up voucher for the baby (Katsushika City)
+    description: "If you filed the pregnancy notification on or after September 1, Reiwa 8 (2026), it is enclosed in the Mother and Child Health Bag when you receive the Oyako Health Handbook. If you filed by August 31, Reiwa 8 (2026) or had the Cradle interview, it was mailed to your home address from late August to late September, together with the postpartum check-up voucher."
   katsushika.shien_kyufu_annai_1:
-    name: "Application guide for the Katsushika City Pregnancy Support Benefit (1st payment)"
-    description: "You receive it after the Yurikago (Cradle) interview."
+    name: Application guide for the Katsushika City Pregnancy Support Benefit (1st payment)
+    description: You receive it after the Yurikago (Cradle) interview.
   katsushika.akachan_homon_annai:
-    name: "Notification guide for the Katsushika City Pregnancy Support Benefit (2nd payment)"
-    description: "You receive it after the newborn home visit or an interview."
+    name: Notification guide for the Katsushika City Pregnancy Support Benefit (2nd payment)
+    description: You receive it after the newborn home visit or an interview.
 contacts:
   katsushika.c_boshi:
-    name: "Children's General Center, Maternal and Child Health Section (inside the Aoto Health Center; Health Plaza Katsushika)"
-    topics: "Pregnancy notification, issuing and reissuing the Oyako Health Handbook (Maternal and Child Health Handbook), prenatal check-up and newborn hearing test vouchers, applying for the newborn home visit (also serves as the low birth weight notification), visits while you are in your home town, notification guide for the Pregnancy Support Benefit (2nd payment)"
-    hours: "Monday to Friday 8:30–17:00 (excluding national holidays and the year-end and New Year holidays)"
-    address: "Inside Health Plaza Katsushika, 4-15-14 Aoto, Katsushika-ku, Tokyo"
-    note: "You can also submit the pregnancy notification at the health centers (Aoto, Kanamachi, Shin-Koiwa, Mizumoto), the Child-rearing Support Counter (4th floor, counter 401, ward office; 03-5654-8293), the core children's centers (Kosuge, Minamishinjuku, Shiratori, Shin-Mizumoto), the Children's Future Plazas (Kamakura, Nishi-Shin-Koiwa, Higashi-Yotsugi), and Eki Nicowa (weekdays 17:00–19:30; reserve online by 4 days ahead). Issuing the Maternal and Child Health Handbook at the night and holiday counter on the ward office 1st floor ended on September 30, Reiwa 6 (2024)."
+    hours: Monday to Friday 8:30–17:00 (excluding national holidays and the year-end and New Year holidays)
+    address: Inside Health Plaza Katsushika, 4-15-14 Aoto, Katsushika-ku, Tokyo
+    name: "Maternal and Child Health Section (Aoto Health Center and Child Comprehensive Center; inside Health Plaza Katsushika)"
+    topics: "Pregnancy notification, issuing and reissuing the Oyako Health Handbook (Maternal and Child Health Handbook), prenatal check-up and newborn hearing test vouchers, refunds of check-up costs such as when giving birth in your home town, applying for the newborn home visit (also serves as the low birth weight notification), notification guide for the Pregnancy Support Benefit (2nd payment)"
+    note: "You can also file the pregnancy notification at the health centers (Aoto, Kanamachi, Shin-Koiwa, Mizumoto), at the Child-rearing Support Counter, Room 401 on the 4th floor of the ward office (03-5654-8293), at the core children's centers (Kosuge, Minami-Shinjuku, Hakucho, Shin-Mizumoto), at the Kodomo Mirai Plaza centers (Kamakura, Nishi-Shin-Koiwa, Higashi-Yotsugi), and at Ekinicowa (6th floor, JR Shin-Koiwa South Exit building; weekdays 17:00-19:30, reserve online up to 4 days before). The core children's centers and Kodomo Mirai Plazas are open every day, but on the 3rd Saturday and 3rd Sunday of each month only for people with a reservation"
   katsushika.c_hoken_center:
     name: "Health Center (the center in charge of the area where you live: Aoto, Kanamachi, Shin-Koiwa, Mizumoto)"
-    topics: "Reservations for the Yurikago (Cradle) interview (interview for pregnant women), pregnancy and child-rearing support voucher, applications for postpartum care, postpartum check-up, consultation during pregnancy and after birth, and about children's growth and child-rearing (public health nurse), medical expense subsidy for pregnancy-induced hypertension and related conditions"
-    hours: "Monday to Friday 8:30–17:00 (excluding national holidays and the year-end and New Year holidays)"
-    address: "Aoto Health Center, Health Plaza Katsushika, 2nd floor, counter 9, 4-15-14 Aoto, Katsushika-ku, Tokyo (covers Tateishi, Higashitateishi, Yotsugi, Higashiyotsugi, Takaracho, Horikiri, Higashihorikiri, Kosuge, Ohanajaya, Shiratori, Kameari, Nishikameari, Aoto, Takasago 1-chome)"
-    note: "The phone number is that of the Aoto Health Center Health Services Section. Kanamachi 03-3607-4141 (4-18-19 Kanamachi; covers Okudo 9-chome, Takasago 2 to 8-chome, Kamakura, Hosoda 1 and 3 to 5-chome, Shibamata, Shinjuku, Kanamachi, Higashikanamachi 1, 3, 4, 6 and 7-chome) / Shin-Koiwa 03-3696-3781 (Nicowa Shin-Koiwa 1st floor, 4-33-2 Nishishinkoiwa; covers Shin-Koiwa, Higashishinkoiwa, Nishishinkoiwa, Okudo 1 to 8-chome, Hosoda 2-chome) / Mizumoto 03-3627-1911 (1-7-3 Higashimizumoto; covers Higashikanamachi 2, 5 and 8-chome, Mizumoto, Higashimizumoto, Minamimizumoto, Nishimizumoto). Reserve the Cradle interview online using each facility's reservation form."
+    address: Aoto Health Center, Health Plaza Katsushika, 2nd floor, counter 9, 4-15-14 Aoto, Katsushika-ku, Tokyo (covers Tateishi, Higashitateishi, Yotsugi, Higashiyotsugi, Takaracho, Horikiri, Higashihorikiri, Kosuge, Ohanajaya, Shiratori, Kameari, Nishikameari, Aoto, Takasago 1-chome)
+    note: The phone number is that of the Aoto Health Center Health Services Section. Kanamachi 03-3607-4141 (4-18-19 Kanamachi; covers Okudo 9-chome, Takasago 2 to 8-chome, Kamakura, Hosoda 1 and 3 to 5-chome, Shibamata, Shinjuku, Kanamachi, Higashikanamachi 1, 3, 4, 6 and 7-chome) / Shin-Koiwa 03-3696-3781 (Nicowa Shin-Koiwa 1st floor, 4-33-2 Nishishinkoiwa; covers Shin-Koiwa, Higashishinkoiwa, Nishishinkoiwa, Okudo 1 to 8-chome, Hosoda 2-chome) / Mizumoto 03-3627-1911 (1-7-3 Higashimizumoto; covers Higashikanamachi 2, 5 and 8-chome, Mizumoto, Higashimizumoto, Minamimizumoto, Nishimizumoto). Reserve the Cradle interview online using each facility's reservation form.
+    topics: "Reserving the Cradle interview (interview for pregnant women), Pregnancy and Child-rearing Support Vouchers, applying for postpartum care, consultations with public health nurses on pregnancy, the period after birth, children's growth and child-rearing"
+    hours: "Monday to Friday (closed on national holidays and the year-end and New Year holidays)"
   katsushika.c_teate:
-    name: "Katsushika City Ward Office, Child-rearing Support Division, Child Allowance Section (4th floor, counter 401, Child-rearing Support Counter)"
-    topics: "Child Allowance, children's medical expense subsidy (medical certificates for infants, children and high school students), Katsushika Childbirth Support Benefit, applications for refunds of medical expenses"
-    hours: "Weekdays 8:30–17:00 (until 19:30 every Wednesday; excluding national holidays and the year-end and New Year holidays). The holiday-opening counter (one Sunday a month) is 9:00–12:00"
-    address: "Katsushika City Ward Office, 4th floor, 5-13-1 Tateishi, Katsushika-ku, Tokyo"
-    note: "Together with the birth registration, you can also apply at the Family Register and Resident Division (ward office 2nd floor, counter 217) or the ward residents' offices (Kanamachi, Kameari, Takasago, Horikiri, Mizumoto, Shin-Koiwa) (ward residents' offices are open until 19:00 on Wednesdays and not open on Sundays; the Shin-Koiwa Ward Residents' Office is also open 8:30–17:00 on weekends and national holidays). You can also apply by post (addressed to the Child Allowance Section) and online (LoGo Form, Pittari Service). The Child Allowance, the medical certificate and the Katsushika Childbirth Support Benefit can be applied for together on 1 application form. Applications for refunds of medical expenses are accepted only at the Child-rearing Support Division (not at ward residents' offices)."
+    name: Katsushika City Ward Office, Child-rearing Support Division, Child Allowance Section (4th floor, counter 401, Child-rearing Support Counter)
+    hours: Weekdays 8:30–17:00 (until 19:30 every Wednesday; excluding national holidays and the year-end and New Year holidays). The holiday-opening counter (one Sunday a month) is 9:00–12:00
+    address: Katsushika City Ward Office, 4th floor, 5-13-1 Tateishi, Katsushika-ku, Tokyo
+    topics: "Child Allowance, children's medical expense subsidy (medical certificates for infants, children and high school students), Katsushika Childbirth Support Benefit"
+    note: "You can also apply for the medical certificate at the Family Register and Resident Registration Section (ward office 2nd floor, Counter 217) or at the ward branch offices (Kanamachi, Kameari, Takasago, Horikiri, Mizumoto, Shin-Koiwa). The branch offices are open weekdays 8:30-17:00, until 19:00 on Wednesdays, and the Shin-Koiwa branch office is also open on Saturdays, Sundays and national holidays. You can also apply by mail (addressed to the Child Allowance Section) or online (Logo Form, Mynaportal). The Katsushika Childbirth Support Benefit can be applied for together, using the same form as the Child Allowance or infant medical certificate application. For questions about the Katsushika Childbirth Support Benefit, contact the Child-rearing Support Section 03-5654-6357"
   katsushika.c_koseki:
-    name: "Katsushika City Ward Office, Family Register and Resident Division, Family Register Notification Section (2nd floor, counter 217)"
-    topics: "Birth registration, family register notifications, application for express issuance of the My Number card together with the birth registration"
-    hours: "Weekdays 8:30–17:00 (extended to 19:30 every Wednesday). Holiday-opening day (one Sunday a month, in principle the 4th Sunday) 9:00–12:00"
-    address: "Katsushika City Ward Office, 2nd floor, 5-13-1 Tateishi, Katsushika-ku, Tokyo"
-    note: "You can also submit the birth registration at the ward residents' offices (extended until 19:00 on Wednesdays; the Shin-Koiwa Ward Residents' Office (inside Eki Nicowa, 6th floor of the JR Shin-Koiwa South Exit Building) is also open on weekday evenings, weekends and national holidays). At other times, the night and holiday counter on the ward office 1st floor only keeps the form, and acceptance is decided after review on the next business day (if there is a problem you will be contacted, so write your phone number in the margin of the form). Forms submitted on Wednesday evenings or holiday-opening Sundays may also be kept only, if they need confirmation with another municipality. Bring the birth registration form (with the doctor's or midwife's certification in the birth certificate section) and the Maternal and Child Health Handbook (if you can bring it)."
+    name: Katsushika City Ward Office, Family Register and Resident Division, Family Register Notification Section (2nd floor, counter 217)
+    address: Katsushika City Ward Office, 2nd floor, 5-13-1 Tateishi, Katsushika-ku, Tokyo
+    topics: "Birth registration and family register notifications"
+    hours: "Weekdays 8:30-17:00 (some services until 19:30 every Wednesday). Some services 9:00-12:00 on one Sunday each month (excluding national holidays and December 29 to January 3)"
+    note: "You can also file the birth registration at each ward branch office. Outside these hours, the form is only held, and whether it is accepted is decided after review on the next business day (if anything is missing you will be contacted, so write a contact phone number on the form). Even for forms submitted on Wednesday evenings or Sundays, those that require confirmation with other municipalities may only be held. Bring the birth registration form (with the doctor's or midwife's certification in the birth certificate section) and the Maternal and Child Health Handbook (if you can bring it)"
   katsushika.c_kokuho:
-    name: "Katsushika City Ward Office, National Health Insurance and Pension Division, Benefits Section (3rd floor, counter 315)"
-    topics: "Childbirth and Childcare Lump-sum Allowance (when you did not use the direct payment system; applying for the difference; agent receipt system), High-cost Medical Expense Benefit, Certificate of Ceiling-amount Application"
-    hours: "Weekdays 8:30–17:00. Every Wednesday 8:30–19:30, and one Sunday a month 9:00–12:00"
-    address: "Katsushika City Ward Office, 3rd floor, 5-13-1 Tateishi, Katsushika-ku, Tokyo"
-    note: "For enrolling in National Health Insurance (enrolling the baby) and for premium calculation and reduction or exemption (exemption for the period before and after birth), contact the Eligibility Section 03-5654-8210. To apply for the Childbirth and Childcare Lump-sum Allowance, you need the My Number health insurance card or certificate of eligibility of the woman who gave birth, the Maternal and Child Health Handbook, the written agreement on the direct payment system, the medical institution's receipt and itemized statement, and something showing the bank account of the household head at the time of birth (for stillbirth or miscarriage, a doctor's certificate). The agent receipt system must be applied for between 2 months before the due date and the birth."
+    name: Katsushika City Ward Office, National Health Insurance and Pension Division, Benefits Section (3rd floor, counter 315)
+    hours: Weekdays 8:30–17:00. Every Wednesday 8:30–19:30, and one Sunday a month 9:00–12:00
+    address: Katsushika City Ward Office, 3rd floor, 5-13-1 Tateishi, Katsushika-ku, Tokyo
+    topics: "Childbirth and Childcare Lump-sum Allowance (when you did not use the direct payment system, applying for the difference, and the proxy receipt system)"
+    note: "For the exemption of National Health Insurance premiums for the period before and after birth, contact the Eligibility Section 03-5654-8210. To apply for the Childbirth and Childcare Lump-sum Allowance, you need the mother's My Number health insurance card or eligibility certificate, the Maternal and Child Health Handbook, the agreement document on the direct payment system, the medical institution's receipt and itemized statement, and something showing the bank account of the head of household at the time of the birth (for stillbirth or miscarriage, a doctor's certificate). For the proxy receipt system, apply between 2 months before the due date and the birth"
   katsushika.c_sodan:
-    name: "Health Hotline Katsushika (Katsushika City Public Health Center)"
-    topics: "Phone consultation when you are troubled or worried about health (answered by professionals such as doctors and nurses)"
-    address: "Inside Health Plaza Katsushika, 4-15-14 Aoto, Katsushika-ku, Tokyo"
-    note: "For consultation about child-rearing worries and family relationships, contact the Children's General Center (Health Plaza Katsushika, 2nd floor) 03-3602-1386 (8:30–17:00; excluding Sundays, national holidays and the year-end and New Year holidays). For consultation about health during pregnancy and about children's health and child-rearing, contact the health center for the area where you live. The ward's general call center \"Hanashobu Call\" 03-6758-2222 (8:00–20:00, open every day of the year)"
+    topics: Phone consultation when you are troubled or worried about health (answered by professionals such as doctors and nurses)
+    name: "Health Hotline Katsushika"
+    note: "For consultations on pregnancy, children's health and child-rearing, go to the health center in your area. The ward's general call center \"Hanashobu Call\" is 03-6758-2222 (8:00-20:00, open every day of the year)"
 steps:
   katsushika.s03:
-    title: "Submit your pregnancy notification and receive the Oyako Health Handbook (Maternal and Child Health Handbook) and the vouchers"
-    detail: "The counters are the health centers (Aoto, Kanamachi, Shin-Koiwa, Mizumoto), the Child-rearing Support Counter of the Katsushika City Ward Office, the core children's centers (Kosuge, Minamishinjuku, Shiratori, Shin-Mizumoto), the Children's Future Plazas (Kamakura, Nishi-Shin-Koiwa, Higashi-Yotsugi), and Eki Nicowa. At Eki Nicowa, an online reservation by 4 days ahead is required. At the core children's centers and Children's Future Plazas, on the 3rd Saturday and 3rd Sunday of each month, only people who have reserved are accepted. Reserving in advance is also recommended at the other counters (from the Cradle interview reservation form). Bring a document showing your individual number (My Number) and identification (1 official document with a face photo, or 2 if you have none). The ward's page does not mention submitting the pregnancy notification itself online. For inquiries, Maternal and Child Health Section 03-3602-1387. Issuing the Oyako Health Handbook at the night and holiday counter on the ward office 1st floor ended on September 30, Reiwa 6 (2024). If you lose the handbook, you can have it reissued at the Maternal and Child Health Section or a health center (the ward's page)."
-    channel: "Health center / ward office Child-rearing Support Counter / core children's center / Children's Future Plaza / Eki Nicowa"
-    apply_from_note: "From the day the heartbeat is confirmed (as soon as possible after a medical institution confirms the pregnancy)"
+    title: Submit your pregnancy notification and receive the Oyako Health Handbook (Maternal and Child Health Handbook) and the vouchers
+    channel: Health center / ward office Child-rearing Support Counter / core children's center / Children's Future Plaza / Eki Nicowa
+    apply_from_note: From the day the heartbeat is confirmed (as soon as possible after a medical institution confirms the pregnancy)
+    detail: "Counters are the health centers (Aoto, Kanamachi, Shin-Koiwa, Mizumoto), the Child-rearing Support Counter at Katsushika Ward Office, the core children's centers (Kosuge, Minami-Shinjuku, Hakucho, Shin-Mizumoto), the Kodomo Mirai Plaza centers (Kamakura, Nishi-Shin-Koiwa, Higashi-Yotsugi), and Ekinicowa. Ekinicowa requires an online reservation up to 4 days before. At the core children's centers and Kodomo Mirai Plazas, on the 3rd Saturday and 3rd Sunday of each month only people with a reservation are served. The Cradle interview requires a reservation, so if you want to have it on the same day, apply through the reservation form. Bring documents showing your individual number (My Number) (the individual number notification card is not accepted) and identity verification documents (a My Number Card, or 1 official document with a photo; if you do not have one, 2 documents such as a pension handbook or eligibility certificate. A health insurance card is not accepted). A family member can also file on your behalf. The ward page does not say how to file the pregnancy notification online. Contact: Maternal and Child Health Section 03-3602-1387. To have a lost handbook reissued, go to the Maternal and Child Health Section or a health center."
+    apply_guide.submit_to: "Health centers, ward office Child-rearing Support Counter, core children's centers, Kodomo Mirai Plazas, Ekinicowa (go to the counter)"
+    apply_guide.how_to: "At the counter, fill in the pregnancy notification form with the name of the medical institution that diagnosed you and your due date, and submit it. For Ekinicowa, reserve online up to 4 days before. You receive the Oyako Health Handbook and the set of vouchers on the spot."
+    apply_guide.documents.0.name: "Document showing your individual number (My Number)"
+    apply_guide.documents.1.name: "Identity verification document"
+    apply_guide.documents.0.note: "A My Number Card, a certificate of residence showing the individual number, etc. The individual number notification card cannot be used"
+    apply_guide.documents.1.note: "A My Number Card, or 1 official document with a photo (driver's license, passport, residence card, etc.). If you do not have one, 2 documents. A health insurance card cannot be used"
   katsushika.s03b:
-    title: "Have the Yurikago (Cradle) interview (interview for pregnant women)"
-    detail: "It is for pregnant women who are registered as residents of Katsushika City and have received the Oyako Health Handbook (Maternal and Child Health Handbook). You talk with a public health nurse, midwife or similar staff and make a support plan. You can have it at the same time as the pregnancy notification and handbook issuance. The places are 12 locations: the Aoto, Kanamachi and Mizumoto Health Centers, Nicowa Shin-Koiwa, Eki Nicowa, the ward office Child-rearing Support Counter, the Children's Future Plazas (Kamakura, Higashi-Yotsugi), and the children's centers (Kosuge, Minamishinjuku, Shiratori, Shin-Mizumoto). Reserve online using each facility's reservation form (without a reservation, they may not be able to help you). When you have the interview, you can apply on the spot for the pregnancy and child-rearing support voucher (worth 10,000 yen; for multiples, 10,000 yen per fetus) and receive the application guide for the Pregnancy Support Benefit (1st payment). For inquiries, Aoto Health Center Health Services Section 03-3602-1284."
-    channel: "12 places in the ward, including the health centers (online reservation)"
-    deadline_note: "The ward's page gives no deadline for when to have it"
-    apply_from_note: "After receiving the Maternal and Child Health Handbook (during pregnancy)"
+    title: Have the Yurikago (Cradle) interview (interview for pregnant women)
+    channel: 12 places in the ward, including the health centers (online reservation)
+    apply_from_note: After receiving the Maternal and Child Health Handbook (during pregnancy)
+    detail: "For pregnant women who are registered as residents of Katsushika City and have received the Oyako Health Handbook (Maternal and Child Health Handbook). Your partner can take part together. You talk with a public health nurse, midwife or other staff and make a support plan, the \"Katsushika Cradle Plan\". It is held at 12 places: the Aoto, Kanamachi and Mizumoto health centers, Nicowa Shin-Koiwa, Ekinicowa, the ward office Child-rearing Support Counter, the Kodomo Mirai Plaza centers (Kamakura, Higashi-Yotsugi), and the children's centers (Kosuge, Minami-Shinjuku, Hakucho, Shin-Mizumoto). Reserve online using each facility's reservation form (without a reservation you may not be able to have it). After the interview, you can apply on the spot for the Pregnancy and Child-rearing Support Vouchers (worth 10,000 yen; for multiple births, 10,000 yen per fetus) and receive the application guide for the Pregnancy Support Benefit (1st payment). Contact: Aoto Health Center Health Services Section 03-3602-1284."
+    deadline_note: "The ward page does not say by when you should have it"
+    apply_guide.submit_to: "The facility you want to go to, among the 12 places in the ward including the health centers"
+    apply_guide.how_to: "Open the reservation form of the facility you want from the ward page and reserve a date and time. On the day, you have the interview, apply for the Pregnancy and Child-rearing Support Vouchers (worth 10,000 yen), and receive the guide for the Pregnancy Support Benefit (1st payment)."
+    apply_guide.form.note: "Choose a date and time and reserve on each facility's reservation form"
   katsushika.s05:
-    title: "Apply for the Katsushika City Pregnancy Support Benefit (1st payment, 50,000 yen)"
-    detail: "It is for pregnant women who have submitted a pregnancy notification. Apply by following the guide given after the Cradle interview. 50,000 yen in cash per pregnant woman (you can also choose a coupon instead of cash). It is paid into an account in the pregnant woman's own name, and it takes about 2 months from application to payment. For inquiries, contact the Katsushika City Pregnancy Support Benefit Call Center 0120-914-946 (Monday to Friday 9:00–17:30; excluding national holidays and the year-end and New Year holidays)."
-    channel: "Apply by following the guide after the Cradle interview"
-    deadline_note: "2 years from the day the fetal heartbeat was confirmed at a medical institution (the day of the visit)"
-    apply_from_note: "From the day the heartbeat is confirmed (after the ward interview)"
+    title: Apply for the Katsushika City Pregnancy Support Benefit (1st payment, 50,000 yen)
+    channel: Apply by following the guide after the Cradle interview
+    deadline_note: 2 years from the day the fetal heartbeat was confirmed at a medical institution (the day of the visit)
+    apply_from_note: From the day the heartbeat is confirmed (after the ward interview)
+    detail: "For pregnant women who have filed the pregnancy notification. Apply following the guide handed to you after the Cradle interview. 50,000 yen in cash per pregnant woman (you can choose coupons instead of cash). It is transferred to an account in the pregnant woman's own name, and it takes about 2 months from application to transfer. People who received the benefit from another municipality for the same pregnancy are not eligible. Contact: Katsushika Pregnancy Support Benefit Call Center 0120-914-946 (Monday to Friday, 9:00 a.m. to 5:30 p.m.; closed on national holidays and the year-end and New Year holidays)."
+    apply_guide.submit_to: "Apply by the method described in the guide handed to you after the Cradle interview"
+    apply_guide.how_to: "Apply following the guide handed to you at the Cradle interview. You can choose cash or coupons. The deadline is 2 years from the day the fetal heartbeat was confirmed at a medical institution."
+    apply_guide.documents.0.name: "Bank account in the pregnant woman's own name"
+    apply_guide.documents.0.note: "If you receive cash. The transfer is made about 2 months after your application is accepted"
   katsushika.s05c:
-    title: "Have the dental check-up for pregnant women (once during pregnancy, free)"
-    detail: "It is for pregnant women who have an address in Katsushika City. Phone a dental clinic on the ward's \"list of dental institutions offering the Katsushika City dental check-up for pregnant women\" in advance, and say that you want the \"Katsushika City dental check-up for pregnant women\". Bring the dental check-up coupon for pregnant women, the Maternal and Child Health Handbook, and a document showing your current address, name and date of birth. It includes an interview, an examination of the mouth, and an explanation of the results with guidance; treatment is not included. For inquiries, Health Promotion Division, Dental Health Section 03-3602-1268."
-    channel: "Participating dental institution in the ward"
-    deadline_note: "Once during pregnancy"
-    apply_from_note: "After receiving the Maternal and Child Health Handbook (during pregnancy)"
+    title: Have the dental check-up for pregnant women (once during pregnancy, free)
+    channel: Participating dental institution in the ward
+    deadline_note: Once during pregnancy
+    apply_from_note: After receiving the Maternal and Child Health Handbook (during pregnancy)
+    detail: "For pregnant women who live in Katsushika City. Reserve in advance, by phone or other means, at a dental clinic on the ward's list of participating dental institutions, and say \"I would like the Katsushika City prenatal dental check-up\". Bring the prenatal dental check-up voucher (in the Mother and Child Health Bag), the Maternal and Child Health Handbook, and something showing your current address, name and date of birth. The check-up consists of an interview, an examination of the mouth, and an explanation of the results with guidance; treatment is not included. If you hold a voucher for the Sukusuku Haiku dental check-up or the adult dental check-up, you cannot receive both. Contact: Health Promotion Section, Dental Health Team 03-3602-1268."
+    apply_guide.submit_to: "A participating dental clinic on the ward's list (reserve by phone or other means)"
+    apply_guide.how_to: "Call the dental clinic, say \"I would like the Katsushika City prenatal dental check-up\", and reserve. Bring the voucher, the Maternal and Child Health Handbook and other items. It is free of charge."
+    apply_guide.documents.0.name: "Prenatal dental check-up voucher"
+    apply_guide.documents.1.name: "Oyako Health Handbook (Maternal and Child Health Handbook)"
+    apply_guide.documents.2.name: "Something showing your current address, name and date of birth"
+    apply_guide.documents.0.note: "It is in the Mother and Child Health Bag you receive with the Maternal and Child Health Handbook"
+    apply_guide.documents.2.note: "A My Number Card, etc."
   katsushika.s06d:
-    title: "(For people on Katsushika City's National Health Insurance) Notify the ward to exempt National Health Insurance premiums for the period before and after birth"
-    detail: "Premiums equivalent to 4 months, from the month before the month of the due date to the month after the next month, are exempted (for multiple births, 6 months, from 3 months before to the month after the next month). It covers births at 85 days (4 months) of pregnancy or later, including stillbirth, miscarriage and premature birth. The counter is the Eligibility Section of the National Health Insurance and Pension Division (ward office 3rd floor, counter 315), and you can also submit by post. You need the notification form, the Oyako Health Handbook (Maternal and Child Health Handbook), and identification materials of the notifying person. By post, attach copies of the handbook cover and of the page with the birth certificate or due date. For inquiries, 03-5654-8210."
-    channel: "Counter / post"
-    deadline_note: "You can notify the ward from 6 months before the due date. You can also notify after the birth, but exemption may no longer be possible once 2 years have passed from the day after the due date of the first premium payment of the fiscal year concerned"
-    apply_from_note: "From 6 months before the due date"
+    title: (For people on Katsushika City's National Health Insurance) Notify the ward to exempt National Health Insurance premiums for the period before and after birth
+    channel: Counter / post
+    deadline_note: You can notify the ward from 6 months before the due date. You can also notify after the birth, but exemption may no longer be possible once 2 years have passed from the day after the due date of the first premium payment of the fiscal year concerned
+    apply_from_note: From 6 months before the due date
+    detail: "Premiums for 4 months' worth, from the month before the due month to the month after the next (for multiple births, 6 months' worth, from 3 months before to the month after the next), are exempted. Only the pregnant person's own share is exempted, and if the household has already reached the premium ceiling, the household's premium may not go down. It applies to births at 85 days (4 months) of pregnancy or later, including stillbirth, miscarriage and premature birth. The counter is the National Health Insurance and Pension Section, Eligibility Team (ward office 3rd floor, Counter 315), and you can also file by mail. You need the notification form, the Oyako Health Handbook (Maternal and Child Health Handbook), and an identity verification document of the person filing. When mailing, attach copies of the handbook's cover and of the birth certificate or due date page. Contact: 03-5654-8210."
+    apply_guide.submit_to: "Ward office 3rd floor, National Health Insurance and Pension Section, Eligibility Team (Counter 315). By mail: National Health Insurance and Pension Section, Eligibility Team, 5-13-1 Tateishi, Katsushika-ku, 124-8555"
+    apply_guide.how_to: "Print and fill in the notification form, and submit it with the handbook and other documents at the counter or by mail. You can file from 6 months before the due date."
+    apply_guide.documents.0.name: "Notification form for the reduction of National Health Insurance premiums for the period before and after birth"
+    apply_guide.documents.1.name: "Oyako Health Handbook (Maternal and Child Health Handbook)"
+    apply_guide.documents.2.name: "Identity verification document of the person filing"
+    apply_guide.documents.1.note: "When mailing, attach copies of the cover and of the birth certificate or due date page"
+    apply_guide.documents.2.note: "A Katsushika eligibility certificate, driver's license, My Number Card, etc."
   katsushika.s08c:
-    title: "Have the newborn hearing test (hand in the voucher)"
-    detail: "Subsidized up to 3,000 yen (1 test per child). If you had it at a medical institution outside Tokyo, such as when giving birth in your home town, it is subsidized if you apply (within 1 year after the birth)."
-    channel: "Medical institution"
-    deadline_note: "Within 1 month after birth. The voucher can be used within 50 days after birth, counting the day of birth as day 0"
-    apply_from_note: "From the day of birth (in principle, while the mother is in the hospital after the birth)"
+    title: Have the newborn hearing test (hand in the voucher)
+    channel: Medical institution
+    deadline_note: Within 1 month after birth. The voucher can be used within 50 days after birth, counting the day of birth as day 0
+    apply_from_note: From the day of birth (in principle, while the mother is in the hospital after the birth)
+    detail: "Subsidy of up to 3,000 yen, once per child (the amount over that is paid by you). Have it done at a contracted medical institution in Tokyo by submitting the voucher. If you had it at a medical institution outside Tokyo, such as when giving birth in your home town, apply to the Aoto Health Center Maternal and Child Health Section by the day before your child's 1st birthday to receive the subsidy (at the counter, or by mail if it is hard to go). Contact: Maternal and Child Health Section 03-3602-1387."
+    apply_guide.submit_to: "The contracted medical institution in Tokyo where you have the test (submit the voucher)"
+    apply_guide.how_to: "Submit the voucher at a contracted medical institution in Tokyo and have the test. Use it within 50 days after birth, counting the day of birth as day 0."
+    apply_guide.documents.0.name: "Newborn hearing test voucher"
+    apply_guide.documents.0.note: "Handed to you when you receive the Oyako Health Handbook"
   katsushika.s07b:
-    title: "Apply for the Katsushika Childbirth Support Benefit (50,000 yen per child)"
-    detail: "It is for people who live in the ward and are raising a child under 1 year old. There is no income limit. Apply together when you apply for certification for the Child Allowance or for issuance of the medical certificate for infants and young children. You need identification and a savings passbook or cash card in the applicant's name. It is paid into your account 1 to 2 months after application. For inquiries, Child-rearing Support Division, Child-rearing Support Section 03-5654-6357."
-    channel: "Apply together with the application for the Child Allowance and the medical certificate for infants and young children"
-    deadline_note: "Within 1 year counted from the day you became eligible by birth or moving in"
-    apply_from_note: "From the day of birth"
+    title: Apply for the Katsushika Childbirth Support Benefit (50,000 yen per child)
+    channel: Apply together with the application for the Child Allowance and the medical certificate for infants and young children
+    deadline_note: Within 1 year counted from the day you became eligible by birth or moving in
+    apply_from_note: From the day of birth
+    detail: "For people who live in the ward and are raising a child under 1 year old. No income limit. Apply together, using the same form, when you apply for Child Allowance certification or for an infant medical certificate. You need an identity verification document and the passbook or cash card of an ordinary deposit account in the applicant's name (copies when mailing; for a My Number Card, the front only). It is transferred to your account 1 to 2 months after you apply. Contact: Child-rearing Support Section 03-5654-6357."
+    apply_guide.submit_to: "Ward office 4th floor, Room 401, Child-rearing Support Counter (Child-rearing Support Section). Submit together with the Child Allowance or infant medical certificate application"
+    apply_guide.how_to: "Apply together, using the same form as the Child Allowance or infant medical certificate application. Submit within 1 year of birth. It is transferred to your account 1 to 2 months after you apply."
+    apply_guide.documents.0.name: "Identity verification document"
+    apply_guide.documents.1.name: "Passbook or cash card of an ordinary deposit account in the applicant's name"
+    apply_guide.documents.0.note: "Driver's license, passport, etc."
+    apply_guide.documents.1.note: "A copy when mailing. For a My Number Card, the front only. For a card with a credit function, cover the security code"
   katsushika.s07c:
-    title: "Apply for the newborn home visit"
-    detail: "It is for households with babies under 4 months old. After the baby is born, apply using the ward's online form (not needed if you already applied with the white postcard \"birth notification form\" used up to fiscal year Reiwa 7 (2025)). If you apply after the baby is over 3 months old, consult first. After the visit or an interview, you receive a guide to applying or notifying for the Pregnancy Support Benefit (2nd payment). For inquiries, Aoto Health Center Maternal and Child Health Section 03-3602-1387 (Monday to Friday 8:30–17:00; excluding national holidays). It takes about 3 weeks at the shortest from application to the visit. If you want consultation at the counter instead of a visit, contact the Maternal and Child Health Section or a health center (the mother and baby go together; the baby is not weighed) (the ward's page)."
-    channel: "Online form"
-    deadline_note: "Apply after the baby is born. If the baby is over 3 months old, consult"
-    apply_from_note: "From the day of birth (as soon as possible)"
+    title: Apply for the newborn home visit
+    channel: Online form
+    deadline_note: Apply after the baby is born. If the baby is over 3 months old, consult
+    apply_from_note: From the day of birth (as soon as possible)
+    detail: "For families with a baby up to 4 months old. A midwife or public health nurse visits, weighs the baby and gives child-rearing advice. After the baby is born, apply through the ward's online form (not needed if you already applied with the white postcard \"birth notice card\" used until fiscal year Reiwa 7 (2025)). If the baby is over 3 months old, consult the Maternal and Child Health Section. If the baby weighs less than 2,500 g, this application also serves as the low birth weight notification. After the visit or interview, you receive the guide for applying for or notifying the Pregnancy Support Benefit (2nd payment). It takes at least about 3 weeks from application to the visit. Contact: Aoto Health Center Maternal and Child Health Section 03-3602-1387 (Monday to Friday, 8:30 a.m. to 5:00 p.m.; closed on national holidays)."
+    apply_guide.submit_to: "The ward's online form"
+    apply_guide.how_to: "After the baby is born, apply through the online form. The ward will contact you about the schedule. It takes at least about 3 weeks until the visit, so apply early."
   katsushika.s08:
-    title: "Notify the ward for the Katsushika City Pregnancy Support Benefit (2nd payment, 50,000 yen per child)"
-    detail: "It is for pregnant women who received the 1st \"pregnancy benefit certification\". Notify the ward by following the guide given after the newborn home visit or similar. 50,000 yen in cash per child (you can also choose a coupon instead of cash). It is paid into an account in the pregnant woman's own name, and it takes about 2 months from notification to payment. For inquiries, Call Center 0120-914-946."
-    channel: "Notify by following the guide after the baby visit"
-    deadline_note: "2 years from 8 weeks before the due date"
-    apply_from_note: "From 8 weeks before the due date (if the birth is earlier, from the day of birth)"
+    title: Notify the ward for the Katsushika City Pregnancy Support Benefit (2nd payment, 50,000 yen per child)
+    channel: Notify by following the guide after the baby visit
+    deadline_note: 2 years from 8 weeks before the due date
+    apply_from_note: From 8 weeks before the due date (if the birth is earlier, from the day of birth)
+    detail: "For pregnant women who received the 1st \"pregnant woman benefit certification\". Notify following the guide handed to you after the newborn home visit or similar. 50,000 yen in cash per child (you can choose coupons instead of cash). It is transferred to an account in the pregnant woman's own name, and it takes about 2 months from notification to transfer. If you received the 1st payment from another municipality and want to receive only the 2nd payment in Katsushika City, consult the call center. Contact: Call Center 0120-914-946."
+    apply_guide.submit_to: "Notify by the method described in the guide handed to you after the newborn home visit or similar"
+    apply_guide.how_to: "Notify following the guide handed to you after the newborn home visit or interview. You can choose cash or coupons. The deadline is 2 years from 8 weeks before the due date."
+    apply_guide.documents.0.name: "Bank account in the pregnant woman's own name"
+    apply_guide.documents.0.note: "If you receive cash"
   katsushika.s08b:
-    title: "Have the postpartum check-up (up to 2 times)"
-    detail: "Check-ups on or after October 1, Reiwa 8 (2026) are covered. 5,000 yen per check-up is subsidized for up to 2 check-ups. As a guide, the 1st is around 2 weeks after the birth and the 2nd around 1 month after the birth. It includes an interview, an examination, measuring weight and blood pressure, a urine test and similar items. The application method and deadline for a refund if you could not use the voucher are stated as \"to be announced once decided\". For inquiries, Aoto Health Center Maternal and Child Health Section 03-3602-1387."
-    channel: "Medical institution, etc."
-    deadline_note: "Within 2 months after the birth"
-    apply_from_note: "From the day of birth"
+    title: Have the postpartum check-up (up to 2 times)
+    channel: Medical institution, etc.
+    deadline_note: Within 2 months after the birth
+    apply_from_note: From the day of birth
+    detail: "For check-ups on or after October 1, Reiwa 8 (2026). Subsidy of 5,000 yen per check-up, up to 2 times. You can use the voucher at contracted medical institutions and midwife clinics in Tokyo. As a guide, the 1st is about 2 weeks after birth and the 2nd about 1 month after birth. It consists of an interview, an examination, weight and blood pressure measurements, a urine test, and so on. If you could not use the voucher, such as at a medical institution outside Tokyo, apply for a refund to the Aoto Health Center Maternal and Child Health Section by the day before your child's 1st birthday (at the counter, or by mail if it is hard to go). You need the medical institution's receipt and itemized statement, the unused voucher, the filled-in Maternal and Child Health Handbook, and so on. Contact: Aoto Health Center Maternal and Child Health Section 03-3602-1387."
+    apply_guide.submit_to: "A contracted medical institution or midwife clinic in Tokyo (submit the voucher). Refunds: Aoto Health Center Maternal and Child Health Section"
+    apply_guide.how_to: "Submit the voucher and have 2 check-ups within 2 months after birth. If you could not use the voucher, apply for a refund by the day before your child's 1st birthday."
+    apply_guide.documents.0.name: "Postpartum check-up voucher"
+    apply_guide.documents.1.name: "Receipt and itemized statement"
+    apply_guide.documents.0.note: "It is in the Mother and Child Health Bag or arrives by mail"
+    apply_guide.documents.1.note: "When applying for a refund"
   katsushika.s08d:
-    title: "Have the one-month check-up for the baby"
-    detail: "Check-ups on or after October 1, Reiwa 8 (2026) are covered. 6,000 yen is subsidized (1 check-up only). Have it at a contracted medical institution in Tokyo. The application method for a refund if you could not use the voucher is stated as \"to be announced once decided\". For inquiries, Aoto Health Center Maternal and Child Health Section 03-3602-1387."
-    channel: "Contracted medical institution in Tokyo"
-    deadline_note: "From 28 days to 41 days after birth (the day of birth is counted as day 0)"
-    apply_from_note: "From 28 days after birth"
+    title: Have the one-month check-up for the baby
+    channel: Contracted medical institution in Tokyo
+    deadline_note: From 28 days to 41 days after birth (the day of birth is counted as day 0)
+    apply_from_note: From 28 days after birth
+    detail: "For check-ups on or after October 1, Reiwa 8 (2026). Subsidy of 6,000 yen (once only). Have it at a contracted medical institution in Tokyo. If you could not use the voucher, such as at a medical institution outside Tokyo, apply for a refund to the Aoto Health Center Maternal and Child Health Section by the day before your child's 1st birthday (at the counter, or by mail if it is hard to go). Contact: Aoto Health Center Maternal and Child Health Section 03-3602-1387."
+    apply_guide.submit_to: "A contracted medical institution in Tokyo (submit the voucher). Refunds: Aoto Health Center Maternal and Child Health Section"
+    apply_guide.how_to: "Have it at a contracted medical institution in Tokyo between 28 and 41 days after birth. If you could not use the voucher, apply for a refund by the day before your child's 1st birthday."
+    apply_guide.documents.0.name: "One-month check-up voucher for the baby"
+    apply_guide.documents.0.note: "It is in the Mother and Child Health Bag or arrives by mail"
 subsidies:
   katsushika.shien_kyufu_1:
-    name: "Katsushika City Pregnancy Support Benefit (1st payment, pregnancy benefit)"
-    amount_note: "50,000 yen in cash per pregnant woman. You can also choose to receive a coupon instead of cash. Paid into an account in the pregnant woman's own name."
-    conditions: "Pregnant women who have submitted a pregnancy notification."
-    apply_via: "Apply by following the guide given after the Cradle interview. For inquiries, Call Center 0120-914-946"
-    apply_from_note: "From the day the heartbeat is confirmed (after the ward interview)"
+    name: Katsushika City Pregnancy Support Benefit (1st payment, pregnancy benefit)
+    amount_note: 50,000 yen in cash per pregnant woman. You can also choose to receive a coupon instead of cash. Paid into an account in the pregnant woman's own name.
+    apply_via: Apply by following the guide given after the Cradle interview. For inquiries, Call Center 0120-914-946
+    apply_from_note: From the day the heartbeat is confirmed (after the ward interview)
+    conditions: "Pregnant women who have filed the pregnancy notification. People who have not received it for the same pregnancy from another municipality or through the Childbirth and Child-rearing Support Gift."
+    apply_guide.submit_to: "Apply by the method described in the guide handed to you after the Cradle interview"
+    apply_guide.how_to: "Apply following the guide handed to you after the Cradle interview. It takes about 2 months from application to transfer."
+    apply_guide.documents.0.name: "Bank account in the pregnant woman's own name"
+    apply_guide.documents.0.note: "If you receive cash"
   katsushika.shien_kyufu_2:
-    name: "Katsushika City Pregnancy Support Benefit (2nd payment, benefit after birth)"
-    amount_note: "50,000 yen in cash per child. You can also choose to receive a coupon instead of cash."
-    conditions: "Pregnant women who received pregnancy benefit certification."
-    apply_via: "Notify the ward by following the guide given after the newborn home visit or similar. For inquiries, Call Center 0120-914-946"
-    apply_from_note: "From 8 weeks before the due date (if the birth is earlier, from the day of birth)"
+    name: Katsushika City Pregnancy Support Benefit (2nd payment, benefit after birth)
+    amount_note: 50,000 yen in cash per child. You can also choose to receive a coupon instead of cash.
+    conditions: Pregnant women who received pregnancy benefit certification.
+    apply_via: Notify the ward by following the guide given after the newborn home visit or similar. For inquiries, Call Center 0120-914-946
+    apply_from_note: From 8 weeks before the due date (if the birth is earlier, from the day of birth)
+    apply_guide.submit_to: "Notify by the method described in the guide handed to you after the newborn home visit or similar"
+    apply_guide.how_to: "Notify following the guide handed to you after the visit or interview. It takes about 2 months from notification to transfer."
+    apply_guide.documents.0.name: "Bank account in the pregnant woman's own name"
+    apply_guide.documents.0.note: "If you receive cash"
   katsushika.shussan_ouen:
-    name: "Katsushika Childbirth Support Benefit"
-    amount_note: "A flat 50,000 yen per eligible child (once only). Whether it is taxable is not given on the ward's page."
-    conditions: "People who live in the ward and are raising a child under 1 year old. No income limit."
-    apply_via: "Apply together when you apply for certification for the Child Allowance or for issuance of the medical certificate for infants and young children. For inquiries, Child-rearing Support Division, Child-rearing Support Section 03-5654-6357"
-    apply_from_note: "From the day of birth"
+    name: Katsushika Childbirth Support Benefit
+    conditions: People who live in the ward and are raising a child under 1 year old. No income limit.
+    apply_via: Apply together when you apply for certification for the Child Allowance or for issuance of the medical certificate for infants and young children. For inquiries, Child-rearing Support Division, Child-rearing Support Section 03-5654-6357
+    apply_from_note: From the day of birth
+    amount_note: "A flat 50,000 yen per eligible child (once only). The ward page does not say whether it is taxable."
+    apply_guide.submit_to: "Ward office 4th floor, Room 401, Child-rearing Support Counter (Child-rearing Support Section)"
+    apply_guide.how_to: "Apply together, using the same form as the Child Allowance or infant medical certificate application. Submit within 1 year of birth or moving in."
+    apply_guide.documents.0.name: "Identity verification document"
+    apply_guide.documents.1.name: "Passbook or cash card of an ordinary deposit account in the applicant's name"
+    apply_guide.documents.1.note: "A copy when mailing"
   katsushika.kouketsuatsu:
-    name: "Medical expense subsidy for pregnancy-induced hypertension and related conditions (Katsushika City)"
-    amount_note: "Subsidizes your out-of-pocket portion after insurance has applied. Meal costs during hospitalization are not covered."
-    conditions: "Pregnant and postpartum women who have pregnancy-induced hypertension, diabetes, anemia, obstetric hemorrhage or heart disease and need hospital treatment. People in households whose total income tax for the previous year is 30,000 yen or less, or others whose expected hospitalization is 26 days or more. People receiving public assistance are not eligible."
-    apply_via: "Children's General Center Maternal and Child Health Section, the health centers, the Horikiri Ward Residents' Office, and the Takasago Ward Residents' Office. In principle, apply before discharge. After discharge, submit within 3 months of the discharge date. For inquiries, Aoto Health Center Maternal and Child Health Section 03-3602-1387"
-    apply_from_note: "After receiving hospital treatment (check the procedure on the ward's page)"
+    name: Medical expense subsidy for pregnancy-induced hypertension and related conditions (Katsushika City)
+    amount_note: Subsidizes your out-of-pocket portion after insurance has applied. Meal costs during hospitalization are not covered.
+    apply_via: Children's General Center Maternal and Child Health Section, the health centers, the Horikiri Ward Residents' Office, and the Takasago Ward Residents' Office. In principle, apply before discharge. After discharge, submit within 3 months of the discharge date. For inquiries, Aoto Health Center Maternal and Child Health Section 03-3602-1387
+    apply_from_note: After receiving hospital treatment (check the procedure on the ward's page)
+    conditions: "Pregnant or postpartum women who have pregnancy-induced hypertension, diabetes, anemia, obstetric hemorrhage or heart disease and need inpatient treatment (certification criteria apply). People in households whose total income tax for the previous year is 30,000 yen or less, or others whose expected hospital stay is 26 days or more. People receiving public assistance are not eligible."
+    apply_guide.submit_to: "Child Comprehensive Center Maternal and Child Health Section, the health centers, Horikiri Ward Branch Office, Takasago Ward Branch Office"
+    apply_guide.how_to: "In principle, apply before you are discharged. If you apply after discharge, do so within 3 months of the discharge date."
+    apply_guide.form.note: "The full set of application forms can be downloaded from the ward page"
+    apply_guide.documents.0.name: "Medical certificate"
+    apply_guide.documents.1.name: "Household statement"
+    apply_guide.documents.2.name: "Document showing the previous year's income tax of all household members"
+    apply_guide.documents.3.name: "Copy of the health insurance eligibility certificate, etc."
+    apply_guide.documents.1.note: "The full set of application forms is on the ward page, together with the application form and medical certificate formats"
+    apply_guide.documents.2.note: "Not needed if the expected hospital stay is 26 days or more"

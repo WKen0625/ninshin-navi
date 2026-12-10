@@ -1,5 +1,5 @@
-# 練馬区（全国地方公共団体コード 13120）  確認日: 2026-09-20
-# 区の公式サイト（city.nerima.tokyo.jp）で読めた内容だけを入れた。全行が人の承認待ち（needs_review: true）。
+# 練馬区（全国地方公共団体コード 13120）  確認日: 2026-12-10
+# 区の公式サイト（city.nerima.tokyo.jp）で読めた内容だけを入れた。全行を 2026-12-10 に公式ページで確かめ直した。
 # 根拠の引用は docs/research/13120.md にある。
 # 出産費用そのものの助成は見つからなかった。区独自の現金給付として「第3子誕生祝金」があるので、条件つき（conditional）で入れた。
 
@@ -8,8 +8,8 @@ region:
   level: municipality
   name: 練馬区
   parent_code: "13"
-  status: in_progress
-  verified_at: 2026-09-20
+  status: verified
+  verified_at: 2026-12-10
 
 documents:
   - id: nerima.hoken_bag
@@ -26,44 +26,44 @@ documents:
     phase: notification
     description: 妊娠届を出すと受け取る。母子健康手帳、赤ちゃん訪問連絡票（出生通知票）、母と子の保健バッグ（妊婦健康診査受診票・妊婦超音波検査受診票・妊婦子宮頸がん検診受診票・新生児聴覚検査受診票・産婦健康診査受診票・1か月児健康診査受診票、赤ちゃん準備教室の案内、妊産婦歯科健診の案内、里帰り出産等妊婦健康診査費等助成の案内、ねりま子育て応援ハンドブック、マタニティストラップなど）。
     source_url: https://www.city.nerima.tokyo.jp/hokenfukushi/hoken/sukoyaka/boshitecho.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: nerima.kenshin_ticket
     name: 妊婦健康診査受診票（練馬区）
     aliases: [受診票, 補助券]
     phase: notification
     description: 妊婦健康診査14回分（令和8年度の助成上限額は1回目11,670円、2〜14回目は各5,460円）、妊婦超音波検査4回分（各5,300円）、妊婦子宮頸がん検診1回分（3,400円）。都内の契約医療機関と、埼玉県の一部の医療機関（新座市の牧田産婦人科医院・大塚産婦人科小児科医院、和光市の国立病院機構埼玉病院、所沢市の瀬戸病院）で使える。令和6年10月1日以降に妊娠届を出した人は、都内の一部の助産所でも使える（原則7回まで）。
     source_url: https://www.city.nerima.tokyo.jp/hokenfukushi/hoken/sukoyaka/kenkoshinsa.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: nerima.shinseiji_choukaku_ticket
     name: 新生児聴覚検査受診票（練馬区）
     phase: birth
     description: 妊婦健康診査受診票と一緒に渡される。検査費用のうち3,000円を上限に助成。
     source_url: https://www.city.nerima.tokyo.jp/hokenfukushi/hoken/sukoyaka/sinseijicyoukaku.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: nerima.sanpu_kenshin_ticket
     name: 産婦健康診査受診票（練馬区・2回分）
     phase: postpartum
-    description: 令和8年4月1日以降に母子健康手帳を受け取った人は「母と子の保健バッグ」に入っている。使えるのは令和8年10月1日以降。令和8年3月31日までに母子健康手帳を受け取った人で、10月1日以降に受診しそうな人には郵送される予定。届いていない人は母子保健係（03-5984-4621）に連絡する。
+    description: 令和8年4月1日以降に母子健康手帳を受け取った人は「母と子の保健バッグ」に入っている。使えるのは令和8年10月1日以降。令和8年3月31日までに母子健康手帳を受け取った人で、10月1日以降に受診しそうな人には郵送される。届いていない人は母子保健係（03-5984-4621）に連絡する。
     source_url: https://www.city.nerima.tokyo.jp/hokenfukushi/hoken/sukoyaka/sannpu10gatuikou.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: nerima.ikkagetsuji_kenshin_ticket
     name: 1か月児健康診査受診票（練馬区・1回分）
     phase: postpartum
-    description: 令和8年4月1日以降に母子健康手帳を受け取った人は「母と子の保健バッグ」に入っている。使えるのは令和8年10月1日以降。それより前に母子健康手帳を受け取った人には郵送されている。届いていない人は母子保健係（03-5984-4621）に連絡する。
+    description: 令和8年4月1日以降に母子健康手帳を受け取った人は「母と子の保健バッグ」に入っている。使えるのは令和8年10月1日以降。それより前に母子健康手帳を受け取った人で、10月1日以降に受診しそうな人には郵送される。届いていない人は母子保健係（03-5984-4621）に連絡する。
     source_url: https://www.city.nerima.tokyo.jp/hokenfukushi/hoken/nyuyoji/ikkagetuji10gatuikou.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: nerima.shien_kyufu_annai_1
     name: ねりママ出産応援金〈妊婦支援給付金・1回目〉の申請案内（練馬区。妊婦面談で受け取る二次元コード）
     phase: pregnancy
     description: 妊娠・子育て相談員との面談（妊婦面談）のときに案内される。二次元コードから電子申請する。
     source_url: https://www.city.nerima.tokyo.jp/kosodatekyoiku/shussan/nerimama.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: nerima.akachan_homon_annai
     name: ねりママ子育て応援金〈妊婦支援給付金・2回目〉の申請案内（練馬区。こんにちは赤ちゃん訪問で受け取る）
     phase: postpartum
     description: こんにちは赤ちゃん訪問を受けた人に渡される。二次元コードから電子申請する。
     source_url: https://www.city.nerima.tokyo.jp/hokenfukushi/hoken/sukoyaka/homon.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
 contacts:
   # 出典: 練馬区「ねりま子育て応援ハンドブック」令和8年度版（区の公式PDF。章ごとに分かれていて #page= は各PDFのページ番号）。PDFの電話番号は埋め込みフォントの都合で数字が欠けて抽出されるため、電話番号・所在地・受付時間は区の公式ページの文字を写した。
@@ -71,22 +71,22 @@ contacts:
     name: 保健相談所（住んでいる地域を担当する所。豊玉・北・光が丘・石神井・大泉・関）
     topics: 妊娠届・母子健康手帳セットの交付・妊娠・子育て相談員（保健師）との面談・妊婦訪問・赤ちゃん準備教室・こんにちは赤ちゃん訪問・妊娠中や産後・育児の相談（電話・来所・訪問）・多胎判明時の受診票の追加交付・母子健康手帳や受診票の再交付・保健指導票
     phone: "03-3992-1188"
-    hours: 月〜金曜日 8:30〜17:00（祝日・年末年始を除く）。17:00〜18:30 の受付を希望する場合は前日までに電話予約
+    hours: 月〜金曜日 8:30〜17:00（祝日・年末年始を除く）。17:00〜18:00 の受付を希望する場合は2日前までに電話予約（月曜は前の週の木曜まで。取れるとは限らない）
     address: 豊玉保健相談所 練馬区豊玉北5-15-19 豊玉すこやかセンター内（担当地域は旭丘・向山・小竹町・栄町・桜台・豊玉上・豊玉北・豊玉中・豊玉南・中村・中村北・中村南・貫井・練馬・羽沢）
     url: https://www.city.nerima.tokyo.jp/shisetsu/hokenfuku/hokensodan/index.html
     note: 電話番号は豊玉保健相談所のもの。北 03-3931-1347（北町6-35-7）／光が丘 03-5997-7722（光が丘2-9-6 光が丘区民センター1階）／石神井 03-3996-0634（石神井町7-3-28）／大泉 03-3921-0217（大泉学園町5-8-8）／関 03-3929-5381（関町東1-27-4）。担当地域（町名）は区のページで確認する。地域子ども家庭支援センター（練馬・光が丘・大泉・関。月〜土 9:00〜17:00）でも妊娠届は出せるが、相談員はいないので面談は後日保健相談所で受ける
     source_url: https://www.city.nerima.tokyo.jp/hokenfukushi/hoken/sukoyaka/kosodatehandbook.files/akaytanngayattekita.pdf#page=1
-    verified_at: 2026-09-25
+    verified_at: 2026-12-10
   - id: nerima.c_boshi
     name: 練馬区役所 健康推進課 母子保健係（東庁舎6階）
-    topics: 区役所での妊娠届・母子健康手帳セットの交付・土曜日臨時交付窓口（第2・第4土曜、予約制）・妊婦健康診査／新生児聴覚検査／産婦健康診査／1か月児健康診査の受診票・里帰り出産等妊婦健康診査費等助成・妊娠高血圧症候群等医療費助成・産後ケア事業・赤ちゃん訪問連絡票（出生通知票）のはがきの送付先・ぴったりサービスで妊娠届を出した人の母子健康手帳セットの郵送
+    topics: 区役所での妊娠届・母子健康手帳セットの交付・土曜日臨時交付窓口（原則 第2・第4土曜 9:10〜16:00、予約制。令和8年12月は第1・第3土曜）・妊婦健康診査／新生児聴覚検査／産婦健康診査／1か月児健康診査の受診票・里帰り出産等妊婦健康診査費等助成・妊娠高血圧症候群等医療費助成・産後ケア事業・赤ちゃん訪問連絡票（出生通知票）のはがきの送付先・ぴったりサービスで妊娠届を出した人の母子健康手帳セットの郵送
     phone: "03-5984-4621"
     hours: 月〜金曜日 8:30〜17:00（祝日・年末年始・閉庁日を除く。17時以降の受付はできない）
     address: 練馬区豊玉北6-12-1 練馬区役所東庁舎6階
     url: https://www.city.nerima.tokyo.jp/hokenfukushi/hoken/sukoyaka/boshitecho.html
-    note: 育児パッケージ（ギフト）とねりママ出産・子育て応援金〈妊婦支援給付金〉は健康推進課 出産・子育て応援担当係 03-5984-1336。区役所の窓口は混み合うので、区はなるべく保健相談所の利用をすすめている
+    note: 育児パッケージ（ギフト）とねりママ出産・子育て応援金〈妊婦支援給付金〉は健康推進課 出産・子育て応援担当係 03-5984-1336（直通）。土曜日臨時交付窓口の予約は区のページの申込フォーム（土曜の3日前の水曜に締め切り）。区役所の窓口は混み合うので、区はなるべく保健相談所の利用をすすめている
     source_url: https://www.city.nerima.tokyo.jp/hokenfukushi/hoken/sukoyaka/kosodatehandbook.files/akaytanngayattekita.pdf#page=1
-    verified_at: 2026-09-25
+    verified_at: 2026-12-10
   - id: nerima.c_teate
     name: 練馬区役所 子育て支援課 児童手当係（本庁舎10階）
     topics: 児童手当・子ども医療費助成（マル乳・マル子・マル青医療証）・児童育成手当・児童扶養手当・ひとり親家庭等医療費助成・第3子誕生祝金
@@ -94,9 +94,9 @@ contacts:
     hours: 平日 8:30〜17:15（土曜・日曜・祝日・年末年始は受け付けない）
     address: 練馬区豊玉北6-12-1 練馬区役所本庁舎10階
     url: https://www.city.nerima.tokyo.jp/kosodatekyoiku/kodomo/teateiryo/index.html
-    note: 児童手当の窓口申請は、光が丘区民センター2階・石神井庁舎4階・大泉学園ゆめりあ1（4階）の福祉事務係でもできる（区民事務所では受け付けない）。郵送（児童手当係あて）とぴったりサービスの電子申請もできる。医療証の交付申請は原則 LoGoフォームの電子申請（申請用紙は送られてこない）で、申請から1週間程度で住民票の住所に郵送される
+    note: 児童手当の窓口申請は、光が丘総合福祉事務所（光が丘区民センター2階）・石神井総合福祉事務所（石神井庁舎4階）・大泉総合福祉事務所（大泉学園ゆめりあ1の4階）でもできる（区民事務所では受け付けない）。郵送（児童手当係あて）とマイナポータルの電子申請もできる。出生の翌日から15日以内に児童手当を申請すると、出生した月から支給される。子ども医療証の交付申請は原則 LoGoフォームの電子申請で、申請用紙は送られてこない（紙で出すときは区のページから用紙をダウンロードして児童手当係へ郵送か持参。総合福祉事務所・区民事務所では受け付けない）。申請から1週間程度で住民票の住所に郵送される
     source_url: https://www.city.nerima.tokyo.jp/hokenfukushi/hoken/sukoyaka/kosodatehandbook.files/akaytanngayattekita.pdf#page=6
-    verified_at: 2026-09-25
+    verified_at: 2026-12-10
   - id: nerima.c_koseki
     name: 練馬区役所 戸籍住民課 戸籍第一係（本庁舎2階）
     topics: 出生届・戸籍の届出・母子健康手帳への出生届出済証明
@@ -104,18 +104,18 @@ contacts:
     hours: 平日 8:30〜17:00
     address: 練馬区豊玉北6-12-1 練馬区役所本庁舎2階
     url: https://www.city.nerima.tokyo.jp/kurashi/koseki/todokede/shussei25.html
-    note: 戸籍第二係（石神井庁舎2階）03-3995-1105 でも平日に受け付け。平日 17:00〜翌8:30 と土曜・日曜・祝日・年末年始は、区役所西庁舎1階の休日・夜間窓口（予約不要）で届書を預かるだけで、審査は翌開庁日。このとき母子健康手帳はいったん預かりとなり、後日取りに行くか簡易書留で返送（有料）。持ち物は出生届（出生証明書欄に医師か助産師の記入があるもの）、母子健康手帳、国民健康保険の人はその資格がわかるもの
+    note: 戸籍第二係（石神井庁舎2階）03-3995-1105 でも平日に受け付ける。平日 17:00〜翌8:30 と土曜・日曜・祝日・年末年始は、区役所西庁舎1階の休日・夜間窓口に出す。このとき母子健康手帳はいったん預かりとなり、後日取りに行くか、530円で簡易書留で返送してもらう。期限は生まれた日を含めて14日以内。持ち物は出生届（出生証明書欄に医師か助産師の記入があるもの）、母子健康手帳、国民健康保険の人はその資格がわかるもの
     source_url: https://www.city.nerima.tokyo.jp/hokenfukushi/hoken/sukoyaka/kosodatehandbook.files/akaytanngayattekita.pdf#page=6
-    verified_at: 2026-09-25
+    verified_at: 2026-12-10
   - id: nerima.c_kokuho
     name: 練馬区役所 国保年金課 こくほ給付係（本庁舎3階）
-    topics: 出産育児一時金（直接支払制度を使わなかったとき・差額の申請）・高額療養費・国民健康保険の給付
+    topics: 出産育児一時金（直接支払制度を使わなかったとき・差額の申請・受取代理制度）・高額療養費・国民健康保険の給付
     phone: "03-5984-4553"
     address: 練馬区豊玉北6-12-1 練馬区役所本庁舎3階
     url: https://www.city.nerima.tokyo.jp/kurashi/nenkinhoken/kokuminkenkohoken/hoken_kyufu/shussan_shikyu.html
     note: 赤ちゃんの国民健康保険への加入と産前産後期間の保険料の減額は こくほ資格係 03-5984-4554。石神井庁舎は こくほ石神井係 03-3995-1114〜1116。平日 17:15〜19:30 の夜間は当日17時までにこくほ給付係へ電話予約すれば申請できる（土日祝・年末年始は不可）。出産育児一時金の申請に必要なものは、本人確認書類、世帯主名義の口座番号、出生届出済証明を受けた母子健康手帳、直接支払制度の合意文書、出産費用の領収・明細書
     source_url: https://www.city.nerima.tokyo.jp/hokenfukushi/hoken/sukoyaka/kosodatehandbook.files/akaytanngayattekita.pdf#page=3
-    verified_at: 2026-09-25
+    verified_at: 2026-12-10
 
 steps:
   - id: nerima.s03
@@ -123,24 +123,46 @@ steps:
     phase: notification
     sort_order: 30
     title: 妊娠届を出し、母子健康手帳セットを受け取る
-    detail: 医療機関で妊娠の確定診断（胎児心拍の確認）を受けたら届け出る。妊娠・子育て相談員がいて、届出と同時に面談（40分程度）ができる窓口は、保健相談所（豊玉・北・光が丘・石神井・大泉・関。月〜金の8時30分〜17時）と、健康推進課（区役所東庁舎6階）、予約制の土曜日臨時交付窓口（第2・第4土曜）。地域子ども家庭支援センター（練馬・光が丘・大泉・関。月〜土の9時〜17時）でも届け出できるが、面談は後日、保健相談所で受ける。持ち物は、妊婦の個人番号（マイナンバー）がわかるもの1点と本人確認書類。妊婦本人がマイナンバーカードを持っていれば、ぴったりサービス（マイナポータル）で電子申請もできる。その場合は、母子健康手帳セットを送ってもらうためのレターパックプラス（未使用のもの）を母子保健係に送る。保健相談所で17時〜18時30分の受付を希望する場合は前日までに電話で予約する。地域子ども家庭支援センターには妊娠・子育て相談員がいないので、面談は保健相談所で受ける（ねりま子育て応援ハンドブック・区のページ）。
+    detail: 医療機関で妊娠の確定診断（胎児心拍の確認）を受けたら届け出る。妊娠・子育て相談員がいて、届出と同時に面談（40分程度）ができる窓口は、保健相談所（豊玉・北・光が丘・石神井・大泉・関。月〜金の8時30分〜17時）と、健康推進課（区役所東庁舎6階）、予約制の土曜日臨時交付窓口（原則 第2・第4土曜。令和8年12月は第1・第3土曜。9時10分〜16時）。地域子ども家庭支援センター（練馬・光が丘・大泉・関。月〜土の9時〜17時）でも届け出できるが、面談は後日、保健相談所で受ける。持ち物は、妊婦の個人番号（マイナンバー）がわかるもの1点と本人確認書類。妊婦本人がマイナンバーカードを持っていれば、ぴったりサービス（マイナポータル）で電子申請もできる。その場合は、申請から1週間後ごろに、母子健康手帳セットを送ってもらうための未使用のレターパックプラス（赤・600円）を母子保健係に送る。保健相談所で17時〜18時の受付を希望する場合は2日前までに電話で予約する（取れるとは限らない）。地域子ども家庭支援センターには妊娠・子育て相談員がいないので、面談は保健相談所で受ける。
     trigger_document_id: jp.heartbeat_confirmed
     produces_document_id: nerima.hoken_bag
     channel: 窓口（保健相談所など） または オンライン（ぴったりサービス）
     action_url: https://www.city.nerima.tokyo.jp/hokenfukushi/hoken/sukoyaka/boshitecho.html
-    deadline_note: 医療機関で妊娠の確定診断（胎児心拍の確認）を受けたら。いつまでにという日付は区のページに記載なし
+    deadline_note: 医療機関で妊娠の確定診断（胎児心拍の確認）を受けたら。いつまでにという日付は区のページに記載がない
     apply_from_base: confirmation_date
     apply_from_offset_days: 0
     apply_from_note: "心拍を確認した日から（医療機関で妊娠が確認されたら、なるべく早く）"
     contact_id: nerima.c_hoken_sodan
+    apply_guide:
+      submit_to: 住んでいる地域を担当する保健相談所（健康推進課〈区役所東庁舎6階〉と、予約制の土曜日臨時交付窓口でも面談つきで受け付ける）
+      online_url: https://myna.go.jp/SCK1501_02_001/SCK1501_02_001_Init.form
+      by_mail: true
+      documents:
+        - name: 妊婦のマイナンバーがわかる書類
+          from: self
+          note: マイナンバーカードなど1点
+        - name: 届け出る人の本人確認書類
+          from: self
+          note: マイナンバーカード・運転免許証・在留カード・パスポートなどなら1点、ほかは2点
+        - name: 委任状
+          from: download
+          url: https://www.city.nerima.tokyo.jp/hokenfukushi/hoken/sukoyaka/boshitecho.files/ininjou.pdf
+          note: 世帯の人以外が代わりに届け出るときだけ
+        - name: 未使用のレターパックプラス（赤・600円）
+          from: self
+          note: 電子申請のときだけ。申請から1週間後ごろ、〒176-8501 練馬区豊玉北6-12-1 練馬区健康部健康推進課母子保健係へ送ると、母子健康手帳セットが届く
+      form:
+        from: window
+        note: 妊娠届は窓口で書く。電子申請は妊婦本人がマイナンバーカードを持っているときだけできる
+      how_to: 保健相談所は平日8:30〜17:00（17:00〜18:00は2日前までに電話予約）。土曜日臨時交付窓口は区のページの申込フォームから予約する（令和8年12月は第1・第3土曜）。地域子ども家庭支援センター（月〜土 9:00〜17:00）でも届け出られるが、面談は後日、保健相談所で受ける。
     source_url: https://www.city.nerima.tokyo.jp/hokenfukushi/hoken/sukoyaka/boshitecho.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: nerima.s03b
     phase: pregnancy
     sort_order: 35
     title: 妊娠・子育て相談員との面談（妊婦面談）を受ける
-    detail: 保健相談所・健康推進課・土曜日臨時交付窓口で妊娠届を出した人は、届出と同時に面談を受ける。地域子ども家庭支援センターや代理・電子申請で届け出た人は、後日、母子健康手帳セット一式を持って、担当の保健相談所で面談を受ける。面談を受けた妊婦は、育児パッケージ（1万円相当の電子ギフト。受け取り期限は令和9年4月30日）と、ねりママ出産応援金〈妊婦支援給付金〉の案内を受け取る。ギフトは再発行できない。問い合わせ 健康推進課 出産・子育て応援担当係 03-5984-1336。
+    detail: 保健相談所・健康推進課・土曜日臨時交付窓口で妊娠届を出した人は、届出と同時に面談（40分程度）を受ける。地域子ども家庭支援センターや代理・電子申請で届け出た人は、後日、母子健康手帳セット一式を持って、担当の保健相談所で面談を受ける。面談を受けた妊婦は、育児パッケージ（1万円相当の電子ギフト。受け取り期限は令和9年4月30日）と、ねりママ出産応援金〈妊婦支援給付金〉の案内を受け取る。ギフトは再発行できない。問い合わせ 健康推進課 出産・子育て応援担当係 03-5984-1336。
     trigger_document_id: nerima.hoken_bag
     produces_document_id: nerima.shien_kyufu_annai_1
     channel: 保健相談所 / 健康推進課（区役所東庁舎6階）
@@ -152,8 +174,15 @@ steps:
     apply_from_offset_days: 0
     apply_from_note: "母子健康手帳を受け取ってから（妊娠中）"
     contact_id: nerima.c_hoken_sodan
+    apply_guide:
+      submit_to: 保健相談所または健康推進課（妊娠届を出すときに同時に受ける）。後日受けるときは担当の保健相談所
+      documents:
+        - name: 母子健康手帳セット一式
+          from: ward
+          note: 代理や電子申請で届け出て、面談を後日受ける人は持って行く
+      how_to: 面談を受けた妊婦は、育児パッケージ（1万円相当の電子ギフト。再発行はできない）と、ねりママ出産応援金の案内を受け取る。令和8年度の電子ギフトの受け取り期限は令和9年4月30日。問い合わせは出産・子育て応援担当係 03-5984-1336。
     source_url: https://www.city.nerima.tokyo.jp/hokenfukushi/hoken/sukoyaka/ikupake.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: nerima.s05
     overrides_step_id: jp.s05
@@ -170,8 +199,11 @@ steps:
     apply_from_offset_days: 0
     apply_from_note: "心拍を確認した日から"
     contact_id: nerima.c_boshi
+    apply_guide:
+      submit_to: 妊婦面談で案内される二次元コードから電子申請する
+      how_to: 申請期限は、医療機関で胎児の心拍が確認された日から2年間。現金は妊婦本人名義の口座にだけ振り込める。ギフトカードを選ぶこともできる。問い合わせは出産・子育て応援担当係 03-5984-1336。
     source_url: https://www.city.nerima.tokyo.jp/kosodatekyoiku/shussan/nerimama.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: nerima.s05c
     phase: pregnancy
@@ -185,8 +217,17 @@ steps:
     apply_from_base: notification_date
     apply_from_offset_days: 0
     apply_from_note: "母子健康手帳を受け取ってから（妊娠中）"
+    apply_guide:
+      submit_to: 区の健診実施会場（歯科医院）。区のページの会場一覧から選んで、直接電話で予約する
+      documents:
+        - name: 母子健康手帳
+          from: ward
+        - name: 住所が確認できる書類
+          from: self
+          note: マイナンバーカード、運転免許証など
+      how_to: 妊娠中から産後1年未満の間に1回、無料。妊娠が安定した時期か、産後に受けることを区はすすめている。
     source_url: https://www.city.nerima.tokyo.jp/hokenfukushi/hoken/kenkoshinsa/ninsanpushikakenshin/ninpusikakensinn.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: nerima.s06d
     phase: pregnancy
@@ -196,13 +237,32 @@ steps:
     trigger_document_id: nerima.hoken_bag
     channel: オンライン（電子申請） / 郵送 / 窓口
     action_url: https://www.city.nerima.tokyo.jp/kurashi/nenkinhoken/kokuminkenkohoken/hoken_hokenryo/sannzennsanngo.html
-    deadline_note: 届出の期限は区のページに記載なし
+    deadline_note: 届出の期限は区のページに記載がない
     apply_from_base: due_date
     apply_from_offset_days: -182
     apply_from_note: "出産予定日の6か月前から"
     contact_id: nerima.c_kokuho
+    apply_guide:
+      eligibility: [insurance_national]
+      submit_to: 区役所本庁舎3階の国保年金課こくほ資格係
+      online_url: https://logoform.jp/form/G2rU/407023
+      by_mail: true
+      documents:
+        - name: 出産予定日と出産者がわかる書類のコピー
+          from: ward
+          note: 母子健康手帳など。多胎は2人分。電子申請では画像を添付する
+        - name: 資格確認書または資格情報のお知らせのコピー
+          from: insurer
+        - name: 医師の診断書または死産証明のコピー
+          from: hospital
+          note: 死産・流産・人工妊娠中絶のときだけ
+      form:
+        from: download
+        url: https://www.city.nerima.tokyo.jp/kurashi/nenkinhoken/kokuminkenkohoken/hoken_hokenryo/sannzennsanngo.files/sannzenntodokede.pdf
+        note: 産前産後期間にかかる保険料減額届（手書き用のPDFとWord版がある）。電子申請なら用紙は要らない
+      how_to: 郵送先は 〒176-8501 練馬区豊玉北6-12-1 練馬区役所 国保年金課こくほ資格係（特定記録郵便か簡易書留を区はすすめている）。窓口は平日8:30〜17:00。練馬区に出産育児一時金を申請して決定された人は自動で減額されるので届出は要らない（早く適用したいときは届け出る）。税の申告がまだの人は、申告をしてから届け出る。
     source_url: https://www.city.nerima.tokyo.jp/kurashi/nenkinhoken/kokuminkenkohoken/hoken_hokenryo/sannzennsanngo.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: nerima.s08c
     phase: birth
@@ -218,8 +278,18 @@ steps:
     apply_from_offset_days: 0
     apply_from_note: "生まれた日から（原則は出産で入院しているあいだ）"
     contact_id: nerima.c_boshi
+    apply_guide:
+      submit_to: 都内の契約医療機関と、区が個別に契約している埼玉県の医療機関（受診票を出す）
+      documents:
+        - name: 新生児聴覚検査受診票
+          from: ward
+          note: 妊婦健康診査受診票と一緒に渡される
+        - name: 検査費用がわかる領収書
+          from: hospital
+          note: 助産所や都外の医療機関で受けて、あとから助成金を申請するときだけ
+      how_to: 費用のうち3,000円までを助成。助産所や都外の医療機関では受診票が使えないので、全額を払ってから助成金を申請する。申請のしかたは里帰り出産等の助成のページで案内している。
     source_url: https://www.city.nerima.tokyo.jp/hokenfukushi/hoken/sukoyaka/sinseijicyoukaku.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: nerima.s07c
     phase: postpartum
@@ -236,15 +306,31 @@ steps:
     apply_from_offset_days: 0
     apply_from_note: "出産した日から"
     contact_id: nerima.c_teate
+    apply_guide:
+      submit_to: 区役所本庁舎10階の子育て支援課児童手当係、または石神井・光が丘・大泉の各総合福祉事務所（区民事務所では受け付けない）
+      online_url: https://logoform.jp/form/G2rU/923160
+      by_mail: true
+      documents:
+        - name: 本人確認書類
+          from: self
+          note: マイナンバーカード・運転免許証・パスポート・在留カードなど。窓口で出す
+        - name: 申請者名義の通帳またはキャッシュカード
+          from: self
+          note: ゆうちょ銀行は店名（3桁）と口座番号（7桁）がわかるもの
+      form:
+        from: download
+        url: https://www.city.nerima.tokyo.jp/kosodatekyoiku/shussan/iwaikin.files/Shinseisyo.pdf
+        note: 郵送のときはダウンロードして書く（Excel版もある）。電子申請にはマイナンバーカードと、無料のxIDアプリが要る
+      how_to: 郵送先は 〒176-8501 練馬区豊玉北6-12-1 練馬区役所 子育て支援課児童手当係。申請した月の翌月末に振り込まれる。外国籍の世帯は、在留資格などの条件がある。問い合わせは 03-5984-5824。
     source_url: https://www.city.nerima.tokyo.jp/kosodatekyoiku/shussan/iwaikin.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: nerima.s08
     overrides_step_id: jp.s08
     phase: postpartum
     sort_order: 80
     title: ねりママ子育て応援金〈妊婦支援給付金・2回目・子どもの人数×5万円〉を電子申請する
-    detail: 出産後に「赤ちゃん訪問連絡票（出生通知票）」をLoGoフォーム（区の電子申請）かはがきで出すと、助産師・保健師が「こんにちは赤ちゃん訪問」に来る。そのときに案内される二次元コードから電子申請する。届出の日に練馬区に住民票があることが条件。現金（本人名義の口座）かギフトカードを選ぶ。赤ちゃん訪問連絡票（出生通知票）のはがきの送付先は健康推進課母子保健係。訪問は生後4か月までのすべての世帯が対象で、急ぐときや里帰り先で訪問を受けたいときは担当の保健相談所に電話する（ねりま子育て応援ハンドブック・区のページ）。
+    detail: 出産後に「赤ちゃん訪問連絡票（出生通知票）」をLoGoフォーム（区の電子申請）かはがきで出すと、助産師・保健師が「こんにちは赤ちゃん訪問」に来る。そのときに案内される二次元コードから電子申請する。届出の日に練馬区に住民票があることが条件。現金（本人名義の口座）かギフトカードを選ぶ。赤ちゃん訪問連絡票（出生通知票）のはがきの送付先は健康推進課母子保健係。訪問は生後4か月までのすべての世帯が対象で、急ぐときや里帰り先で訪問を受けたいときは担当の保健相談所に電話する。
     trigger_document_id: nerima.akachan_homon_annai
     channel: オンライン（電子申請）
     deadline_base: due_date
@@ -254,14 +340,17 @@ steps:
     apply_from_offset_days: -56
     apply_from_note: "出産予定日の8週間前から（それより前に出産した場合はその日から）"
     contact_id: nerima.c_boshi
+    apply_guide:
+      submit_to: こんにちは赤ちゃん訪問のときに案内される二次元コードから電子申請する
+      how_to: 訪問を受けるには、出産後に赤ちゃん訪問連絡票（出生通知票）を、区のLoGoフォーム（https://logoform.jp/form/G2rU/817742）か、母子健康手帳にとじてあるはがきで出す。申請期限は、出産予定日の8週間前の日から2年間。現金は産婦本人名義の口座にだけ振り込める。里帰り先で訪問を受けたときは、出産・子育て応援担当係 03-5984-1336 に電話する。
     source_url: https://www.city.nerima.tokyo.jp/kosodatekyoiku/shussan/nerimama.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: nerima.s08b
     phase: postpartum
     sort_order: 82
     title: 産婦健康診査を受ける（2回まで）
-    detail: 1回につき5,000円を上限に、1度の出産で産婦1人につき2回まで助成。令和8年10月1日以降は、受診票を先に医療機関などに出してから受ける（都内の契約医療機関・契約助産所と、埼玉県の一部の医療機関）。令和8年9月30日までの受診は、自己負担で受けたあと、費用助成を申請する。流産・死産の場合も対象。
+    detail: 1回につき5,000円を上限に、1度の出産で産婦1人につき2回まで助成。令和8年10月1日以降は、受診票を先に医療機関などに出してから受ける（都内の契約医療機関・契約助産所と、埼玉県の一部の医療機関）。令和8年9月30日までの受診は、自己負担で受けたあと、費用助成を申請する（出産日から1年以内。赤ちゃんが1歳になる前日まで）。流産・死産の場合も対象。受診票が使えるのは、埼玉県では大塚産婦人科小児科医院・国立病院機構埼玉病院・瀬戸病院で、牧田産婦人科医院では使えない。
     trigger_document_id: nerima.sanpu_kenshin_ticket
     channel: 医療機関・助産所
     deadline_base: birth_date
@@ -271,14 +360,21 @@ steps:
     apply_from_offset_days: 0
     apply_from_note: "出産した日から"
     contact_id: nerima.c_boshi
+    apply_guide:
+      submit_to: 都内の契約医療機関・契約助産所と、埼玉県の一部の医療機関（受診票を、受診の前に出す）
+      documents:
+        - name: 産婦健康診査受診票
+          from: ward
+          note: 令和8年4月1日以降に母子健康手帳を受け取った人は「母と子の保健バッグ」に入っている
+      how_to: 出産後2か月（60日）以内に2回まで、1回5,000円を上限に助成。令和8年9月30日までに自費で受けた分は、里帰り出産等の助成と同じ申請書で払い戻しを申請する（母子健康手帳の産婦のページにEPDSなどの結果の記入が要る）。
     source_url: https://www.city.nerima.tokyo.jp/hokenfukushi/hoken/sukoyaka/sannpu10gatuikou.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: nerima.s08d
     phase: postpartum
     sort_order: 83
     title: 1か月児健康診査を受ける
-    detail: 1回につき6,000円を上限に、1人につき1回助成。令和8年10月1日以降は、受診票を先に医療機関に出してから受ける（都内の契約医療機関と、埼玉県の一部の医療機関。助産所では受けられない）。令和8年9月30日までの受診は、自己負担で受けたあと、費用助成を申請する。
+    detail: 1回につき6,000円を上限に、1人につき1回助成。令和8年10月1日以降は、受診票を先に医療機関に出してから受ける（都内の契約医療機関と、埼玉県の大塚産婦人科小児科医院・国立病院機構埼玉病院・瀬戸病院。助産所では受けられない）。令和8年9月30日までの受診は、自己負担で受けたあと、費用助成を申請する。
     trigger_document_id: nerima.ikkagetsuji_kenshin_ticket
     channel: 医療機関
     deadline_base: birth_date
@@ -288,14 +384,21 @@ steps:
     apply_from_offset_days: 28
     apply_from_note: "生後28日から"
     contact_id: nerima.c_boshi
+    apply_guide:
+      submit_to: 都内の契約医療機関と、埼玉県の一部の医療機関（受診票を、受診の前に出す。助産所では受けられない）
+      documents:
+        - name: 1か月児健康診査受診票
+          from: ward
+          note: 令和8年4月1日以降に母子健康手帳を受け取った人は「母と子の保健バッグ」に入っている
+      how_to: 生後28日から41日までに1回、6,000円を上限に助成。令和8年9月30日までに自費で受けた分は、区のページ（https://www.city.nerima.tokyo.jp/hokenfukushi/hoken/nyuyoji/ikkagetuji-jyosei.html）で払い戻しを申請する。
     source_url: https://www.city.nerima.tokyo.jp/hokenfukushi/hoken/nyuyoji/ikkagetuji10gatuikou.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: nerima.s08e
     phase: postpartum
     sort_order: 84
     title: （都外などで健診を受けた人）里帰り出産等妊婦健康診査費等の助成を申請する
-    detail: 受診票を使えない助産所や都外の医療機関などで、自費で受けた妊婦健康診査・新生児聴覚検査（令和8年4月1日以降に出産した人は産婦健康診査・1か月児健康診査も）の費用の一部が助成される。上限は受診票と同じ（令和8年4月1日以降の受診分は、妊婦健診1回目11,670円、2〜14回目5,460円、超音波5,300円、子宮頸がん検診3,400円、新生児聴覚検査3,000円、産婦健診5,000円、1か月児健診6,000円）。健診日に練馬区に住民登録があり、受診票が使われずに残っていることが条件。まとめて1度に、保健相談所か健康推進課（区役所東庁舎6階）の窓口、または郵送で申請する。確定申告の医療費控除を予定している人は、この助成を受けたあとに確定申告をする。
+    detail: 受診票を使えない助産所や都外の医療機関などで、自費で受けた妊婦健康診査・新生児聴覚検査（令和8年4月1日以降に出産した人は産婦健康診査・1か月児健康診査も）の費用の一部が助成される。上限は受診票と同じ（令和8年4月1日以降の受診分は、妊婦健診1回目11,670円、2〜14回目5,460円、超音波5,300円、子宮頸がん検診3,400円、新生児聴覚検査3,000円、産婦健診5,000円、1か月児健診6,000円）。健診日に練馬区に住民登録があり、受診票が使われずに残っていることが条件。まとめて1度に、保健相談所か健康推進課（区役所東庁舎6階）の窓口、または郵送で申請する。確定申告の医療費控除を予定している人は、この助成を受けたあとに確定申告をする（医療費の全額を控除に入れた人は対象外）。
     trigger_document_id: nerima.kenshin_ticket
     channel: 保健相談所・健康推進課（窓口） / 郵送
     action_url: https://www.city.nerima.tokyo.jp/hokenfukushi/hoken/sukoyaka/02satogaeri.html
@@ -307,8 +410,27 @@ steps:
     apply_from_note: "出産した日から"
     contact_id: nerima.c_boshi
     requires: satogaeri
+    apply_guide:
+      eligibility: [satogaeri]
+      submit_to: 保健相談所、または区役所東庁舎6階の健康推進課母子保健係（窓口は平日8:30〜17:15）
+      by_mail: true
+      documents:
+        - name: 領収書と診療明細書（原本）
+          from: hospital
+          note: 返してほしいときはコピーも付ける
+        - name: 使っていない受診票
+          from: ward
+          note: 妊婦健診・超音波・子宮頸がん検診・新生児聴覚検査など。名前は書かなくてよい
+        - name: 母子健康手帳のコピー
+          from: self
+          note: 表紙（必須）と、健診ごとの該当ページ。産婦健診・1か月児健診のページは結果が書かれていること
+      form:
+        from: download
+        url: https://www.city.nerima.tokyo.jp/hokenfukushi/hoken/sukoyaka/02satogaeri.files/2026_satogaerishinseisyo.pdf
+        note: 申請書兼請求書（Excel版もある）。消えないペンで書く
+      how_to: 郵送先は 〒176-8501 練馬区豊玉北6-12-1 練馬区健康部健康推進課母子保健係（書留などを区はすすめている）。申請期限は、赤ちゃんが1歳になる前日まで。決定通知は申請の翌月末に届き、振込はその後、書類がそろった月の翌月末。
     source_url: https://www.city.nerima.tokyo.jp/hokenfukushi/hoken/sukoyaka/02satogaeri.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
 subsidies:
   - id: nerima.shien_kyufu_1
@@ -323,8 +445,11 @@ subsidies:
     apply_from_base: confirmation_date
     apply_from_offset_days: 0
     apply_from_note: "心拍を確認した日から（区の面接・面談のあと）"
+    apply_guide:
+      submit_to: 妊婦面談で案内される二次元コードから電子申請する
+      how_to: 申請期限は、医療機関で胎児の心拍が確認された日から2年間。現金は妊婦本人名義の口座にだけ振り込める。
     source_url: https://www.city.nerima.tokyo.jp/kosodatekyoiku/shussan/nerimama.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: nerima.shien_kyufu_2
     name: ねりママ子育て応援金〈妊婦支援給付金・2回目〉
@@ -338,8 +463,11 @@ subsidies:
     apply_from_base: due_date
     apply_from_offset_days: -56
     apply_from_note: "出産予定日の8週間前から（それより前に出産した場合はその日から）"
+    apply_guide:
+      submit_to: こんにちは赤ちゃん訪問のときに案内される二次元コードから電子申請する
+      how_to: 申請期限は、出産予定日の8週間前の日から2年間。現金は産婦本人名義の口座にだけ振り込める。
     source_url: https://www.city.nerima.tokyo.jp/kosodatekyoiku/shussan/nerimama.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: nerima.daisanshi_iwaikin
     name: 練馬区 第3子誕生祝金
@@ -353,8 +481,23 @@ subsidies:
     apply_from_base: birth_date
     apply_from_offset_days: 0
     apply_from_note: "出産した日から"
+    apply_guide:
+      submit_to: 区役所本庁舎10階の子育て支援課児童手当係、または石神井・光が丘・大泉の各総合福祉事務所
+      online_url: https://logoform.jp/form/G2rU/923160
+      by_mail: true
+      documents:
+        - name: 本人確認書類
+          from: self
+          note: 窓口で出す。マイナンバーカード・運転免許証・パスポート・在留カードなど
+        - name: 申請者名義の通帳またはキャッシュカード
+          from: self
+      form:
+        from: download
+        url: https://www.city.nerima.tokyo.jp/kosodatekyoiku/shussan/iwaikin.files/Shinseisyo.pdf
+        note: 郵送のときはダウンロードして書く。電子申請にはマイナンバーカードとxIDアプリが要る
+      how_to: 申請期限は、子どもの出生日から1年（出生日の前の1年間に練馬区に住んでいなかった人は、転入日の1年後から1年）。申請した月の翌月末に振り込まれる。
     source_url: https://www.city.nerima.tokyo.jp/kosodatekyoiku/shussan/iwaikin.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: nerima.kouketsuatsu
     name: 妊娠高血圧症候群等医療費助成
@@ -363,5 +506,27 @@ subsidies:
     conditions: 練馬区に住民登録がある妊産婦で、妊娠高血圧症候群・妊娠糖尿病・貧血・産科出血・心疾患で入院が必要な人（症状によっては対象にならない）。そのうえで、前年の世帯の総所得税額が3万円以下の人、または入院見込期間が26日以上の人。生活保護を受けている場合は申請できない。
     apply_via: 窓口（区役所東庁舎6階 健康推進課母子保健係。平日8時30分〜17時15分）、郵送、LoGoフォーム（xIDアプリとマイナンバーカードが必要）。原則、入院前か入院中に申請する。やむを得ず退院後になる場合は、退院日から3か月以内。問い合わせ 03-5984-4621
     apply_from_note: "入院治療を受けたあと（区のページで手続きを確認）"
+    apply_guide:
+      submit_to: 区役所東庁舎6階の健康推進課母子保健係（窓口は平日8:30〜17:15）
+      online_url: https://logoform.jp/form/G2rU/1286965
+      by_mail: true
+      documents:
+        - name: 診断書
+          from: hospital
+          note: 主治医に書いてもらう
+        - name: 世帯の所得税額がわかる書類
+          from: employer
+          note: 前年の世帯の所得税が合算3万円以下で申請する人だけ必要（入院見込みが26日以上なら不要）。源泉徴収票、確定申告書の1ページ目の写し、住民税の課税（非課税）証明書のどれか
+        - name: 健康保険の資格がわかるもの
+          from: insurer
+          note: 資格確認書のコピー、またはマイナポータルの保険情報の画面を印刷したもの。限度額適用認定証があればそのコピーも
+        - name: 遅延理由書
+          from: download
+          note: 退院後に申請するときだけ
+      form:
+        from: download
+        url: https://www.city.nerima.tokyo.jp/hokenfukushi/hoken/sukoyaka/ninsanpu_kyufu.html
+        note: 申請書・世帯調書・確認書などは区のページからダウンロードする。電子申請にはxIDアプリとマイナンバーカードが要る
+      how_to: 申請は、入院前か入院中が原則。やむを得ないときは退院日から3か月以内で、それを過ぎると受け付けてもらえない。郵送の宛先は、区のページの「ご案内（窓口・郵送申請）」で確認する。
     source_url: https://www.city.nerima.tokyo.jp/hokenfukushi/hoken/sukoyaka/ninsanpu_kyufu.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10

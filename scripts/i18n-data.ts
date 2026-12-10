@@ -15,8 +15,8 @@ const OUT = join(DATA, "i18n");
 
 /** 翻訳の元になるファイル（data/ からの相対パス） */
 function sourceFiles(): string[] {
-  const out = ["national.yaml", "prefectures/13.yaml", "surveys.yaml"];
-  for (const dir of ["municipalities", "facilities"]) for (const f of readdirSync(join(DATA, dir)).filter((x) => x.endsWith(".yaml")).sort()) out.push(`${dir}/${f}`);
+  const out = ["national.yaml", "surveys.yaml"];
+  for (const dir of ["prefectures", "municipalities", "facilities"]) for (const f of readdirSync(join(DATA, dir)).filter((x) => x.endsWith(".yaml")).sort()) out.push(`${dir}/${f}`);
   return out;
 }
 

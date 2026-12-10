@@ -4,6 +4,7 @@
 # tokyo_epidural_subsidy_target の出所: 東京都「対象医療機関一覧」（令和8年7月31日時点） https://www.fukushi.metro.tokyo.lg.jp/kodomo/shussan/mutsubunben/subsidy
 #   施設名と住所で突き合わせた。一覧に見つからなければ false。
 # 予約ルール（booking_policy）が null の施設は未確認（画面では「電話で確認」と出る）。わかったら埋める。
+# 2026-12-10: 永寿総合病院は施設HPで予約ルールと無痛分娩の条件を確認。吉田産婦人科医院のHPは取得時に503で、予約ルールは未確認。
 
 facilities:
   - id: bn-10658
@@ -13,30 +14,30 @@ facilities:
     lat: 35.7097066
     lng: 139.779693
     facility_type: 病院
-    has_epidural: true   # 出産なび「希望による無痛分娩可能」
+    has_epidural: true # 出産なび「希望による無痛分娩可能」
     epidural_24h: false
-    tokyo_epidural_subsidy_target: true   # 都の対象医療機関一覧（令和8年7月31日時点）に掲載あり
-    booking_policy: まず電話で予約して受診する。妊娠16週までに分娩予約をする。予約金10,000円（税込）を支払い、出産後の1か月健診のときに返金される。里帰り出産の人は、妊娠34週までに前の病院の紹介状を持って受診する。
+    tokyo_epidural_subsidy_target: true # 都の対象医療機関一覧（令和8年7月31日時点）に掲載あり
+    booking_policy: 分娩は妊娠16週までに予約する。予約金10,000円（税込）を支払い、出産後の1か月健診のときに返金される。里帰り出産の人は、妊娠34週までに受診する。紹介状がない初診は初診選定療養費7,700円がかかる（令和4年10月から）。無痛分娩は平日日中の計画分娩のみで、予約金を払ったうえで外来の医師と日程を決める。枠が埋まっているときは無痛なしの経腟分娩になり、電話では枠を確認できない。
     booking_deadline_week_official: 16
     booking_source_url: https://www.eijuhp.com/shinryouka/sanfujinka/obstetrics.html
     scheme: lumpsum
     birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/10658
     website_url: "https://www.eijuhp.com"
     source_url: https://birth-navi.mhlw.go.jp/facilities/10658
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
     costs:
       - as_of: 2025-09-30
         period: 2025年4月〜2025年9月
-        total_avg_yen: 563000
-        total_median_yen: 550000
-        basic_avg_yen: 510000
+        total_avg_yen: 564000
+        total_median_yen: 562000
+        basic_avg_yen: 508000
         basic_median_yen: 515000
-        room_diff_avg_yen: 25800
-        room_diff_median_yen: 0
-        stay_days_avg: 7
-        stay_days_median: 6
+        room_diff_avg_yen: 28000
+        room_diff_median_yen: 25000
+        stay_days_avg: 6.6
+        stay_days_median: 7
         source_url: https://birth-navi.mhlw.go.jp/facilities/10658
-        verified_at: 2026-09-20
+        verified_at: 2026-12-10
 
   - id: bn-12065
     region_code: "13106"
@@ -45,16 +46,16 @@ facilities:
     lat: 35.7154377
     lng: 139.7661966
     facility_type: 有床診療所
-    has_epidural: null   # 出産なびに無痛分娩の記載なし
+    has_epidural: null # 出産なびに無痛分娩の記載なし
     epidural_24h: null
-    tokyo_epidural_subsidy_target: false   # 都の対象医療機関一覧（令和8年7月31日時点）に見つからず
+    tokyo_epidural_subsidy_target: false # 都の対象医療機関一覧（令和8年7月31日時点）に見つからず
     booking_policy: null
     booking_deadline_week_official: null
     scheme: lumpsum
     birth_navi_url: https://birth-navi.mhlw.go.jp/facilities/12065
     website_url: "https://www.yoshida-ob.clinic-hp.com/infomation.html"
     source_url: https://birth-navi.mhlw.go.jp/facilities/12065
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
     costs:
       - as_of: 2025-09-30
         period: 2025年4月〜2025年9月

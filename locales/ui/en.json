@@ -647,7 +647,6 @@
  "実際の負担の目安": "Guide to your actual cost",
  "家族と共有する": "Share with family",
  "対応している地域は{area}（{n}区）です。ほかの市区町村は準備中です。": "Areas covered: {area} ({n} wards). Other municipalities are being prepared.",
- "対応している地域は{area}（{n}区）です。ほかの市区町村は準備中です。リクエストは <0>{contact}</0> へ。": "Areas covered: {area} ({n} wards). Other municipalities are being prepared. Send requests to <0>{contact}</0>.",
  "対象: ": "Who: ",
  "対象か・どこに出すか": "Whether you qualify, and where to submit",
  "対象や金額が人によって違います。条件を読んで、窓口に確認してください。": "Eligibility and amounts differ by person. Please read the conditions and check at the counter.",
@@ -1034,5 +1033,7 @@
  "（運営には送っていません）": "(not sent to the operator)",
  "（開発中の表示）メール送信が未設定のため、確認リンクをここに出しています:": "(Development display) Email sending is not set up, so the confirmation link is shown here:",
  "／予約できた人が電話した週のまん中は妊娠{week}週": "; the middle week when people who got a booking called is week {week} of pregnancy",
- "住んでいる区・出産予定日・手元にある紙から、次にやること・分娩予約の締切・実際の負担額がわかります。出典と確認日をすべて表示。ログインなし。": "Enter your ward, due date and the papers you hold to see your next step, birth-booking deadlines and your actual costs. Every figure shows its source and check date. No login."
+ "住んでいる区・出産予定日・手元にある紙から、次にやること・分娩予約の締切・実際の負担額がわかります。出典と確認日をすべて表示。ログインなし。": "Enter your ward, due date and the papers you hold to see your next step, birth-booking deadlines and your actual costs. Every figure shows its source and check date. No login.",
+ "東京23区と横浜市": "Tokyo's 23 wards and Yokohama",
+ "対応している地域は{area}です。ほかの市区町村は準備中です。リクエストは <0>{contact}</0> へ。": "Areas covered: {area}. Other cities, towns and villages are in preparation. Requests to <0>{contact}</0>."
 }

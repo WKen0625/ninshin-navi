@@ -1,4 +1,4 @@
-# 東京都  確認日: 2026-09-18
+# 東京都  確認日: 2026-12-10
 
 region:
   code: "13"
@@ -18,7 +18,7 @@ contacts:
     hours: 24時間・年中無休
     url: https://www.tfd.metro.tokyo.lg.jp/lfe/kyuu-adv/soudan-center.htm
     source_url: https://www.tfd.metro.tokyo.lg.jp/lfe/kyuu-adv/soudan-center.htm
-    verified_at: 2026-09-25
+    verified_at: 2026-12-10
   - id: tokyo.c_loss
     name: 赤ちゃんを亡くされたご家族のための電話相談（東京都）
     topics: 流産・死産・病気・事故などで赤ちゃんを亡くした家族の相談。保健師・助産師か、同じ体験をした家族（ビフレンダー）が聞く
@@ -26,27 +26,27 @@ contacts:
     hours: 毎週金曜 10時〜16時（休日・年末年始を除く）
     url: https://www.fukushi.metro.tokyo.lg.jp/kodomo/sodan/sids
     source_url: https://www.fukushi.metro.tokyo.lg.jp/kodomo/sodan/sids
-    verified_at: 2026-10-01
+    verified_at: 2026-12-10
   - id: tokyo.c_hotline
     name: 東京都妊娠相談ほっとライン
-    topics: 妊娠・出産の悩みを、看護師・助産師に匿名で相談（電話・メール）
+    topics: 妊娠・出産の悩みを、看護師・助産師に匿名で相談（電話・メール）。東京都内に住んでいる人が対象
     phone: "03-5339-1133"
     hours: 毎日 10時〜22時（元日を除く）
     url: https://www.fukushi.metro.tokyo.lg.jp/kodomo/sodan/ninshin-hotline
     source_url: https://www.fukushi.metro.tokyo.lg.jp/kodomo/sodan/ninshin-hotline
-    verified_at: 2026-09-25
+    verified_at: 2026-12-10
 
 steps:
   - id: tokyo.s01
     phase: pre_notification
     sort_order: 15
     title: 無痛分娩を希望するなら、東京都の「対象医療機関」から施設を選ぶ
-    detail: 都の無痛分娩費用助成（最大10万円）は対象医療機関での出産が条件。対象医療機関の一覧（Excel）は都のページで随時更新される（2026-09-19 に確認したのは令和8年7月31日時点版）。予約前に確認する。
+    detail: 都の無痛分娩費用助成（最大10万円）は対象医療機関での出産が条件。対象医療機関の一覧（Excel）は都のページで随時更新される。一覧から外れた施設での出産は助成の対象外になるので、予約前と出産前に最新の一覧を確認する。
     trigger_document_id: null
     channel: 都のページで確認
     action_url: https://www.fukushi.metro.tokyo.lg.jp/kodomo/shussan/mutsubunben/subsidy
     source_url: https://www.fukushi.metro.tokyo.lg.jp/kodomo/shussan/mutsubunben/subsidy
-    verified_at: 2026-09-18
+    verified_at: 2026-12-10
 
   - id: tokyo.s02
     phase: postpartum
@@ -63,14 +63,35 @@ steps:
     apply_from_base: birth_date
     apply_from_offset_days: 0
     apply_from_note: "出産した日から（無痛分娩で出産したあと）"
+    apply_guide:
+      eligibility: [epidural]
+      submit_to: 東京都（電子申請だけ。郵送は受け付けない）
+      online_url: https://logoform.jp/form/tmgform/mutsubunben_jyoseiform
+      by_mail: false
+      documents:
+        - name: 住民票の写し（申請者本人と子の氏名が載ったもの。申請日から3か月以内に発行）
+          from: self
+        - name: 対象医療機関の領収書（「無痛分娩費用」の金額が明記されたもの）
+          from: hospital
+        - name: 診療明細書（無痛分娩の費用が載ったもの。領収書と合計額が合うもの）
+          from: hospital
+        - name: 母子健康手帳の表紙と1ページ目
+          from: self
+        - name: 通帳のコピーなど（振込先の金融機関名・支店名・口座番号・名義）
+          from: self
+      form:
+        from: online
+        url: https://logoform.jp/form/tmgform/mutsubunben_jyoseiform
+        note: 書類は写真かPDFにして申請フォームに添付する。領収書と明細書の原本は手元に残す
+      how_to: 退院のときに領収書と明細書をもらい、住民票の写しを取って、都の申請フォームから出す。出産日の翌日から1年以内（厳守）。問い合わせはコールセンター 0120-620-620（平日9〜17時）
     source_url: https://www.fukushi.metro.tokyo.lg.jp/kodomo/shussan/mutsubunben/subsidy
-    verified_at: 2026-09-18
+    verified_at: 2026-12-10
 
   - id: tokyo.s03
     phase: postpartum
     sort_order: 85
     title: 東京都の「赤ちゃんファースト」と「018サポート」を申請する（同時に申請できる）
-    detail: 赤ちゃんファーストは、育児用品や子育て支援サービスを選べるギフト。018サポートと同時に申請し、専用サイトで初回登録をしてから商品を選ぶ。対象は、子どもの出生時点の住所が都内にあること。コールセンター 0120-001-047（9〜18時、年末年始を除く）。
+    detail: 赤ちゃんファーストは、育児用品や子育て支援サービスを選べるギフト。018サポートと同時に申請し、専用サイトで初回登録をしてから商品を選ぶ。対象は、子どもの出生時点の住所が都内にあること。コールセンター 0120-001-047（9〜18時、年末年始を除く）。なお2026年12月現在、赤ちゃんファーストのポイント交換サイトは不正アクセスの調査のため一時閉鎖中（再開日は都が発表。注文済みの商品は通常どおり発送、申請は受付中）。
     trigger_document_id: null
     channel: オンライン
     action_url: https://tokyobabyfirst.metro.tokyo.lg.jp/
@@ -78,8 +99,20 @@ steps:
     apply_from_base: birth_date
     apply_from_offset_days: 0
     apply_from_note: "出産した日から（子どもの住民登録のあと）"
+    apply_guide:
+      submit_to: 東京都（018サポートのサイトで、赤ちゃんファーストも同時に申請）
+      online_url: https://018support.metro.tokyo.lg.jp/
+      documents:
+        - name: 018サポートと同時に申請（赤ちゃんファースト用の別の書類は要らない）
+          from: self
+        - name: 届いたギフトカード（専用サイトの初回登録に使う）
+          from: mailed
+      form:
+        from: online
+        url: https://018support.metro.tokyo.lg.jp/
+      how_to: 子どもが生まれたら、018サポートのサイトから申請する。都が内容を確認し、ギフトカードはおおむね4か月後に届く。4か月たっても届かないときはコールセンター 0120-001-047。住所を知られたくない事情がある人・里親などは、018サポートとは別に都のフォームから申請する
     source_url: https://www.fukushi.metro.tokyo.lg.jp/kodomo/shussan/tokyo_shussankosodateouen
-    verified_at: 2026-09-19
+    verified_at: 2026-12-10
 
 subsidies:
   - id: tokyo.epidural
@@ -88,7 +121,7 @@ subsidies:
     requires: epidural
     amount_yen: 100000
     amount_is_upper_limit: true
-    amount_note: 最大10万円。硬膜外麻酔等の手技・管理費・薬剤費が対象。室料差額・個室料・食事料・文書料・保険適用となった費用は対象外。1回の分娩につき1度のみ（多胎も同様）。
+    amount_note: 最大10万円。硬膜外麻酔等の手技・管理費・薬剤費が対象。室料差額・個室料・食事料・文書料・保険適用となった費用は対象外。1回の分娩につき1度のみ（多胎も同様）。母体保護法による人工妊娠中絶は対象外。
     conditions: 令和7年10月1日以降に都の対象医療機関で硬膜外麻酔または脊髄くも膜下硬膜外併用麻酔による無痛分娩で出産。都内で妊娠届を出し母子健康手帳の交付を受け、申請日まで継続して都内に住民登録。
     apply_via: 電子申請（本人）。コールセンター 0120-620-620（平日9〜17時）
     deadline_base: birth_date
@@ -101,14 +134,14 @@ subsidies:
     apply_guide:
       eligibility: [epidural]
       submit_to: 東京都（電子申請だけ。郵送は受け付けない）
-      online_url: https://www.fukushi.metro.tokyo.lg.jp/kodomo/shussan/mutsubunben/subsidy
+      online_url: https://logoform.jp/form/tmgform/mutsubunben_jyoseiform
       by_mail: false
       documents:
         - name: 住民票の写し（申請者本人と子の氏名が載ったもの。申請日から3か月以内に発行）
           from: self
         - name: 対象医療機関の領収書（「無痛分娩費用」の金額が明記されたもの）
           from: hospital
-        - name: 診療明細書（無痛分娩の費用が載ったもの）
+        - name: 診療明細書（無痛分娩の費用が載ったもの。領収書と合計額が合うもの）
           from: hospital
         - name: 母子健康手帳の表紙と1ページ目
           from: self
@@ -116,44 +149,47 @@ subsidies:
           from: self
         - name: 戸籍全部事項証明書（母子手帳の交付時と氏名が違う場合だけ）
           from: self
+        - name: 戸籍の附票の写し（母子手帳の交付後に都内で引っ越した場合だけ）
+          from: self
+        - name: 死産証書（死胎検案書）の写し（妊娠85日以上の流産・死産の場合だけ）
+          from: hospital
       form:
         from: online
-        url: https://www.fukushi.metro.tokyo.lg.jp/kodomo/shussan/mutsubunben/subsidy
+        url: https://logoform.jp/form/tmgform/mutsubunben_jyoseiform
+        note: 書類は写真かPDFにして申請フォームに添付する。領収書と明細書の原本は手元に残す
       how_to: 1. 退院のとき、無痛分娩費用の金額が明記された領収書と明細書をもらう  2. 住民票の写しを取る  3. 都の申請フォームから出す（出産日の翌日から1年以内・厳守）。問い合わせはコールセンター 0120-620-620
     source_url: https://www.fukushi.metro.tokyo.lg.jp/kodomo/shussan/mutsubunben/subsidy
-    verified_at: 2026-09-18
+    verified_at: 2026-12-10
 
   - id: tokyo.018support
     name: 018サポート（東京都）
     kind: recurring
     amount_yen: 5000
-    amount_note: 子ども1人あたり月額5,000円（年間最大60,000円）。令和8年度の支給は8月・12月・令和9年4月の予定。申請期限は支給分ごと（12月支給分は令和8年11月1日、令和9年4月支給分は令和9年3月1日）。
+    amount_note: 子ども1人あたり月額5,000円（年間最大60,000円）。令和8年度の支給は8月（4〜7月分）・12月（8〜11月分）・令和9年4月（12〜3月分）。申請期限は支給分ごとで、12月支給分（令和8年11月1日）は過ぎている。令和9年4月支給分は令和9年3月1日まで。期限後に申請しても、受け取れなかった月分はさかのぼって支給される。
     conditions: 0歳から18歳に達する日以後の最初の3月31日までの子で、令和8年度中に都内に住所がある（または、あった）こと。
-    apply_via: マイナンバーカード申請（親子のマイナンバーカードをスマホで読み取る）または書類郵送等。コールセンター 0120-056-018
+    apply_via: マイナンバーカード申請（親子のマイナンバーカードをスマホで読み取る）または「その他の方法」での申請。コールセンター 0120-056-018（9〜19時、12/29〜1/3を除く）
     apply_from_base: birth_date
     apply_from_offset_days: 0
     apply_from_note: "出産した日から（子どもの住民登録のあと）"
     apply_guide:
       submit_to: 東京都（018サポートのサイト）
       online_url: https://018support.metro.tokyo.lg.jp/
-      by_mail: true
       documents:
         - name: 親と子のマイナンバーカード（スマホで読み取る。どちらかが無い場合は「その他の方法」で申請）
           from: self
-        - name: 公金受取口座（子または申請者の口座を登録しておく）
+        - name: 公金受取口座（マイナポータルで、子または申請者の口座を登録しておく）
           from: self
       form:
         from: online
         url: https://018support.metro.tokyo.lg.jp/
-        note: 郵送で申請する用紙もある（送付の受付期限あり）
       how_to: 子どもの住民登録が済んだら、018サポートのサイトから申請する。赤ちゃんファーストも同時に申請できる。問い合わせ 0120-056-018
     source_url: https://018support.metro.tokyo.lg.jp/
-    verified_at: 2026-09-19
+    verified_at: 2026-12-10
 
   - id: tokyo.babyfirst
     name: 東京都出産・子育て応援事業（赤ちゃんファースト）
     kind: conditional
-    amount_note: 育児用品や子育て支援サービスを選べるギフト（現金ではない）。金額は都のページに明記されていないため、ここでは計算に入れていない。
+    amount_note: 育児用品や子育て支援サービスを選べるギフト（現金ではない）。金額は都のページに明記されていないため、ここでは計算に入れていない。令和8年1月1日〜令和9年3月31日生まれは、同じ申請で「赤ちゃんファースト＋」（3万円相当）も対象。2026年12月現在、ポイント交換サイトは不正アクセスの調査のため一時閉鎖中で、再開日は都が発表する（閉鎖中に期限を迎えるポイントは延長される）。
     conditions: 子どもが令和8年4月1日以降に生まれ、出生時点の住所が都内にあること。
     apply_via: 018サポートと同時に申請。専用サイト https://tokyobabyfirst.metro.tokyo.lg.jp/ で初回登録。コールセンター 0120-001-047
     apply_from_base: birth_date
@@ -171,9 +207,9 @@ subsidies:
       form:
         from: online
         url: https://tokyobabyfirst.metro.tokyo.lg.jp/
-      how_to: 1. 018サポートの申請のときに同時申請する  2. ギフトカードが届いたら（申請からおおむね4か月）、カードの二次元コードから専用サイトに初回登録する  3. 商品の申込みは初回登録から6か月以内。問い合わせ 0120-001-047
+      how_to: 1. 018サポートの申請のときに同時申請する  2. ギフトカードが届いたら（申請からおおむね4か月）、カードの二次元コードから専用サイトに初回登録する（サイト閉鎖中は再開を待つ）  3. 商品の申込みは初回登録から6か月以内。問い合わせ 0120-001-047
     source_url: https://www.fukushi.metro.tokyo.lg.jp/kodomo/shussan/tokyo_shussankosodateouen
-    verified_at: 2026-09-19
+    verified_at: 2026-12-10
 
   - id: tokyo.ikusei
     name: 児童育成手当（東京都・ひとり親）
@@ -216,12 +252,12 @@ subsidies:
       documents:
         - name: 申請書（区の窓口）
           from: ward
-        - name: 親と子の健康保険の情報（マイナ保険証・資格確認書）
+        - name: 親と子の健康保険の情報（マイナ保険証・資格確認証）
           from: self
         - name: 戸籍謄本・所得がわかる書類（区の案内による）
           from: self
       form:
         from: window
-      how_to: 子を健康保険に入れたあとに申請する。子の医療証（マル乳など）とは重複して発行されないので、どちらになるかは窓口で決まる
+      how_to: 子を健康保険に入れたあとに申請する。必要な書類は区の案内で確認する（窓口に問い合わせる）
     source_url: https://www.fukushi.metro.tokyo.lg.jp/seikatsu/josei/maruoya
-    verified_at: 2026-10-02
+    verified_at: 2026-12-10

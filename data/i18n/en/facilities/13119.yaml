@@ -16,7 +16,7 @@ facilities:
     name: "Itabashi Chuo General Hospital"
     address: "2-12-7 Azusawa, Itabashi-ku, Tokyo"
     facility_type: "Hospital"
-    booking_policy: "Birth bookings are accepted at any time. If this is your first visit for this pregnancy (even if you have been having prenatal check-ups elsewhere), first see the gynecology department. If you are coming from another hospital to give birth here in your home town, inquire once early on, apply for the birth by 24 weeks of pregnancy, and start visiting this hospital from around 33 weeks. If you have your health insurance card, no hospitalization deposit is taken when you book the birth."
+    booking_policy: "Birth bookings are accepted at any time. People who are seen for the first time for this pregnancy (including those having prenatal check-ups elsewhere) first see the gynecology department. People coming from another institution to give birth here in their home town should inquire once in the early stage, apply for the birth by 24 weeks of pregnancy, and visit this hospital from around 33 weeks."
     costs.0.period: "April 2025 – September 2025"
   bn-10197:
     name: "Sho Hospital (Jinjukai Medical Foundation)"
@@ -28,6 +28,7 @@ facilities:
     name: "Teikyo University Hospital (Teikyo University School of Medicine)"
     address: "2-11-1 Kaga, Itabashi-ku, Tokyo"
     facility_type: "Hospital"
+    booking_policy: "If you are having prenatal check-ups at another medical institution, bring a referral letter and first book through the Medical Cooperation Office (03-3964-1498, weekdays 8:30–17:00, Saturdays 8:30–12:30), then visit the obstetrics outpatient department. In the \"perinatal semi-open system\", where check-ups are at a partner clinic and the birth is at this hospital, you visit the 1st time at around 16 to 20 weeks and the 2nd time at around 28 to 30 weeks of pregnancy, and attend this hospital from 34 weeks until the birth (for people with a normal pregnancy course). The week by which the birth booking closes, the birth booking deposit, and the handling of births in your home town are not stated on the hospital's page, so ask the hospital."
     costs.0.period: "April 2025 – September 2025"
   bn-10516:
     name: "Tokyo Metropolitan Toshima Hospital (Tokyo Metropolitan Hospital Organization, Local Independent Administrative Agency)"

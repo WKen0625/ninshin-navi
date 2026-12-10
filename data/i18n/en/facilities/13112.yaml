@@ -4,7 +4,7 @@ facilities:
     name: "National Center for Child Health and Development"
     address: "2-10-1 Okura, Setagaya-ku, Tokyo"
     facility_type: "Hospital"
-    booking_policy: "People who want to give birth here visit once by around 16 weeks of pregnancy to have a fetal examination card made and make the birth booking. If there are no problems with your progress, call the booking center and have prenatal check-ups at this center by 34 weeks 6 days. For people with a history of cesarean section or uterine surgery, the second visit must be by 32 weeks 6 days, and for placenta previa or low-lying placenta, by 30 weeks 6 days. If you are being seen at another medical institution, first consult your current medical institution."
+    booking_policy: "People who want to give birth visit once by around 16 weeks of pregnancy to have a fetal consultation card made and book the birth. If there are no problems, take prenatal check-ups at this center until 34 weeks 6 days of pregnancy. For people with a history of cesarean section or uterine surgery, the 2nd visit is by 32 weeks 6 days; for people with placenta previa or low-lying placenta, by 30 weeks 6 days. Prenatal check-ups for people planning to give birth at another facility are not accepted. People considering an epidural birth must attend the epidural birth class at 28 to 34 weeks of pregnancy."
     costs.0.period: "April 2025 – September 2025"
   aoki-sanfujinka:
     name: "Aoki Clinic of Obstetrics and Gynecology"
@@ -33,13 +33,13 @@ facilities:
     name: "Tamagawa Hospital (Nissan Kouseikai Public Interest Incorporated Foundation)"
     address: "4-8-1 Seta, Setagaya-ku, Tokyo"
     facility_type: "Hospital"
-    booking_policy: "Birth bookings are accepted once the gestational sac (the sac the baby is in) is confirmed. For inquiries, call the obstetrics and gynecology outpatient clinic (weekdays 10:00 to 16:00, 03-3700-1151). The first visit is without a booking; come during reception hours. Giving birth in your home town is also accepted (ask the obstetrics and gynecology outpatient clinic for details)."
+    booking_policy: "Once the gestational sac (the sac the baby is in) is confirmed, birth bookings are accepted. For inquiries, call the obstetrics and gynecology outpatient department (weekdays 10:00–16:00, 03-3700-1151)."
     costs.0.period: "April 2025 – September 2025"
   shiseikai-daini:
     name: "Shiseikai Daini Hospital"
     address: "5-19-1 Kami-Soshigaya, Setagaya-ku, Tokyo"
     facility_type: "Hospital"
-    booking_policy: "Make the birth booking by 16 weeks. The birth booking deposit is 50,000 yen. Everything including the first visit is by appointment; book by phone (03-3300-0366) on weekdays from 14:00 to 16:00. For giving birth in your home town, visit and make the birth booking by 30 to 34 weeks (a referral letter is needed)."
+    booking_policy: "Book your birth by 16 weeks. Birth booking deposit: 50,000 yen. Everything, including the first visit, is by booking; phone on weekdays 14:00–16:00. For a birth in your home town, visit and book the birth by 30 to 34 weeks (as a referral letter, a medical information form with all the prenatal check-up data is needed)."
     costs.0.period: "April 2025 – September 2025"
   kugayama-hospital:
     name: "Kugayama Hospital (Kowakai Social Welfare Corporation)"
@@ -61,11 +61,11 @@ facilities:
     name: "Seijo Maternity Clinic"
     address: "1-1-2 Seijo, Setagaya-ku, Tokyo"
     facility_type: "Clinic with beds"
-    booking_policy: "Pregnant women making a first visit book by phone (03-5727-5335, during daytime outpatient hours). Giving birth in your home town is possible, but the clinic advises making the birth booking early. There are conditions under which you cannot be accepted and cases that need individual consultation, so check the facility's page."
+    booking_policy: "Pregnant women making a first visit book by phone (03-5727-5335) (first-time mothers are asked for height and weight when they call to book). The timing of birth booking and the booking deposit are not stated on the facility's page, so check by phone. Epidural birth is announced as available 24 hours a day, 365 days a year."
     costs.0.period: "April 2025 – September 2025"
   todoroki-sanfujinka:
     name: "Todoroki Clinic of Obstetrics and Gynecology"
     address: "7-3-20 Todoroki, Setagaya-ku, Tokyo"
     facility_type: "Clinic with beds"
-    booking_policy: "Because birth slots fill up at around 6 weeks of pregnancy, the clinic advises visiting early, as soon as you know you are pregnant. For the first visit, book the director's outpatient clinic (Monday afternoon, Tuesday and Friday morning), and if the slots are full, book by phone (03-3701-3033). The formal application is made at the second visit (within 2 weeks), when you leave a 120,000 yen booking deposit (part of the birth cost). If you change hospitals for your own reasons, the booking deposit is not refunded."
+    booking_policy: "Because birth slots fill up around 6 weeks of pregnancy, they advise visiting early, as soon as you know you are pregnant. The formal application is at the second visit (within 2 weeks), when you leave a booking deposit of 120,000 yen (part of the birth cost). It is refunded in case of transfer for medical reasons or early miscarriage, but not if you transfer for your own reasons. How to book a first visit could not be confirmed from the facility's notice, so inquire by phone."
     costs.0.period: "April 2025 – September 2025"

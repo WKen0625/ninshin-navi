@@ -4,19 +4,19 @@ facilities:
     name: "Otorii Clinic"
     address: "3-8-16 Nishi-Kojiya, Ota-ku, Tokyo"
     facility_type: "Clinic with beds"
-    booking_policy: "There is a limit on the number of births, and bookings are first come, first served. At your visit, submit the \"provisional birth booking application form\" at the reception (a provisional booking), then leave the stage 1 admission guarantee deposit of 50,000 yen and apply on the web by 12 weeks 0 days of pregnancy to complete the booking. The stage 2 deposit of 150,000 yen is due by 30 weeks of pregnancy. For giving birth in your home town, return home between 34 and 35 weeks of pregnancy at the latest."
+    booking_policy: "There is a limit on the number of births, and bookings are first come first served. At your visit, hand in the \"Provisional birth booking application form\" at the reception (provisional booking); leave a 1st-stage admission guarantee deposit of 50,000 yen by 12 weeks 0 days of pregnancy and apply from the web to complete the booking. The 2nd-stage deposit of 150,000 yen is due by 30 weeks of pregnancy. Birth bookings are also accepted for people from far away and for births in your home town."
     costs.0.period: "April 2025 – September 2025"
   bn-12193:
     name: "Seo Clinic of Obstetrics and Gynecology"
     address: "6-20-1 Ikegami, Ota-ku, Tokyo"
     facility_type: "Clinic with beds"
-    booking_policy: "Pay the 100,000 yen birth guarantee deposit at the check-up at 16 to 17 weeks of pregnancy. Details are given to people who have signed the birth booking form. Book your first visit by phone from 11:00 to 12:30 on consultation days. The booking deadline (in weeks) for births is not written on the official website."
+    booking_policy: "Pay a birth guarantee deposit of 100,000 yen at the check-up in weeks 16 to 17 of pregnancy. Details are explained to people who have signed a birth booking form. Book a first visit by phone (03-3753-7741). The week by which the birth booking closes is not stated on the official website."
     costs.0.period: "April 2025 – September 2025"
   bn-10637:
     name: "Makita General Hospital (Jinikai Social Medical Corporation Foundation)"
     address: "8-20-1 Nishi-Kamata, Ota-ku, Tokyo"
     facility_type: "Hospital"
-    booking_policy: "For consultations and prenatal check-ups, book by phone on the dedicated obstetrics line and then visit. Information on birth bookings is given at the prenatal check-up at around 20 to 25 weeks of pregnancy. People who have check-ups at another hospital and give birth here have check-ups at this hospital once at 10 to 14 weeks, once at 19 to 22 weeks, and at every visit from 32 weeks (bring a referral letter at the first visit and at 32 weeks). Depending on circumstances, a birth booking can be made even from the middle or late part of pregnancy."
+    booking_policy: "Book consultations and prenatal check-ups by calling the dedicated obstetrics line (070-4294-2445, Mon–Fri 9:00–15:00) and then visit. The week for the birth booking is not stated on the official website. People who have check-ups elsewhere and give birth here have check-ups at this clinic once at 10 to 14 weeks, once at 19 to 22 weeks, and every time from 32 weeks (bring a referral letter at the first visit and at 32 weeks). If there are circumstances, you can book a birth even from mid or late pregnancy. Epidural births are not offered."
     costs.0.period: "April 2025 – September 2025"
   bn-10571:
     name: "Tokyo Metropolitan Ebara Hospital (Tokyo Metropolitan Hospital Organization, Local Independent Administrative Agency)"
@@ -35,4 +35,9 @@ facilities:
     address: "4-30-1 Chuo, Ota-ku, Tokyo"
     facility_type: "Hospital"
     booking_policy: "If you want to give birth here, pay the birth deposit in cash by 24 weeks of pregnancy (150,000 yen if you use the direct payment system for the Childbirth and Childcare Lump-sum Allowance, 300,000 yen if you do not). Paying the deposit makes the birth booking final. If you want to give birth in your home town or use the semi-open system, visit once in early pregnancy, and from 32 weeks of pregnancy have check-ups and give birth here."
+    costs.0.period: "April 2025 – September 2025"
+  maemura-iin:
+    name: "Maemura Clinic"
+    address: "2-19-17 Omorinaka, Ota-ku, Tokyo"
+    facility_type: "Clinic with beds"
     costs.0.period: "April 2025 – September 2025"

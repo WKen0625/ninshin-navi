@@ -1,139 +1,218 @@
 # English translation of data/i18n/ja/municipalities/13114.yaml (AI translation)
 region:
   "13114":
-    name: "Nakano City"
+    name: Nakano City
 documents:
   nakano.hoken_bag:
-    name: "Mother and Child Health Bag (Nakano City; a bag received together with the Maternal and Child Health Handbook)"
-    description: "Received together with the Maternal and Child Health Handbook when you file the pregnancy notification. Contains the prenatal check-up vouchers, prenatal dental check-up voucher, prenatal ultrasound exam vouchers, newborn hearing test voucher, birth notice card, and other items."
+    name: Mother and Child Health Bag (Nakano City; a bag received together with the Maternal and Child Health Handbook)
+    description: "You receive it together with the Maternal and Child Health Handbook when you file the pregnancy notification. It contains the vouchers for prenatal check-ups, prenatal dental check-ups, prenatal ultrasound exams and the newborn hearing test, the vouchers for the postpartum check-up and the one-month check-up for the baby, the birth notification card (postcard), a guide to the Hello Baby class, and more."
   nakano.kenshin_ticket:
-    name: "Prenatal check-up vouchers (Nakano City; a booklet of vouchers called \"Guide to prenatal check-ups and newborn hearing tests\")"
-    description: "14 prenatal check-ups (19 for people pregnant with multiple babies), 4 prenatal ultrasound exams, and 1 cervical cancer screening. They can also be used at midwifery clinics in Tokyo (in principle, up to 7 check-ups at midwifery clinics). They cannot be used at medical institutions outside Tokyo (you can apply for a subsidy afterward)."
+    name: Prenatal check-up vouchers (Nakano City; a booklet of vouchers called "Guide to prenatal check-ups and newborn hearing tests")
+    description: 14 prenatal check-ups (19 for people pregnant with multiple babies), 4 prenatal ultrasound exams, and 1 cervical cancer screening. They can also be used at midwifery clinics in Tokyo (in principle, up to 7 check-ups at midwifery clinics). They cannot be used at medical institutions outside Tokyo (you can apply for a subsidy afterward).
   nakano.shinseiji_choukaku_ticket:
-    name: "Newborn hearing test voucher (Nakano City)"
-    description: "Included in the \"Guide to prenatal check-ups and newborn hearing tests\" (a booklet of vouchers) that you receive together with the Maternal and Child Health Handbook. If you hand it in to the medical institution before the test, the city subsidizes the test cost up to 3,000 yen."
+    name: Newborn hearing test voucher (Nakano City)
+    description: Included in the "Guide to prenatal check-ups and newborn hearing tests" (a booklet of vouchers) that you receive together with the Maternal and Child Health Handbook. If you hand it in to the medical institution before the test, the city subsidizes the test cost up to 3,000 yen.
   nakano.sanpu_kenshin_ticket:
-    name: "Postpartum check-up vouchers (Nakano City)"
-    description: "For check-ups on or after October 1, Reiwa 8 (2026) (check-ups up to September 30 are not eligible). If you filed the pregnancy notification on or after April 1, Reiwa 8 (2026), you receive them in the \"Mother and Child Health Bag\". For people who filed by March 31 and whose due date is September 15 or later, they are mailed on August 27. People who moved in from other municipalities apply at each Sukoyaka Welfare Center."
+    name: Postpartum check-up vouchers (Nakano City)
+    description: "Covers check-ups on or after October 1, Reiwa 8 (2026) (check-ups up to September 30 are not covered). If you filed the pregnancy notification on or after April 1, Reiwa 8 (2026), 2 vouchers come in the \"Mother and Child Health Bag\". Those who filed by March 31 and have a due date of September 15 or later were sent them by mail on August 27. If you moved in from outside Tokyo, go to the application counter with your Maternal and Child Health Handbook and your previous vouchers."
   nakano.shussho_tsuchi:
-    name: "Birth notice card (Nakano City; postcard)"
-    description: "Included in the \"Mother and Child Health Bag\". Fill it in and mail it when your baby is born (it can also be submitted online). It is the basis for the newborn home visit."
+    name: Birth notice card (Nakano City; postcard)
+    description: Included in the "Mother and Child Health Bag". Fill it in and mail it when your baby is born (it can also be submitted online). It is the basis for the newborn home visit.
   nakano.shien_kyufu_annai_1:
-    name: "Application guide for the Pregnancy Support Benefit (before birth) (Nakano City; QR code)"
-    description: "A QR code introduced at the pregnancy notification or at the \"Kangaroo interview\". You apply online from it."
+    name: Application guide for the Pregnancy Support Benefit (before birth) (Nakano City; QR code)
+    description: A QR code introduced at the pregnancy notification or at the "Kangaroo interview". You apply online from it.
   nakano.akachan_homon_annai:
-    name: "Application guide for the Pregnancy Support Benefit (after birth) (Nakano City; QR code received at the newborn home visit)"
-    description: "A QR code introduced at the newborn home visit. You apply online from it."
+    name: Application guide for the Pregnancy Support Benefit (after birth) (Nakano City; QR code received at the newborn home visit)
+    description: A QR code introduced at the newborn home visit. You apply online from it.
+  nakano.ikkagetsuji_kenshin_ticket:
+    name: "One-month check-up for the baby voucher (Nakano City)"
+    description: "Can be used for check-ups on or after October 1, Reiwa 8 (2026). If you filed the pregnancy notification on or after April 1, Reiwa 8 (2026), it comes in the \"Mother and Child Health Bag\". Those who filed by March 31 and have a due date of September 15 or later were sent it by mail on August 27. In principle it cannot be reissued."
 contacts:
   nakano.c_sukoyaka:
-    name: "Sukoyaka Welfare Centers (Chubu, Hokubu, Nanbu, Saginomiya; the center in charge of the area where you live)"
-    topics: "Pregnancy notification, Maternal and Child Health Handbook, Mother and Child Health Bag, Kangaroo interview, birth notice card, newborn home visit, postpartum care program, postpartum check-up, consultations about child-rearing and mental and physical health from pregnancy"
-    hours: "Monday to Saturday 8:30-17:00 (closed on Sundays, national holidays and December 29 to January 3)"
-    address: "3-19-1 Chuo, Nakano-ku, Tokyo (Chubu Sukoyaka Welfare Center)"
-    note: "Chubu 03-3367-7788 (3-19-1 Chuo) / Hokubu 03-3389-4321 (4-31-10 Egota) / Nanbu 03-3380-5551 (5-11-26 Yayoicho) / Saginomiya 03-3336-7111 (3-58-10 Wakamiya). The Sukoyaka Welfare Center in charge is decided by your address. Public health nurses, dietitians, dental hygienists, welfare staff and psychology staff give consultations"
+    name: Sukoyaka Welfare Centers (Chubu, Hokubu, Nanbu, Saginomiya; the center in charge of the area where you live)
+    topics: Pregnancy notification, Maternal and Child Health Handbook, Mother and Child Health Bag, Kangaroo interview, birth notice card, newborn home visit, postpartum care program, postpartum check-up, consultations about child-rearing and mental and physical health from pregnancy
+    hours: Monday to Saturday 8:30-17:00 (closed on Sundays, national holidays and December 29 to January 3)
+    address: 3-19-1 Chuo, Nakano-ku, Tokyo (Chubu Sukoyaka Welfare Center)
+    note: "Central 03-3367-7788 (3-19-1 Chuo) / Northern 03-3389-4321 (4-31-10 Egota; to book a Kangaroo interview call 03-3388-0240) / Southern 03-3380-5551 (5-11-26 Yayoicho) / Saginomiya 03-3336-7111 (3-58-10 Wakamiya). The Sukoyaka Welfare Center in charge is decided by your address. Public health nurses, dietitians, dental hygienists, welfare staff and psychologists provide consultations"
   nakano.c_kodomo_sogo:
-    name: "Nakano City Office 3rd floor, Children's General Counter (Children's Medical Subsidy Section)"
-    topics: "Pregnancy notification and Maternal and Child Health Handbook (when filing at the city office), prenatal check-ups, prenatal and postpartum dental check-ups, newborn hearing test, subsidy for prenatal check-ups when giving birth in your home town and similar cases, subsidy for prenatal check-up costs for multiple pregnancies, medical cost subsidy for pregnancy-induced hypertension and similar conditions, children's medical cost subsidy (infant medical certificate), various child-rearing procedures"
-    hours: "Monday to Friday 8:30-17:00 (except national holidays and December 29 to January 3)"
-    note: "The Children's General Counter main number is 03-3228-5484. For questions about the medical cost subsidy for pregnancy-induced hypertension and similar conditions and the medical cost subsidy for single-parent families and similar households, call the Children's Medical Subsidy Section 03-3228-5623"
+    name: Nakano City Office 3rd floor, Children's General Counter (Children's Medical Subsidy Section)
+    topics: Pregnancy notification and Maternal and Child Health Handbook (when filing at the city office), prenatal check-ups, prenatal and postpartum dental check-ups, newborn hearing test, subsidy for prenatal check-ups when giving birth in your home town and similar cases, subsidy for prenatal check-up costs for multiple pregnancies, medical cost subsidy for pregnancy-induced hypertension and similar conditions, children's medical cost subsidy (infant medical certificate), various child-rearing procedures
+    hours: Monday to Friday 8:30-17:00 (except national holidays and December 29 to January 3)
+    note: The Children's General Counter main number is 03-3228-5484. For questions about the medical cost subsidy for pregnancy-induced hypertension and similar conditions and the medical cost subsidy for single-parent families and similar households, call the Children's Medical Subsidy Section 03-3228-5623
   nakano.c_teate:
-    name: "Nakano City Office 3rd floor, Children's General Counter, Child Allowance Section"
-    topics: "Child Allowance"
-    hours: "Monday to Friday 8:30-17:00 (except national holidays and December 29 to January 3)"
-    note: "If you do not notify within 15 days from the day after the birth date or the planned moving-out date, there may be months in which the allowance is not paid. Public employees, in principle, apply through their workplace. To apply for the children's medical cost subsidy (infant medical certificate), call the Children's General Counter 03-3228-3253"
+    name: Nakano City Office 3rd floor, Children's General Counter, Child Allowance Section
+    topics: Child Allowance
+    note: If you do not notify within 15 days from the day after the birth date or the planned moving-out date, there may be months in which the allowance is not paid. Public employees, in principle, apply through their workplace. To apply for the children's medical cost subsidy (infant medical certificate), call the Children's General Counter 03-3228-3253
   nakano.c_koseki:
-    name: "Resident and Family Register Division, Family Register Section (Nakano City Office 2nd floor, counter 5)"
-    topics: "Birth registration, certification of birth registration in the Maternal and Child Health Handbook, family register notifications"
-    hours: "Monday to Friday 8:30-17:00"
-    note: "Birth registration is also accepted at the district offices (Minami-Nakano 03-3382-1457 / Tobu 03-3363-0752 / Egota 03-3954-6812 / Nogata 03-3330-4201 / Saginomiya 03-3330-4112; weekdays 8:30-17:00). In the evening and on holidays (weekdays 17:00 to 8:30 the next morning, Saturdays, Sundays, national holidays and the year-end and New Year holidays), the night duty counter on the 1st floor of the city office only holds the form (the Family Register Section checks it on the next business day and, if there are no problems, accepts it retroactively to the day of submission). The night duty counter cannot certify the Maternal and Child Health Handbook, so bring the Maternal and Child Health Handbook to the Family Register Section on the next business day or later"
+    name: Resident and Family Register Division, Family Register Section (Nakano City Office 2nd floor, counter 5)
+    topics: Birth registration, certification of birth registration in the Maternal and Child Health Handbook, family register notifications
+    note: "Birth registrations are also accepted at the district offices (Minami-Nakano 03-3382-1457 / Tobu 03-3363-0752 / Egota 03-3954-6812 / Nogata 03-3330-4201 / Saginomiya 03-3330-4112). If you file at the night duty counter at night or on holidays, it is only treated as received, so the birth registration certification in the Maternal and Child Health Handbook cannot be done on the spot. Take the handbook to the family register section on the next business day. If you cannot bring the handbook, tell the counter when you file"
   nakano.c_kokuho:
-    name: "Insurance and Medical Care Division, National Health Insurance Benefits Section (Nakano City Office 2nd floor)"
-    topics: "Childbirth and Childcare Lump-sum Allowance for Nakano City National Health Insurance"
-    hours: "Monday to Friday 8:30-17:00 (except national holidays and December 29 to January 3)"
+    name: Insurance and Medical Care Division, National Health Insurance Benefits Section (Nakano City Office 2nd floor)
+    topics: Childbirth and Childcare Lump-sum Allowance for Nakano City National Health Insurance
     note: "If the medical institution where you gave birth handled the direct payment system procedure, people on Nakano City National Health Insurance do not need to apply. For exemption from National Health Insurance premiums for the period before and after birth, call the Eligibility and Premiums Section (2nd floor) 03-3228-5511 (required documents: Maternal and Child Health Handbook and identity documents). For exemption from National Pension premiums, call the National Pension Section (2nd floor) 03-3228-5514"
   nakano.c_sodan:
-    name: "Children and Youth Support Center, General Consultation Section"
-    topics: "All kinds of consultations about children under 18 and their families (worries about child-rearing, family matters, children's short stay, and so on)"
-    hours: "Monday to Friday 8:30-17:00 (except national holidays and December 29 to January 3)"
-    address: "1-41-2 Chuo, Nakano-ku, Tokyo"
-    note: "Various consultations about child-rearing are also available at each Sukoyaka Welfare Center. If you are unsure whether to see a doctor when your child suddenly falls ill, call the Tokyo Metropolitan Government \"Children's Health Consultation Room\" #8000 or 03-5285-8898 (weekdays 18:00 to 8:00 the next morning; Saturdays, Sundays, national holidays and the year-end and New Year holidays 8:00 to 8:00 the next morning)"
+    name: Children and Youth Support Center, General Consultation Section
+    topics: All kinds of consultations about children under 18 and their families (worries about child-rearing, family matters, children's short stay, and so on)
+    hours: Monday to Friday 8:30-17:00 (except national holidays and December 29 to January 3)
+    address: 1-41-2 Chuo, Nakano-ku, Tokyo
+    note: "Various child-rearing consultations are also available at each Sukoyaka Welfare Center. If you are unsure whether to see a doctor for a sudden illness of your child, call the Tokyo Metropolitan Government \"Children's Health Consultation Room\" 03-5285-8898"
+  nakano.c_kikaku:
+    name: "Regional Comprehensive Care Promotion Division, Sukoyaka Welfare Center Planning and Coordination Section (ward office)"
+    topics: "Inquiries about the support benefit for pregnant women, the postpartum check-up and the one-month check-up for the baby"
+    hours: "Weekdays 8:30-17:00"
 steps:
   nakano.s03:
-    title: "File the pregnancy notification and receive the Maternal and Child Health Handbook and the \"Mother and Child Health Bag\""
-    detail: "The counters are the Sukoyaka Welfare Centers (Monday to Saturday, 8:30-17:00) and the Children's General Counter on the 3rd floor of the city office (Monday to Friday, 8:30-17:00). Bring 1 item that confirms the pregnant person's individual number (My Number) and something that confirms identity (1 item such as a My Number card, or 2 items such as an insurance card). If an agent who is not in the same household files, a power of attorney is needed. You can also apply online through \"Pittari Service\" on Mynaportal (My Number card required), but even then you must go to the counter to receive the Maternal and Child Health Handbook and the health bag. A guide to the \"Pregnancy Support Benefit (before birth)\" is given when you file the pregnancy notification. The Mother and Child Health Bag contains the prenatal check-up, ultrasound exam and cervical cancer screening vouchers for use at medical institutions in Tokyo, bound together with the newborn hearing test voucher (Child-rearing Support Handbook \"Ohirune\")."
-    channel: "Sukoyaka Welfare Center / Children's General Counter on the 3rd floor of the city office (online application, then visit the counter)"
-    deadline_note: "No deadline is stated on the city's page"
-    apply_from_note: "From the day the heartbeat is confirmed (as soon as possible once the pregnancy is confirmed at a medical institution)"
+    title: File the pregnancy notification and receive the Maternal and Child Health Handbook and the "Mother and Child Health Bag"
+    channel: Sukoyaka Welfare Center / Children's General Counter on the 3rd floor of the city office (online application, then visit the counter)
+    deadline_note: No deadline is stated on the city's page
+    apply_from_note: From the day the heartbeat is confirmed (as soon as possible once the pregnancy is confirmed at a medical institution)
+    detail: "Counters: the Sukoyaka Welfare Centers (Mon-Sat 8:30-17:00) and the Children's General Counter on the 3rd floor of the ward office (Mon-Fri 8:30-17:00). What to bring: 1 item that confirms the pregnant woman's My Number, and identity documents (1 item such as a My Number card, driver's license or passport, or 2 items such as an insurance card and a pension handbook). If an agent from a different household files for you, a letter of proxy is needed. You can also apply electronically through \"Pittari Service\" on My Number Portal (a My Number card is required), but in that case you still need to go to the counter to receive the Maternal and Child Health Handbook and the health bag. The Mother and Child Health Bag contains the vouchers for prenatal check-ups, ultrasound exams and cervical cancer screening used at medical institutions in Tokyo, the dental check-up voucher, the newborn hearing test voucher, the birth notification card, and more. When you file the pregnancy notification, you receive a guide to the \"Support Benefit for Pregnant Women (before birth)\"."
+    apply_guide.submit_to: "The Sukoyaka Welfare Center for your address (Central, Northern, Southern, Saginomiya), or the Children's General Counter on the 3rd floor of the ward office"
+    apply_guide.how_to: "File the pregnancy notification at the counter and receive the Maternal and Child Health Handbook and the \"Mother and Child Health Bag\". If you applied electronically, still go to the counter to receive them and tell the staff you applied electronically."
+    apply_guide.form.note: "You can also apply electronically (Pittari Service, My Number card required), but the Maternal and Child Health Handbook and the health bag are received at the counter. You may also fill in the form at the counter"
+    apply_guide.documents.0.name: "Something showing the pregnant woman's My Number (My Number card, notification card, resident record with the number)"
+    apply_guide.documents.1.name: "Identity documents (1 item such as a My Number card, driver's license or passport, or 2 items such as an insurance card and a pension handbook)"
+    apply_guide.documents.2.name: "Letter of proxy (when an agent from a different household files for you)"
   nakano.s03b:
-    title: "Have the Kangaroo interview (from week 20 of pregnancy)"
-    detail: "An interview in which a public health nurse or other staff member gives consultation, introduces services you can use, and makes a support plan (Kangaroo plan). It is for pregnant people with a resident record in Nakano City. From week 20 of pregnancy, book by phone with the Sukoyaka Welfare Center that covers the area where you live (Chubu 03-3367-7788, Hokubu 03-3388-0240, Nanbu 03-3380-5551, Saginomiya 03-3336-7111; Monday to Saturday 8:30-17:00). You may have it with your family, but an interview with family members only is not possible. If it is hard to come in person because of poor health or a sudden stay in your home town, a home visit or online interview is also available (ask when you apply). After the interview, you receive a children's gift voucher (worth 10,000 yen)."
-    channel: "Sukoyaka Welfare Center in the area where you live (by appointment; home visit and online also possible)"
-    deadline_note: "Book from week 20 of pregnancy. No deadline for having it is stated on the city's page"
-    apply_from_note: "After receiving the Maternal and Child Health Handbook (during pregnancy)"
+    title: Have the Kangaroo interview (from week 20 of pregnancy)
+    channel: Sukoyaka Welfare Center in the area where you live (by appointment; home visit and online also possible)
+    deadline_note: Book from week 20 of pregnancy. No deadline for having it is stated on the city's page
+    apply_from_note: After receiving the Maternal and Child Health Handbook (during pregnancy)
+    detail: "An interview in which a public health nurse or similar staff member listens to you, introduces available services, and makes a support plan (Kangaroo Plan). For pregnant women with a resident record in Nakano City. From the 20th week of pregnancy, book by phone with the Sukoyaka Welfare Center that covers your area (Central 03-3367-7788, Northern 03-3388-0240, Southern 03-3380-5551, Saginomiya 03-3336-7111; Mon-Sat 8:30-17:00). Bring your Maternal and Child Health Handbook and the Kangaroo Book. It takes about 30-40 minutes. Family members may join, but an interview with family members only is not possible. If it is hard to come in person because of poor health or a sudden return to your home town, you can receive it by home visit or online (ask when you book). After the interview you receive a children's gift voucher (worth 10,000 yen; 20,000 yen for twins). If you move out of the ward, you do not receive the voucher."
+    apply_guide.submit_to: "The Sukoyaka Welfare Center that covers your area (Central, Northern, Southern, Saginomiya)"
+    apply_guide.how_to: "From the 20th week of pregnancy, book by phone with the Sukoyaka Welfare Center in charge (Mon-Sat 8:30-17:00). If it is hard to come in person, ask about a home visit or online interview when you book."
+    apply_guide.documents.0.name: "Maternal and Child Health Handbook"
+    apply_guide.documents.1.name: "Kangaroo Book"
   nakano.s05:
-    title: "Apply for the Pregnancy Support Benefit (before birth, 50,000 yen)"
-    detail: "Apply online using the QR code introduced at the pregnancy notification or at the Kangaroo interview. Choose cash (bank transfer) or a gift (an electronic gift card mailed by simple registered mail). Either takes about 2 to 3 months to arrive. It is for pregnant people who filed the pregnancy notification and applied for certification on or after April 1, Reiwa 7 (2025) and had the fetal heartbeat confirmed at a medical institution. People who experienced a miscarriage, stillbirth, induced abortion or similar are also covered. For questions, call the Planning and Coordination Section of the Sukoyaka Welfare Centers at 03-3228-8809 (weekdays 8:30-17:00)."
-    channel: "Online (apply online from the QR code in the guide)"
-    deadline_note: "The application deadline is not stated on the city's page (check at the counter)"
-    apply_from_note: "From the day the heartbeat is confirmed (after the city's interview)"
+    title: Apply for the Pregnancy Support Benefit (before birth, 50,000 yen)
+    channel: Online (apply online from the QR code in the guide)
+    deadline_note: The application deadline is not stated on the city's page (check at the counter)
+    apply_from_note: From the day the heartbeat is confirmed (after the city's interview)
+    detail: "Apply electronically using the QR code you are given when you file the pregnancy notification or at the Kangaroo interview. Choose cash (transfer to an account in your own name) or a gift (an electronic gift card sent by simple registered mail). Either way, it takes about 2 to 3 months to arrive if there are no problems. For pregnant women who filed the pregnancy notification and applied for certification on or after April 1, Reiwa 7 (2025), and whose fetal heartbeat has been confirmed at a medical institution. Those who have had a miscarriage, stillbirth, induced abortion or similar are also covered, in which case the Maternal and Child Health Handbook is needed. Inquiries: Sukoyaka Welfare Center Planning and Coordination Section 03-3228-8809 (weekdays 8:30-17:00)."
+    apply_guide.submit_to: "Apply electronically using the QR code in the guide"
+    apply_guide.how_to: "Apply using the QR code you receive when you file the pregnancy notification or at the Kangaroo interview, and choose cash or a gift. It takes about 2 to 3 months to arrive."
+    apply_guide.form.note: "There is no paper application form"
   nakano.s05c:
-    title: "Have the prenatal and postpartum dental check-up (check-up and health guidance are free)"
-    detail: "Tell the designated medical institution it is for the \"Nakano City prenatal and postpartum dental check-up\" and make an appointment. The check-up and health guidance are free; other treatment is paid by you. People who could not have it during pregnancy, for example because of giving birth in their home town, can have it up to 1 year after birth. The number of times is not stated on the city's page. See the guide in the \"Mother and Child Health Bag\" and book by phone with a designated medical institution. The vouchers are available at designated medical institutions (Child-rearing Support Handbook \"Ohirune\")."
-    channel: "Designated medical institution (dental) of the city"
-    deadline_note: "During pregnancy (up to 1 year after birth for those who could not have it)"
-    apply_from_note: "After receiving the Maternal and Child Health Handbook (during pregnancy)"
+    title: Have the prenatal and postpartum dental check-up (check-up and health guidance are free)
+    channel: Designated medical institution (dental) of the city
+    deadline_note: During pregnancy (up to 1 year after birth for those who could not have it)
+    apply_from_note: After receiving the Maternal and Child Health Handbook (during pregnancy)
+    detail: "Make a reservation at a designated medical institution, telling them it is for the \"Nakano City dental check-up for pregnant and postpartum women\". The check-up and health guidance are free; other tests, treatment, and visits using health insurance are at your own expense. Those who could not receive it during pregnancy, such as when giving birth in their home town, can receive it up to 1 year after the birth. The ward page does not state the number of times. Vouchers are available at the medical institutions (ward page). If you move out of the ward, you cannot receive it."
+    apply_guide.submit_to: "Dental institutions designated by the ward"
+    apply_guide.how_to: "Contact a designated medical institution by phone or similar, say \"Nakano City dental check-up for pregnant and postpartum women\", and make a reservation. The check-up and health guidance are free."
+    apply_guide.form.note: "Vouchers are available at the medical institutions"
   nakano.s06d:
-    title: "(For people on Nakano City National Health Insurance) Notify the city to get an exemption from National Health Insurance premiums for the period before and after birth"
-    detail: "Premiums are exempted for 4 months starting from the month before the month of the due date (or birth date) (for multiple births, 6 months starting 3 months before). It applies to births at 85 days (4 months) of pregnancy or later, including stillbirth, miscarriage, premature birth and induced abortion. Notify at counter 6 on the 2nd floor of the city office (weekdays 8:30-17:00; not accepted at district offices), by mail, or by online application on Mynaportal (Pittari Service). You need the Maternal and Child Health Handbook, the National Health Insurance eligibility certificate, and documents confirming your My Number. For questions, call the Eligibility and Premiums Section of the Insurance and Medical Care Division at 03-3228-5511."
-    channel: "Counter / mail / online (Mynaportal)"
-    deadline_note: "You can notify from 6 months before the due date"
-    apply_from_note: "From 6 months before the due date"
+    title: (For people on Nakano City National Health Insurance) Notify the city to get an exemption from National Health Insurance premiums for the period before and after birth
+    channel: Counter / mail / online (Mynaportal)
+    deadline_note: You can notify from 6 months before the due date
+    apply_from_note: From 6 months before the due date
+    detail: "Premiums for 4 months starting from the month before the due date month (or birth month) are waived (for multiple births, 6 months starting from 3 months before). Covers births on or after November, Reiwa 5 (2023), at 85 days (4 months) of pregnancy or later. Stillbirth, miscarriage, premature birth and induced abortion are included. File at counter 6 on the 2nd floor of the ward office (weekdays 8:30-17:00; district offices do not accept it), by mail, or electronically through My Number Portal. At the counter, bring your Maternal and Child Health Handbook, your National Health Insurance certificate of eligibility, and a document to confirm your My Number. By mail, send the notification form and copies of the handbook cover, the page showing the due date or birth date, the certificate of eligibility, and the My Number document. For households whose premium has reached the upper limit, the amount may not change even with the waiver. Inquiries: Health Insurance and Medical Care Division, Eligibility and Assessment Section 03-3228-5511."
+    apply_guide.submit_to: "Counter 6 on the 2nd floor of the ward office (Health Insurance and Medical Care Division, Eligibility and Assessment Section)"
+    apply_guide.how_to: "File at the counter, by mail (to: Health Insurance and Medical Care Division, Eligibility and Assessment Section, Nakano City Office, 4-11-19 Nakano, Nakano-ku, 164-8501; certified or simple registered mail is recommended), or electronically through My Number Portal. You can file from 6 months before the due date."
+    apply_guide.form.note: "Notification form for applying or correcting the premium reduction for the pre- and post-birth period. Also available at the counter"
+    apply_guide.documents.0.name: "Maternal and Child Health Handbook (the page showing the due date or birth date)"
+    apply_guide.documents.1.name: "National Health Insurance certificate of eligibility"
+    apply_guide.documents.2.name: "Document to confirm My Number"
   nakano.s08c:
-    title: "Have the newborn hearing test (within 50 days after birth)"
-    detail: "For children of people registered as residents of Nakano City on the day of the test, within 50 days after birth. If you hand in the voucher to the medical institution before the test, the city subsidizes the test cost up to 3,000 yen. If you could not use the voucher, you can apply for a refund within 1 year of the birth date. For questions, call the Children's General Counter on the 3rd floor of the city office at 03-3228-3253."
-    channel: "Medical institution"
-    deadline_note: "Within 50 days after birth"
-    apply_from_note: "From the day of birth (in principle, while you are in the hospital for the birth)"
+    title: Have the newborn hearing test (within 50 days after birth)
+    detail: For children of people registered as residents of Nakano City on the day of the test, within 50 days after birth. If you hand in the voucher to the medical institution before the test, the city subsidizes the test cost up to 3,000 yen. If you could not use the voucher, you can apply for a refund within 1 year of the birth date. For questions, call the Children's General Counter on the 3rd floor of the city office at 03-3228-3253.
+    channel: Medical institution
+    deadline_note: Within 50 days after birth
+    apply_from_note: From the day of birth (in principle, while you are in the hospital for the birth)
+    apply_guide.submit_to: "Medical institution (hand over the voucher before the test). For a refund when the voucher could not be used, the Children's General Counter on the 3rd floor of the ward office"
+    apply_guide.how_to: "Hand the voucher to the medical institution before the test. The upper limit is 3,000 yen, and any excess is at your own expense. If the voucher could not be used, apply for a refund within 1 year of the birth date."
+    apply_guide.form.note: "No application form is needed when you use the voucher. A refund application can be submitted with the same documents as the subsidy for prenatal check-up costs when giving birth in your home town and similar cases"
+    apply_guide.documents.0.name: "Newborn hearing test voucher"
+    apply_guide.documents.1.name: "(For a refund) Original receipt or medical fee statement"
+    apply_guide.documents.2.name: "(For a refund) Maternal and Child Health Handbook"
+    apply_guide.documents.0.note: "It is in the booklet \"Guide to prenatal check-ups and the newborn hearing test\" given with the Maternal and Child Health Handbook"
   nakano.s07c:
-    title: "Submit the \"birth notice card\" and receive the newborn home visit"
-    detail: "A public health nurse or a visiting guidance staff member visits households with a baby up to 4 months old. Fill in the birth notice card (postcard) in the \"Mother and Child Health Bag\" and mail it, or submit it online to the Sukoyaka Welfare Center in charge. At the visit, you receive the application guide for the Pregnancy Support Benefit (after birth) (for people who gave birth on or after April 1, Reiwa 7 (2025)). Birth registration is accepted at the Family Register Section on the 2nd floor of the city office or at a district office. The visit date is arranged based on the birth notice card, and you can get consultation about the baby's growth, the mother's health, and child-rearing (Child-rearing Support Handbook \"Ohirune\")."
-    channel: "Postcard / online (online application), then a visit at your home"
-    deadline_note: "Visits are for babies up to 4 months old"
-    apply_from_note: "From the day of birth (as soon as possible)"
+    title: Submit the "birth notice card" and receive the newborn home visit
+    channel: Postcard / online (online application), then a visit at your home
+    deadline_note: Visits are for babies up to 4 months old
+    apply_from_note: From the day of birth (as soon as possible)
+    detail: "A public health nurse or a home-visit guidance staff member visits homes with a baby up to 4 months old. Fill in the birth notification card (postcard) in the \"Mother and Child Health Bag\" and mail it, or submit it electronically, to the Sukoyaka Welfare Center in charge. The visit date is arranged by phone from the center. At the visit you receive an application guide for the support benefit for pregnant women (after birth) (for those who gave birth on or after April 1, Reiwa 7 (2025)). Birth registrations are accepted at the family register section on the 2nd floor of the ward office or at the district offices."
+    apply_guide.submit_to: "Mail the birth notification card (postcard), or apply electronically to the Sukoyaka Welfare Center in charge"
+    apply_guide.how_to: "After the birth, put the privacy protection sticker on the birth notification postcard and mail it, or submit it electronically. The center then calls you to arrange the visit date."
+    apply_guide.form.note: "The birth notification postcard comes in the \"Mother and Child Health Bag\". No form is needed if you apply electronically"
   nakano.s08:
-    title: "Apply for the Pregnancy Support Benefit (after birth, number of children multiplied by 50,000 yen)"
-    detail: "Apply online using the QR code introduced at the newborn home visit. Choose cash (bank transfer) or a gift. It is for mothers who gave birth on or after April 1, Reiwa 7 (2025) and are registered as residents of Nakano City at the time of application. For questions, call the Planning and Coordination Section of the Sukoyaka Welfare Centers at 03-3228-8809 (weekdays 8:30-17:00)."
-    channel: "Online (apply online from the QR code in the guide)"
-    deadline_note: "The application deadline is not stated on the city's page (check at the visit)"
-    apply_from_note: "After birth, after the city's visit"
+    title: Apply for the Pregnancy Support Benefit (after birth, number of children multiplied by 50,000 yen)
+    channel: Online (apply online from the QR code in the guide)
+    deadline_note: The application deadline is not stated on the city's page (check at the visit)
+    apply_from_note: After birth, after the city's visit
+    detail: "Apply electronically using the QR code you are given at the newborn home visit. Choose cash (transfer to an account in your own name) or a gift. For women who gave birth on or after April 1, Reiwa 7 (2025) and have a resident registration in Nakano City at the time of application. Inquiries: Sukoyaka Welfare Center Planning and Coordination Section 03-3228-8809 (weekdays 8:30-17:00)."
+    apply_guide.submit_to: "Apply electronically using the QR code in the guide"
+    apply_guide.how_to: "Apply using the QR code you receive at the newborn home visit, and choose cash or a gift."
+    apply_guide.form.note: "There is no paper application form"
   nakano.s08b:
-    title: "Have the postpartum check-up (up to 2 times, at about 2 weeks and about 1 month after birth)"
-    detail: "For postpartum women who have the check-up on or after October 1, Reiwa 8 (2026) (including miscarriage and stillbirth). Subsidy of up to 5,000 yen per check-up, up to 2 check-ups per person. Check-ups up to September 30, Reiwa 8 (2026) are not eligible. If you have it outside Tokyo, a subsidy within the limit is planned to be paid afterward. For questions, call each Sukoyaka Welfare Center or the Children's General Counter on the 3rd floor of the city office."
-    channel: "Medical institution"
-    deadline_note: "Once at about 2 weeks after birth, once at about 1 month after birth"
-    apply_from_note: "From the day of birth (the 1st check-up is around 2 weeks after birth)"
+    title: Have the postpartum check-up (up to 2 times, at about 2 weeks and about 1 month after birth)
+    channel: Medical institution
+    deadline_note: Once at about 2 weeks after birth, once at about 1 month after birth
+    apply_from_note: From the day of birth (the 1st check-up is around 2 weeks after birth)
+    detail: "For women who received a postpartum check-up on or after October 1, Reiwa 8 (2026) (miscarriage and stillbirth are also included). The subsidy is up to 5,000 yen each, for up to 2 times per person. Check-ups up to September 30, Reiwa 8 (2026) are not covered. Use the voucher within 2 months after the birth. Hand the voucher to a contracted medical institution in Tokyo. If you received a check-up at your own expense at a medical institution or midwifery clinic outside Tokyo, you can later apply for a refund within the upper limit (subsidy for check-up costs when giving birth in your home town and similar cases). Inquiries: each Sukoyaka Welfare Center, the Children's General Counter on the 3rd floor of the ward office, or the Sukoyaka Welfare Center Planning and Coordination Section 03-3228-8809."
+    apply_guide.submit_to: "Contracted medical institutions in Tokyo (hand the voucher to the counter)"
+    apply_guide.how_to: "Hand the voucher to the medical institution and receive the check-up once around 2 weeks after birth and once around 1 month after birth. If you receive it outside Tokyo, apply later for the home-town subsidy."
+    apply_guide.form.note: "No application form is needed when you use the voucher"
+    apply_guide.documents.0.name: "Postpartum check-up voucher"
+    apply_guide.documents.0.note: "If you filed the pregnancy notification on or after April 1, Reiwa 8 (2026), it comes in the \"Mother and Child Health Bag\""
   nakano.s08e:
-    title: "(For people who could not use the vouchers, for example outside Tokyo) Apply for the subsidy for prenatal check-ups and similar services when giving birth in your home town and similar cases"
-    detail: "For people whose resident record was in Nakano City on the day of the check-up (you can apply even after moving out). The upper limits for check-ups on or after April 1, Reiwa 8 (2026) are: prenatal check-up 11,670 yen for the 1st and 5,460 yen for the 2nd to 14th; ultrasound exam 5,300 yen; cervical cancer screening 3,400 yen; newborn hearing test 3,000 yen. For check-ups on or after October 1, Reiwa 8 (2026), the postpartum check-up (1st and 2nd, 5,000 yen each) and the one-month check-up for the baby (6,000 yen) are also covered. Bring or mail the application form, the Maternal and Child Health Handbook, the vouchers you did not use, the original receipts and itemized statements, identity documents, and something showing the account for the transfer, to the Children's General Counter on the 3rd floor of the city office. For questions, call 03-3228-3253."
-    channel: "Counter (Children's General Counter, 3rd floor of the city office) / mail"
-    deadline_note: "Within 1 year of the birth date (or the end of the pregnancy)"
-    apply_from_note: "From the day of birth"
+    title: (For people who could not use the vouchers, for example outside Tokyo) Apply for the subsidy for prenatal check-ups and similar services when giving birth in your home town and similar cases
+    channel: Counter (Children's General Counter, 3rd floor of the city office) / mail
+    deadline_note: Within 1 year of the birth date (or the end of the pregnancy)
+    apply_from_note: From the day of birth
+    detail: "For those who had a resident registration in Nakano City on the day of the check-up (you can apply even after moving out). For those who could not use the voucher at a medical institution or midwifery clinic outside Tokyo, and those who had the 15th or later check-up because of a multiple pregnancy. Check-ups abroad, the portion covered by insurance, and check-ups before receiving the Maternal and Child Health Handbook are not covered. Upper limits for check-ups on or after April 1, Reiwa 8 (2026): prenatal check-up 1st 11,670 yen, 2nd to 14th 5,460 yen, ultrasound exam 5,300 yen, cervical cancer screening 3,400 yen, newborn hearing test 3,000 yen. For check-ups on or after October 1, Reiwa 8 (2026), the postpartum check-up (1st and 2nd, 5,000 yen each) and the one-month check-up for the baby (6,000 yen) are also covered. Bring or mail to the Children's General Counter on the 3rd floor of the ward office the application and claim form, the Maternal and Child Health Handbook, the vouchers you did not use, the original receipts and statements, a copy of an identity document, and something showing your bank account. Originals such as receipts are returned after the review. Inquiries 03-3228-3253."
+    apply_guide.submit_to: "Children's General Counter on the 3rd floor of the ward office (Children's General Counter, Prenatal Check-up Staff, 4-11-19 Nakano, Nakano-ku, 164-8501)"
+    apply_guide.how_to: "Within 1 year of the birth date (or the end of the pregnancy), bring it to the counter or mail it (for mail, a postmark within the deadline is fine)."
+    apply_guide.form.note: "Application and claim form for the subsidy for check-up costs when giving birth in your home town and similar cases. Guide to filling it in: https://www.city.tokyo-nakano.lg.jp/kosodate/kosodatesite_ohirune/mokuteki/teate/shien/satogaeri.files/kinyuutyuui.pdf"
+    apply_guide.documents.0.name: "Vouchers you did not use (for postpartum and one-month check-ups, the ones with results written on them)"
+    apply_guide.documents.1.name: "Originals of the receipt and the medical fee statement"
+    apply_guide.documents.2.name: "Maternal and Child Health Handbook (the check-up record pages)"
+    apply_guide.documents.3.name: "Copy of an identity document (driver's license, the front of a My Number card, etc.)"
+    apply_guide.documents.4.name: "Something showing the account holder's name, account number and branch number for the transfer (a copy of the passbook or card)"
+    apply_guide.documents.1.note: "Copies are not accepted. They are returned after the review"
+  nakano.s08d:
+    title: "Receive the one-month check-up for the baby"
+    detail: "For babies who receive it on or after October 1, Reiwa 8 (2026), with a resident registration in Nakano City on the day of the check-up. Receive it once between 28 and 41 days after birth (counting the birth day as day 0; for premature babies, the corrected age), with a subsidy of up to 6,000 yen. Hand the voucher to a contracted medical institution in Tokyo. Any amount above the limit and tests not included in the check-up are at your own expense. If you filed the pregnancy notification on or after April 1, Reiwa 8 (2026), the voucher comes in the \"Mother and Child Health Bag\". Those who filed by March 31 and have a due date of September 15 or later were sent it by mail on August 27. In principle it cannot be reissued. If you received it at a medical institution outside Tokyo or similar, or did not hand in the voucher, you can later apply for the subsidy for check-up costs when giving birth in your home town and similar cases. Inquiries: Children's General Counter on the 3rd floor of the ward office 03-3228-3253."
+    channel: "Medical institution"
+    deadline_note: "From 28 days to 41 days after birth (counting the birth day as day 0)"
+    apply_from_note: "From 28 days after birth"
+    apply_guide.submit_to: "Contracted medical institutions in Tokyo (hand the voucher to the counter)"
+    apply_guide.how_to: "Between 28 and 41 days after birth, hand the voucher to the medical institution and receive the check-up."
+    apply_guide.form.note: "No application form is needed when you use the voucher"
+    apply_guide.documents.0.name: "One-month check-up for the baby voucher"
+    apply_guide.documents.0.note: "It comes in the \"Mother and Child Health Bag\""
 subsidies:
   nakano.shien_kyufu_1:
-    name: "Pregnancy Support Benefit (before birth, Nakano City)"
-    amount_note: "Choose cash (bank transfer) or a gift (electronic gift card). It takes about 2 to 3 months to arrive."
-    conditions: "Pregnant people who filed the pregnancy notification and applied for certification on or after April 1, Reiwa 7 (2025) and had the fetal heartbeat confirmed at a medical institution. People who experienced a miscarriage, stillbirth, induced abortion or similar are also covered."
-    apply_via: "Apply online using the QR code introduced at the pregnancy notification or at the Kangaroo interview. For questions, call the Planning and Coordination Section of the Sukoyaka Welfare Centers at 03-3228-8809 (weekdays 8:30-17:00)"
+    name: Pregnancy Support Benefit (before birth, Nakano City)
+    conditions: Pregnant people who filed the pregnancy notification and applied for certification on or after April 1, Reiwa 7 (2025) and had the fetal heartbeat confirmed at a medical institution. People who experienced a miscarriage, stillbirth, induced abortion or similar are also covered.
+    apply_via: Apply online using the QR code introduced at the pregnancy notification or at the Kangaroo interview. For questions, call the Planning and Coordination Section of the Sukoyaka Welfare Centers at 03-3228-8809 (weekdays 8:30-17:00)
     apply_from_note: "1st payment: after the interview after the heartbeat is confirmed. 2nd payment: after the visit and guide after birth"
+    amount_note: "Choose cash (transfer to an account in your own name) or a gift (electronic gift card). If there are no problems, it takes about 2 to 3 months to arrive."
+    apply_guide.submit_to: "Apply electronically using the QR code in the guide"
+    apply_guide.how_to: "Apply using the QR code you receive when you file the pregnancy notification or at the Kangaroo interview, and choose cash or a gift."
+    apply_guide.form.note: "There is no paper application form"
   nakano.shien_kyufu_2:
-    name: "Pregnancy Support Benefit (after birth, Nakano City)"
-    amount_note: "Number of children (fetuses) multiplied by 50,000 yen. Choose cash or a gift."
-    conditions: "Mothers who gave birth on or after April 1, Reiwa 7 (2025) and are registered as residents of Nakano City at the time of application."
-    apply_via: "Apply online using the QR code introduced at the newborn home visit"
+    name: Pregnancy Support Benefit (after birth, Nakano City)
+    amount_note: Number of children (fetuses) multiplied by 50,000 yen. Choose cash or a gift.
+    conditions: Mothers who gave birth on or after April 1, Reiwa 7 (2025) and are registered as residents of Nakano City at the time of application.
+    apply_via: Apply online using the QR code introduced at the newborn home visit
     apply_from_note: "1st payment: after the interview after the heartbeat is confirmed. 2nd payment: after the visit and guide after birth"
+    apply_guide.submit_to: "Apply electronically using the QR code in the guide"
+    apply_guide.how_to: "Apply using the QR code you receive at the newborn home visit, and choose cash or a gift."
+    apply_guide.form.note: "There is no paper application form"
   nakano.kouketsuatsu:
-    name: "Medical cost subsidy for pregnancy-induced hypertension and similar conditions (Nakano City)"
-    amount_note: "The city subsidizes your out-of-pocket cost for care covered by health insurance (meal costs during hospital stays are paid by you)."
-    conditions: "People who need hospital treatment for pregnancy-induced hypertension and related diseases, diabetes, anemia, obstetric hemorrhage or heart disease. People in households with total income tax of 30,000 yen or less, or people whose expected hospital stay is 26 days or more."
-    apply_via: "Children's General Counter on the 3rd floor of the city office, or each Sukoyaka Welfare Center (Chubu, Hokubu, Saginomiya, Nanbu). Apply before admission or during the stay. If it unavoidably has to be after discharge, within 3 months after discharge. For questions, call the Child-rearing Support Division 03-3228-3253"
-    apply_from_note: "After hospital treatment (check the procedure on the city's page)"
+    name: Medical cost subsidy for pregnancy-induced hypertension and similar conditions (Nakano City)
+    amount_note: The city subsidizes your out-of-pocket cost for care covered by health insurance (meal costs during hospital stays are paid by you).
+    apply_from_note: After hospital treatment (check the procedure on the city's page)
+    conditions: "People who need inpatient treatment for pregnancy-induced hypertension and related conditions, diabetes, anemia, obstetric hemorrhage or heart disease and meet the certification criteria. They must have a resident registration in Nakano City on the day of the visit, and be in a household with a total income tax of 30,000 yen or less, or have an expected hospital stay of 26 days or more."
+    apply_via: "The Children's General Counter on the 3rd floor of the ward office, or each Sukoyaka Welfare Center (Central, Northern, Saginomiya, Southern). Apply before or during the hospital stay. If it unavoidably has to be after discharge, within 3 months after discharge (a statement of reason for delay is needed). Inquiries: Children's General Counter 03-3228-3253"
+    apply_guide.submit_to: "Children's General Counter on the 3rd floor of the ward office"
+    apply_guide.how_to: "Apply before or during the hospital stay at the Children's General Counter or a Sukoyaka Welfare Center. If it is after discharge, attach a statement of reason for delay within 3 months after discharge."
+    apply_guide.form.note: "Medical certificate form. The household record form and the statement of reason for delay are on the same page"
+    apply_guide.documents.0.name: "Medical certificate (written on the ward's form within 3 months of the application; the document fee is at your own expense)"
+    apply_guide.documents.1.name: "Household record form"
+    apply_guide.documents.2.name: "Certificate showing income"
+    apply_guide.documents.3.name: "Something showing you are enrolled in health insurance (a copy of the insurance card, a My Number Portal screen, etc.)"
+    apply_guide.documents.4.name: "Statement of reason for delay (only when applying after discharge)"
+    apply_guide.documents.5.name: "Identity document with a photo"

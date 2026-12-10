@@ -1,5 +1,5 @@
-# 荒川区（全国地方公共団体コード 13118）  確認日: 2026-09-20
-# 区の公式サイト（city.arakawa.tokyo.jp）で読めた内容だけを入れた。全行が人の承認待ち（needs_review: true）。
+# 荒川区（全国地方公共団体コード 13118）  確認日: 2026-12-10
+# 区の公式サイト（city.arakawa.tokyo.jp）で読めた内容だけを入れた。全行を 2026-12-10 に公式ページで確認済み。
 # 根拠の引用は docs/research/13118.md にある。
 # 区独自の出産費用の助成・出産祝い金は、区の「助成・給付」の一覧に見つからなかったので入れていない。
 
@@ -8,8 +8,8 @@ region:
   level: municipality
   name: 荒川区
   parent_code: "13"
-  status: in_progress
-  verified_at: 2026-09-20
+  status: verified
+  verified_at: 2026-12-10
 
 documents:
   - id: arakawa.hoken_bag
@@ -22,113 +22,112 @@ documents:
       - arakawa.kenshin_ticket
       - arakawa.shinseiji_choukaku_ticket
       - arakawa.shika_kenshin_ticket        # 区のページは「母子手帳交付時に受診券をお渡しします」。袋の中とは明記されていない
-      - arakawa.sanpu_ikkagetsu_ticket      # 区のページは「妊娠届をされた際にお渡しています」。手元にない人には郵送
+      - arakawa.sanpu_ikkagetsu_ticket      # 令和8年4月1日以降に妊娠届を出した人は妊婦健診の受診票と一緒に渡される
     phase: notification
-    description: 妊娠届出書を出すと窓口で受け取る。母子健康手帳と妊婦健康診査受診票が入っている。受け取れるのは窓口だけ（電子申請で届け出た人は、あとで保健所へ行く）。この袋を受け取る前に受けた妊婦健診の費用は助成されない。
+    description: 妊娠届出書を出すと窓口で受け取る。母子健康手帳と妊婦健康診査受診票が入っている。受け取れるのは窓口だけ（電子申請で届け出た人は、あとで保健所へ行く。区民事務所では受け取りだけはできない）。この袋を受け取る前に受けた妊婦健診の費用は助成されない。
     source_url: https://www.city.arakawa.tokyo.jp/a033/ninshinshussan/shinsei/kenkotecho.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: arakawa.kenshin_ticket
     name: 妊婦健康診査受診票（荒川区）
     aliases: [受診票, 補助券]
     phase: notification
-    description: 妊婦健康診査14回分（1回目〜14回目）、超音波検査4回分、子宮頸がん検診1回分。都内の医療機関などで使うと、費用の一部が公費負担になる。令和6年10月1日以降に妊娠届を出した人は、都内の一部の助産所でも使える（原則7回まで）。助成の金額は区のページに記載なし。
+    description: 妊婦健康診査14回分（1回目〜14回目）、超音波検査4回分、子宮頸がん検診1回分。都内の医療機関などで使うと、費用の一部が公費負担になる。令和6年10月1日以降に妊娠届を出した人は、都内の一部の助産所でも使える（原則7回まで）。助成の金額は区のページに記載なし。妊娠がわかったか調べる検査には使えない。
     source_url: https://www.city.arakawa.tokyo.jp/a033/ninshinshussan/nimpukenshin/kenkoshinsa.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: arakawa.shinseiji_choukaku_ticket
     name: 新生児聴覚検査受診票（荒川区）
     phase: birth
     description: 「母と子の保健バッグ」の中に入っている。赤ちゃんの耳の聞こえの検査（初回だけ）の費用の一部が助成される。
     source_url: https://www.city.arakawa.tokyo.jp/a033/kosodate/nyuuyouji/choukaku.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: arakawa.shika_kenshin_ticket
     name: 妊婦歯科健康診査の受診券（荒川区）
     aliases: [歯科の受診券]
     phase: notification
     description: 母子健康手帳を受け取るときに渡される。区内の協力歯科医療機関で、妊娠中に無料で歯科健診を受けられる。
     source_url: https://www.city.arakawa.tokyo.jp/a033/ninshinshussan/nimpukenshin/ninpushikakenshin.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: arakawa.sanpu_ikkagetsu_ticket
     name: 産婦健康診査・1か月児健康診査の都内共通受診券（荒川区）
     aliases: [産婦健診の受診券, 1か月児健診の受診券]
     phase: postpartum
-    description: 令和8年10月以降の受診で、病院に出すと助成が受けられる。妊娠届を出したときに渡される。手元にない人には郵送してもらえる（健康推進課 03-3802-3111 内線433 に連絡）。
+    description: 令和8年10月以降の受診で、病院に出すと助成が受けられる。令和8年4月1日以降に妊娠届を出した人は、妊婦健康診査の受診票と一緒に渡される。手元にない人は健康推進課（03-3802-3111 内線433）に連絡する。
     source_url: https://www.city.arakawa.tokyo.jp/a033/ninshinshussan/joseikyuufu/sanpukensin_josei.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: arakawa.shien_kyufu_shinsei_1
     name: 妊婦のための支援給付（1回目）とゆりかごギフトの申請書（荒川区）
     phase: pregnancy
     description: ゆりかご面接（妊婦面接）のときに配られる。
     source_url: https://www.city.arakawa.tokyo.jp/a033/ninshinshussan/ninsampushien/yurikago.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: arakawa.akachan_homon_annai
     name: 妊婦のための支援給付（2回目）の申請フォームの案内（荒川区。新生児訪問で受け取る）
     phase: postpartum
     description: 助産師または保健師による新生児訪問のときに渡される。
     source_url: https://www.city.arakawa.tokyo.jp/a033/ninshinshussan/ninsampushien/homon.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
 contacts:
-  # 出典: 荒川区「あらかわ子育て応援ブック」（令和7年8月発行。章ごとのPDF https://www.city.arakawa.tokyo.jp/documents/1111/ 。#page= はその章PDF内のページ番号）。区役所の電話は代表 03-3802-3111＋内線で、内線は note に書いた。冊子に無い夜間・休日の受付は区の公式ページから（docs/research/handbook-13118.txt 末尾）。
+  # 出典: 荒川区の公式ページ（2026-12-10 に確認）。区役所の電話は代表 03-3802-3111＋内線。
   - id: arakawa.c_hoken_suishin
     name: 荒川区保健所 健康推進課 健康推進係（がん予防・健康づくりセンター2階）
-    topics: 妊娠届・母子健康手帳・母と子の保健バッグ・妊婦健康診査などの受診票・新生児聴覚検査・産婦健康診査・1か月児健康診査・都外（里帰り）で受けた健診の費用助成・妊娠高血圧症候群等医療費助成・保健指導票・出生通知票・妊婦のための支援給付・未熟児の養育医療・乳幼児健診
+    topics: 妊娠届・母子健康手帳・母と子の保健バッグ・妊婦健康診査などの受診票・新生児聴覚検査・産婦健康診査・1か月児健康診査・都外（里帰り）で受けた健診の費用助成・妊娠高血圧症候群等医療費助成・出生通知票・妊婦のための支援給付
     phone: "03-3802-3111"
     hours: 平日 8:30〜17:15（祝日・年末年始を除く）
     address: 荒川区荒川2-11-1 がん予防・健康づくりセンター2階
     url: https://www.city.arakawa.tokyo.jp/a033/ninshinshussan/shinsei/kenkotecho.html
-    note: 代表番号のあと内線433。妊婦歯科健康診査は歯科担当 内線423。妊娠届は区民事務所でも出せる（電子申請はマイナポータル）
-    source_url: https://www.city.arakawa.tokyo.jp/documents/1111/04umarerumae6-13.pdf#page=1
-    verified_at: 2026-09-25
+    note: 代表番号のあと内線433。妊娠届は区民事務所（南千住・町屋・尾久・日暮里）でも出せる（電子申請はマイナポータル）
+    source_url: https://www.city.arakawa.tokyo.jp/a033/ninshinshussan/shinsei/kenkotecho.html
+    verified_at: 2026-12-10
   - id: arakawa.c_hoken_sodan
     name: 荒川区保健所 健康推進課 保健相談担当（がん予防・健康づくりセンター2階）
-    topics: ゆりかご面接（妊婦面接）・赤ちゃん訪問（新生児訪問）・妊娠中や産後のこころとからだの相談・育児相談・産前産後うつ病予防支援・ハローベビー学級・新米パパ講座・心理士の予約相談
+    topics: ゆりかご面接（妊婦面接）
     phone: "03-3802-3111"
-    hours: 平日 8:30〜17:15（相談受付。祝日・年末年始を除く）
+    hours: ゆりかご面接は 月〜金曜 9:00〜16:30（ほかに月1回、土曜か日曜も。年末年始は休み）
     address: 荒川区荒川2-11-1 がん予防・健康づくりセンター2階
     url: https://www.city.arakawa.tokyo.jp/a033/ninshinshussan/ninsampushien/yurikago.html
-    note: 代表番号のあと内線447（ゆりかご面接・赤ちゃん訪問）または内線432（こころの相談・育児相談・学級）。ゆりかご面接は区のホームページの「ゆりかご面接予約サイト」から予約する。栄養・歯科の相談は内線423
-    source_url: https://www.city.arakawa.tokyo.jp/documents/1111/04umarerumae6-13.pdf#page=1
-    verified_at: 2026-09-25
+    note: 代表番号のあと内線447。ゆりかご面接は区のホームページの予約フォーム（http://logoform.jp/f/Jwnhq）から予約する。区民事務所ではやっていない
+    source_url: https://www.city.arakawa.tokyo.jp/a033/ninshinshussan/ninsampushien/yurikago.html
+    verified_at: 2026-12-10
   - id: arakawa.c_teate
-    name: 荒川区役所 子育て支援課 子育て給付係（本庁舎2階16番窓口）
-    topics: 児童手当・乳幼児・子ども・高校生等医療費助成（乳・子・青の医療証）
-    phone: "03-3802-3111"
-    hours: 平日 8:30〜17:15（祝日・年末年始を除く）
+    name: 荒川区役所 子育て支援課 子育て給付係（本庁舎2階）
+    topics: 児童手当
+    phone: "03-3802-3893"
+    hours: 平日 8:30〜17:15（祝日・年末年始を除く）。水曜は 19:00 まで、第2・第4日曜 9:00〜12:00 に開く窓口もある
     address: 荒川区荒川2-2-3 荒川区役所本庁舎2階
-    url: https://www.city.arakawa.tokyo.jp/a035/kosodate/kosodateshien/index.html
-    note: 代表番号のあと内線3819（児童手当）または内線3817（医療証）。児童手当は出生などの翌日から数えて15日以内、医療証は3か月以内の申請なら出生日にさかのぼる（冊子 p.15〜16）
-    source_url: https://www.city.arakawa.tokyo.jp/documents/1111/05umaretara14-28.pdf#page=2
-    verified_at: 2026-09-25
+    url: https://www.city.arakawa.tokyo.jp/a035/kosodate/teate/jidoteate.html
+    note: 児童手当は窓口・郵送・マイナポータルの電子申請で申請できる（郵送は区に届いた日が申請日）。出生日などが月の後半のときは、その翌日から数えて15日以内に申請すると、同じ月の申請として扱われる
+    source_url: https://www.city.arakawa.tokyo.jp/a035/kosodate/teate/jidoteate.html
+    verified_at: 2026-12-10
   - id: arakawa.c_koseki
-    name: 荒川区役所 戸籍住民課 戸籍係（本庁舎1階4番窓口）
+    name: 荒川区役所 戸籍住民課 戸籍係（本庁舎1階）
     topics: 出生届・戸籍の届出・母子健康手帳への出生届出済証明
     phone: "03-3802-3111"
-    hours: 平日 8:30〜17:15。水曜は 19:00 まで延長（延長時間は相談と届書の記載漏れの事前確認のみ）。第2・第4日曜 9:00〜12:00 も開庁
+    hours: 平日 8:30〜17:15。水曜は一部の窓口が 19:00 まで延長（延長時間は相談と届書の記載漏れの事前確認のみ）。第2・第4日曜 9:00〜12:00 も開庁（年末年始は休み）
     address: 荒川区荒川2-2-3 荒川区役所本庁舎1階
     url: https://www.city.arakawa.tokyo.jp/a010/todokede/koseki/syussan.html
-    note: 代表番号のあと内線2354。区民事務所では受け付けない。夜間・休日など閉庁中は区役所地下1階の夜間・休日受付窓口（巡視室・宿直室）で届書を預かる。母子健康手帳の出生届出済証明は平日 8:30〜17:15 に届け出たときだけ同日に発行され、水曜延長・日曜開庁・巡視室での受付では発行されない（後日、平日に母子健康手帳を持っていく）
-    source_url: https://www.city.arakawa.tokyo.jp/documents/1111/05umaretara14-28.pdf#page=1
-    verified_at: 2026-09-25
+    note: 代表番号のあと内線2354。母子健康手帳の出生届出済証明は平日 8:30〜17:15 に届け出たときだけ同日に発行され、水曜延長・日曜開庁・巡視室での受付では発行されない（あとで、平日に母子健康手帳を持っていく）
+    source_url: https://www.city.arakawa.tokyo.jp/a010/todokede/koseki/syussan.html
+    verified_at: 2026-12-10
   - id: arakawa.c_kokuho
-    name: 荒川区役所 国保年金課 国保資格係（本庁舎1階10番窓口）
-    topics: 赤ちゃんの国民健康保険への加入・産前産後期間の国民健康保険料の免除
-    phone: "03-3802-4066"
+    name: 荒川区役所 国保年金課 国保資格係（本庁舎1階）
+    topics: 産前産後期間の国民健康保険料の免除
+    phone: "03-3802-3111"
     hours: 平日 8:30〜17:15（祝日・年末年始を除く）
     address: 荒川区荒川2-2-3 荒川区役所本庁舎1階
-    url: https://www.city.arakawa.tokyo.jp/a031/kenkouhoken/sannzennsanngo.html
-    note: 出産育児一時金・高額療養費は保険給付係 03-3802-4067（本庁舎1階12番窓口）。国民年金保険料の産前産後免除は国民年金係 03-3802-4168。加入の持ち物は資格確認書など、母子健康手帳、届出人の本人確認書類とマイナンバーがわかるもの
-    source_url: https://www.city.arakawa.tokyo.jp/documents/1111/05umaretara14-28.pdf#page=1
-    verified_at: 2026-09-25
+    url: https://www.city.arakawa.tokyo.jp/a031/kenkouhoken/sanzensangogenmen2025.html
+    note: 代表番号のあと内線2375
+    source_url: https://www.city.arakawa.tokyo.jp/a031/kenkouhoken/sanzensangogenmen2025.html
+    verified_at: 2026-12-10
   - id: arakawa.c_kodomo_katei
-    name: 荒川区子ども家庭総合センター（子どもと子育ての総合相談）
-    topics: 妊娠中の人と18歳未満の子どもとその保護者の、子育ての心配ごとの相談全般
+    name: 荒川区子ども家庭総合センター（子どもと子育ての相談）
+    topics: 子育てに関するあらゆる相談（妊娠中の人・子ども・保護者）
     phone: "03-3802-3765"
-    hours: 平日 8:30〜17:15（年末年始を除く）
+    hours: 平日 8:30〜17:15（土日・祝日・年末年始は休み）
     address: 荒川区荒川1-50-17
     url: https://www.city.arakawa.tokyo.jp/a039/kosodate/sougou_center.html
-    note: 24時間・年中無休の電話相談「あらかわキッズ・ファミリーコール24」0120-536-883（通話料無料。妊娠・出産・育児の悩みを看護師などが受ける）。子どもの急な病気は #8000（子供の健康相談室。平日 18:00〜翌 8:00、休日 8:00〜翌 8:00）
-    source_url: https://www.city.arakawa.tokyo.jp/documents/1111/11mangaichi84-89.pdf#page=6
-    verified_at: 2026-09-25
+    source_url: https://www.city.arakawa.tokyo.jp/a039/kosodate/sougou_center.html
+    verified_at: 2026-12-10
 
 steps:
   - id: arakawa.s03
@@ -136,7 +135,7 @@ steps:
     phase: notification
     sort_order: 30
     title: 妊娠届出書を出し、母子健康手帳と「母と子の保健バッグ」を受け取る
-    detail: 窓口は保健所（がん予防・健康づくりセンター2階1番窓口）か、区民事務所（南千住・町屋・尾久・日暮里）。月〜金の午前8時30分〜午後5時15分。保健所では、予約すれば妊娠届と同時に「ゆりかご面接」を受けられる。持ち物は、妊婦の個人番号（マイナンバー）がわかるもの、届け出る人の本人確認書類、妊娠の診断を受けた医療機関の名前・所在地・医師または助産師の名前がわかるもの。マイナポータルで電子申請もできるが、袋の受け取りは窓口だけなので、あとで保健所へ行く必要がある（区民事務所では受け取りだけの対応はできない）。
+    detail: 窓口は保健所（がん予防・健康づくりセンター2階1番窓口）か、区民事務所（南千住・町屋・尾久・日暮里）。月〜金の午前8時30分〜午後5時15分（南千住区民事務所は水曜は午後7時まで、第2・第4日曜は午前9時〜正午も開く）。持ち物は、妊婦の個人番号（マイナンバー）がわかるもの、届け出る人の本人確認書類（1点、または健康保険証など2点）、妊娠の診断を受けた医療機関の名前・所在地・医師または助産師の名前がわかるもの。妊婦本人と別世帯の人が代わりに出すときは委任状もいる。マイナポータルで電子申請もできる（マイナンバーカードが必要）が、袋の受け取りは窓口だけなので、あとで保健所へ行く必要がある（区民事務所では受け取りだけの対応はできない）。ほかの自治体で届け出た人も荒川区で届け出る。都外から転入した人は、転入前の受診票と母子健康手帳を持って保健所へ行き、受診票を交換する。
     trigger_document_id: jp.heartbeat_confirmed
     produces_document_id: arakawa.hoken_bag
     channel: 保健所 または 区民事務所（電子申請のあと保健所へ来所）
@@ -146,14 +145,28 @@ steps:
     apply_from_offset_days: 0
     apply_from_note: "心拍を確認した日から（医療機関で妊娠が確認されたら、なるべく早く）"
     contact_id: arakawa.c_hoken_suishin
+    apply_guide:
+      submit_to: 保健所（がん予防・健康づくりセンター2階1番窓口）か区民事務所（南千住・町屋・尾久・日暮里）。マイナポータルの電子申請も可（そのあと保健所へ受け取りに行く）
+      online_url: https://myna.go.jp/search
+      documents:
+        - name: 妊婦の個人番号（マイナンバー）がわかるもの
+          from: self
+        - name: 届け出る人の本人確認書類（1点。健康保険証などなら2点）
+          from: self
+        - name: 妊娠の診断を受けた医療機関の名前・所在地・医師か助産師の名前がわかるもの
+          from: hospital
+        - name: 委任状（妊婦本人と別の世帯の人が代わりに出すときだけ）
+          from: self
+      form: { from: window, note: 妊娠届出書。窓口に用意されている }
+      how_to: 持ち物をそろえて窓口で妊娠届出書を出し、母子健康手帳と保健バッグを受け取る。電子申請は、マイナポータルで市区町村を「東京都荒川区」にして「妊娠・出産」から「妊娠の届出」を選ぶ。そのあと保健所へ受け取りに行く。
     source_url: https://www.city.arakawa.tokyo.jp/a033/ninshinshussan/shinsei/kenkotecho.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: arakawa.s03b
     phase: pregnancy
     sort_order: 35
     title: ゆりかご面接（妊婦面接）を予約して受ける
-    detail: 助産師または保健師との面接（40分程度。家族も同席できる）。対象は、医療機関で赤ちゃんの心拍の確認か出産予定日の診断を受けた区内在住の妊婦。場所は荒川区保健所健康推進課（がん予防・健康づくりセンター2階）。区民事務所ではやっていない。月〜金と、月1回の土曜または日曜の午前9時〜午後4時30分。予約は「ゆりかご面接予約サイト」から。持ち物は母子健康手帳。面接で配られる申請書から、妊婦のための支援給付（1回目・5万円）と、区独自のゆりかごギフト（1万円分のギフト）を申請できる。面接では地区担当の保健師の紹介があり、妊娠・出産後の生活の困りごとを一緒に考えて支援プランを作る（あらかわ子育て応援ブック）。
+    detail: 助産師または保健師との面接（40分程度。家族も同席できる）。対象は、医療機関で赤ちゃんの心拍の確認か出産予定日の診断を受けた区内在住の妊婦。場所は荒川区保健所健康推進課（がん予防・健康づくりセンター2階）。区民事務所ではやっていない。月〜金と、月1回の土曜または日曜の午前9時〜午後4時30分。予約は区の予約フォーム（http://logoform.jp/f/Jwnhq）から。持ち物は母子健康手帳（病院の明細書を見せることもあるので用意しておく）。面接で配られる申請書から、妊婦のための支援給付（1回目・5万円）と、区独自のゆりかごギフト（1万円分）を申請できる。
     trigger_document_id: arakawa.hoken_bag
     produces_document_id: arakawa.shien_kyufu_shinsei_1
     channel: 荒川区保健所健康推進課（予約制）
@@ -163,15 +176,26 @@ steps:
     apply_from_offset_days: 0
     apply_from_note: "母子健康手帳を受け取ってから（妊娠中）"
     contact_id: arakawa.c_hoken_sodan
+    apply_guide:
+      submit_to: 荒川区保健所健康推進課（がん予防・健康づくりセンター2階）。区民事務所ではやっていない
+      online_url: https://logoform.jp/f/Jwnhq
+      documents:
+        - name: 母子健康手帳
+          from: self
+        - name: 受診した医療機関の明細書
+          from: hospital
+          note: 見せるように言われることがあるので用意しておく
+      form: { from: online, note: 面接の予約は予約フォームから }
+      how_to: 予約フォームで日時を予約する（月〜金と月1回の土曜か日曜、9:00〜16:30）。当日は母子健康手帳を持って行き、面接で配られる申請書から支援給付（1回目）とゆりかごギフトを申請する。
     source_url: https://www.city.arakawa.tokyo.jp/a033/ninshinshussan/ninsampushien/yurikago.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: arakawa.s05
     overrides_step_id: jp.s05
     phase: pregnancy
     sort_order: 50
     title: 妊婦のための支援給付（1回目・5万円）を申請する
-    detail: ゆりかご面接のときに渡される申請フォームから申請する。現金（妊婦本人の口座に振込）かカタログギフトを選ぶ。申請した月の翌々月末が目安。申請のときに荒川区に住民登録があることが条件。流産・死産などを経験した人も申請できる（健康推進課に問い合わせる）。問い合わせ 健康推進課健康推進係 03-3802-3111（内線433）。
+    detail: ゆりかご面接のときに渡される申請フォームから申請する。現金（妊婦本人の口座に振込）かカタログギフト（自宅に簡易書留で届く）を選ぶ。申請した月の翌々月末が目安。申請のときに荒川区に住民登録があることが条件。流産・死産・人工妊娠中絶を経験した人も申請できる（希望するときは健康推進課に問い合わせる。異所性妊娠・化学流産・胞状奇胎妊娠は、心拍が確認されても対象外）。母子健康手帳がない人や該当ページがない人は、胎児の心拍の確認を示す診断書（区の「妊婦給付認定用診断書」でもよい）が必要。問い合わせ 健康推進課健康推進係 03-3802-3111（内線433）。
     trigger_document_id: arakawa.shien_kyufu_shinsei_1
     channel: ゆりかご面接で渡される申請フォーム
     deadline_note: 申請期限は区のページに記載なし（面接のときに確認する）
@@ -179,14 +203,24 @@ steps:
     apply_from_offset_days: 0
     apply_from_note: "区の妊婦面接・面談のあと"
     contact_id: arakawa.c_hoken_suishin
+    apply_guide:
+      submit_to: ゆりかご面接のときに渡される申請フォームから申請
+      documents:
+        - name: 妊婦本人の口座がわかるもの（現金を選ぶとき）
+          from: self
+        - name: 胎児の心拍の確認を示す診断書など（母子健康手帳がない人、流産・死産などの人）
+          from: hospital
+          note: 流産・死産で母子健康手帳があるときは、手帳の「妊娠中の経過」「出産の状態」のページの写し
+      form: { from: window, note: ゆりかご面接のときに渡される申請フォーム }
+      how_to: ゆりかご面接で申請フォームを受け取り、現金かカタログギフトを選んで申請する。振込は申請した月の翌々月末が目安。
     source_url: https://www.city.arakawa.tokyo.jp/a033/ninshinshussan/joseikyuufu/ninpushien.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: arakawa.s05c
     phase: pregnancy
     sort_order: 57
     title: 妊婦歯科健康診査を受ける（妊娠中・無料）
-    detail: 「荒川区 歯科健康診査 会場」のポスターがある区内の協力歯科医療機関に、自分で電話などで予約して受ける。持ち物は受診券、保険の資格がわかるもの（マイナ保険証・資格確認書など）、母子健康手帳。内容は歯や歯ぐきの検査と歯みがき指導など。健診のあとの治療は有料。
+    detail: 区内の協力歯科医療機関に、自分で電話などで予約して受ける。持ち物は受診券、保険の資格がわかるもの（マイナ保険証・資格確認書など）、母子健康手帳。内容は歯や歯ぐきの検査と歯みがき指導。健診は無料で、虫歯の治療や歯石をとるなどの治療は保険診療で有料。治療は、体調と赤ちゃんの成長しだいで、安定期の16週以降に始めることが多い。
     trigger_document_id: arakawa.shika_kenshin_ticket
     channel: 区内の協力歯科医療機関
     action_url: https://www.city.arakawa.tokyo.jp/a033/ninshinshussan/nimpukenshin/ninpushikakenshin.html
@@ -197,24 +231,50 @@ steps:
     apply_from_offset_days: 0
     apply_from_note: "母子健康手帳を受け取ってから（妊娠中）"
     contact_id: arakawa.c_hoken_suishin
+    apply_guide:
+      submit_to: 区内の協力歯科医療機関（自分で直接予約する）
+      documents:
+        - name: 妊婦歯科健康診査の受診券
+          from: ward
+          note: 母子健康手帳を受け取るときに渡される
+        - name: マイナ保険証か資格確認書
+          from: self
+        - name: 母子健康手帳
+          from: self
+        - name: 協力歯科医療機関の一覧
+          from: download
+          url: https://www.city.arakawa.tokyo.jp/documents/1092/iryoukikannitirann.pdf
+      form: { from: none }
+      how_to: 一覧から歯科を選び、電話などで直接予約する。当日は受診券・保険の資格がわかるもの・母子健康手帳を持って行く。健診は無料、治療は有料。
     source_url: https://www.city.arakawa.tokyo.jp/a033/ninshinshussan/nimpukenshin/ninpushikakenshin.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: arakawa.s06d
     phase: pregnancy
     sort_order: 66
     title: （荒川区の国民健康保険の人）産前産後期間の国民健康保険料の免除を届け出る
-    detail: 出産予定月（または出産月）と、その前1か月・後ろ2か月の計4か月分（多胎は前3か月・後ろ2か月の計6か月分）の保険料（所得割額と均等割額）が免除される。妊娠85日（4か月）以上の出産が対象（死産・流産・早産・人工妊娠中絶を含む）。必要なものは届出書、母子健康手帳など、届け出る人の顔写真つき本人確認書類。オンライン申請フォームでも手続きできる（本人か同じ世帯の人だけ）。問い合わせ 国保年金課国保資格係（本庁舎1階）03-3802-3111（内線2373〜2376）。赤ちゃんの国民健康保険への加入も国保資格係（本庁舎1階）で手続きする。持ち物は資格確認書など、母子健康手帳、届出人の本人確認書類とマイナンバーがわかるもの（あらかわ子育て応援ブック）。
+    detail: 出産予定月（または出産月）と、その前1か月・後ろ2か月の計4か月分（多胎は前3か月・後ろ2か月の計6か月分）の保険料（所得割額と均等割額）が免除される。妊娠85日（4か月）以上の出産が対象（死産・流産・早産・人工妊娠中絶を含む）。届出はオンライン申請フォームで行う（本人か同じ世帯の人だけ。郵送の案内は区のページにない）。顔写真つきの本人確認書類と、母子健康手帳（出産前は1ページ・4ページ、出産後は1ページ・14ページ）をスマホなどで撮った写真を送る。問い合わせ 国保年金課国保資格係（本庁舎1階）03-3802-3111（内線2375）。保険料が年間の限度額に達しているときは、免除しても変わらないことがある。
     trigger_document_id: arakawa.hoken_bag
-    channel: オンライン申請フォーム / 国保年金課国保資格係
+    channel: オンライン申請フォーム
     action_url: https://www.city.arakawa.tokyo.jp/a031/kenkouhoken/sanzensangogenmen2025.html
     deadline_note: 出産予定日の6か月前から届け出できる。出産後の届出もできる
     apply_from_base: due_date
     apply_from_offset_days: -182
     apply_from_note: "出産予定日の6か月前から"
     contact_id: arakawa.c_kokuho
-    source_url: https://www.city.arakawa.tokyo.jp/a031/kenkouhoken/sannzennsanngo.html
-    verified_at: 2026-09-25
+    apply_guide:
+      eligibility: [insurance_national]
+      submit_to: オンライン申請フォーム（国保年金課国保資格係）。本人か同じ世帯の人だけ申請できる
+      online_url: https://logoform.jp/form/bUir/1043281
+      documents:
+        - name: 顔写真つきの本人確認書類（マイナンバーカード・運転免許証・パスポートなど）の写真
+          from: self
+        - name: 母子健康手帳の写真（出産前は1ページ・4ページ。出産予定日が書いてあること。出産後は1ページ・14ページ）
+          from: self
+      form: { from: online, note: オンライン申請フォームで申請。用紙は要らない }
+      how_to: 申請フォームに、本人確認書類と母子健康手帳のページを、余白を少なくピントを合わせて撮った写真（JPG・GIF・PNG・webp）で添えて送る。不鮮明だと受け付けられないことがある。
+    source_url: https://www.city.arakawa.tokyo.jp/a031/kenkouhoken/sanzensangogenmen2025.html
+    verified_at: 2026-12-10
 
   - id: arakawa.s08c
     phase: birth
@@ -230,30 +290,45 @@ steps:
     apply_from_offset_days: 0
     apply_from_note: "生まれた日から（原則は出産で入院しているあいだ）"
     contact_id: arakawa.c_hoken_suishin
+    apply_guide:
+      submit_to: 東京都内の協力医療機関（受診票を出す）。都外で受けたときは、里帰り出産等の費用助成を保健所に申請
+      documents:
+        - name: 新生児聴覚検査受診票
+          from: ward
+          note: 母と子の保健バッグに入っている
+      form: { from: none }
+      how_to: 生後50日になる日までに、都内の協力医療機関で受診票を出して初回の検査を受ける。
     source_url: https://www.city.arakawa.tokyo.jp/a033/kosodate/nyuuyouji/choukaku.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: arakawa.s08
     overrides_step_id: jp.s08
     phase: postpartum
     sort_order: 80
     title: 妊婦のための支援給付（2回目・子どもの人数×5万円）を申請する
-    detail: 出生通知票（電子申請またはハガキ）を出すと、助産師または保健師が新生児訪問に来る。そのときに渡される申請フォームから申請する。現金（妊婦本人の口座）かカタログギフトを選ぶ。申請のときに荒川区に住民登録があることが条件。里帰り先で訪問を受けた人は別の申請が必要なので、訪問のあと健康推進課健康推進係 03-3802-3111（内線433）に連絡する。里帰り先で訪問を受けたいときは、出生通知票のほかに「新生児訪問依頼書交付申請」（電子申請か郵送・窓口）が必要で、出生届を出したあとに申請する。訪問の調整まで時間がかかることがある（区の公式ページ）。
+    detail: 出生通知票（電子申請 https://logoform.jp/form/bUir/803001 か、母子手帳を受け取るときにもらったはがき）を出すと、助産師または保健師が新生児訪問に来る（訪問の日の調整まで3週間ほどかかることがある）。訪問のときに渡される申請フォームから申請する。現金（妊婦本人の口座）かカタログギフトを選ぶ。申請のときに荒川区に住民登録があることが条件。里帰り先で訪問を受けるときは、先に里帰り先の自治体に訪問できるか聞いたうえで、出生届を出したあとに「新生児訪問依頼書交付申請」を出す（電子申請 https://logoform.jp/form/bUir/712600 か、郵送・窓口）。里帰り先で訪問を受けた人の給付金は、訪問のあと健康推進課健康推進係 03-3802-3111（内線433）に連絡して申請用の案内を受け取る。
     trigger_document_id: arakawa.akachan_homon_annai
     channel: 新生児訪問で渡される申請フォーム
     deadline_note: 申請期限は区のページに記載なし（訪問のときに確認する）
     apply_from_base: birth_date
     apply_from_offset_days: 0
     apply_from_note: "出産後、区の訪問のあと"
-    contact_id: arakawa.c_hoken_sodan
-    source_url: https://www.city.arakawa.tokyo.jp/a033/ninshinshussan/joseikyuufu/ninpushien.html
-    verified_at: 2026-09-20
+    contact_id: arakawa.c_hoken_suishin
+    apply_guide:
+      submit_to: 新生児訪問のときに渡される申請フォームから申請
+      documents:
+        - name: 妊婦本人の口座がわかるもの（現金を選ぶとき）
+          from: self
+      form: { from: window, note: 新生児訪問のときに渡される申請フォーム }
+      how_to: 出産したらすみやかに出生通知票（電子申請 https://logoform.jp/form/bUir/803001 かはがき）を出す。訪問の連絡があり、訪問のときに渡される申請フォームで申請する。出生通知票は戸籍の出生届とは別。
+    source_url: https://www.city.arakawa.tokyo.jp/a033/ninshinshussan/ninsampushien/homon.html
+    verified_at: 2026-12-10
 
   - id: arakawa.s08b
     phase: postpartum
     sort_order: 82
     title: 産婦健康診査を受ける（2回まで）
-    detail: 令和8年4月1日以降に出産し、受診日に荒川区に住民登録がある人が対象。産婦1人につき2回、助成の上限は5,000円。令和8年10月以降の受診は、都内共通受診券を病院で見せると助成が受けられる。令和8年4月〜9月に都内で受けた分は、ロゴフォーム（区の電子申請）からあとで申請する（1か月児健康診査とまとめて1回だけ。申請期限は出産日から1年）。
+    detail: 受診日に荒川区に住民登録がある人が対象。産婦1人につき2回（産後2週間ごろと1か月ごろ）、助成の上限は5,000円。令和8年10月以降の受診は、都内共通の産婦健康診査受診票を病院で出すと助成が受けられる。受診票を使わずに都内で受けた分は、区の電子申請フォーム https://logoform.jp/form/bUir/1385347 からあとで申請する（1か月児健康診査とまとめて1回だけ。母子健康手帳、病院の領収書と明細書、振込口座がわかるものが必要。申請期限は出産日から1年）。
     trigger_document_id: arakawa.sanpu_ikkagetsu_ticket
     channel: 医療機関
     deadline_note: 1回目は産後2週間頃、2回目は産後1か月頃
@@ -261,31 +336,53 @@ steps:
     apply_from_offset_days: 0
     apply_from_note: "出産した日から（1回目は産後2週間ごろ）"
     contact_id: arakawa.c_hoken_suishin
+    apply_guide:
+      submit_to: 都内の協力医療機関（受診票を出す）。受診票を使わなかった分は電子申請フォームで申請
+      online_url: https://logoform.jp/form/bUir/1385347
+      documents:
+        - name: 産婦健康診査受診票（都内共通）
+          from: ward
+          note: 令和8年4月1日以降に妊娠届を出した人は、妊婦健診の受診票と一緒に渡される。手元にないときは健康推進課に連絡
+        - name: 母子健康手帳・病院の領収書と明細書・振込口座がわかるもの（受診票を使わなかった分を申請するとき）
+          from: self
+      form: { from: online, note: 受診票を使わなかった分の申請は電子申請フォームから }
+      how_to: 令和8年10月以降は、病院で受診票を出して受ける。受診票なしで受けたときは、電子申請フォームで、1か月児健康診査の分とまとめて1回だけ申請する（出産日から1年以内）。
     source_url: https://www.city.arakawa.tokyo.jp/a033/ninshinshussan/joseikyuufu/sanpukensin_josei.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: arakawa.s08d
     phase: postpartum
     sort_order: 83
     title: 1か月児健康診査を受ける
-    detail: 令和8年4月1日以降に生まれ、受診日に荒川区に住民登録がある赤ちゃんが対象。乳児1人につき1回、助成の上限は6,000円。令和8年10月以降の受診は、都内共通受診券を病院で見せると助成が受けられる。
+    detail: 受診日に荒川区に住民登録があり、生後28日から41日の赤ちゃんが対象。乳児1人につき1回、助成の上限は6,000円。令和8年10月以降の受診は、都内共通の1か月児健康診査受診票を病院で出すと助成が受けられる。受診票を使わずに都内で受けた分は、産婦健康診査とまとめて電子申請フォーム https://logoform.jp/form/bUir/1385347 からあとで申請する（出産日から1年以内）。
     trigger_document_id: arakawa.sanpu_ikkagetsu_ticket
     channel: 医療機関
     deadline_base: birth_date
     deadline_offset_days: 41
-    deadline_note: 生後27日を超え、生後6週に達しない間に受ける
+    deadline_note: 生後28日から生後41日までに受ける
     apply_from_base: birth_date
-    apply_from_offset_days: 0
-    apply_from_note: "出産した日から"
+    apply_from_offset_days: 28
+    apply_from_note: "生後28日から"
     contact_id: arakawa.c_hoken_suishin
+    apply_guide:
+      submit_to: 都内の協力医療機関（受診票を出す）。受診票を使わなかった分は電子申請フォームで申請
+      online_url: https://logoform.jp/form/bUir/1385347
+      documents:
+        - name: 1か月児健康診査受診票（都内共通）
+          from: ward
+          note: 令和8年4月1日以降に妊娠届を出した人は、妊婦健診の受診票と一緒に渡される。手元にないときは健康推進課に連絡
+        - name: 母子健康手帳・病院の領収書と明細書・振込口座がわかるもの（受診票を使わなかった分を申請するとき）
+          from: self
+      form: { from: online, note: 受診票を使わなかった分の申請は電子申請フォームから }
+      how_to: 生後28日から41日のあいだに、病院で受診票を出して受ける。受診票なしで受けたときは、産婦健康診査の分とまとめて1回だけ、電子申請フォームで申請する（出産日から1年以内）。
     source_url: https://www.city.arakawa.tokyo.jp/a033/ninshinshussan/joseikyuufu/sanpukensin_josei.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: arakawa.s08e
     phase: postpartum
     sort_order: 84
     title: （都外で健診を受けた人）里帰り出産等の健診費用の助成を申請する
-    detail: 都外の医療機関や助産所で、受診票を使えずに自費で受けた妊婦健康診査・超音波検査・子宮頸がん検診・新生児聴覚検査（令和8年4月1日以降の出産は産婦健康診査・1か月児健康診査も）の費用の一部が、あとから助成される。回数の上限は都内で受診票を使った回数を含み、助成には上限額がある。荒川区保健所健康推進課の窓口か郵送で、申請書、領収書（原本）と診療明細書、使わなかった受診票、母子健康手帳、振込先がわかるものを出す。申請はまとめて1回だけ。国外での健診、保険診療の分、母子手帳を受け取る前の健診は対象外。申請には印鑑（朱肉を使うもの）も必要。郵送で申請するときの注意点は区のページ「里帰り出産等妊産婦健康診査等の費用助成」で確認する（あらかわ子育て応援ブック）。
+    detail: 都外の医療機関や助産所で、受診票を使えずに自費で受けた妊婦健康診査・超音波検査・子宮頸がん検診・新生児聴覚検査（令和8年4月1日以降の出産は産婦健康診査・1か月児健康診査も）の費用の一部が、あとから助成される。回数の上限（妊婦健診14回・超音波4回・子宮頸がん検診1回・新生児聴覚検査1回・産婦健診2回・1か月児健診1回）は都内で受診票を使った回数を含み、助成には上限額がある。荒川区保健所健康推進課の窓口か郵送で、申請書兼請求書、領収書（原本）と診療明細書、使わなかった受診票、母子健康手帳（郵送のときは、1か月児健診の欄までのページの写し）、振込先がわかるもの（郵送のときは、通帳やカードの写し）を出す。申請はまとめて1回だけ。海外での健診と保険診療の分は対象外。
     trigger_document_id: arakawa.kenshin_ticket
     channel: 荒川区保健所健康推進課（窓口 / 郵送）
     action_url: https://www.city.arakawa.tokyo.jp/a033/ninshinshussan/joseikyuufu/satogaerishussan.html
@@ -297,22 +394,44 @@ steps:
     apply_from_note: "出産した日から"
     contact_id: arakawa.c_hoken_suishin
     requires: satogaeri
+    apply_guide:
+      eligibility: [satogaeri]
+      submit_to: 荒川区保健所健康推進課の窓口、または郵送（〒116-8507 荒川区荒川2-11-1 がん予防・健康づくりセンター内 荒川区保健所 健康推進課 母子保健担当）。電子申請はない
+      by_mail: true
+      documents:
+        - name: 領収書（原本）と診療明細書
+          from: hospital
+        - name: 使わなかった受診票
+          from: ward
+        - name: 母子健康手帳（郵送のときは、1か月児健診の欄までのページの写し）
+          from: self
+        - name: 振込先がわかるもの（郵送のときは、通帳やカードの写し）
+          from: self
+      form: { from: download, url: "https://www.city.arakawa.tokyo.jp/documents/1093/shinseisyo.pdf", note: 申請書兼請求書。書き方の見本は https://www.city.arakawa.tokyo.jp/documents/1093/2mihon.pdf }
+      how_to: 受診のたびに領収書と明細書をとっておく。出産後1年以内に、窓口か郵送でまとめて1回だけ申請する。
     source_url: https://www.city.arakawa.tokyo.jp/a033/ninshinshussan/joseikyuufu/satogaerishussan.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
 subsidies:
   - id: arakawa.shien_kyufu_1
     name: 妊婦のための支援給付（1回目）
     kind: cash_later
     amount_yen: 50000
-    amount_note: 現金（妊婦本人の口座に振込）かカタログギフトを選ぶ。申請した月の翌々月末が目安。
-    conditions: 令和7年4月1日以降に妊娠届を出し、妊婦給付認定の申請をして認定を受けた人。申請のときに荒川区に住民登録があること。医療機関で胎児の心拍が確認できたことを「妊娠」とする。流産・死産・人工妊娠中絶を経験した人も申請できる。
+    amount_note: 現金（妊婦本人の口座に振込）かカタログギフト（自宅に簡易書留で届く）を選ぶ。申請した月の翌々月末が目安。
+    conditions: 令和7年4月1日以降に妊娠届を出し、妊婦給付認定の申請をして認定を受けた人。申請のときに荒川区に住民登録があること。医療機関で胎児の心拍が確認できたことを「妊娠」とする。流産・死産・人工妊娠中絶を経験した人も申請できる（異所性妊娠・化学流産・胞状奇胎妊娠は対象外）。
     apply_via: ゆりかご面接のときに渡される申請フォーム。問い合わせ 健康推進課健康推進係 03-3802-3111（内線433）
     apply_from_base: confirmation_date
     apply_from_offset_days: 0
-    apply_from_note: "1回目は心拍確認後の面接・面談のあと、2回目は出産後の訪問・案内のあと"
+    apply_from_note: "心拍確認後、ゆりかご面接のあと"
+    apply_guide:
+      submit_to: ゆりかご面接のときに渡される申請フォームから申請
+      documents:
+        - name: 妊婦本人の口座がわかるもの（現金を選ぶとき）
+          from: self
+      form: { from: window, note: ゆりかご面接のときに渡される申請フォーム }
+      how_to: ゆりかご面接で申請フォームを受け取り、現金かカタログギフトを選んで申請する。
     source_url: https://www.city.arakawa.tokyo.jp/a033/ninshinshussan/joseikyuufu/ninpushien.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: arakawa.shien_kyufu_2
     name: 妊婦のための支援給付（2回目）
@@ -321,11 +440,18 @@ subsidies:
     amount_note: お子さん（胎児）の人数×5万円。現金かカタログギフトを選ぶ。
     conditions: 令和7年4月1日以降に出産し、胎児の数の届け出をした人。申請のときに荒川区に住民登録があること。
     apply_via: 新生児訪問のときに渡される申請フォーム
-    apply_from_base: confirmation_date
+    apply_from_base: birth_date
     apply_from_offset_days: 0
-    apply_from_note: "1回目は心拍確認後の面接・面談のあと、2回目は出産後の訪問・案内のあと"
+    apply_from_note: "出産後、新生児訪問のあと"
+    apply_guide:
+      submit_to: 新生児訪問のときに渡される申請フォームから申請
+      documents:
+        - name: 妊婦本人の口座がわかるもの（現金を選ぶとき）
+          from: self
+      form: { from: window, note: 新生児訪問のときに渡される申請フォーム }
+      how_to: 出産したら出生通知票（電子申請 https://logoform.jp/form/bUir/803001 かはがき）を出し、新生児訪問のときに渡される申請フォームで申請する。里帰り先で訪問を受けたときは、訪問のあと健康推進課に連絡する。
     source_url: https://www.city.arakawa.tokyo.jp/a033/ninshinshussan/joseikyuufu/ninpushien.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: arakawa.kouketsuatsu
     name: 妊娠高血圧症候群等の医療費助成
@@ -334,5 +460,22 @@ subsidies:
     conditions: 荒川区に住所があり、妊娠高血圧症候群とその関連疾患・糖尿病・貧血・産科出血・心疾患で、認定基準を満たし、入院して治療を受ける必要がある人。そのうえで、前年の所得税額が30,000円以下の世帯の人、または入院見込み期間が26日以上の人。生活保護を受けている人は除く。
     apply_via: 荒川区保健所健康推進課。原則、入院前か入院中に申請する。退院後の場合は、退院日から3か月以内。問い合わせ 03-3802-3111（内線433）
     apply_from_note: "入院治療を受けたあと（区のページで手続きを確認）"
+    apply_guide:
+      submit_to: 荒川区保健所健康推進課（がん予防・健康づくりセンター2階）
+      documents:
+        - name: 申請書・世帯調書
+          from: ward
+          note: 健康推進課で受け取る
+        - name: 診断書（申請の日から3か月以内のもの）
+          from: hospital
+        - name: 所得税の額がわかるもの（確定申告書の控え・源泉徴収票・住民税の証明書など。所得税を払っている世帯の全員分）
+          from: ward
+          note: 入院見込み期間が26日以上のときは不要
+        - name: 健康保険の資格がわかるものの写し
+          from: insurer
+        - name: 印鑑（朱肉を使うもの）
+          from: self
+      form: { from: window }
+      how_to: 原則、入院前か入院中に申請する。退院後に申請するときは退院から3か月以内で、すでに払った分については請求書などを出す。
     source_url: https://www.city.arakawa.tokyo.jp/a033/ninshinshussan/joseikyuufu/iryohi.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10

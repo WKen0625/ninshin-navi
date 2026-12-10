@@ -4,7 +4,7 @@ facilities:
     name: "Eiju General Hospital (affiliated with the Life Extension Institute, Public Interest Incorporated Foundation)"
     address: "2-23-16 Higashi-Ueno, Taito-ku, Tokyo"
     facility_type: "Hospital"
-    booking_policy: "First book a visit by phone, then visit. Make the birth booking by 16 weeks of pregnancy. You pay a booking deposit of 10,000 yen (tax included), which is refunded at the one-month check-up after the birth. If you are giving birth in your home town, visit by 34 weeks of pregnancy with a referral letter from your previous hospital."
+    booking_policy: "Book your birth by 16 weeks of pregnancy. Pay a booking deposit of 10,000 yen (tax included), which is refunded at the one-month check-up after birth. If you are giving birth in your home town, visit by 34 weeks of pregnancy. A first visit without a referral letter costs a 7,700 yen first-visit selected medical care fee (since October Reiwa 4 (2022)). Epidural births are only planned births on weekday daytimes; after paying the booking deposit, you decide the date with an outpatient doctor. If slots are full, it becomes a vaginal birth without an epidural, and you cannot check slots by phone."
     costs.0.period: "April 2025 – September 2025"
   bn-12065:
     name: "Yoshida Ladies Clinic"

@@ -45,21 +45,24 @@ const calc = (f: MoneyFacility | null, opts: { children?: number; wantsEpidural?
   });
 };
 const ids = (lines: { subsidy: { id: string } }[]) => lines.map((l) => l.subsidy.id);
+/** 施設の費用（出産なびの中央値、無ければ平均値）。データを確かめ直すと変わるので、テストはデータから読む */
+const costOf = (id: string) => { const c = facility(id).costs?.[0]; return { median: c?.total_median_yen ?? null, avg: c?.total_avg_yen ?? null }; };
 
 describe("妊娠20週・成育医療研究センター・無痛分娩は希望しない", () => {
   it("費用は出産なびの中央値。一時金50万円を引いた額が窓口で払う目安", () => {
     const r = calc(facility("ncchd"));
-    expect(r.cost).toMatchObject({ yen: 976000, basis: "median" });
+    const cost = costOf("ncchd").median!;
+    expect(r.cost).toMatchObject({ yen: cost, basis: "median" });
     expect(r.cost!.source.period).toBe("2025年4月〜2025年9月");
     expect(ids(r.at_counter)).toEqual(["jp.lumpsum"]);
-    expect(r.pay_at_counter_yen).toBe(476000);
+    expect(r.pay_at_counter_yen).toBe(cost - 500000);
   });
 
-  it("あとから受け取る: 出産費助成5万＋支援給付1回目5万＋2回目5万×1人 = 15万円。実負担の目安は32.6万円", () => {
+  it("あとから受け取る: 出産費助成5万＋支援給付1回目5万＋2回目5万×1人 = 15万円。実負担の目安は 費用 − 50 − 15", () => {
     const r = calc(facility("ncchd"));
     expect(ids(r.cash_later)).toEqual(["setagaya.shien_kyufu_1", "setagaya.shien_kyufu_2", "setagaya.shussanhi"]);
     expect(r.cash_later_total_yen).toBe(150000);
-    expect(r.net_yen).toBe(326000);
+    expect(r.net_yen).toBe(costOf("ncchd").median! - 500000 - 150000);
   });
 
   it("毎月の給付（018サポート）と条件つきの助成は一覧に出すが、計算には入れない", () => {
@@ -77,7 +80,7 @@ describe("妊娠20週・成育医療研究センター・無痛分娩は希望�
   it("双子なら、一時金は50万円×2人。支援給付2回目は10万円", () => {
     const r = calc(facility("ncchd"), { children: 2 });
     expect(r.at_counter[0].amount_yen).toBe(1000000);
-    expect(r.pay_at_counter_yen).toBe(0); // 費用97.6万円 < 一時金100万円（差額は医療保険から受け取れる、と一時金の行に書いてある）
+    expect(r.pay_at_counter_yen).toBe(Math.max(0, costOf("ncchd").median! - 1000000)); // 費用が一時金100万円より少なければ0（差額は医療保険から受け取れる、と一時金の行に書いてある）
     expect(r.cash_later.find((l) => l.subsidy.id === "setagaya.shien_kyufu_2")!.amount_yen).toBe(100000);
     expect(r.cash_later_total_yen).toBe(200000);
   });
@@ -90,7 +93,7 @@ describe("妊娠6週・無痛分娩を希望", () => {
     const r = calc(facility("seijo-kinoshita"), { wantsEpidural: true, family: six });
     expect(ids(r.cash_later)).toContain("tokyo.epidural");
     expect(r.cash_later_total_yen).toBe(250000);
-    expect(r.net_yen).toBe(932000 - 500000 - 250000);
+    expect(r.net_yen).toBe((costOf("seijo-kinoshita").median ?? costOf("seijo-kinoshita").avg!) - 500000 - 250000);
     expect(r.cash_later.find((l) => l.subsidy.id === "setagaya.shien_kyufu_1")!.deadline_estimated).toBe(true);
   });
 
@@ -119,7 +122,8 @@ describe("出産後2週", () => {
 
 describe("費用データと制度の扱い", () => {
   it("中央値が公表されていない施設は平均値を使い、そのことがわかる", () => {
-    expect(calc(facility("mukaiyachi-josanjo")).cost).toMatchObject({ yen: 515000, basis: "average" });
+    expect(costOf("mukaiyachi-josanjo").median).toBeNull();
+    expect(calc(facility("mukaiyachi-josanjo")).cost).toMatchObject({ yen: costOf("mukaiyachi-josanjo").avg, basis: "average" });
   });
 
   it("施設を選ばなくても、助成の一覧と合計は出る（費用と実負担は出さない）", () => {

@@ -1,143 +1,217 @@
 # English translation of data/i18n/ja/municipalities/13118.yaml (AI translation)
 region:
   "13118":
-    name: "Arakawa City"
+    name: Arakawa City
 documents:
   arakawa.hoken_bag:
-    name: "Mother and Child Health Bag (Arakawa City; the bag containing the Maternal and Child Health Handbook and the prenatal check-up vouchers)"
-    description: "You receive it at the counter when you submit the pregnancy notification form. It contains the Maternal and Child Health Handbook and the prenatal check-up vouchers. You can receive it only at the counter (if you submitted the notification online, you go to the public health center later). The cost of prenatal check-ups taken before you receive this bag is not subsidized."
+    name: Mother and Child Health Bag (Arakawa City; the bag containing the Maternal and Child Health Handbook and the prenatal check-up vouchers)
+    description: "Received at the counter when you submit the pregnancy notification form. It contains the Maternal and Child Health Handbook and the prenatal check-up vouchers. It can be received only at the counter (if you filed by online application, you go to the public health center later; ward residents offices cannot hand it over alone). Costs of prenatal check-ups taken before you receive this bag are not subsidized."
   arakawa.kenshin_ticket:
-    name: "Prenatal check-up voucher (Arakawa City)"
-    description: "For 14 prenatal check-ups (1st to 14th), 4 ultrasound exams and 1 cervical cancer screening. When used at medical institutions in Tokyo and similar facilities, part of the cost is paid from public funds. If you submitted your pregnancy notification on or after October 1, Reiwa 6 (2024), you can also use it at some midwife clinics in Tokyo (in principle up to 7 times). The subsidy amount is not given on the ward's page."
+    name: Prenatal check-up voucher (Arakawa City)
+    description: "Vouchers for 14 prenatal check-ups (1st to 14th), 4 ultrasound examinations, and 1 cervical cancer screening. When used at medical institutions in Tokyo and similar, part of the cost is covered by public funds. If you filed the pregnancy notification on or after October 1, Reiwa 6 (2024), they can also be used at some midwifery clinics in Tokyo (in principle up to 7 times). The subsidy amount is not stated on the ward's page. They cannot be used for tests to find out whether you are pregnant."
   arakawa.shinseiji_choukaku_ticket:
-    name: "Newborn hearing test voucher (Arakawa City)"
-    description: "It is in the \"Mother and Child Health Bag\". Part of the cost of the baby's hearing test (first test only) is subsidized."
+    name: Newborn hearing test voucher (Arakawa City)
+    description: It is in the "Mother and Child Health Bag". Part of the cost of the baby's hearing test (first test only) is subsidized.
   arakawa.shika_kenshin_ticket:
-    name: "Dental check-up coupon for pregnant women (Arakawa City)"
-    description: "It is given when you receive the Maternal and Child Health Handbook. You can have a dental check-up free of charge during pregnancy at participating dental clinics in the ward."
+    name: Dental check-up coupon for pregnant women (Arakawa City)
+    description: It is given when you receive the Maternal and Child Health Handbook. You can have a dental check-up free of charge during pregnancy at participating dental clinics in the ward.
   arakawa.sanpu_ikkagetsu_ticket:
-    name: "Tokyo-wide common voucher for the postpartum check-up and the one-month check-up for the baby (Arakawa City)"
-    description: "For check-ups on or after October, Reiwa 8 (2026), you can receive a subsidy by showing it at the hospital. It is given when you submit the pregnancy notification. If you do not have it, it can be mailed to you (contact the Health Promotion Division 03-3802-3111 extension 433)."
+    name: Tokyo-wide common voucher for the postpartum check-up and the one-month check-up for the baby (Arakawa City)
+    description: "For check-ups on or after October, Reiwa 8 (2026), you receive the subsidy by handing it in at the hospital. If you filed the pregnancy notification on or after April 1, Reiwa 8 (2026), it is given to you together with the prenatal check-up vouchers. If you do not have it, contact the Health Promotion Division (03-3802-3111, ext. 433)."
   arakawa.shien_kyufu_shinsei_1:
-    name: "Application form for the Pregnancy Support Benefit (1st payment) and the Cradle Gift (Arakawa City)"
-    description: "It is handed out at the Yurikago (Cradle) interview (interview for all pregnant women)."
+    name: Application form for the Pregnancy Support Benefit (1st payment) and the Cradle Gift (Arakawa City)
+    description: It is handed out at the Yurikago (Cradle) interview (interview for all pregnant women).
   arakawa.akachan_homon_annai:
-    name: "Guide to the application form for the Pregnancy Support Benefit (2nd payment) (Arakawa City; received at the newborn home visit)"
-    description: "It is given at the newborn home visit by a midwife or public health nurse."
+    name: Guide to the application form for the Pregnancy Support Benefit (2nd payment) (Arakawa City; received at the newborn home visit)
+    description: It is given at the newborn home visit by a midwife or public health nurse.
 contacts:
   arakawa.c_hoken_suishin:
-    name: "Arakawa City Public Health Center, Health Promotion Division, Health Promotion Section (Cancer Prevention and Health Promotion Center, 2nd floor)"
-    topics: "Pregnancy notification, Maternal and Child Health Handbook, Mother and Child Health Bag, check-up vouchers such as the prenatal check-up voucher, newborn hearing test, postpartum check-up, one-month check-up for the baby, cost subsidy for check-ups taken outside Tokyo (giving birth in your home town), medical expense subsidy for pregnancy-induced hypertension and related conditions, health guidance form, birth notification form, Pregnancy Support Benefit, medical care for premature babies, infant check-ups"
-    hours: "Weekdays 8:30–17:15 (excluding national holidays and the year-end and New Year holidays)"
-    address: "Cancer Prevention and Health Promotion Center, 2nd floor, 2-11-1 Arakawa, Arakawa-ku, Tokyo"
-    note: "Call the main number and then dial extension 433. For the dental check-up for pregnant women, the dental staff is extension 423. You can also submit the pregnancy notification at ward residents' offices (online application through Mynaportal)."
+    name: Arakawa City Public Health Center, Health Promotion Division, Health Promotion Section (Cancer Prevention and Health Promotion Center, 2nd floor)
+    hours: Weekdays 8:30–17:15 (excluding national holidays and the year-end and New Year holidays)
+    address: Cancer Prevention and Health Promotion Center, 2nd floor, 2-11-1 Arakawa, Arakawa-ku, Tokyo
+    topics: "Pregnancy notification, Maternal and Child Health Handbook, Mother and Child Health Bag, vouchers for prenatal check-ups and similar, newborn hearing test, postpartum check-up, one-month check-up for the baby, subsidy for check-up costs outside Tokyo (home town), subsidy for medical costs of hypertensive disorders of pregnancy and similar, birth notice card, Pregnancy Support Benefit"
+    note: "Main number, then ext. 433. You can also file the pregnancy notification at the ward residents offices (Minamisenju, Machiya, Oku, Nippori) (online application is through Mynaportal)"
   arakawa.c_hoken_sodan:
-    name: "Arakawa City Public Health Center, Health Promotion Division, Health Consultation Staff (Cancer Prevention and Health Promotion Center, 2nd floor)"
-    topics: "Yurikago (Cradle) interview (interview for all pregnant women), baby visit (newborn home visit), consultation about mind and body during pregnancy and after birth, child-rearing consultation, support for preventing depression before and after birth, Hello Baby classes, new papa classes, appointment consultation with a psychologist"
-    hours: "Weekdays 8:30–17:15 (consultation reception; excluding national holidays and the year-end and New Year holidays)"
-    address: "Cancer Prevention and Health Promotion Center, 2nd floor, 2-11-1 Arakawa, Arakawa-ku, Tokyo"
-    note: "Call the main number and then dial extension 447 (Cradle interview and baby visit) or extension 432 (mental health consultation, child-rearing consultation and classes). Book the Cradle interview on the \"Cradle interview reservation site\" on the ward's website. For nutrition and dental consultation, dial extension 423."
+    name: Arakawa City Public Health Center, Health Promotion Division, Health Consultation Staff (Cancer Prevention and Health Promotion Center, 2nd floor)
+    address: Cancer Prevention and Health Promotion Center, 2nd floor, 2-11-1 Arakawa, Arakawa-ku, Tokyo
+    topics: "Cradle interview (interview for pregnant women)"
+    hours: "Cradle interview: Mon–Fri 9:00–16:30 (plus a Saturday or Sunday once a month. Closed for the year-end and New Year holidays)"
+    note: "Main number, then ext. 447. Book the cradle interview through the reservation form on the ward's website (http://logoform.jp/f/Jwnhq). It is not offered at ward residents offices"
   arakawa.c_teate:
-    name: "Arakawa City Ward Office, Child-rearing Support Division, Child-rearing Benefits Section (Main Building, 2nd floor, counter 16)"
-    topics: "Child Allowance, medical expense subsidy for infants, children and high school students (medical certificates for infants, children and youths)"
-    hours: "Weekdays 8:30–17:15 (excluding national holidays and the year-end and New Year holidays)"
-    address: "Arakawa City Ward Office Main Building, 2nd floor, 2-2-3 Arakawa, Arakawa-ku, Tokyo"
-    note: "Call the main number and then dial extension 3819 (Child Allowance) or extension 3817 (medical certificate). For the Child Allowance, apply within 15 days counting from the day after the birth or similar event. For the medical certificate, if you apply within 3 months, it is effective back to the date of birth (booklet pp. 15-16)."
+    address: Arakawa City Ward Office Main Building, 2nd floor, 2-2-3 Arakawa, Arakawa-ku, Tokyo
+    name: "Arakawa City Office, Child-rearing Support Division, Child-rearing Benefits Section (2nd floor, main building)"
+    topics: "Child Allowance"
+    hours: "Weekdays 8:30–17:15 (excluding holidays and the year-end and New Year holidays). Some counters are open until 19:00 on Wednesdays and 9:00–12:00 on the 2nd and 4th Sundays"
+    note: "You can apply for the Child Allowance at the counter, by mail, or by online application through Mynaportal (for mail, the application date is the day it reaches the ward). If the birth date or similar falls in the second half of a month, applying within 15 days counting from the next day is treated as an application in the same month"
   arakawa.c_koseki:
-    name: "Arakawa City Ward Office, Family Register and Resident Division, Family Register Section (Main Building, 1st floor, counter 4)"
-    topics: "Birth registration, family register notifications, birth registration certificate in the Maternal and Child Health Handbook"
-    hours: "Weekdays 8:30–17:15. Extended to 19:00 on Wednesdays (the extended time is only for consultation and advance checks for missing entries on forms). Also open on the 2nd and 4th Sundays 9:00–12:00"
-    address: "Arakawa City Ward Office Main Building, 1st floor, 2-2-3 Arakawa, Arakawa-ku, Tokyo"
-    note: "Call the main number and then dial extension 2354. Ward residents' offices do not accept it. When the office is closed, such as at night or on holidays, notification forms are kept at the night and holiday reception counter on the basement 1st floor of the ward office (security room and night duty room). The birth registration certificate in the Maternal and Child Health Handbook is issued on the same day only if you submit during weekdays 8:30–17:15; it is not issued for the Wednesday extended hours, Sunday openings, or submission at the security room (take the Maternal and Child Health Handbook later on a weekday)."
+    topics: Birth registration, family register notifications, birth registration certificate in the Maternal and Child Health Handbook
+    address: Arakawa City Ward Office Main Building, 1st floor, 2-2-3 Arakawa, Arakawa-ku, Tokyo
+    name: "Arakawa City Office, Resident and Family Register Division, Family Register Section (1st floor, main building)"
+    hours: "Weekdays 8:30–17:15. On Wednesdays some counters are extended to 19:00 (the extended hours are only for consultations and advance checks of omissions on notification forms). Also open 9:00–12:00 on the 2nd and 4th Sundays (closed for the year-end and New Year holidays)"
+    note: "Main number, then ext. 2354. The \"birth registration received\" certificate in the Maternal and Child Health Handbook is issued on the same day only when you file on weekdays 8:30–17:15; it is not issued for Wednesday extended hours, Sunday openings, or filings at the patrol room (later, bring your handbook on a weekday)"
   arakawa.c_kokuho:
-    name: "Arakawa City Ward Office, National Health Insurance and Pension Division, National Health Insurance Eligibility Section (Main Building, 1st floor, counter 10)"
-    topics: "Enrolling the baby in National Health Insurance, exemption of National Health Insurance premiums for the period before and after birth"
-    hours: "Weekdays 8:30–17:15 (excluding national holidays and the year-end and New Year holidays)"
-    address: "Arakawa City Ward Office Main Building, 1st floor, 2-2-3 Arakawa, Arakawa-ku, Tokyo"
-    note: "For the Childbirth and Childcare Lump-sum Allowance and the High-cost Medical Expense Benefit, contact the Insurance Benefits Section 03-3802-4067 (Main Building, 1st floor, counter 12). For the exemption of National Pension premiums before and after birth, contact the National Pension Section 03-3802-4168. To enroll, bring items such as a certificate of eligibility, the Maternal and Child Health Handbook, and the notifying person's identification and something showing the My Number."
+    hours: Weekdays 8:30–17:15 (excluding national holidays and the year-end and New Year holidays)
+    address: Arakawa City Ward Office Main Building, 1st floor, 2-2-3 Arakawa, Arakawa-ku, Tokyo
+    name: "Arakawa City Office, National Health Insurance and Pension Division, National Health Insurance Eligibility Section (1st floor, main building)"
+    topics: "Exemption of National Health Insurance premiums before and after birth"
+    note: "Main number, then ext. 2375"
   arakawa.c_kodomo_katei:
-    name: "Arakawa City Child and Family General Center (general consultation on children and child-rearing)"
-    topics: "General consultation on child-rearing worries for pregnant women and for children under 18 and their guardians"
-    hours: "Weekdays 8:30–17:15 (excluding the year-end and New Year holidays)"
-    address: "1-50-17 Arakawa, Arakawa-ku, Tokyo"
-    note: "24-hour phone consultation, open every day of the year: \"Arakawa Kids Family Call 24\" 0120-536-883 (toll-free; nurses and others take calls about worries on pregnancy, childbirth and child-rearing). For a child's sudden illness,"
+    address: 1-50-17 Arakawa, Arakawa-ku, Tokyo
+    name: "Arakawa City Child and Family Comprehensive Center (consultations about children and child-rearing)"
+    topics: "All kinds of consultations about child-rearing (pregnant women, children, parents and guardians)"
+    hours: "Weekdays 8:30–17:15 (closed on Saturdays, Sundays, holidays and the year-end and New Year holidays)"
 steps:
   arakawa.s03:
-    title: "Submit the pregnancy notification form and receive the Maternal and Child Health Handbook and the \"Mother and Child Health Bag\""
-    detail: "The counters are the public health center (Cancer Prevention and Health Promotion Center, 2nd floor, counter 1) or the ward residents' offices (Minamisenju, Machiya, Oku, Nippori). Monday to Friday 8:30–17:15. At the public health center, if you reserve, you can have the \"Cradle interview\" at the same time as the pregnancy notification. Bring something showing the pregnant woman's individual number (My Number), identification of the person submitting, and something showing the name and address of the medical institution that diagnosed the pregnancy and the name of the doctor or midwife. You can also apply online through Mynaportal, but the bag can be received only at the counter, so you need to go to the public health center later (ward residents' offices cannot handle bag pick-up alone)."
-    channel: "Public health center or ward residents' office (after online application, visit the public health center)"
-    deadline_note: "Once a medical institution has diagnosed your pregnancy. The ward's page gives no date by which to do it"
-    apply_from_note: "From the day the heartbeat is confirmed (as soon as possible after a medical institution confirms the pregnancy)"
+    title: Submit the pregnancy notification form and receive the Maternal and Child Health Handbook and the "Mother and Child Health Bag"
+    channel: Public health center or ward residents' office (after online application, visit the public health center)
+    deadline_note: Once a medical institution has diagnosed your pregnancy. The ward's page gives no date by which to do it
+    apply_from_note: From the day the heartbeat is confirmed (as soon as possible after a medical institution confirms the pregnancy)
+    detail: "Counters: the public health center (counter 1 on the 2nd floor of the Cancer Prevention and Health Promotion Center) or the ward residents offices (Minamisenju, Machiya, Oku, Nippori). Mon–Fri 8:30–17:15 (the Minamisenju Ward Residents Office is open until 19:00 on Wednesdays and 9:00–12:00 on the 2nd and 4th Sundays). What to bring: something showing the pregnant woman's individual number (My Number), identification of the person filing (1 document, or 2 such as a health insurance card), and something showing the name and address of the medical institution that diagnosed the pregnancy and the name of the doctor or midwife. If someone from a different household than the pregnant woman files for her, a letter of proxy is also needed. You can also apply online through Mynaportal (My Number card required), but the bag can be received only at the counter, so you need to go to the public health center later (ward residents offices cannot hand it over alone). If you filed in another municipality, you also file in Arakawa City. If you moved from outside Tokyo, go to the public health center with your vouchers and Maternal and Child Health Handbook from before the move, and exchange the vouchers."
+    apply_guide.submit_to: "Public health center (counter 1 on the 2nd floor of the Cancer Prevention and Health Promotion Center) or ward residents offices (Minamisenju, Machiya, Oku, Nippori). Online application through Mynaportal is also possible (then go to the public health center to pick up)"
+    apply_guide.how_to: "Gather what to bring, submit the pregnancy notification form at the counter, and receive the Maternal and Child Health Handbook and health bag. For online application, on Mynaportal set the municipality to \"Arakawa-ku, Tokyo\" and choose \"Pregnancy notification\" under \"Pregnancy and childbirth\". Then go to the public health center to pick them up."
+    apply_guide.form.note: "Pregnancy notification form. Available at the counter"
+    apply_guide.documents.0.name: "Something showing the pregnant woman's individual number (My Number)"
+    apply_guide.documents.1.name: "Identification of the person filing (1 document. 2 if it is a health insurance card or similar)"
+    apply_guide.documents.2.name: "Something showing the name and address of the medical institution that diagnosed the pregnancy and the name of the doctor or midwife"
+    apply_guide.documents.3.name: "Letter of proxy (only when someone from a different household than the pregnant woman files for her)"
   arakawa.s03b:
-    title: "Book and have the Yurikago (Cradle) interview (interview for all pregnant women)"
-    detail: "An interview with a midwife or public health nurse (about 40 minutes; family members can join). It is for pregnant women living in the ward who have had the baby's heartbeat confirmed or a due date diagnosed at a medical institution. The place is the Arakawa City Public Health Center, Health Promotion Division (Cancer Prevention and Health Promotion Center, 2nd floor). It is not offered at the ward residents' offices. Monday to Friday, and one Saturday or Sunday a month, 9:00–16:30. Reserve on the \"Cradle interview reservation site\". Bring the Maternal and Child Health Handbook. Using the application form handed out at the interview, you can apply for the Pregnancy Support Benefit (1st payment, 50,000 yen) and the ward's own Cradle Gift (a gift worth 10,000 yen). At the interview, the public health nurse for your district is introduced, and together you think about worries in life during pregnancy and after birth and make a support plan (Arakawa Child-rearing Support Book)."
-    channel: "Arakawa City Public Health Center, Health Promotion Division (by reservation)"
-    deadline_note: "The ward's page gives no deadline (for pregnant women)"
-    apply_from_note: "After receiving the Maternal and Child Health Handbook (during pregnancy)"
+    title: Book and have the Yurikago (Cradle) interview (interview for all pregnant women)
+    channel: Arakawa City Public Health Center, Health Promotion Division (by reservation)
+    deadline_note: The ward's page gives no deadline (for pregnant women)
+    apply_from_note: After receiving the Maternal and Child Health Handbook (during pregnancy)
+    detail: "An interview with a midwife or public health nurse (about 40 minutes. Family members can join). For pregnant women living in the ward who have had the baby's heartbeat confirmed or a due date diagnosed at a medical institution. The place is the Health Promotion Division of the Arakawa City Public Health Center (2nd floor of the Cancer Prevention and Health Promotion Center). It is not offered at ward residents offices. Mon–Fri, and a Saturday or Sunday once a month, 9:00–16:30. Book through the ward's reservation form (http://logoform.jp/f/Jwnhq). What to bring: your Maternal and Child Health Handbook (the hospital's itemized statement may also be shown, so have it ready). Using the application form handed out at the interview, you can apply for the Pregnancy Support Benefit (1st payment, 50,000 yen) and the ward's own Cradle Gift (worth 10,000 yen)."
+    apply_guide.submit_to: "Health Promotion Division of the Arakawa City Public Health Center (2nd floor of the Cancer Prevention and Health Promotion Center). Not offered at ward residents offices"
+    apply_guide.how_to: "Book a date and time through the reservation form (Mon–Fri and a Saturday or Sunday once a month, 9:00–16:30). On the day, bring your Maternal and Child Health Handbook and apply for the support benefit (1st payment) and the Cradle Gift using the application form handed out at the interview."
+    apply_guide.form.note: "Book the interview through the reservation form"
+    apply_guide.documents.0.name: "Maternal and Child Health Handbook"
+    apply_guide.documents.1.name: "Itemized statement from the medical institution you visited"
+    apply_guide.documents.1.note: "You may be asked to show it, so have it ready"
   arakawa.s05:
-    title: "Apply for the Pregnancy Support Benefit (1st payment, 50,000 yen)"
-    detail: "Apply using the application form given at the Cradle interview. You choose cash (paid into the pregnant woman's own account) or a catalog gift. The guideline is the end of the month after the month following your application. The condition is that you are registered as a resident of Arakawa City at the time of application. People who had a miscarriage or stillbirth can also apply (inquire with the Health Promotion Division). For inquiries, contact the Health Promotion Section of the Health Promotion Division 03-3802-3111 (extension 433)."
-    channel: "Application form given at the Cradle interview"
-    deadline_note: "The ward's page gives no application deadline (check at the interview)"
-    apply_from_note: "After the ward's interview for pregnant women"
+    title: Apply for the Pregnancy Support Benefit (1st payment, 50,000 yen)
+    channel: Application form given at the Cradle interview
+    deadline_note: The ward's page gives no application deadline (check at the interview)
+    apply_from_note: After the ward's interview for pregnant women
+    detail: "Apply using the application form given at the cradle interview. Choose cash (transferred to the pregnant woman's own account) or a catalog gift (delivered to your home by simplified registered mail). The guideline is the end of the month after next from the month you apply. The condition is that you are registered as a resident of Arakawa City at the time of application. People who experienced miscarriage, stillbirth or induced abortion can also apply (contact the Health Promotion Division if you wish to. Ectopic pregnancy, chemical pregnancy and molar pregnancy are not covered even if a heartbeat was confirmed). If you do not have a Maternal and Child Health Handbook or do not have the relevant page, you need a medical certificate showing that the fetal heartbeat was confirmed (the ward's \"medical certificate for pregnancy benefit certification\" is also acceptable). For questions, contact the Health Promotion Section, Health Promotion Division at 03-3802-3111 (ext. 433)."
+    apply_guide.submit_to: "Apply using the application form given at the cradle interview"
+    apply_guide.how_to: "Receive the application form at the cradle interview, choose cash or a catalog gift, and apply. The guideline for the transfer is the end of the month after next from the month you apply."
+    apply_guide.form.note: "Application form given at the cradle interview"
+    apply_guide.documents.0.name: "Something showing the pregnant woman's own bank account (when you choose cash)"
+    apply_guide.documents.1.name: "Medical certificate showing that the fetal heartbeat was confirmed, etc. (for people without a Maternal and Child Health Handbook, and people who had a miscarriage or stillbirth)"
+    apply_guide.documents.1.note: "For a miscarriage or stillbirth, if you have a Maternal and Child Health Handbook, a copy of the \"course of pregnancy\" and \"condition at birth\" pages of the handbook"
   arakawa.s05c:
-    title: "Have the dental check-up for pregnant women (during pregnancy, free)"
-    detail: "Book yourself, by phone or similar, with a participating dental clinic in the ward that displays the \"Arakawa City dental check-up venue\" poster. Bring the check-up coupon, something showing your insurance eligibility (My Number health insurance card, certificate of eligibility, etc.) and the Maternal and Child Health Handbook. It includes an examination of teeth and gums and tooth-brushing guidance. Treatment after the check-up is charged."
-    channel: "Participating dental clinic in the ward"
-    deadline_note: "Have it during pregnancy. It cannot be taken after the birth"
-    apply_from_note: "After receiving the Maternal and Child Health Handbook (during pregnancy)"
+    title: Have the dental check-up for pregnant women (during pregnancy, free)
+    channel: Participating dental clinic in the ward
+    deadline_note: Have it during pregnancy. It cannot be taken after the birth
+    apply_from_note: After receiving the Maternal and Child Health Handbook (during pregnancy)
+    detail: "Book yourself by phone or similar at a participating dental clinic in the ward. What to bring: the check-up ticket, proof of insurance eligibility (My Number insurance card, certificate of eligibility, etc.), and your Maternal and Child Health Handbook. It includes an examination of teeth and gums and brushing guidance. The check-up is free; treatment such as cavity treatment and removing tartar is covered by insurance and paid. Treatment often starts from week 16, the stable period, depending on your health and the baby's growth."
+    apply_guide.submit_to: "Participating dental clinics in the ward (book directly yourself)"
+    apply_guide.how_to: "Choose a dental clinic from the list and book directly by phone or similar. On the day, bring the check-up ticket, proof of insurance eligibility, and your Maternal and Child Health Handbook. The check-up is free; treatment is paid."
+    apply_guide.documents.0.name: "Dental check-up ticket for pregnant women"
+    apply_guide.documents.1.name: "My Number insurance card or certificate of eligibility"
+    apply_guide.documents.2.name: "Maternal and Child Health Handbook"
+    apply_guide.documents.3.name: "List of participating dental clinics"
+    apply_guide.documents.0.note: "Given to you when you receive the Maternal and Child Health Handbook"
   arakawa.s06d:
-    title: "(For people on Arakawa City's National Health Insurance) Notify the ward to exempt National Health Insurance premiums for the period before and after birth"
-    detail: "Premiums (the income-based portion and the per capita portion) are exempted for a total of 4 months: the month of the due date (or the month of birth), plus 1 month before and 2 months after (for multiple births, a total of 6 months: 3 months before and 2 months after). It covers births at 85 days (4 months) of pregnancy or later (including stillbirth, miscarriage, premature birth and induced abortion). You need the notification form, the Maternal and Child Health Handbook, and identification with a face photo of the notifying person. You can also do it through the online application form (only the person herself or someone in the same household). For inquiries, contact the National Health Insurance Eligibility Section of the National Health Insurance and Pension Division (Main Building, 1st floor) 03-3802-3111 (extensions 2373 to 2376). Enrolling the baby in National Health Insurance is also handled at the National Health Insurance Eligibility Section (Main Building, 1st floor). Bring items such as a certificate of eligibility, the Maternal and Child Health Handbook, and the notifying person's identification and something showing the My Number (Arakawa Child-rearing Support Book)."
-    channel: "Online application form / National Health Insurance Eligibility Section of the National Health Insurance and Pension Division"
-    deadline_note: "You can notify the ward from 6 months before the due date. Notification after the birth is also possible"
-    apply_from_note: "From 6 months before the due date"
+    title: (For people on Arakawa City's National Health Insurance) Notify the ward to exempt National Health Insurance premiums for the period before and after birth
+    deadline_note: You can notify the ward from 6 months before the due date. Notification after the birth is also possible
+    apply_from_note: From 6 months before the due date
+    detail: "The premium (income-based and per-capita portions) is exempted for 4 months in total: the expected birth month (or birth month), the 1 month before and the 2 months after (for multiple births, 6 months: the 3 months before and the 2 months after). It covers births at 85 days (4 months) of pregnancy or later (including stillbirth, miscarriage, preterm birth and induced abortion). File using the online application form (only the person or someone in the same household. There is no mail guide on the ward's page). Send photos taken with a smartphone or similar of identification with a face photo and the Maternal and Child Health Handbook (before birth, pages 1 and 4; after birth, pages 1 and 14). For questions, contact the National Health Insurance Eligibility Section, National Health Insurance and Pension Division (1st floor, main building) at 03-3802-3111 (ext. 2375). If the premium has already reached the annual limit, exemption may not change the amount."
+    channel: "Online application form"
+    apply_guide.submit_to: "Online application form (National Health Insurance Eligibility Section, National Health Insurance and Pension Division). Only the person or someone in the same household can apply"
+    apply_guide.how_to: "Attach photos of your identification and the handbook pages to the application form, taken in focus with little margin (JPG, GIF, PNG, webp). If they are unclear, the application may not be accepted."
+    apply_guide.form.note: "Apply using the online application form. No paper form is needed"
+    apply_guide.documents.0.name: "Photo of identification with a face photo (My Number card, driver's license, passport, etc.)"
+    apply_guide.documents.1.name: "Photo of the Maternal and Child Health Handbook (before birth, pages 1 and 4, showing the due date. After birth, pages 1 and 14)"
   arakawa.s08c:
-    title: "Have the newborn hearing test (hand in the voucher)"
-    detail: "Use the \"newborn hearing test voucher\" at a participating medical institution in Tokyo. Only the first test is subsidized, and because the subsidy is a fixed amount, you may have an out-of-pocket cost (the amount is not given on the ward's page). The voucher cannot be used at medical institutions outside Tokyo, but there is a program that subsidizes part of the cost afterward (cost subsidy for giving birth in your home town and similar cases)."
-    channel: "Participating medical institution in Tokyo"
-    deadline_note: "By the day the baby reaches 50 days old"
-    apply_from_note: "From the day of birth (in principle, while the mother is in the hospital after the birth)"
+    title: Have the newborn hearing test (hand in the voucher)
+    detail: Use the "newborn hearing test voucher" at a participating medical institution in Tokyo. Only the first test is subsidized, and because the subsidy is a fixed amount, you may have an out-of-pocket cost (the amount is not given on the ward's page). The voucher cannot be used at medical institutions outside Tokyo, but there is a program that subsidizes part of the cost afterward (cost subsidy for giving birth in your home town and similar cases).
+    channel: Participating medical institution in Tokyo
+    deadline_note: By the day the baby reaches 50 days old
+    apply_from_note: From the day of birth (in principle, while the mother is in the hospital after the birth)
+    apply_guide.submit_to: "Participating medical institutions in Tokyo (hand in the voucher). If you had it outside Tokyo, apply to the public health center for the subsidy for giving birth in your home town and similar cases"
+    apply_guide.how_to: "By the day the baby turns 50 days old, hand in the voucher and have the first test at a participating medical institution in Tokyo."
+    apply_guide.documents.0.name: "Newborn hearing test voucher"
+    apply_guide.documents.0.note: "It is in the Mother and Child Health Bag"
   arakawa.s08:
-    title: "Apply for the Pregnancy Support Benefit (2nd payment, number of children x 50,000 yen)"
-    detail: "When you submit the birth notification form (online or by postcard), a midwife or public health nurse comes for a newborn home visit. Apply using the application form given at that visit. You choose cash (the pregnant woman's own account) or a catalog gift. The condition is that you are registered as a resident of Arakawa City at the time of application. People who received the visit in their home town need a separate application, so contact the Health Promotion Section of the Health Promotion Division 03-3802-3111 (extension 433) after the visit. If you want to receive the visit in your home town, in addition to the birth notification form you need the \"application for issuance of a newborn home visit request form\" (online, or by post or at the counter), which you apply for after submitting the birth registration. It may take time to arrange the visit (the ward's official page)."
-    channel: "Application form given at the newborn home visit"
-    deadline_note: "The ward's page gives no application deadline (check at the visit)"
-    apply_from_note: "After the birth, after the ward's visit"
+    title: Apply for the Pregnancy Support Benefit (2nd payment, number of children x 50,000 yen)
+    channel: Application form given at the newborn home visit
+    deadline_note: The ward's page gives no application deadline (check at the visit)
+    apply_from_note: After the birth, after the ward's visit
+    detail: "When you submit the birth notice card (online application at https://logoform.jp/form/bUir/803001, or the postcard you received when you got your Maternal and Child Health Handbook), a midwife or public health nurse comes for a newborn visit (arranging the visit date may take about 3 weeks). Apply using the application form handed out at the visit. Choose cash (the pregnant woman's own account) or a catalog gift. The condition is that you are registered as a resident of Arakawa City at the time of application. If you want a visit in your home town, first ask the municipality there whether they can visit, then after filing the birth registration submit the \"application for issuing a newborn visit request form\" (online application at https://logoform.jp/form/bUir/712600, by mail, or at the counter). For the benefit of people who received the visit in their home town, after the visit contact the Health Promotion Section, Health Promotion Division at 03-3802-3111 (ext. 433) and receive the guide for application."
+    apply_guide.submit_to: "Apply using the application form handed out at the newborn visit"
+    apply_guide.how_to: "As soon as you give birth, submit the birth notice card (online application at https://logoform.jp/form/bUir/803001, or the postcard). You will be contacted about the visit, and you apply using the application form handed out at the visit. The birth notice card is separate from the birth registration in the family register."
+    apply_guide.form.note: "Application form handed out at the newborn visit"
+    apply_guide.documents.0.name: "Something showing the pregnant woman's own bank account (when you choose cash)"
   arakawa.s08b:
-    title: "Have the postpartum check-up (up to 2 times)"
-    detail: "It is for people who gave birth on or after April 1, Reiwa 8 (2026) and are registered as residents of Arakawa City on the day of the check-up. 2 check-ups per woman, with a subsidy ceiling of 5,000 yen. For check-ups on or after October, Reiwa 8 (2026), you can receive the subsidy by showing the Tokyo-wide common voucher at the hospital. For check-ups taken in Tokyo from April to September, Reiwa 8 (2026), apply later through the Logoform (the ward's online application) (once only, together with the one-month check-up for the baby; the application deadline is 1 year from the day of birth)."
-    channel: "Medical institution"
-    deadline_note: "The 1st check-up is around 2 weeks after the birth and the 2nd around 1 month after the birth"
-    apply_from_note: "From the day of birth (the 1st check-up is around 2 weeks after the birth)"
+    title: Have the postpartum check-up (up to 2 times)
+    channel: Medical institution
+    deadline_note: The 1st check-up is around 2 weeks after the birth and the 2nd around 1 month after the birth
+    apply_from_note: From the day of birth (the 1st check-up is around 2 weeks after the birth)
+    detail: "For people registered as residents of Arakawa City on the day of the check-up. 2 check-ups per mother (about 2 weeks and 1 month after birth), with a subsidy limit of 5,000 yen. For check-ups on or after October, Reiwa 8 (2026), you receive the subsidy by handing in the Tokyo-wide postpartum check-up voucher at the hospital. For check-ups taken in Tokyo without using the voucher, apply later through the ward's online application form https://logoform.jp/form/bUir/1385347 (only once, together with the one-month check-up for the baby. You need your Maternal and Child Health Handbook, the hospital's receipt and itemized statement, and something showing your bank account. The application deadline is 1 year from the birth date)."
+    apply_guide.submit_to: "Participating medical institutions in Tokyo (hand in the voucher). For check-ups taken without the voucher, apply through the online application form"
+    apply_guide.how_to: "From October, Reiwa 8 (2026), hand in the voucher at the hospital. If you had the check-up without a voucher, apply through the online application form only once, together with the one-month check-up for the baby (within 1 year of the birth date)."
+    apply_guide.form.note: "For check-ups taken without the voucher, apply through the online application form"
+    apply_guide.documents.0.name: "Postpartum check-up voucher (valid across Tokyo)"
+    apply_guide.documents.1.name: "Maternal and Child Health Handbook, hospital receipt and itemized statement, and something showing your bank account (when applying for check-ups taken without the voucher)"
+    apply_guide.documents.0.note: "If you filed the pregnancy notification on or after April 1, Reiwa 8 (2026), it is given to you with the prenatal check-up vouchers. If you do not have it, contact the Health Promotion Division"
   arakawa.s08d:
-    title: "Have the one-month check-up for the baby"
-    detail: "It is for babies born on or after April 1, Reiwa 8 (2026) who are registered as residents of Arakawa City on the day of the check-up. 1 check-up per infant, with a subsidy ceiling of 6,000 yen. For check-ups on or after October, Reiwa 8 (2026), you can receive the subsidy by showing the Tokyo-wide common voucher at the hospital."
-    channel: "Medical institution"
-    deadline_note: "Have it after the baby is more than 27 days old and before the baby reaches 6 weeks old"
-    apply_from_note: "From the day of birth"
+    title: Have the one-month check-up for the baby
+    channel: Medical institution
+    detail: "For babies 28 to 41 days old who are registered as residents of Arakawa City on the day of the check-up. Once per baby, with a subsidy limit of 6,000 yen. For check-ups on or after October, Reiwa 8 (2026), you receive the subsidy by handing in the Tokyo-wide one-month check-up voucher at the hospital. For check-ups taken in Tokyo without using the voucher, apply later through the online application form https://logoform.jp/form/bUir/1385347 together with the postpartum check-up (within 1 year of the birth date)."
+    deadline_note: "Have it between 28 and 41 days after birth"
+    apply_from_note: "From 28 days after birth"
+    apply_guide.submit_to: "Participating medical institutions in Tokyo (hand in the voucher). For check-ups taken without the voucher, apply through the online application form"
+    apply_guide.how_to: "Between 28 and 41 days after birth, hand in the voucher at the hospital. If you had it without a voucher, apply through the online application form only once, together with the postpartum check-up (within 1 year of the birth date)."
+    apply_guide.form.note: "For check-ups taken without the voucher, apply through the online application form"
+    apply_guide.documents.0.name: "One-month check-up voucher for the baby (valid across Tokyo)"
+    apply_guide.documents.1.name: "Maternal and Child Health Handbook, hospital receipt and itemized statement, and something showing your bank account (when applying for check-ups taken without the voucher)"
+    apply_guide.documents.0.note: "If you filed the pregnancy notification on or after April 1, Reiwa 8 (2026), it is given to you with the prenatal check-up vouchers. If you do not have it, contact the Health Promotion Division"
   arakawa.s08e:
-    title: "(For people who had check-ups outside Tokyo) Apply for the cost subsidy for check-ups when giving birth in your home town and similar cases"
-    detail: "Part of the cost of prenatal check-ups, ultrasound exams, cervical cancer screenings and newborn hearing tests (and, for births on or after April 1, Reiwa 8 (2026), the postpartum check-up and the one-month check-up for the baby) that you paid for yourself at medical institutions or midwife clinics outside Tokyo because the vouchers could not be used is subsidized afterward. The limits on the number of times include the times you used vouchers in Tokyo, and the subsidy has a ceiling amount. Submit the application form, receipts (originals), itemized statements, unused vouchers, the Maternal and Child Health Handbook and something showing the bank account for payment at the counter of the Arakawa City Public Health Center, Health Promotion Division, or by post. You apply once only, for everything together. Check-ups abroad, insured medical treatment, and check-ups before you received the Maternal and Child Health Handbook are not covered. A seal (one that uses red ink) is also required for the application. For points to note when applying by post, check the ward's page \"Cost subsidy for check-ups of pregnant and postpartum women when giving birth in your home town and similar cases\" (Arakawa Child-rearing Support Book)."
-    channel: "Arakawa City Public Health Center, Health Promotion Division (counter / post)"
-    deadline_note: "Within 1 year from the day of birth"
-    apply_from_note: "From the day of birth"
+    title: (For people who had check-ups outside Tokyo) Apply for the cost subsidy for check-ups when giving birth in your home town and similar cases
+    channel: Arakawa City Public Health Center, Health Promotion Division (counter / post)
+    deadline_note: Within 1 year from the day of birth
+    apply_from_note: From the day of birth
+    detail: "Part of the cost you paid yourself, without being able to use the vouchers, for prenatal check-ups, ultrasound examinations, cervical cancer screening and newborn hearing tests (and for births on or after April 1, Reiwa 8 (2026), postpartum check-ups and one-month check-ups for the baby) at medical institutions or midwifery clinics outside Tokyo is subsidized afterwards. The limits on the number of times (14 prenatal check-ups, 4 ultrasound examinations, 1 cervical cancer screening, 1 newborn hearing test, 2 postpartum check-ups, 1 one-month check-up for the baby) include the times you used vouchers in Tokyo, and the subsidy has an upper amount. At the counter of the Health Promotion Division of the Arakawa City Public Health Center, or by mail, submit the application and claim form, receipts (originals) and itemized medical statements, unused vouchers, your Maternal and Child Health Handbook (by mail, a copy of the pages up to the one-month check-up for the baby section), and something showing the account to transfer to (by mail, a copy of the passbook or card). Apply only once, for everything together. Check-ups abroad and care covered by insurance are not eligible."
+    apply_guide.submit_to: "Counter of the Health Promotion Division of the Arakawa City Public Health Center, or by mail (Maternal and Child Health, Health Promotion Division, Arakawa City Public Health Center, inside the Cancer Prevention and Health Promotion Center, 2-11-1 Arakawa, Arakawa-ku, 116-8507). There is no online application"
+    apply_guide.how_to: "Keep the receipts and itemized statements for every check-up. Within 1 year after giving birth, apply for everything at once, only once, at the counter or by mail."
+    apply_guide.form.note: "Application and claim form. A sample showing how to fill it in is at https://www.city.arakawa.tokyo.jp/documents/1093/2mihon.pdf"
+    apply_guide.documents.0.name: "Receipts (originals) and itemized medical statements"
+    apply_guide.documents.1.name: "Unused vouchers"
+    apply_guide.documents.2.name: "Maternal and Child Health Handbook (by mail, a copy of the pages up to the one-month check-up for the baby section)"
+    apply_guide.documents.3.name: "Something showing the account to transfer to (by mail, a copy of the passbook or card)"
 subsidies:
   arakawa.shien_kyufu_1:
-    name: "Pregnancy Support Benefit (1st payment)"
-    amount_note: "You choose cash (paid into the pregnant woman's own account) or a catalog gift. The guideline is the end of the month after the month following your application."
-    conditions: "People who submitted a pregnancy notification on or after April 1, Reiwa 7 (2025), applied for pregnancy benefit certification, and were certified. You must be registered as a resident of Arakawa City at the time of application. A pregnancy is counted when the fetal heartbeat has been confirmed at a medical institution. People who had a miscarriage, stillbirth or induced abortion can also apply."
-    apply_via: "Application form given at the Cradle interview. For inquiries, contact the Health Promotion Section of the Health Promotion Division 03-3802-3111 (extension 433)"
-    apply_from_note: "For the 1st payment, after the interview following the heartbeat confirmation; for the 2nd payment, after the visit or guidance following the birth"
+    name: Pregnancy Support Benefit (1st payment)
+    apply_via: Application form given at the Cradle interview. For inquiries, contact the Health Promotion Section of the Health Promotion Division 03-3802-3111 (extension 433)
+    amount_note: "Choose cash (transferred to the pregnant woman's own account) or a catalog gift (delivered to your home by simplified registered mail). The guideline is the end of the month after next from the month you apply."
+    conditions: "People who filed the pregnancy notification on or after April 1, Reiwa 7 (2025), applied for pregnancy benefit certification and were certified. You must be registered as a resident of Arakawa City at the time of application. \"Pregnancy\" means that the fetal heartbeat was confirmed at a medical institution. People who experienced miscarriage, stillbirth or induced abortion can also apply (ectopic pregnancy, chemical pregnancy and molar pregnancy are not covered)."
+    apply_from_note: "After the heartbeat is confirmed, after the cradle interview"
+    apply_guide.submit_to: "Apply using the application form given at the cradle interview"
+    apply_guide.how_to: "Receive the application form at the cradle interview, choose cash or a catalog gift, and apply."
+    apply_guide.form.note: "Application form given at the cradle interview"
+    apply_guide.documents.0.name: "Something showing the pregnant woman's own bank account (when you choose cash)"
   arakawa.shien_kyufu_2:
-    name: "Pregnancy Support Benefit (2nd payment)"
-    amount_note: "Number of children (fetuses) x 50,000 yen. You choose cash or a catalog gift."
-    conditions: "People who gave birth on or after April 1, Reiwa 7 (2025) and notified the ward of the number of fetuses. You must be registered as a resident of Arakawa City at the time of application."
-    apply_via: "Application form given at the newborn home visit"
-    apply_from_note: "For the 1st payment, after the interview following the heartbeat confirmation; for the 2nd payment, after the visit or guidance following the birth"
+    name: Pregnancy Support Benefit (2nd payment)
+    amount_note: Number of children (fetuses) x 50,000 yen. You choose cash or a catalog gift.
+    conditions: People who gave birth on or after April 1, Reiwa 7 (2025) and notified the ward of the number of fetuses. You must be registered as a resident of Arakawa City at the time of application.
+    apply_via: Application form given at the newborn home visit
+    apply_from_note: "After giving birth, after the newborn visit"
+    apply_guide.submit_to: "Apply using the application form handed out at the newborn visit"
+    apply_guide.how_to: "After giving birth, submit the birth notice card (online application at https://logoform.jp/form/bUir/803001, or the postcard) and apply using the application form handed out at the newborn visit. If you received the visit in your home town, contact the Health Promotion Division after the visit."
+    apply_guide.form.note: "Application form handed out at the newborn visit"
+    apply_guide.documents.0.name: "Something showing the pregnant woman's own bank account (when you choose cash)"
   arakawa.kouketsuatsu:
-    name: "Medical expense subsidy for pregnancy-induced hypertension and related conditions"
-    amount_note: "Subsidizes your out-of-pocket cost when you are hospitalized and treated using medical insurance. Meal costs during hospitalization (standard burden amount) are paid by you."
-    conditions: "People who live in Arakawa City, who meet the certification criteria for pregnancy-induced hypertension and related diseases, diabetes, anemia, obstetric hemorrhage or heart disease, and who need hospital treatment. In addition, people in households whose income tax for the previous year was 30,000 yen or less, or people whose expected hospitalization is 26 days or more. People receiving public assistance are excluded."
-    apply_via: "Arakawa City Public Health Center, Health Promotion Division. In principle, apply before or during hospitalization. If after discharge, within 3 months of the discharge date. For inquiries, 03-3802-3111 (extension 433)"
-    apply_from_note: "After receiving hospital treatment (check the procedure on the ward's page)"
+    name: Medical expense subsidy for pregnancy-induced hypertension and related conditions
+    amount_note: Subsidizes your out-of-pocket cost when you are hospitalized and treated using medical insurance. Meal costs during hospitalization (standard burden amount) are paid by you.
+    conditions: People who live in Arakawa City, who meet the certification criteria for pregnancy-induced hypertension and related diseases, diabetes, anemia, obstetric hemorrhage or heart disease, and who need hospital treatment. In addition, people in households whose income tax for the previous year was 30,000 yen or less, or people whose expected hospitalization is 26 days or more. People receiving public assistance are excluded.
+    apply_via: Arakawa City Public Health Center, Health Promotion Division. In principle, apply before or during hospitalization. If after discharge, within 3 months of the discharge date. For inquiries, 03-3802-3111 (extension 433)
+    apply_from_note: After receiving hospital treatment (check the procedure on the ward's page)
+    apply_guide.submit_to: "Health Promotion Division of the Arakawa City Public Health Center (2nd floor of the Cancer Prevention and Health Promotion Center)"
+    apply_guide.how_to: "In principle, apply before or during hospitalization. If you apply after discharge, it must be within 3 months of discharge, and for amounts already paid you submit invoices or similar."
+    apply_guide.documents.0.name: "Application form and household record form"
+    apply_guide.documents.1.name: "Medical certificate (issued within 3 months of the application date)"
+    apply_guide.documents.2.name: "Something showing the amount of income tax (copy of the tax return, withholding slip, resident tax certificate, etc. For everyone in the household who pays income tax)"
+    apply_guide.documents.3.name: "Copy of proof of health insurance eligibility"
+    apply_guide.documents.4.name: "Seal (one that uses red ink)"
+    apply_guide.documents.0.note: "Obtained at the Health Promotion Division"
+    apply_guide.documents.2.note: "Not needed if the expected hospitalization is 26 days or more"

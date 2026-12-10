@@ -39,8 +39,20 @@ const WARD_NAMES: Record<"en" | "zh" | "ko" | "ru", string[]> = {
   ko: ["지요다구", "주오구", "미나토구", "신주쿠구", "분쿄구", "다이토구", "스미다구", "고토구", "시나가와구", "메구로구", "오타구", "세타가야구", "시부야구", "나카노구", "스기나미구", "도시마구", "기타구", "아라카와구", "이타바시구", "네리마구", "아다치구", "가쓰시카구", "에도가와구"],
   ru: ["Тиёда", "Тюо", "Минато", "Синдзюку", "Бункё", "Тайто", "Сумида", "Кото", "Синагава", "Мэгуро", "Ота", "Сэтагая", "Сибуя", "Накано", "Сугинами", "Тосима", "Кита", "Аракава", "Итабаси", "Нэрима", "Адати", "Кацусика", "Эдогава"],
 };
-/** 区の名前を、その言語で。日本語は「港区」。分からない区のコードは null */
+/**
+ * 23区のほかに選べる市（data/service-area.yaml）。2026-12-10 運営者の指示「横浜市もお願いします」。
+ * Navi（入力・今週やること・病院・お金・助成）で使える。公開ページ（/tokyo/…）は東京23区だけ。
+ */
+export const CITIES: (Ward & { names: Record<"en" | "zh" | "ko" | "ru", string> })[] = [
+  { code: "14100", slug: "yokohama", name: "横浜市", names: { en: "Yokohama", zh: "横滨市", ko: "요코하마시", ru: "Иокогама" } },
+];
+/** 選べる地域ぜんぶ（23区＋市）。data/service-area.yaml と同じ並び */
+export const AREAS: Ward[] = [...WARDS, ...CITIES];
+
+/** 区・市の名前を、その言語で。日本語は「港区」「横浜市」。分からないコードは null */
 export function wardNameIn(code: string, lang: "ja" | "en" | "zh" | "ko" | "ru"): string | null {
+  const city = CITIES.find((c) => c.code === code);
+  if (city) return lang === "ja" ? city.name : city.names[lang];
   const i = WARDS.findIndex((w) => w.code === code);
   if (i < 0) return null;
   return lang === "ja" ? WARDS[i].name : WARD_NAMES[lang][i] ?? null;

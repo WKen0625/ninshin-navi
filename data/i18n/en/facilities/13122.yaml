@@ -22,9 +22,10 @@ facilities:
     name: "The Jikei University Katsushika Medical Center (Tokyo Jikeikai Medical School)"
     address: "6-41-2 Aoto, Katsushika-ku, Tokyo"
     facility_type: "Hospital"
+    booking_policy: "Patients can book on the web only for gynecology, not obstetrics. You can book only if you have a referral letter addressed to this hospital (one that states the department). The timing of birth bookings and of accepting births in your home town (up to which week) are not on the hospital's page, so after getting a referral letter, ask the hospital (navigation dial 0570-009-119)."
   bn-11334:
     name: "Tokyo Felicia Ladies Clinic"
     address: "8-9-6 Tateishi, Katsushika-ku, Tokyo"
     facility_type: "Clinic with beds"
-    booking_policy: "You can book the birth after the heartbeat is confirmed at 8 weeks of pregnancy or later, you are examined at this clinic, and your due date is confirmed. You cannot book the birth by phone without being examined. Booking slots may fill up suddenly, so an early visit is recommended. If you want to give birth in your home town, a visit in advance is also required (bring your early test results)."
+    booking_policy: "A birth booking can be made after the heartbeat is confirmed at 8 weeks of pregnancy or later, you are examined at this hospital, and your due date is confirmed. You cannot book a birth by phone without being examined. A booking deposit of 30,000 yen (cash only) is charged when you hand in the birth booking facility confirmation form, and it is not refunded if you change facilities for reasons other than medical ones. For a first birth, you must be under 41 on the due date, and for a later birth under 42. Booking slots can fill up suddenly, so they recommend visiting early. Births in your home town also require a visit in advance (bring your early test results)."
     costs.0.period: "April 2025 – September 2025"

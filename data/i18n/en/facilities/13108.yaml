@@ -21,11 +21,11 @@ facilities:
     name: "Showa Medical University Koto Toyosu Hospital"
     address: "5-1-38 Toyosu, Koto-ku, Tokyo"
     facility_type: "Hospital"
-    booking_policy: "Visit once, see the doctor at the first visit, and then make the birth booking. You can visit for a first consultation from 9:00 to 12:00 without a booking, but you may not be seen depending on the situation, so a first-visit booking is recommended (booking center 03-6204-6489, with or without a referral letter)."
+    booking_policy: "You visit once, see a doctor at your first visit, and then book your birth. You can be seen at a first visit without a booking from 9:00 to 12:00, but you may not be seen depending on the situation, so a first-visit booking is recommended (Booking Center 03-6204-6489, weekdays 8:30–17:00, Saturdays 8:30–12:30; no referral letter needed). Epidural births are for women who have given birth before; from April Reiwa 8 (2026), first-time mothers are also accepted if they meet the conditions and the doctor judges it safe."
     costs.0.period: "April 2025 – September 2025"
   bn-11243:
     name: "Gonohashi Ladies Clinic (Medical Corporation)"
     address: "6-1-6 Kameido, Koto-ku, Tokyo"
     facility_type: "Clinic with beds"
-    booking_policy: "Book by 14 weeks of pregnancy, bringing a 100,000 yen deposit and the necessary documents. The deposit is applied to the hospital charges at the bill on discharge. Giving birth in your home town is also accepted; contact the clinic early once you know you are pregnant."
+    booking_policy: "Birth bookings are accepted once your due date is set. Leave a booking deposit of 100,000 yen between 10 and 14 weeks of pregnancy (it is applied to the hospital bill at discharge). Births in your home town are also accepted; contact them early once you know you are pregnant."
     costs.0.period: "April 2025 – September 2025"

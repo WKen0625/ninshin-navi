@@ -1,14 +1,13 @@
-# 江東区（全国地方公共団体コード 13108）  確認日: 2026-09-20
-# 区の公式サイト（city.koto.lg.jp）で読めた内容だけを入れた。全行が人の承認待ち（needs_review: true）。
-# 根拠の引用は docs/research/13108.md。
+# 江東区（全国地方公共団体コード 13108）  確認日: 2026-12-10
+# 区の公式サイト（city.koto.lg.jp）を2026-12-10に開いて確かめた内容だけを入れた。根拠は docs/research/13108.md。
 
 region:
   code: "13108"
   level: municipality
   name: 江東区
   parent_code: "13"
-  status: in_progress
-  verified_at: 2026-09-20
+  status: verified
+  verified_at: 2026-12-10
 
 documents:
   - id: koto.hoken_bag
@@ -25,117 +24,114 @@ documents:
       - koto.sanpu_kenshin_ticket          # 令和8年4月以降に妊娠届を出した人。それより前の人には郵送
       - koto.ikkagetsuji_kenshin_ticket    # 同上
     phase: notification
-    description: 妊娠届を出すと受け取る。母子健康手帳、妊婦健康診査の受診票などが入っている。
+    description: "妊娠届を出すと受け取る。母子健康手帳、妊婦健康診査の受診票などが入っている。"
     source_url: https://www.city.koto.lg.jp/261201/kodomo/ninshinshussan/ninshin/6875.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: koto.kenshin_ticket
     name: 妊婦健康診査受診票（江東区）
     aliases: [受診票, 補助券]
     phase: notification
-    description: 妊婦健康診査14回分、妊婦超音波検査4回分、妊婦子宮頸がん検診1回分。都外の市区町村の受診票は使えない（転入した人には江東区の受診票が交付される）。令和6年10月1日以降に妊娠届を出した人は、助産所でも受診票を使える。
+    description: "妊婦健康診査14回分（1回目は水色、2回目以降は黄色）、妊婦超音波検査4回分（白色）、妊婦子宮頸がん検診1回分（桃色）。都外の市区町村の受診票は使えない（都外から転入した人は、使っていない受診票を保健相談所などに持っていくと江東区の受診票がもらえる）。令和6年10月1日以降に妊娠届を出した人は、助産所でも受診票を使える。"
     source_url: https://www.city.koto.lg.jp/260501/kodomo/ninshinshussan/ninshin/6876.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: koto.shika_kenshin_ticket
     name: 妊婦歯科健康診査受診票（江東区）
     phase: notification
     description: 「母と子の保健バッグ」に入っている。江東区内の契約歯科医療機関で使う。
     source_url: https://www.city.koto.lg.jp/260501/kodomo/ninshinshussan/ninshin/6878.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: koto.shinseiji_choukaku_ticket
     name: 新生児聴覚検査受診票（江東区）
     phase: birth
     description: 「母と子の保健バッグ」に入っている。東京都内の契約医療機関で使う。都外で受けたときは、子どもの1歳の誕生日の前日までに払い戻しを申請できる。
     source_url: https://www.city.koto.lg.jp/260501/kodomo/ninshinshussan/ninshin/6890.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: koto.shussei_tsuchihyo
     name: 出生通知票（江東区。ハガキ）
     phase: postpartum
     description: 「母と子の保健バッグ」に入っているハガキ。新生児・産婦訪問の申し込みに使う。電子申請（LoGoフォーム）でも出せる。
     source_url: https://www.city.koto.lg.jp/261301/kodomo/ninshinshussan/shussan/6880.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: koto.sanpu_kenshin_ticket
     name: 産婦健康診査受診票（江東区）
     phase: postpartum
-    description: 2回まで、1回あたり5,000円を助成。令和8年4月以降に妊娠届を出した人は、妊娠届のときに受け取る。令和8年3月31日以前に届け出て、9月1日以降に出産予定の人には、7月中旬に発送。
+    description: "2回まで、1回あたり5,000円を助成。令和8年4月以降に妊娠届を出した人は、妊娠届のときに「母と子の保健バッグ」で受け取る。令和8年3月31日以前に届け出て、9月1日以降に出産予定の人には、7月中旬に郵送した。受診票が手元に無い人は、区役所・出張所・保健所・保健相談所の窓口か、オンラインフォームで受け取れる。"
     source_url: https://www.city.koto.lg.jp/260501/kodomo/ninshinshussan/ninshin/97801.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: koto.ikkagetsuji_kenshin_ticket
     name: 1か月児健康診査受診票（江東区）
     phase: postpartum
-    description: 1回、6,000円を助成。配り方は産婦健康診査受診票と同じ。
+    description: "1回、6,000円を助成。配り方は産婦健康診査受診票と同じ。"
     source_url: https://www.city.koto.lg.jp/260501/kodomo/ninshinshussan/ninshin/97801.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: koto.shien_kyufu_annai_1
     name: 出産応援給付金（妊婦のための支援給付1回目）の申請案内（江東区）
     phase: pregnancy
     description: ゆりかご面接のあとに受け取る案内。
     source_url: https://www.city.koto.lg.jp/260501/kodomo/ninshinshussan/ninshin/97552.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
   - id: koto.akachan_homon_annai
     name: 子育て応援給付金（妊婦のための支援給付2回目）の申請案内（江東区）
     phase: postpartum
     description: 新生児・産婦訪問のときに受け取る案内。
     source_url: https://www.city.koto.lg.jp/260501/kodomo/ninshinshussan/ninshin/97552.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
 contacts:
-  # 出典: 「江東区子育てハンドブック2026」（2026年9月発行、https://www.city.koto.lg.jp/281012/kodomo/kosodate/benri/4911.html）は区サイト・ポータルのPDFとも画像のみで文字層が無く、OCRはしないため、
-  # 窓口の情報は区の公式ページ（妊娠届・出生届・戸籍の受付窓口・児童手当・出産育児一時金・保健相談所・子ども家庭支援センター）から転記した。読んだ本文は docs/research/handbook-13108.txt。
+  # 出典: 各窓口の公式ページ（妊娠届・出生届・戸籍の受付窓口・児童手当・出産育児一時金・保健相談所・子ども家庭支援センター）。2026-12-10に確認。
   - id: koto.c_hoken
     name: 江東区保健所 保健予防課 保健係
     topics: 妊娠届・母子健康手帳・母と子の保健バッグ・妊婦健康診査の受診票・妊婦歯科健康診査・新生児聴覚検査・産婦健康診査・1か月児健康診査・里帰り出産などで自費で受けた健診の払い戻し・出産・子育て応援給付金（妊婦のための支援給付）の制度
     phone: "03-3647-5906"
     address: 江東区東陽2-1-1 江東区保健所
     url: https://www.city.koto.lg.jp/261201/kodomo/ninshinshussan/ninshin/6875.html
-    note: 妊娠届は保健所のほか、各保健相談所、区役所区民課、豊洲特別出張所、各出張所でも出せる（区民課・出張所は混雑で待つことがある）。ゆりかご面接はお住まいの地域を担当する保健相談所か豊洲特別出張所で。出産・子育て応援給付金の申請の問い合わせは 0120-501-627
-    source_url: https://www.city.koto.lg.jp/261201/kodomo/ninshinshussan/ninshin/6875.html
-    verified_at: 2026-09-25
+    note: "妊娠届は保健所のほか、各保健相談所、区役所区民課、特別出張所、各出張所でも出せる（区民課・出張所は混雑で待つことがある）。ゆりかご面接はお住まいの地域を担当する保健相談所か豊洲特別出張所で。出産・子育て応援給付金の申請の問い合わせは 0120-501-627。区役所の代表電話は 03-3647-9111"
+    source_url: "https://www.city.koto.lg.jp/261201/kodomo/ninshinshussan/ninshin/6875.html"
+    verified_at: 2026-12-10
   - id: koto.c_hokensodan
     name: 保健相談所（住んでいる地域を担当する所。区内4か所）
     topics: 妊娠届・母子健康手帳・ゆりかご面接（妊婦面接）・妊婦健診や産婦健診・1か月児健診の払い戻し申請・新生児・産婦訪問・乳幼児健診・妊娠高血圧症候群等医療費助成・母子保健の相談
-    hours: 平日 8:30〜17:00（城東・深川南部・城東南部の区ページに記載。深川は記載なし）。ゆりかご面接は月〜金 9:00〜16:30、予約不要
+    hours: "ゆりかご面接は月〜金 9:00〜16:30（祝日・12月29日〜1月3日を除く）、保健相談所は予約不要。窓口の受付時間は各相談所に確認する"
     url: https://www.city.koto.lg.jp/260501/fukushi/hoken/ippan/15.html
-    note: 城東保健相談所 03-3637-6521（大島3-1-3。亀戸・大島・東砂1〜3丁目）／深川保健相談所 03-3641-1181（白河3-4-3-301。清澄・常盤・森下・平野・白河・門前仲町・富岡・木場・東陽・住吉など）／深川南部保健相談所 03-5632-2291（枝川1-8-15-102。塩浜・枝川・豊洲・東雲・有明・辰巳・潮見・青海・海の森）／城東南部保健相談所 03-5606-5001（南砂4-3-10。北砂・東砂4〜8丁目・南砂と新砂の一部・新木場・夢の島・若洲）。担当地域の詳しい町名は区の一覧ページで確認
-    source_url: https://www.city.koto.lg.jp/260501/fukushi/hoken/ippan/15.html
-    verified_at: 2026-09-25
+    note: "城東保健相談所 03-3637-6521（大島3-1-3。亀戸・大島・東砂1〜3丁目）／深川保健相談所 03-3641-1181（担当は清澄・常盤・新大橋・森下・平野・三好・白河・高橋・佐賀・永代・福住・扇橋・古石場・越中島・木場・東陽・住吉・猿江・毛利・新砂1丁目1番など。令和8年12月1日から令和10年3月上旬（予定）まで、改修のため福住2-3-10 ヤマタネ門前仲町ビル3階・5階に移転）／深川南部保健相談所 03-5632-2291（枝川1-8-15-102。塩浜・枝川・豊洲・東雲・有明・辰巳・潮見・青海・海の森）／城東南部保健相談所 03-5606-5001（南砂4-3-10。北砂・東砂4〜8丁目・南砂と新砂の一部・新木場・夢の島・若洲）。担当地域の詳しい町名は区の一覧ページで確認"
+    source_url: "https://www.city.koto.lg.jp/260501/fukushi/hoken/ippan/15.html"
+    verified_at: 2026-12-10
   - id: koto.c_teate
-    name: 江東区役所 こども家庭支援課 給付係（区役所3階14番）
+    name: "江東区役所 こども家庭支援課 給付係（区役所3階14番）"
     topics: 児童手当・子ども医療費助成（マル乳・マル子・マル青医療証）・児童扶養手当・児童育成手当・ひとり親家庭等医療費助成
     phone: "03-3647-4754"
-    hours: 平日 8:30〜17:00。毎週水曜日（祝日・年末年始を除く）は 19:00 まで、原則毎月第2日曜日は 9:00〜16:00 も開く（一部の業務のみ）
     address: 江東区東陽4-11-28 江東区役所3階
     url: https://www.city.koto.lg.jp/281011/2024jidou.html
-    note: 豊洲シビックセンター内 豊洲特別出張所3階7番窓口（03-5859-0165）でも申請できる。郵送とマイナポータルの電子申請も可（区に届いた日が申請日）。児童手当は住民登録の前でも申請できる場合があるので給付係に相談する
-    source_url: https://www.city.koto.lg.jp/281011/2024jidou.html
-    verified_at: 2026-09-25
+    note: "豊洲特別出張所3階7番窓口（豊洲シビックセンター内）でも申請できる。郵送（〒135-8383 江東区東陽4-11-28 江東区役所 こども家庭支援課給付係。区に届いた日が申請日）とマイナポータルの電子申請も可"
+    source_url: "https://www.city.koto.lg.jp/281011/2024jidou.html"
+    verified_at: 2026-12-10
   - id: koto.c_koseki
     name: 江東区役所 区民課 戸籍係（本庁舎2階1番）
     topics: 出生届・戸籍の届出・母子健康手帳への出生届出済証明
     phone: "03-3647-3163"
-    hours: 平日 8:30〜17:00。毎週水曜日（祝日を除く）は 19:00 まで、原則第2日曜日は 9:00〜16:00 も受け付け（他の市区町村への問い合わせが必要な届出は受領扱いで、その日に住民登録や母子健康手帳の証明はできない）
+    hours: "平日 8:30〜17:00。毎週水曜日（祝日を除く）は 19:00 まで、原則第2日曜日は 9:00〜16:00 も受け付け（水曜夜間・日曜に受け付けた届は受領扱いで、その日に住民登録や母子健康手帳の証明はできないことがある）"
     address: 江東区東陽4-11-28 江東区役所2階
     url: https://www.city.koto.lg.jp/060302/kurashi/jumin/koseki/5061.html
-    note: 上記以外の夜間・休日は区役所1階の夜間・休日受付（宿直室）で預かる（豊洲特別出張所では受け付けない）。宿直室では母子健康手帳の証明・出産育児一時金の証明・各手当の申請はできず、審査は開庁後（数日かかる）。豊洲特別出張所戸籍係（豊洲シビックセンター3階1番、03-5859-0069）は日本人の出生届のみで、外国籍の人・海外や自宅で出産した人の出生届は本庁舎へ。郵送での届出もできる
-    source_url: https://www.city.koto.lg.jp/060302/kurashi/jumin/koseki/5061.html
-    verified_at: 2026-09-25
+    note: "上記以外の夜間・休日は区役所1階の夜間・休日受付（宿直室）で預かる（豊洲特別出張所では受け付けない）。宿直室では母子健康手帳の証明・出産育児一時金の証明・各手当の申請はできず、母子健康手帳を持っていないときは、後日本庁舎2階1番窓口に持っていく。豊洲特別出張所戸籍係（豊洲シビックセンター3階1番、03-5859-0069）は日本人の出生届のみで、外国籍の人・海外や自宅で出産した人の出生届は本庁舎へ。郵送での届出もできる。出生届は生まれた日から14日以内"
+    source_url: "https://www.city.koto.lg.jp/060302/kurashi/jumin/koseki/5061.html"
+    verified_at: 2026-12-10
   - id: koto.c_kokuho
     name: 江東区役所 医療保険課 保険給付係（区役所2階6番）
     topics: 出産育児一時金（江東区の国民健康保険の人。直接支払制度を使わない場合・差額がある場合・受取代理制度の申請）
     phone: "03-3647-3168"
-    hours: 平日 8:30〜17:00。水曜延長窓口（19:00 まで）と日曜窓口（原則第2日曜 9:00〜16:00）も実施（一部の業務のみ）
     address: 江東区東陽4-11-28 江東区役所2階
     url: https://www.city.koto.lg.jp/250104/fukushi/kokumin/kyufu/5170.html
-    note: 産前産後期間の国民健康保険料の免除と、子どもが生まれたときの国保加入は資格賦課係（区役所2階7番、03-3647-3167）。出産育児一時金の申請は出張所・豊洲特別出張所ではできない
-    source_url: https://www.city.koto.lg.jp/250104/fukushi/kokumin/kyufu/5170.html
-    verified_at: 2026-09-25
+    note: "直接支払制度の手続きは出産する医療機関で行う。区役所の窓口は保険給付係。出張所・豊洲特別出張所では申請できない。産前産後期間の国民健康保険料の免除と、子どもが生まれたときの国保加入は資格賦課係（区役所2階7番、03-3647-3167）"
+    source_url: "https://www.city.koto.lg.jp/250104/fukushi/kokumin/kyufu/5170.html"
+    verified_at: 2026-12-10
   - id: koto.c_kodomo_sodan
     name: 子ども家庭支援センター（区内8か所。子育て相談）
-    topics: 子育ての悩みや不安・子どもの育ちの心配・リフレッシュひととき保育・子育てひろば
+    topics: "子育ての悩みや不安・子どもの育ちの心配"
     hours: 子育て相談は月〜土（有明・住吉は毎日）。面接 9:00〜17:30、電話 9:00〜18:00
     url: https://www.city.koto.lg.jp/282011/kodomo/kosodate/service/5874.html
-    note: 相談専用電話は、深川北 03-5600-8708／豊洲 03-3536-7682／有明 03-5962-4118／住吉 03-5600-3882／東陽 03-5665-4017／亀戸 03-3683-1103／大島 03-5836-1625／南砂 03-5617-7772。夜間の子どもの健康相談は東京都の「子供の健康相談室」#8000（03-5285-8898。月〜金 18:00〜23:00、土日休日 9:00〜23:00）
-    source_url: https://www.city.koto.lg.jp/282011/kodomo/kosodate/service/5874.html
-    verified_at: 2026-09-25
+    note: "相談専用電話は、深川北 03-5600-8708／豊洲 03-3536-7682／有明 03-5962-4118／住吉 03-5600-3882／東陽 03-5665-4017／亀戸 03-3683-1103／大島 03-5836-1625／南砂 03-5617-7772。代表の電話は 深川北 03-5600-8701／豊洲 03-3536-7681／有明 03-5962-4113／住吉 03-5600-3881／東陽 03-3699-4871／亀戸 03-3683-1101／大島 03-5836-1621／南砂 03-5617-8106"
+    source_url: "https://www.city.koto.lg.jp/282011/kodomo/kosodate/service/5874.html"
+    verified_at: 2026-12-10
 
 steps:
   - id: koto.s03
@@ -143,7 +139,7 @@ steps:
     phase: notification
     sort_order: 30
     title: 妊娠届を出し、「母と子の保健バッグ」を受け取る
-    detail: 届出先は、各保健相談所、江東区保健所保健予防課、区役所区民課・特別出張所・各出張所。持ち物は、個人番号（マイナンバー）が確認できる書類と本人確認ができる書類。代理人のときは、妊婦の個人番号確認書類、代理人の本人確認書類、委任状。マイナポータルでも妊娠届を出せる。問い合わせは保健予防課保健係 03-3647-5906。保健相談所で届け出ると、母子健康手帳の交付と併せて、その場でゆりかご面接を受けられる。区役所区民課・出張所は混雑のため待つことがある（区の妊娠届ページ）。
+    detail: "届出先は、各保健相談所、江東区保健所保健予防課、区役所区民課・特別出張所・各出張所。持ち物は、個人番号（マイナンバー）が確認できる書類と本人確認ができる書類。代理人のときは、妊婦の個人番号確認書類、代理人の本人確認書類、委任状。マイナポータルでも妊娠届を出せるが、そのあと母子健康手帳などを受け取りに、住んでいる地域の保健相談所へ本人確認書類を持って行く。問い合わせは保健予防課保健係 03-3647-5906。保健相談所と豊洲特別出張所では、母子健康手帳の交付のときに、その場でゆりかご面接を受けられる。区役所区民課・出張所は混雑のため待つことがある。"
     trigger_document_id: jp.heartbeat_confirmed
     produces_document_id: koto.hoken_bag
     channel: 窓口（保健相談所・保健所・区民課・出張所）または オンライン（マイナポータル）
@@ -153,14 +149,21 @@ steps:
     apply_from_offset_days: 0
     apply_from_note: "心拍を確認した日から（医療機関で妊娠が確認されたら、なるべく早く）"
     contact_id: koto.c_hoken
+    apply_guide:
+      submit_to: 住んでいる地域の保健相談所、保健所（保健予防課）、区役所区民課・特別出張所・各出張所の窓口。マイナポータルでも届け出られる
+      documents:
+        - {name: 妊婦のマイナンバー（個人番号）がわかる書類, from: self}
+        - {name: 本人確認書類, from: self, note: 代理人が届けるときは、代理人の本人確認書類と委任状も}
+      form: {from: none}
+      how_to: マイナポータルで届け出た場合も、母子健康手帳・受診票などを受け取りに、住んでいる地域の保健相談所へ本人確認書類を持って行く。保健相談所と豊洲特別出張所では、その場でゆりかご面接も受けられる。
     source_url: https://www.city.koto.lg.jp/261201/kodomo/ninshinshussan/ninshin/6875.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: koto.s03b
     phase: pregnancy
     sort_order: 35
     title: 「ゆりかご面接」（妊婦面接）を受ける
-    detail: 保健師などの専門職との面接。対象は江東区に住む妊婦本人。場所は、住んでいる地域を担当する保健相談所か、豊洲特別出張所。月〜金の9時〜16時30分で、保健相談所は予約不要（豊洲特別出張所は予約優先）。江東区に住民票がある人は、その場で「こども商品券1万円分」を受け取れる。面接のあと、出産応援給付金（支援給付1回目）の申請案内を受け取る。妊娠届を保健相談所以外で出した人は、妊娠届の控えと母子健康手帳を持っていく。問い合わせは保健予防課保健係 03-3647-5906。
+    detail: "保健師などの専門職との面接。対象は江東区に住む妊婦本人（本人が来ること）。場所は、住んでいる地域を担当する保健相談所か、豊洲特別出張所。月〜金の9時〜16時30分（祝日・12月29日〜1月3日を除く）で、保健相談所は予約不要。豊洲特別出張所は時間が違い、予約が必要なことがあるので先に確認する。江東区に住民登録がある人は、その場で「こども商品券1万円分」を受け取れる（内容は変わることがある）。面接のあと、出産応援給付金（支援給付1回目）の案内を受け取る。妊娠届を保健相談所・豊洲特別出張所以外で出した人は、妊娠届の控えと母子健康手帳を持っていく。転入した人は母子健康手帳を持っていく。問い合わせは保健予防課保健係 03-3647-5906。"
     trigger_document_id: koto.hoken_bag
     produces_document_id: koto.shien_kyufu_annai_1
     channel: 保健相談所 または 豊洲特別出張所
@@ -172,26 +175,36 @@ steps:
     apply_from_offset_days: 0
     apply_from_note: "母子健康手帳を受け取ってから（妊娠中）"
     contact_id: koto.c_hokensodan
+    apply_guide:
+      submit_to: 住んでいる地域の保健相談所（予約不要）か、豊洲特別出張所
+      documents:
+        - {name: 妊娠届の控えと母子健康手帳, from: self, note: 妊娠届を保健相談所・豊洲特別出張所以外で出した人、転入した人}
+      form: {from: none}
+      how_to: 月〜金 9:00〜16:30。面接のあと、その場でこども商品券1万円分を受け取り（江東区に住民登録がある人）、支援給付（1回目）の案内ももらう。豊洲特別出張所は先に予約の要否を確認する。
     source_url: https://www.city.koto.lg.jp/260501/kodomo/ninshinshussan/ninshin/97550.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: koto.s05
     overrides_step_id: jp.s05
     phase: pregnancy
     sort_order: 50
     title: 出産応援給付金（妊婦のための支援給付1回目・5万円）を申請する
-    detail: ゆりかご面接のあとに受け取る案内に沿って申請する。現金（口座振込）かギフトカードを選ぶ。対象は、医療機関で胎児の心拍を確認し、申請のときに江東区に住民登録がある人。妊娠届のあとに流産・死産・人工妊娠中絶などをした人も、同じ流れで申請できる。問い合わせ 0120-501-627。
+    detail: "ゆりかご面接のあとに受け取る案内に沿って申請する。現金（口座振込。振込先は妊婦本人名義の口座のみ）かギフトカードを選ぶ。対象は、医療機関で胎児の心拍を確認し、申請のときに江東区に住民登録がある人。妊娠届のあとに流産・死産・人工妊娠中絶などをした人も、同じ流れで申請できる。振り込みは申請を受け付けてから2か月ほど。ギフトカードは、東京都のポイント交換サイトでの交換が一時停止されている（2026年12月7日時点の区の案内）。問い合わせ 0120-501-627。"
     trigger_document_id: koto.shien_kyufu_annai_1
     channel: 面接のあとの案内に沿って申請
     deadline_base: confirmation_date
     deadline_offset_days: 730
-    deadline_note: 医療機関で胎児の心拍が確認された日から2年間
+    deadline_note: "医療機関で胎児の心拍が確認された日から2年間"
     apply_from_base: confirmation_date
     apply_from_offset_days: 0
     apply_from_note: "心拍を確認した日から（区の面接・面談のあと）"
     contact_id: koto.c_hoken
+    apply_guide:
+      submit_to: ゆりかご面接のあとに受け取る案内に書かれた方法で申請
+      form: {from: none, note: 申請方法は面接のときに案内される}
+      how_to: 現金（妊婦本人名義の口座に振込）かギフトカードを選ぶ。問い合わせは 0120-501-627。
     source_url: https://www.city.koto.lg.jp/260501/kodomo/ninshinshussan/ninshin/97552.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: koto.s05c
     phase: pregnancy
@@ -205,8 +218,14 @@ steps:
     apply_from_offset_days: 0
     apply_from_note: "母子健康手帳を受け取ってから（妊娠中）"
     contact_id: koto.c_hoken
+    apply_guide:
+      submit_to: 江東区内の契約歯科医療機関
+      documents:
+        - {name: 妊婦歯科健康診査受診票, from: ward, note: 母と子の保健バッグに入っている}
+      form: {from: none}
+      how_to: 区の「妊婦歯科健康診査実施医療機関名簿」で歯科医院を選ぶ。回数や費用は区のページに書かれていないので、保健予防課保健係（03-3647-5906）に聞く。
     source_url: https://www.city.koto.lg.jp/260501/kodomo/ninshinshussan/ninshin/6878.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: koto.s06d
     phase: pregnancy
@@ -221,14 +240,24 @@ steps:
     apply_from_offset_days: -182
     apply_from_note: "出産予定日の6か月前から"
     contact_id: koto.c_kokuho
+    apply_guide:
+      eligibility: [insurance_national]
+      submit_to: 区役所2階7番窓口 医療保険課 資格賦課係（出張所・豊洲特別出張所では受け付けない）
+      by_mail: true
+      documents:
+        - {name: 母子健康手帳か妊娠届出書（出産予定日がわかるもの）, from: ward, note: 双子以上は、子ども全員分の母子健康手帳}
+        - {name: マイナンバーと本人確認書類（マイナンバーカード・運転免許証など）, from: self}
+        - {name: 出生証明書など親子関係がわかる書類, from: hospital, note: 出産後に届け出るとき。江東区の母子健康手帳1ページ目の出生届出済証明でもよい}
+      form: {from: download, note: 郵送の申請書は区のページからダウンロードできる}
+      how_to: 出産予定日の6か月前から届け出できる。出産後でもよい。マイナポータルでも届け出られる（マイナンバーカードが必要）。問い合わせは 03-3647-3167。
     source_url: https://www.city.koto.lg.jp/250102/kokuhosanzensango.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: koto.s08c
     phase: birth
     sort_order: 71
     title: 新生児聴覚検査を受ける
-    detail: 江東区に住民登録のある、生後50日までの赤ちゃんが対象。検査1回につき3,000円を上限に助成。「母と子の保健バッグ」に入っている受診票を、東京都内の契約医療機関に出して受ける。里帰り出産などで都外で受けたときは、使わなかった受診票・領収書と明細書・母子健康手帳などをそろえて、払い戻しを申請する（子どもの1歳の誕生日の前日まで）。
+    detail: "江東区に住民登録のある、生後50日までの赤ちゃんが対象。検査1回につき3,000円を上限に助成。「母と子の保健バッグ」に入っている受診票を、東京都内の契約医療機関に出して受ける。里帰り出産などで都外で受けたときは、全額を支払ったあとで払い戻しを申請する（使わなかった受診票・領収書の原本・母子健康手帳・印鑑・口座がわかるものなど。出産後から子どもの1歳の誕生日の前日まで）。"
     trigger_document_id: koto.shinseiji_choukaku_ticket
     channel: 医療機関
     deadline_note: 生後50日まで（生後50日に達する日以降の検査は対象外）
@@ -236,14 +265,21 @@ steps:
     apply_from_offset_days: 0
     apply_from_note: "生まれた日から（原則は出産で入院しているあいだ）"
     contact_id: koto.c_hoken
+    apply_guide:
+      submit_to: 東京都内の契約医療機関（受診票を出す）。都外で受けた分の払い戻しは保健相談所か保健所の窓口
+      documents:
+        - {name: 新生児聴覚検査受診票, from: ward, note: 母と子の保健バッグに入っている}
+        - {name: 領収書の原本・母子健康手帳・印鑑・口座がわかるもの, from: self, note: 都外で受けて払い戻しを申請するとき}
+      form: {from: none}
+      how_to: 生後50日までに受ける。都外で受けたときは、出産後から子どもの1歳の誕生日の前日までに払い戻しを申請する。
     source_url: https://www.city.koto.lg.jp/260501/kodomo/ninshinshussan/ninshin/6890.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: koto.s07c
     phase: postpartum
     sort_order: 75
     title: 出生通知票を出し、新生児・産婦訪問を受ける
-    detail: 助産師か保健師が家に来る。対象は、生後4か月の前日までの赤ちゃんがいるすべての家庭。申し込みは、電子申請（LoGoフォーム）か、「母と子の保健バッグ」に入っているハガキ（出生通知票）で。子育て応援給付金（支援給付2回目）の申請案内は、この訪問のときに受け取る。
+    detail: "助産師か保健師が家に来る。対象は、生後4か月の前日までの赤ちゃんがいるすべての家庭。申し込みは、住んでいる地域の保健相談所あての電子申請（LoGoフォーム。地域ごとにフォームが分かれている）か、「母と子の保健バッグ」に入っているハガキ（出生通知票）で、なるべく早く出す。申し込みから訪問までに待つことがある。子育て応援給付金（支援給付2回目）の申請案内は、この訪問のときに受け取る。"
     trigger_document_id: koto.shussei_tsuchihyo
     produces_document_id: koto.akachan_homon_annai
     channel: オンライン（LoGoフォーム）または ハガキ → 自宅に訪問
@@ -253,15 +289,22 @@ steps:
     apply_from_offset_days: 0
     apply_from_note: "出産した日から（なるべく早く）"
     contact_id: koto.c_hokensodan
+    apply_guide:
+      submit_to: 住んでいる地域の保健相談所（LoGoフォームかハガキ）
+      by_mail: true
+      documents:
+        - {name: 出生通知票（ハガキ）, from: ward, note: 母と子の保健バッグに入っている}
+      form: {from: online, note: 電子申請は地域ごとのLoGoフォーム。城東 https://logoform.jp/form/Pwvm/956206 ／深川 https://logoform.jp/form/Pwvm/955807 ／深川南部 https://logoform.jp/form/Pwvm/961931 ／城東南部 https://logoform.jp/form/Pwvm/961969}
+      how_to: 生後4か月の前日までに、なるべく早く出す。担当の保健相談所は区の「保健相談所担当地域一覧」で確認する。
     source_url: https://www.city.koto.lg.jp/261301/kodomo/ninshinshussan/shussan/6880.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: koto.s08
     overrides_step_id: jp.s08
     phase: postpartum
     sort_order: 80
     title: 子育て応援給付金（妊婦のための支援給付2回目・子ども1人につき5万円）を申請する
-    detail: 令和7年4月1日以降に出産した人が対象。新生児・産婦訪問のときに受け取る案内に沿って申請する。現金（口座振込）かギフトカードを選ぶ。問い合わせ 0120-501-627。
+    detail: "令和7年4月1日以降に出産した人が対象。新生児・産婦訪問のときに受け取る案内に沿って申請する。現金（口座振込。振込先は産婦本人名義の口座のみ）かギフトカードを選ぶ。振り込みは申請を受け付けてから2か月ほど。ギフトカードは、東京都のポイント交換サイトでの交換が一時停止されている（2026年12月7日時点の区の案内）。問い合わせ 0120-501-627。"
     trigger_document_id: koto.akachan_homon_annai
     channel: 訪問のときの案内に沿って申請
     deadline_base: due_date
@@ -271,14 +314,18 @@ steps:
     apply_from_offset_days: -56
     apply_from_note: "出産予定日の8週間前から（それより前に出産した場合はその日から）"
     contact_id: koto.c_hoken
+    apply_guide:
+      submit_to: 新生児・産婦訪問のときに受け取る案内に書かれた方法で申請
+      form: {from: none, note: 申請方法は訪問のときに案内される}
+      how_to: 子ども1人につき5万円。現金（産婦本人名義の口座に振込）かギフトカードを選ぶ。問い合わせは 0120-501-627。
     source_url: https://www.city.koto.lg.jp/260501/kodomo/ninshinshussan/ninshin/97552.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: koto.s08b
     phase: postpartum
     sort_order: 82
     title: 産婦健康診査を受ける（産後2週間ごろと1か月ごろの2回まで）
-    detail: 1回あたり5,000円を、産婦1人につき2回まで助成。流産・死産をした人も対象。令和8年10月1日から、都内の契約医療機関（助産所も可）に受診票を出して受けられる。受診票を使わずに自費で受けた分（令和8年4月1日以降に出産した人）は、保健所か保健相談所の窓口、または郵送で払い戻しを申請できる（出産後〜子どもの1歳の誕生日の前日まで）。
+    detail: "1回あたり5,000円を、産婦1人につき2回まで助成。流産・死産をした人も対象。令和8年10月1日から、都内の契約医療機関（助産所も可）に受診票を出して受けられる。令和8年4月〜9月の受診分など、受診票を使わずに自費で受けた分は、保健所か保健相談所の窓口、または郵送で払い戻しを申請できる（出産後〜子どもの1歳の誕生日の前日まで）。"
     trigger_document_id: koto.sanpu_kenshin_ticket
     channel: 医療機関・助産所
     deadline_note: 産後2か月以内（産後2週間ごろに1回、産後1か月ごろに1回）
@@ -286,14 +333,24 @@ steps:
     apply_from_offset_days: 0
     apply_from_note: "出産した日から（1回目は産後2週間ごろ）"
     contact_id: koto.c_hokensodan
+    apply_guide:
+      submit_to: 令和8年10月以降は都内の契約医療機関・助産所に受診票を出す。自費で受けた分の払い戻しは、保健所か保健相談所の窓口、または郵送
+      by_mail: true
+      documents:
+        - {name: 産婦健康診査受診票, from: ward, note: 母と子の保健バッグに入っている}
+        - {name: 母子健康手帳, from: ward}
+        - {name: 領収書・明細書の原本, from: hospital, note: 検査ごと}
+        - {name: 印鑑（スタンプ式は不可）と口座がわかるもの, from: self, note: 窓口で申請するとき}
+      form: {from: download, note: 郵送のときは、助成申請書と支払請求書（押印が必要）を区のページからダウンロードする。返信用の切手つき封筒も同封する}
+      how_to: 出産後から子どもの1歳の誕生日の前日までに、1回だけ申請できる。郵送先は 〒135-0016 江東区東陽2-1-1 江東区保健所保健予防課保健係。
     source_url: https://www.city.koto.lg.jp/260501/kodomo/ninshinshussan/ninshin/97801.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: koto.s08d
     phase: postpartum
     sort_order: 83
     title: 1か月児健康診査を受ける
-    detail: 赤ちゃん1人につき1回、6,000円を助成。令和8年10月1日から、都内の契約医療機関に受診票を出して受けられる。受診票を使わずに自費で受けた分（令和8年4月1日以降に生まれた子）は、あとから払い戻しを申請できる（子どもの1歳の誕生日の前日まで）。
+    detail: "赤ちゃん1人につき1回、6,000円を助成。令和8年10月1日から、都内の契約医療機関に受診票を出して受けられる（助産所で受けた1か月児健診は払い戻しの対象外）。令和8年4月〜9月の受診分など、受診票を使わずに自費で受けた分は、あとから払い戻しを申請できる（子どもの1歳の誕生日の前日まで）。"
     trigger_document_id: koto.ikkagetsuji_kenshin_ticket
     channel: 医療機関
     deadline_base: birth_date
@@ -303,16 +360,26 @@ steps:
     apply_from_offset_days: 28
     apply_from_note: "生後28日から"
     contact_id: koto.c_hokensodan
+    apply_guide:
+      submit_to: 令和8年10月以降は都内の契約医療機関に受診票を出す。自費で受けた分の払い戻しは、保健所か保健相談所の窓口、または郵送
+      by_mail: true
+      documents:
+        - {name: 1か月児健康診査受診票, from: ward, note: 母と子の保健バッグに入っている}
+        - {name: 母子健康手帳, from: ward}
+        - {name: 領収書・明細書の原本, from: hospital}
+        - {name: 印鑑（スタンプ式は不可）と口座がわかるもの, from: self, note: 窓口で申請するとき}
+      form: {from: download, note: 郵送のときは、助成申請書と支払請求書（押印が必要）を区のページからダウンロードする}
+      how_to: 出産後から子どもの1歳の誕生日の前日までに、1回だけ申請できる。助産所で受けた分は対象外。
     source_url: https://www.city.koto.lg.jp/260501/kodomo/ninshinshussan/ninshin/97801.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: koto.s08e
     phase: postpartum
     sort_order: 84
-    title: （里帰り出産などで受診票を使えなかった人）妊婦健康診査の費用の払い戻しを申請する
-    detail: 受診した日に江東区に住民登録があった人が対象。上限額（令和6年度の額）は、妊婦健診1回目10,980円、2〜14回目5,140円、超音波検査5,300円、子宮頸がん検診3,400円。助産所で受けた分は、2〜14回目の健診だけが対象。保健相談所か保健所で申請する。使わなかった受診票、領収書の原本、母子健康手帳、印鑑、預金通帳などが必要。申請は1回限り。
+    title: "（里帰り出産などで受診票を使えなかった人）健診費用の払い戻しを申請する"
+    detail: "受診した日に江東区に住民登録があった人が対象。使えなかった受診票で受けた健診の費用が、上限までの範囲で払い戻される。上限は受診した年度で違い、妊婦健診1回目は令和8年度 11,670円（令和7年度 11,280円、令和6年度 10,980円）、2〜14回目は令和8年度 5,460円（令和7年度 5,280円、令和6年度 5,140円）。妊婦超音波検査5,300円、妊婦子宮頸がん検診3,400円、産婦健康診査5,000円（2回まで）、新生児聴覚検査3,000円、1か月児健康診査6,000円。助産所で受けた分は、妊婦健診1回目・超音波検査・子宮頸がん検診・新生児聴覚検査・1か月児健診が対象外。保健相談所か保健所の窓口で申請する。使わなかった受診票、領収書の原本、母子健康手帳、印鑑（スタンプ式は不可）、口座がわかるものなどが必要。申請は1回限り。"
     trigger_document_id: koto.kenshin_ticket
-    channel: 窓口（保健相談所・保健所）
+    channel: "窓口（保健相談所・保健所）"
     action_url: https://www.city.koto.lg.jp/260501/kodomo/ninshinshussan/ninshin/24990.html
     deadline_base: birth_date
     deadline_offset_days: 364
@@ -322,15 +389,26 @@ steps:
     apply_from_note: "出産した日から"
     contact_id: koto.c_hokensodan
     requires: satogaeri
+    apply_guide:
+      eligibility: [satogaeri]
+      submit_to: 保健相談所か保健所の窓口（区のページに郵送・電子申請の案内はない）
+      documents:
+        - {name: 使わなかった受診票, from: ward, note: 捨てずに持っていく}
+        - {name: 領収書の原本, from: hospital, note: 返してもらえる}
+        - {name: 母子健康手帳, from: ward, note: 健診日が書いてあるもの}
+        - {name: 印鑑（スタンプ式は不可）, from: self}
+        - {name: 口座がわかるもの（通帳など）, from: self}
+      form: {from: window}
+      how_to: 出産後から子どもの1歳の誕生日の前日までに、1回だけ申請する。受診票の種類ごとにまとめて出す。
     source_url: https://www.city.koto.lg.jp/260501/kodomo/ninshinshussan/ninshin/24990.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
 subsidies:
   - id: koto.shien_kyufu_1
     name: 出産応援給付金（妊婦のための支援給付1回目・江東区）
     kind: cash_later
     amount_yen: 50000
-    amount_note: 妊婦1人あたり5万円。現金（口座振込）またはギフトカードを選ぶ。
+    amount_note: "妊婦1人あたり5万円。現金（妊婦本人名義の口座に振込）またはギフトカードを選ぶ。"
     conditions: 令和7年4月1日時点で妊娠中、またはそれ以降に妊娠し、医療機関で胎児の心拍を確認した人。申請のときに江東区に住民登録があること。妊娠届のあとに流産・死産・人工妊娠中絶などをした人も対象。
     apply_via: ゆりかご面接のあとに受け取る案内に沿って申請。問い合わせ 0120-501-627
     deadline_base: confirmation_date
@@ -338,14 +416,18 @@ subsidies:
     apply_from_base: confirmation_date
     apply_from_offset_days: 0
     apply_from_note: "心拍を確認した日から（区の面接・面談のあと）"
+    apply_guide:
+      submit_to: ゆりかご面接のあとに受け取る案内に書かれた方法で申請
+      form: {from: none}
+      how_to: 現金（妊婦本人名義の口座に振込）かギフトカードを選ぶ。問い合わせは 0120-501-627。
     source_url: https://www.city.koto.lg.jp/260501/kodomo/ninshinshussan/ninshin/97552.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: koto.shien_kyufu_2
     name: 子育て応援給付金（妊婦のための支援給付2回目・江東区）
     kind: cash_later
     amount_formula: "50000 * children"
-    amount_note: 子ども1人につき5万円。現金（口座振込）またはギフトカードを選ぶ。
+    amount_note: "子ども1人につき5万円。現金（産婦本人名義の口座に振込）またはギフトカードを選ぶ。"
     conditions: 令和7年4月1日以降に出産した人。
     apply_via: 新生児・産婦訪問のときに受け取る案内に沿って申請。問い合わせ 0120-501-627
     deadline_base: due_date
@@ -353,15 +435,28 @@ subsidies:
     apply_from_base: due_date
     apply_from_offset_days: -56
     apply_from_note: "出産予定日の8週間前から（それより前に出産した場合はその日から）"
+    apply_guide:
+      submit_to: 新生児・産婦訪問のときに受け取る案内に書かれた方法で申請
+      form: {from: none}
+      how_to: 子ども1人につき5万円。問い合わせは 0120-501-627。
     source_url: https://www.city.koto.lg.jp/260501/kodomo/ninshinshussan/ninshin/97552.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
 
   - id: koto.kouketsuatsu
     name: 妊娠高血圧症候群等医療費助成（江東区で申請）
     kind: conditional
     amount_note: 医療保険を使って入院治療したときの自己負担額を助成。入院中の食事代（入院時食事療養費の標準負担額）は自己負担。
     conditions: 妊娠高血圧症候群とその関連疾患・糖尿病・貧血・産科出血・心疾患で入院治療が必要な人。前年分の所得税額が30,000円以下の世帯の人、またはそれ以外で入院期間が26日以上の人。
-    apply_via: 住んでいる地区を担当する保健相談所に申請。手続きが遅れると助成を受けられないことがある（くわしい期限は区のページに記載なし）。
+    apply_via: "住んでいる地区を担当する保健相談所に申請。手続きが遅れると助成を受けられないことがある（日数の期限は区のページに記載なし）。"
     apply_from_note: "入院治療を受けたあと（区のページで手続きを確認）"
+    apply_guide:
+      submit_to: 住んでいる地区を担当する保健相談所
+      documents:
+        - {name: 診断書, from: hospital, note: 申請日の前3か月以内に出したもの}
+        - {name: 世帯調書, from: ward, note: 保健相談所にある}
+        - {name: 所得税額の証明, from: ward}
+        - {name: 健康保険証（なければ資格確認書など）, from: insurer}
+      form: {from: window, note: 医療費助成の申請書。保健相談所にある}
+      how_to: 手続きが遅れると助成を受けられないことがある。問い合わせは 03-3647-5906。
     source_url: https://www.city.koto.lg.jp/260501/kodomo/ninshinshussan/ninshin/6886.html
-    verified_at: 2026-09-20
+    verified_at: 2026-12-10
