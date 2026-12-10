@@ -13,7 +13,9 @@
   "durable_objects": { "bindings": [{ "name": "NEXT_CACHE_DO_QUEUE", "class_name": "DOQueueHandler" }] },
   "migrations": [{ "tag": "v1", "new_sqlite_classes": ["DOQueueHandler"] }],
   // 定期の処理（UTC。cloudflare/worker.mjs が /api/cron/* を呼ぶ）
-  "triggers": { "crons": ["0 23 * * 0", "0 0 * * 1", "0 1 1 * *"] },
+  // 切り替えるまでは空にする（Vercel の vercel.json の crons と二重に動いて、通知メールが2通届くのを防ぐ）。
+  // 切り替える日に ["0 23 * * 0", "0 0 * * 1", "0 1 1 * *"] に戻し、vercel.json の crons を消す。
+  "triggers": { "crons": [] },
   "observability": { "enabled": true },
   // 秘密でない値だけ。秘密の値はダッシュボードで入れ、deploy で消えないようにする
   "vars": { "NEXT_PUBLIC_SITE_URL": "https://www.tsugiraku.jp" },
