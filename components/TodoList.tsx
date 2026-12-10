@@ -423,15 +423,15 @@ export function TodoList() {
           <dl className="grid grid-cols-3 rounded-2xl bg-slate-50 py-3 text-center">
             <div>
               <dt className="text-sm text-slate-500">{t("いま")}</dt>
-              <dd className="text-xl font-bold text-ink">{state.birth_date ? t("産後") : t("{week}週", { week: result.gestational_week })}</dd>
+              <dd className={`${lang === "ja" ? "text-xl" : "text-lg leading-tight"} font-bold text-ink`}>{state.birth_date ? t("産後") : t("{week}週", { week: result.gestational_week })}</dd>
             </div>
             <div className="border-x border-slate-200">
               <dt className="text-sm text-slate-500">{t("のこり")}</dt>
-              <dd className="text-xl font-bold text-ink">{t("{n}件", { n: journey.totalRemaining })}</dd>
+              <dd className={`${lang === "ja" ? "text-xl" : "text-lg leading-tight"} font-bold text-ink`}>{t("{n}件", { n: journey.totalRemaining })}</dd>
             </div>
             <div>
               <dt className="text-sm text-slate-500">{t("済み")}</dt>
-              <dd className="text-xl font-bold text-emerald-700">{t("{n}件", { n: journey.totalDone })}</dd>
+              <dd className={`${lang === "ja" ? "text-xl" : "text-lg leading-tight"} font-bold text-emerald-700`}>{t("{n}件", { n: journey.totalDone })}</dd>
             </div>
           </dl>
         ) : (
