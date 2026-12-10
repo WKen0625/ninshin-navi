@@ -3,7 +3,8 @@ import { listArticles } from "@/lib/articles";
 import { articleOf, columnsOf, LANGS } from "@/lib/i18n";
 import { localizeHref } from "@/lib/lang-href";
 import { latestVerified } from "@/lib/public-model";
-import { getPublicModel } from "@/lib/rules";
+import { getPublicModel, getYokohamaModel } from "@/lib/rules";
+import { YOKOHAMA_WARDS } from "@/lib/wards";
 import { absUrl } from "@/lib/site";
 
 // サイトマップ（/sitemap.xml）。検索エンジンに読んでほしいページだけを並べる。
@@ -15,6 +16,7 @@ const toDate = (d: string | null | undefined) => (d ? new Date(`${d}T00:00:00+09
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const m = await getPublicModel();
+  const ym = await getYokohamaModel();
   const wardPages = [...m.wardSteps.values()].flat();
   const latestData = latestVerified([...wardPages, ...m.sharedSteps].map((p) => p.step));
 
@@ -41,6 +43,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...m.compare.flatMap((c) => everyLang(`/tokyo/compare/${c.topic.slug}`, { lastModified: toDate(latestVerified(c.items.map((p) => p.step))), changeFrequency: "monthly", priority: 0.8 }, 0.4)),
     ...wardPages.flatMap((p) => everyLang(p.url, { lastModified: toDate(p.step.verified_at), changeFrequency: "monthly", priority: 0.7 }, 0.4)),
     ...m.sharedSteps.flatMap((p) => everyLang(p.url, { lastModified: toDate(p.step.verified_at), changeFrequency: "monthly", priority: 0.6 }, 0.3)),
+    // 横浜市の公開ページ（入口・18区・手続き1件）
+    ...everyLang("/yokohama", { lastModified: toDate(latestVerified(ym.chainOf("14100").map((p) => p.step))), changeFrequency: "weekly", priority: 0.9 }, 0.5),
+    ...YOKOHAMA_WARDS.flatMap((w) => everyLang(`/yokohama/${w.slug}`, { lastModified: toDate(latestVerified(ym.chainOf("14100").map((p) => p.step))), changeFrequency: "weekly", priority: 0.9 }, 0.5)),
+    ...[...ym.byUrl.values()].flatMap((p) => everyLang(p.url, { lastModified: toDate(p.step.verified_at), changeFrequency: "monthly", priority: 0.7 }, 0.4)),
     // コラム
     ...LANGS.filter((l) => listArticles(l).length > 0).map((l) => ({ url: absUrl(columnsOf(l)), lastModified: toDate(latestArticle), changeFrequency: "weekly" as const, priority: 0.6, alternates: { languages: Object.fromEntries(LANGS.map((x) => [x, absUrl(columnsOf(x))])) } })),
     ...articles.map(({ a, lang }) => ({

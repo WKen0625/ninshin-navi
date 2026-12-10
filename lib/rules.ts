@@ -8,7 +8,7 @@ import { createClient } from "@supabase/supabase-js";
 import { regionChain, type Contact, type DocumentDef, type Region, type Step } from "./next-actions";
 import type { BookingStat, Facility } from "./facilities";
 import { latestCost, type MoneyFacility, type Subsidy } from "./money";
-import { buildPublicModel, type AllData, type PublicModel } from "./public-model";
+import { buildPublicModel, buildYokohamaModel, type AllData, type PublicModel } from "./public-model";
 import { loadSeedData } from "./seed/load";
 import { localizeAll } from "./data-i18n";
 import type { Lang } from "./i18n";
@@ -222,7 +222,7 @@ function allFromYaml(): AllData {
   return {
     ...rules,
     subsidies: data.subsidies.map(subsidyFromSeed),
-    facilities: data.facilities.map((f) => ({ id: f.id, region_code: f.region_code, name: f.name, has_epidural: f.has_epidural ?? null })),
+    facilities: data.facilities.map((f) => ({ id: f.id, region_code: f.region_code, name: f.name, has_epidural: f.has_epidural ?? null, address: f.address ?? null })),
   };
 }
 
@@ -234,7 +234,7 @@ async function allFromSupabase(): Promise<AllData> {
     db.from("steps").select(STEP_COLUMNS),
     db.from("contacts").select(CONTACT_COLUMNS),
     db.from("subsidies").select(SUBSIDY_COLUMNS),
-    db.from("facilities").select("id, region_code, name, has_epidural"),
+    db.from("facilities").select("id, region_code, name, has_epidural, address"),
   ]);
   for (const x of [r, d, s, c, sb, f]) if (x.error) throw x.error;
   return {
@@ -258,4 +258,14 @@ export async function getPublicModel(lang: Lang = "ja"): Promise<PublicModel> {
   const hit = modelCache.get(lang);
   if (hit?.data !== data) modelCache.set(lang, { data, model: buildPublicModel(localizeAll(data, lang)) });
   return modelCache.get(lang)!.model;
+}
+
+const yokohamaCache = new Map<Lang, { data: AllData; model: PublicModel }>();
+
+/** 横浜市の公開ページの組み立て（/yokohama 以下）。lang は訳を添える言語 */
+export async function getYokohamaModel(lang: Lang = "ja"): Promise<PublicModel> {
+  const data = await getAllData();
+  const hit = yokohamaCache.get(lang);
+  if (hit?.data !== data) yokohamaCache.set(lang, { data, model: buildYokohamaModel(localizeAll(data, lang)) });
+  return yokohamaCache.get(lang)!.model;
 }

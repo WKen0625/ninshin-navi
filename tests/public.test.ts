@@ -120,3 +120,31 @@ describe("サイトマップと robots.txt", () => {
     expect(JSON.stringify(r.rules)).toContain("/api/");
   });
 });
+
+describe("横浜市の公開ページ（/yokohama・/yokohama/<区>・/yokohama/city/<話題>）", () => {
+  it("18区それぞれに窓口があり、お産ができる施設は1つの区にだけ入る（港南区を南区と取り違えない）", async () => {
+    const { getYokohamaModel } = await import("../lib/rules");
+    const { YOKOHAMA_WARDS } = await import("../lib/wards");
+    const { facilitiesIn, wardContactOf, cityContactsOf } = await import("../lib/yokohama-page");
+    const y = await getYokohamaModel();
+    expect(YOKOHAMA_WARDS).toHaveLength(18);
+    expect(new Set(YOKOHAMA_WARDS.map((w) => w.slug)).size).toBe(18);
+    for (const w of YOKOHAMA_WARDS) expect(wardContactOf(y.data.contacts, w), w.name).not.toBeNull();
+    const all = y.data.facilities.filter((f) => f.region_code === "14100");
+    const counted = YOKOHAMA_WARDS.flatMap((w) => facilitiesIn(y.data.facilities, w).map((f) => f.id));
+    expect(new Set(counted).size).toBe(counted.length);
+    expect(counted.length).toBe(all.length);
+    expect(cityContactsOf(y.data.contacts, YOKOHAMA_WARDS.map((w) => w.slug)).some((c) => c.id.startsWith("yokohama.c_tsurumi"))).toBe(false);
+  });
+  it("手続き1件のページは /yokohama/city/<話題>。市・神奈川県・国の手続きで、市が上書きした国の手続きは出さない。URL は重ならない", async () => {
+    const { getYokohamaModel } = await import("../lib/rules");
+    const y = await getYokohamaModel();
+    const urls = [...y.byUrl.keys()];
+    expect(urls.every((u) => /^\/yokohama\/city\/[a-z0-9-]+$/.test(u))).toBe(true);
+    expect(new Set(urls).size).toBe(urls.length);
+    const ids = [...y.byUrl.values()].map((p) => p.step.id);
+    const over = y.data.steps.filter((s) => s.region_code === "14100" && s.overrides_step_id).map((s) => s.overrides_step_id!);
+    for (const id of over) expect(ids, id).not.toContain(id);
+    expect(ids.some((id) => id.startsWith("tokyo."))).toBe(false);
+  });
+});

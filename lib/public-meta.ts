@@ -32,7 +32,7 @@ export function stepTitle(p: PublicStep, t: T = jaT, lang: Lang = "ja"): string 
 
 export function stepDescription(p: PublicStep, m: PublicModel, t: T = jaT, lang: Lang = "ja"): string {
   const w = windowText(p.step, m.data.documents, t);
-  const place = p.ward ? t("東京都{ward}", { ward: wardNameIn(p.ward.code, lang) ?? p.ward.name }) : t("東京23区");
+  const place = p.ward?.code === "14100" ? t("神奈川県横浜市") : p.ward ? t("東京都{ward}", { ward: wardNameIn(p.ward.code, lang) ?? p.ward.name }) : t("東京23区");
   const channel = tx(p.step, "channel");
   const parts = [
     t("{place}の「{title}」のやり方・期限・窓口・持ち物。", { place, title: tx(p.step, "title") }),

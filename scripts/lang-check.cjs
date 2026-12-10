@@ -50,8 +50,8 @@ async function collect() {
     return chain.join(" < ");
   };
   const skip = (el) => !el || el.closest("[data-lang-switch], script, style, noscript, template");
-  // 商品の名前（商品ボックス・商品の並び・A8 の広告素材）は、メーカーの表記のまま出す
-  const isProduct = (el) => Boolean(el.closest("[data-offer], .a8-banner, .a8-text"));
+  // 商品の名前（商品ボックス・商品の並び・A8 の広告素材）と、施設の名前の一覧（data-names。「One and Only」のような英字の名前がある）は、表記のまま出す
+  const isProduct = (el) => Boolean(el.closest("[data-offer], [data-names], .a8-banner, .a8-text"));
   const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
   for (let n = walker.nextNode(); n; n = walker.nextNode()) {
     const el = n.parentElement;

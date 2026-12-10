@@ -87,6 +87,11 @@ export default async function Home(props: PageProps) {
           ))}
         </ul>
         <Link href="/tokyo" className="link">{t("23区の違いを比べる")}</Link>
+        {/* 横浜市（2026-12-10 追加。18区の窓口つき） */}
+        <Link href="/yokohama" className="card card-quiet flex min-h-12 items-center justify-between gap-2 px-4 py-3 text-base font-bold text-ink hover:border-indigo-300">
+          {t("横浜市の手続き（18区）")}
+          <span aria-hidden="true" className="text-slate-400">›</span>
+        </Link>
       </section>
 
       {/* 4. 出産準備リスト */}

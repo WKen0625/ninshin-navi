@@ -9,7 +9,7 @@ import { amountText, contactForStep, subsidyForStep, windowText, ym, type Public
 import { absUrl } from "@/lib/site";
 import { getT } from "@/lib/ui-dict";
 import { rich } from "@/lib/ui-i18n";
-import { wardNameIn } from "@/lib/wards";
+import { wardNameIn, YOKOHAMA_WARDS } from "@/lib/wards";
 import { suggestWho, WHO_LABEL } from "@/lib/who";
 import { ApplyToChips } from "../ApplyWindow";
 import { ContactBox } from "../ContactBox";
@@ -64,10 +64,12 @@ export function PublicStepView({ p, m, lang = "ja" }: { p: PublicStep; m: Public
   const overriding = ward ? [] : m.wards.flatMap((w) => (m.wardSteps.get(w.code) ?? []).filter((x) => x.step.overrides_step_id === step.id));
   const compare = p.topic ? m.compare.find((c) => c.topic.slug === p.topic!.slug) : null;
   const amount = subsidy ? (amountText(subsidy, t, lang) ?? txn(subsidy, "amount_note")) : null;
+  // 横浜市（/yokohama/city/…）: 手続きは市で同じ。区の窓口は区のページ（/yokohama/<区>）にある
+  const yk = m.area.key === "yokohama";
   const crumbs = [
     { name: t("トップ"), href: "/" },
-    { name: t("東京23区の手続き"), href: "/tokyo" },
-    ...(ward ? [{ name: wardName(ward), href: `/tokyo/${ward.slug}` }] : [{ name: t("23区共通"), href: "/tokyo#common" }]),
+    yk ? { name: t("横浜市の手続き"), href: "/yokohama" } : { name: t("東京23区の手続き"), href: "/tokyo" },
+    ...(yk ? [] : ward ? [{ name: wardName(ward), href: `/tokyo/${ward.slug}` }] : [{ name: t("23区共通"), href: "/tokyo#common" }]),
     { name: p.topic ? t(p.topic.label) : title, href: p.url },
   ];
   const topicLabel = p.topic ? t(p.topic.label) : "";
@@ -76,12 +78,14 @@ export function PublicStepView({ p, m, lang = "ja" }: { p: PublicStep; m: Public
     <article className="space-y-7">
       <Breadcrumbs items={crumbs} />
       <header className="space-y-3">
-        <p className="chip-ai">{ward ? t("東京都{ward}の手続き", { ward: wardName(ward) }) : t("東京23区共通（国・東京都の制度）")}</p>
+        <p className="chip-ai">{yk ? t("神奈川県横浜市の手続き（18区共通）") : ward ? t("東京都{ward}の手続き", { ward: wardName(ward) }) : t("東京23区共通（国・東京都の制度）")}</p>
         {/* 窓口の絵は題名の上に置く（横に置くと、題名の列が細くなって縦長になる） */}
         <IconTile name={mark.icon} tone={mark.tone} size="size-12" />
         <h1 className="text-[1.75rem] leading-snug font-bold tracking-tight text-ink">{title}</h1>
         <p className="text-lg text-slate-700">
-          {ward
+          {yk
+            ? t("横浜市のどの区でも同じ手続きです。いつから・いつまでに・どこで・何を持って行くかを、横浜市・神奈川県・国の公式ページをもとにまとめました（{month}に確認）。", { month: ym(step.verified_at, lang) })
+            : ward
             ? t("{place}の手続きです。いつから・いつまでに・どこで・何を持って行くかを、区の公式ページをもとにまとめました（{month}に確認）。", { place, month: ym(step.verified_at, lang) })
             : t("{place}のどの区でも同じ手続きです。いつから・いつまでに・どこで・何を持って行くかを、国・東京都の公式ページをもとにまとめました（{month}に確認）。", { place, month: ym(step.verified_at, lang) })}
         </p>
@@ -168,7 +172,7 @@ export function PublicStepView({ p, m, lang = "ja" }: { p: PublicStep; m: Public
 
       <section className="space-y-2">
         <SectionHeading icon="phone" tone="blue">{t("困ったら、ここに聞く")}</SectionHeading>
-        {contact ? <ContactBox contact={contact} fallback={[]} heading={false} /> : <p className="text-base">{rich(t("住んでいる区の子育て・母子保健の窓口に聞いてください。<0>区ごとの手続き一覧</0>から、区の問い合わせ先を確かめられます。"), [(s) => <Link key="0" href="/tokyo" className="link-inline">{s}</Link>])}</p>}
+        {contact ? <ContactBox contact={contact} fallback={[]} heading={false} /> : <p className="text-base">{rich(t("住んでいる区の子育て・母子保健の窓口に聞いてください。<0>区ごとの手続き一覧</0>から、区の問い合わせ先を確かめられます。"), [(s) => <Link key="0" href={m.area.hub} className="link-inline">{s}</Link>])}</p>}
       </section>
 
       <NaviCta ward={ward} step={step} targets={targets} lang={lang} />
@@ -182,7 +186,7 @@ export function PublicStepView({ p, m, lang = "ja" }: { p: PublicStep; m: Public
         <section className="space-y-2">
           <SectionHeading icon="calendar" tone="violet">{t("同じ時期のほかの手続き（{place}）", { place })}</SectionHeading>
           <ul className="space-y-2">{siblings.map((x) => <StepLink key={x.url} p={x} documents={data.documents} lang={lang} />)}</ul>
-          {ward ? <Link href={`/tokyo/${ward.slug}`} className="link">{t("{ward}の手続きをすべて見る", { ward: wardName(ward) })}</Link> : null}
+          {ward ? <Link href={yk ? "/yokohama" : `/tokyo/${ward.slug}`} className="link">{t("{ward}の手続きをすべて見る", { ward: wardName(ward) })}</Link> : null}
         </section>
       ) : null}
 
@@ -204,6 +208,17 @@ export function PublicStepView({ p, m, lang = "ja" }: { p: PublicStep; m: Public
           <ul className="flex flex-wrap gap-2">
             {overriding.map((x) => (
               <li key={x.url}><Link href={x.url} className="inline-flex min-h-11 items-center rounded-xl border-2 border-slate-200 bg-white px-3 text-base font-bold text-ink hover:border-indigo-300">{wardName(x.ward!)}</Link></li>
+            ))}
+          </ul>
+        </section>
+      ) : null}
+
+      {yk ? (
+        <section className="space-y-2">
+          <SectionHeading icon="pin" tone="sky">{t("区ごとの窓口と施設")}</SectionHeading>
+          <ul className="flex flex-wrap gap-2">
+            {YOKOHAMA_WARDS.map((w) => (
+              <li key={w.code}><Link href={`/yokohama/${w.slug}`} className="inline-flex min-h-11 items-center rounded-xl border-2 border-slate-200 bg-white px-3 text-base font-bold text-ink hover:border-indigo-300">{wardName(w)}</Link></li>
             ))}
           </ul>
         </section>
@@ -234,8 +249,8 @@ export function PublicStepView({ p, m, lang = "ja" }: { p: PublicStep; m: Public
           about: {
             "@type": "GovernmentService",
             name: title,
-            areaServed: ward ? t("東京都{ward}", { ward: wardName(ward) }) : t("東京都23区"),
-            ...(ward ? { provider: { "@type": "GovernmentOrganization", name: t("東京都{ward}", { ward: wardName(ward) }) } } : {}),
+            areaServed: yk ? t("神奈川県横浜市") : ward ? t("東京都{ward}", { ward: wardName(ward) }) : t("東京都23区"),
+            ...(yk ? { provider: { "@type": "GovernmentOrganization", name: t("神奈川県横浜市") } } : ward ? { provider: { "@type": "GovernmentOrganization", name: t("東京都{ward}", { ward: wardName(ward) }) } } : {}),
           },
         }}
       />

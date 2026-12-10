@@ -46,12 +46,39 @@ const WARD_NAMES: Record<"en" | "zh" | "ko" | "ru", string[]> = {
 export const CITIES: (Ward & { names: Record<"en" | "zh" | "ko" | "ru", string> })[] = [
   { code: "14100", slug: "yokohama", name: "横浜市", names: { en: "Yokohama", zh: "横滨市", ko: "요코하마시", ru: "Иокогама" } },
 ];
+/**
+ * 横浜市の18区（公開ページ /yokohama/<区> 。2026-12-10 運営者の指示「横浜市の区ごとのページも作って」）。
+ * 手続きは市で同じ（データは横浜市 14100 の1つ）。区ごとに違うのは窓口（data の contacts の id が yokohama.c_<slug>）と、区内のお産ができる施設。
+ * code は全国地方公共団体コード（区）。名前の訳: 英語はヘボン式、中国語は簡体字、韓国語・ロシア語は音写
+ */
+export const YOKOHAMA_WARDS: (Ward & { names: Record<"en" | "zh" | "ko" | "ru", string> })[] = [
+  { code: "14101", slug: "tsurumi", name: "鶴見区", names: { en: "Tsurumi", zh: "鹤见区", ko: "쓰루미구", ru: "Цуруми" } },
+  { code: "14102", slug: "kanagawa", name: "神奈川区", names: { en: "Kanagawa", zh: "神奈川区", ko: "가나가와구", ru: "Канагава" } },
+  { code: "14103", slug: "nishi", name: "西区", names: { en: "Nishi", zh: "西区", ko: "니시구", ru: "Ниси" } },
+  { code: "14104", slug: "naka", name: "中区", names: { en: "Naka", zh: "中区", ko: "나카구", ru: "Нака" } },
+  { code: "14105", slug: "minami", name: "南区", names: { en: "Minami", zh: "南区", ko: "미나미구", ru: "Минами" } },
+  { code: "14106", slug: "hodogaya", name: "保土ケ谷区", names: { en: "Hodogaya", zh: "保土谷区", ko: "호도가야구", ru: "Ходогая" } },
+  { code: "14107", slug: "isogo", name: "磯子区", names: { en: "Isogo", zh: "矶子区", ko: "이소고구", ru: "Исого" } },
+  { code: "14108", slug: "kanazawa", name: "金沢区", names: { en: "Kanazawa", zh: "金泽区", ko: "가나자와구", ru: "Канадзава" } },
+  { code: "14109", slug: "kohoku", name: "港北区", names: { en: "Kohoku", zh: "港北区", ko: "고호쿠구", ru: "Кохоку" } },
+  { code: "14110", slug: "totsuka", name: "戸塚区", names: { en: "Totsuka", zh: "户冢区", ko: "도쓰카구", ru: "Тоцука" } },
+  { code: "14111", slug: "konan", name: "港南区", names: { en: "Konan", zh: "港南区", ko: "고난구", ru: "Конан" } },
+  { code: "14112", slug: "asahi", name: "旭区", names: { en: "Asahi", zh: "旭区", ko: "아사히구", ru: "Асахи" } },
+  { code: "14113", slug: "midori", name: "緑区", names: { en: "Midori", zh: "绿区", ko: "미도리구", ru: "Мидори" } },
+  { code: "14114", slug: "seya", name: "瀬谷区", names: { en: "Seya", zh: "濑谷区", ko: "세야구", ru: "Сэя" } },
+  { code: "14115", slug: "sakae", name: "栄区", names: { en: "Sakae", zh: "荣区", ko: "사카에구", ru: "Сакаэ" } },
+  { code: "14116", slug: "izumi", name: "泉区", names: { en: "Izumi", zh: "泉区", ko: "이즈미구", ru: "Идзуми" } },
+  { code: "14117", slug: "aoba", name: "青葉区", names: { en: "Aoba", zh: "青叶区", ko: "아오바구", ru: "Аоба" } },
+  { code: "14118", slug: "tsuzuki", name: "都筑区", names: { en: "Tsuzuki", zh: "都筑区", ko: "쓰즈키구", ru: "Цудзуки" } },
+];
+export const yokohamaWardBySlug = (slug: string) => YOKOHAMA_WARDS.find((w) => w.slug === slug) ?? null;
+
 /** 選べる地域ぜんぶ（23区＋市）。data/service-area.yaml と同じ並び */
 export const AREAS: Ward[] = [...WARDS, ...CITIES];
 
 /** 区・市の名前を、その言語で。日本語は「港区」「横浜市」。分からないコードは null */
 export function wardNameIn(code: string, lang: "ja" | "en" | "zh" | "ko" | "ru"): string | null {
-  const city = CITIES.find((c) => c.code === code);
+  const city = CITIES.find((c) => c.code === code) ?? YOKOHAMA_WARDS.find((c) => c.code === code);
   if (city) return lang === "ja" ? city.name : city.names[lang];
   const i = WARDS.findIndex((w) => w.code === code);
   if (i < 0) return null;

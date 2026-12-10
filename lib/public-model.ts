@@ -4,6 +4,9 @@
 //   /tokyo/<区>/<話題>           区の手続き1件（区のデータにある手続き）
 //   /tokyo/common/<話題>         国・東京都の手続き1件（23区共通。区ごとに同じページを作らない＝重複を作らない）
 //   /tokyo/compare/<話題>        区どうしの比較（妊娠届・面談・給付金・お祝いなど）
+//   /yokohama                    横浜市の入口（18区の一覧と、市の手続き）
+//   /yokohama/<区>               横浜市の区の手続き一覧（手続きは市で同じ。区の窓口・区内の施設つき）
+//   /yokohama/city/<話題>        横浜市の手続き1件（市・神奈川県・国。18区で同じ中身なので、区ごとには作らない）
 // 中身は data/（Supabase）と同じ制度データ。ここでは並べ方と URL だけを決める。
 
 import { applyWindowOf } from "./apply-window";
@@ -16,7 +19,7 @@ import { WARDS, type Ward } from "./wards";
 import type { Lang } from "./i18n";
 import { jaT, localeOf, yen, type T } from "./ui-i18n";
 
-export type PublicFacility = { id: string; region_code: string; name: string; has_epidural: boolean | null };
+export type PublicFacility = { id: string; region_code: string; name: string; has_epidural: boolean | null; address?: string | null };
 
 export type AllData = {
   regions: Region[];
@@ -36,7 +39,11 @@ export type PublicStep = {
   url: string;
 };
 
+/** どの地域の公開ページか。東京23区（/tokyo）と横浜市（/yokohama） */
+export type PublicArea = { key: "tokyo" | "yokohama"; hub: string };
+
 export type PublicModel = {
+  area: PublicArea;
   data: AllData;
   wards: Ward[];
   /** 区のデータにある手続き（区ごと） */
@@ -112,7 +119,38 @@ export function buildPublicModel(data: AllData, wards: Ward[] = WARDS): PublicMo
     }))
     .filter((c) => new Set(c.items.map((p) => p.ward!.code)).size >= 5);
 
-  return { data, wards, wardSteps, sharedSteps, chainOf, byUrl, compare };
+  return { area: { key: "tokyo", hub: "/tokyo" }, data, wards, wardSteps, sharedSteps, chainOf, byUrl, compare };
+}
+
+/** 横浜市（市として1つ。区ごとの手続きの違いは無い） */
+export const YOKOHAMA_CITY: Ward = { code: "14100", slug: "yokohama", name: "横浜市" };
+
+/**
+ * 横浜市の公開ページの組み立て。市の手続き＋神奈川県・国の手続き（市が上書きしたものを除く）を、/yokohama/city/<話題> に1つずつ。
+ * 手続きの ward は横浜市（YOKOHAMA_CITY）。区（/yokohama/<区>）のページは、この並びに区の窓口と施設を添えて作る
+ */
+export function buildYokohamaModel(data: AllData): PublicModel {
+  const city = YOKOHAMA_CITY;
+  const own = data.steps.filter((s) => s.region_code === city.code);
+  const over = new Set(own.map((s) => s.overrides_step_id).filter((id): id is string => id != null));
+  const shared = data.steps.filter((s) => (s.region_code === "JP" || s.region_code === "14") && !over.has(s.id));
+  const all = [...own, ...shared];
+  const slugs = assignSlugs(all, (s) => s.id.replace(/^yokohama\./, "").replace(/\./g, "-"));
+  const list = all.sort(byOrder).map((step): PublicStep => {
+    const { slug, topic } = slugs.get(step.id)!;
+    return { step, ward: city, topic, slug, url: `/yokohama/city/${slug}` };
+  });
+  const byUrl = new Map(list.map((p) => [p.url, p]));
+  return {
+    area: { key: "yokohama", hub: "/yokohama" },
+    data,
+    wards: [],
+    wardSteps: new Map([[city.code, list.filter((p) => p.step.region_code === city.code)]]),
+    sharedSteps: [],
+    chainOf: () => list,
+    byUrl,
+    compare: [],
+  };
 }
 
 /** 個人の日付に頼らない「いつから・いつまで」の文章（公開ページは予定日を知らない） */
