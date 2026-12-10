@@ -63,8 +63,7 @@ const byOrder = (a: Step, b: Step) => a.sort_order - b.sort_order || (a.id < b.i
  * URL の最後の部分を決める。話題があれば話題の英字、無ければ fallback。同じ区の中で重なれば -2, -3 …。
  * id の順に割り当てる（並び順の変更で URL が変わらないように）。
  */
-export function assignSlugs(steps: Step[], fallback: (s: Step) => string): Map<string, { slug: string; topic: Topic | null }> {
-  const used = new Set<string>();
+export function assignSlugs(steps: Step[], fallback: (s: Step) => string, used: Set<string> = new Set<string>()): Map<string, { slug: string; topic: Topic | null }> {
   const out = new Map<string, { slug: string; topic: Topic | null }>();
   for (const s of [...steps].sort((a, b) => (a.id < b.id ? -1 : 1))) {
     const topic = topicOf(s.title);
@@ -135,7 +134,10 @@ export function buildYokohamaModel(data: AllData): PublicModel {
   const over = new Set(own.map((s) => s.overrides_step_id).filter((id): id is string => id != null));
   const shared = data.steps.filter((s) => (s.region_code === "JP" || s.region_code === "14") && !over.has(s.id));
   const all = [...own, ...shared];
-  const slugs = assignSlugs(all, (s) => s.id.replace(/^yokohama\./, "").replace(/\./g, "-"));
+  // ふつうの手続きを先に割り当てる（流産・死産の手続きが「出産のお祝い・助成」などの短い URL を取らないように）
+  const fb = (s: Step) => s.id.replace(/^yokohama\./, "").replace(/\./g, "-");
+  const used = new Set<string>();
+  const slugs = new Map([...assignSlugs(all.filter((s) => s.requires !== "loss"), fb, used), ...assignSlugs(all.filter((s) => s.requires === "loss"), fb, used)]);
   const list = all.sort(byOrder).map((step): PublicStep => {
     const { slug, topic } = slugs.get(step.id)!;
     return { step, ward: city, topic, slug, url: `/yokohama/city/${slug}` };
