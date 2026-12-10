@@ -28,7 +28,7 @@ export function SiteJsonLd({ lang = "ja" }: { lang?: Lang }) {
             alternateName: "Tsugiraku Navi",
             url: SITE_URL,
             inLanguage: lang,
-            description: t("東京23区の妊娠・出産の手続き（窓口・期限・持ち物・お金）を、区・東京都・国の公式ページをもとに、出典と確認日つきで案内するサイト。"),
+            description: t("東京23区と横浜市の妊娠・出産の手続き（窓口・期限・持ち物・お金）を、区・市・都県・国の公式ページをもとに、出典と確認日つきで案内するサイト。"),
             publisher: { "@id": `${SITE_URL}/#organization` },
           },
           ORGANIZATION,

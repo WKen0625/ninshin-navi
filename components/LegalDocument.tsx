@@ -28,7 +28,8 @@ export function LegalDocument({ file, lang = "ja" }: { file: "terms" | "privacy"
   const blocks = parseMarkdown(readFileSync(legalPath(file, lang), "utf8"));
   return (
     <article className="space-y-4 text-base">
-      <p className="notice notice-warn">{t("これは下書きです。弁護士の確認のあと、正式版に差し替えます。")}</p>
+      {/* プライバシーポリシーは 2026-12-10 に公開版（運営者の指示「公開してOK」）。利用規約はまだ下書き */}
+      {file === "terms" ? <p className="notice notice-warn">{t("これは下書きです。弁護士の確認のあと、正式版に差し替えます。")}</p> : null}
       {blocks.map((b, i) =>
         b.type === "h1" ? <h1 key={i} className="h-page">{b.text}</h1>
         : b.type === "h2" ? <h2 key={i} className="h-section pt-2">{b.text}</h2>

@@ -31,12 +31,12 @@ export function langOf(path: string, query: string | null): Lang {
  * 外国語: about はその言語の「Tsugiraku とは」のコラム（ABOUT_ARTICLE）、contact はその言語のコンタクト（contactOf）へ。
  * 日本語だけのページ（区の一覧・記録と同意・規約）へのリンクには「（日本語）」と書く
  */
-export const FOOTER: Record<Lang, { disclaimer: string; about: string; contact: string; privacy: string; terms: string; policy: string; draft: string; wards: string; junbi: string }> = {
-  ja: { disclaimer: "最終確認は窓口・医療機関へ。", about: "このサイトについて", contact: "コンタクト", privacy: "記録と同意（保存するもの・取り消し）", terms: "利用規約", policy: "プライバシーポリシー", draft: "（下書き）", wards: "東京23区の手続き一覧", junbi: "出産準備リスト" },
-  en: { disclaimer: "Always confirm with your ward office or your clinic.", about: "About this site", contact: "Contact", privacy: "Records & consent (what is stored, how to withdraw)", terms: "Terms of use", policy: "Privacy policy", draft: " (draft)", wards: "Procedures in Tokyo's 23 wards", junbi: "Birth preparation checklist" },
-  zh: { disclaimer: "最终请向区政府窗口或医疗机构确认。", about: "关于本站", contact: "联系", privacy: "记录与同意（保存内容，撤回）", terms: "使用条款", policy: "隐私政策", draft: "（草案）", wards: "东京23区的手续一览", junbi: "分娩准备清单" },
-  ko: { disclaimer: "최종 확인은 구청 창구·의료기관에서 하세요.", about: "이 사이트에 대해", contact: "문의", privacy: "기록과 동의(저장 항목·철회)", terms: "이용약관", policy: "개인정보 처리방침", draft: "(초안)", wards: "도쿄 23구의 절차 목록", junbi: "출산 준비 목록" },
-  ru: { disclaimer: "Окончательно уточняйте в администрации района и в клинике.", about: "О сайте", contact: "Контакт", privacy: "Записи и согласие (что хранится, как отозвать)", terms: "Условия использования", policy: "Политика конфиденциальности", draft: " (черновик)", wards: "Процедуры в 23 районах Токио", junbi: "Список подготовки к родам" },
+export const FOOTER: Record<Lang, { disclaimer: string; about: string; contact: string; privacy: string; terms: string; policy: string; draft: string; wards: string; yokohama: string; junbi: string }> = {
+  ja: { disclaimer: "最終確認は窓口・医療機関へ。", about: "このサイトについて", contact: "コンタクト", privacy: "記録と同意（保存するもの・取り消し）", terms: "利用規約", policy: "プライバシーポリシー", draft: "（下書き）", wards: "東京23区の手続き一覧", yokohama: "横浜市の手続き一覧", junbi: "出産準備リスト" },
+  en: { disclaimer: "Always confirm with your ward office or your clinic.", about: "About this site", contact: "Contact", privacy: "Records & consent (what is stored, how to withdraw)", terms: "Terms of use", policy: "Privacy policy", draft: " (draft)", wards: "Procedures in Tokyo's 23 wards", yokohama: "Procedures in Yokohama", junbi: "Birth preparation checklist" },
+  zh: { disclaimer: "最终请向区政府窗口或医疗机构确认。", about: "关于本站", contact: "联系", privacy: "记录与同意（保存内容，撤回）", terms: "使用条款", policy: "隐私政策", draft: "（草案）", wards: "东京23区的手续一览", yokohama: "横滨市的手续一览", junbi: "分娩准备清单" },
+  ko: { disclaimer: "최종 확인은 구청 창구·의료기관에서 하세요.", about: "이 사이트에 대해", contact: "문의", privacy: "기록과 동의(저장 항목·철회)", terms: "이용약관", policy: "개인정보 처리방침", draft: "(초안)", wards: "도쿄 23구의 절차 목록", yokohama: "요코하마시의 절차 목록", junbi: "출산 준비 목록" },
+  ru: { disclaimer: "Окончательно уточняйте в администрации района и в клинике.", about: "О сайте", contact: "Контакт", privacy: "Записи и согласие (что хранится, как отозвать)", terms: "Условия использования", policy: "Политика конфиденциальности", draft: " (черновик)", wards: "Процедуры в 23 районах Токио", yokohama: "Процедуры в Иокогаме", junbi: "Список подготовки к родам" },
 };
 
 /** 下のタブ（アプリの画面。components/Nav.tsx） */

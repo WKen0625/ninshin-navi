@@ -1,8 +1,6 @@
 This is a reference translation. The Japanese version is the official text.
 
-# Privacy Policy (draft)
-
-This document is a draft that has not yet been checked by a lawyer. It is published so that people taking part in the trial can be told exactly how data is handled at present.
+# Privacy Policy
 
 Last updated: December 10, 2026
 
@@ -15,7 +13,7 @@ Contact: info@tsugiraku.jp
 
 - We do not ask for or store your name, address, phone number, or check-up results. There is no function for sending photos.
 - You do not need to log in. In principle, what you enter is saved only inside your own device.
-- Data is saved on a server only in the cases described in "4." below.
+- Data is saved on a server only in the cases described in "4." below, and as the access analysis records in "7.".
 
 ## 3. What is saved only inside your device
 
@@ -84,22 +82,25 @@ If you send an email from "Ask the Tsugiraku team" or "Contact", the Operator re
 - Correcting mistakes in system data, and improving the list of documents
 - Responding to requests and inquiries received by email (4.6)
 - Preventing improper use
+- Improving the guidance using totals of which pages are read most (7.)
 
 ## 6. Provision to third parties, and outsourcing
 
 Except where required by law, we do not provide personal information to third parties. To run the Service, we use the services of the following companies.
 
-- Vercel Inc. (United States): delivery of the site. Access records (IP address and so on) remain with that company.
+- Vercel Inc. (United States): delivery of the site, and access analysis (7.). Access records (IP address and so on) remain with that company.
 - Supabase, Inc. (United States; the data is stored in the Tokyo region): storage of the data in 4.
 - Resend (United States): sending email notifications. Your email address and the message are passed to that company in order to send.
 - Anthropic, PBC (United States): summarizing changes on source pages. Only the text of public web pages is passed. No user information is passed.
 - Advertising (affiliate) companies: as described in 7., information is sent to these companies when an ad image is shown or a link is clicked.
 
-[To be confirmed] How to give information and obtain consent where this counts as provision to, or outsourcing with, a third party in a foreign country.
+The companies above are based in the United States, and the information entrusted to them may also be handled under US law (Supabase stores the data in Tokyo). The United States has no single nationwide comprehensive law equivalent to Japan's Act on the Protection of Personal Information; instead there are state laws and sector-specific laws. Japan's Personal Information Protection Commission publishes information on each country's system as its survey of personal information protection systems in foreign countries. Each company handles the information under its own terms of use and privacy policy. When you send personal information such as your email address through a feature of the Service (registering for email notifications, or sending a request by email), we treat this as your consent to this handling.
 
 ## 7. Cookies, advertising and access analysis
 
-The Operator itself does not use cookies for advertising or for tracking behavior. No access analysis tool is installed.
+The Operator itself does not use cookies for advertising or for tracking behavior.
+
+For access analysis we use Vercel Web Analytics (Vercel Inc.). It does not use cookies. It records the path of the page you opened, where you came from (the referrer and any ad tags on the link), country and region, device type, OS and browser, and the time. To tell visitors apart it uses a value made from the incoming request, which is discarded after 24 hours. What you enter (such as your due date) and the contents of links you send to your partner are not sent. We use it only to learn which pages are read most and to improve the guidance.
 
 Some pages (such as columns) include affiliate (performance-based advertising) links and ad images to introduce products and services. Ads are marked "PR".
 
@@ -125,7 +126,7 @@ Please note that the Service does not hold names and the like, so the Operator m
 
 ## 10. Minors
 
-[To be confirmed] How use by minors and the consent of a parent or guardian are handled.
+If you are a minor, please use the Service after talking with a parent or guardian. Please get their consent before registering for email notifications, sending records, or sending a request by email.
 
 ## 11. Changes to this document
 

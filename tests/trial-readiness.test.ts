@@ -53,13 +53,17 @@ describe("利用規約・プライバシーポリシーの下書き", () => {
     ]);
   });
 
-  it("どちらも「下書き」と明記し、運営者と問い合わせ先を書いてある。弁護士に確認するところは【要確認】で残してある", () => {
+  it("運営者と問い合わせ先を書いてある。利用規約はまだ下書き（【要確認】が残る）。プライバシーポリシーは公開版（2026-12-10 運営者の指示「公開してOK」）で、下書き・【要確認】は残さない", () => {
     for (const f of ["terms.md", "privacy.md"]) {
-      expect(read(f)).toContain("下書き");
       expect(read(f)).toContain("Tsugiraku事務局");
       expect(read(f)).toContain("info@tsugiraku.jp");
-      expect(read(f)).toContain("【要確認】");
       expect(read(f)).not.toContain("【運営者名】");
+    }
+    expect(read("terms.md")).toContain("下書き");
+    expect(read("terms.md")).toContain("【要確認】");
+    for (const f of ["privacy.md", "privacy.en.md", "privacy.zh.md", "privacy.ko.md", "privacy.ru.md"]) {
+      expect(read(f), f).not.toMatch(/下書き|【要確認】|\(draft\)|草稿|초안|черновик|To be confirmed|需确认|확인 필요|Требует уточнения/);
+      for (const w of ["A8.net", "Amazon", f === "privacy.md" ? "楽天" : "Rakuten", "Vercel Web Analytics"]) expect(read(f), `${f} ${w}`).toContain(w);
     }
   });
 

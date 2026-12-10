@@ -148,3 +148,12 @@ describe("横浜市の公開ページ（/yokohama・/yokohama/<区>・/yokohama/
     expect(ids.some((id) => id.startsWith("tokyo."))).toBe(false);
   });
 });
+
+describe("アクセス解析に送る URL", () => {
+  it("パートナーに送るリンク（?d=）などの入力は消し、utm と記事の言語だけ残す", async () => {
+    const { stripUrl } = await import("../components/SiteAnalytics");
+    expect(stripUrl("https://www.tsugiraku.jp/share?d=SECRET&utm_source=line")).toBe("https://www.tsugiraku.jp/share?utm_source=line");
+    expect(stripUrl("https://www.tsugiraku.jp/request?step=jp.s09&region=13103")).toBe("https://www.tsugiraku.jp/request");
+    expect(stripUrl("https://www.tsugiraku.jp/articles/x?lang=en#top")).toBe("https://www.tsugiraku.jp/articles/x?lang=en");
+  });
+});

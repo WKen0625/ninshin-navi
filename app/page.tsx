@@ -19,8 +19,8 @@ export async function generateMetadata(props: PageProps): Promise<Metadata> {
   return {
     alternates: { ...alt, languages: { ...alt.languages, "x-default": "/" } },
     // 検索結果の題名は、探す言葉（東京23区・妊娠・出産・手続き）を先に。サイト名は最後
-    title: t("東京23区の妊娠・出産の手続きナビ｜「次に何をするか」がすぐわかる｜Tsugiraku"),
-    description: t("東京23区の妊娠・出産の手続きを、住んでいる区・出産予定日・手元にある紙から「次にやること」の順に案内。分娩予約の締切、もらえるお金と実際の負担額も。すべての金額と期限に出典と確認日。ログインなし。製品の紹介はコラムにだけ、PRと明記して載せます。"),
+    title: t("東京23区・横浜市の妊娠・出産の手続きナビ｜「次に何をするか」がすぐわかる｜Tsugiraku"),
+    description: t("東京23区と横浜市の妊娠・出産の手続きを、住んでいる区・出産予定日・手元にある紙から「次にやること」の順に案内。分娩予約の締切、もらえるお金と実際の負担額も。すべての金額と期限に出典と確認日。ログインなし。製品の紹介はコラムにだけ、PRと明記して載せます。"),
   };
 }
 
@@ -52,7 +52,7 @@ export default async function Home(props: PageProps) {
 
       {/* 1. はじめる（東京アプリの最初の画面の型: 何のアプリか1行・大きなボタン1つ） */}
       <section className="card space-y-5 px-5 py-7 text-center">
-        <p className="text-base font-bold text-indigo-800">{t("東京23区の妊娠・出産の手続き")}</p>
+        <p className="text-base font-bold text-indigo-800">{t("東京23区・横浜市の妊娠・出産の手続き")}</p>
         {/* 改行の位置も訳の中に（<0></0> の所で改行） */}
         <h1 className="text-[1.9rem] leading-snug font-bold tracking-tight text-ink">{rich(t("次にやることが、<0></0>すぐわかる"), [() => <br key="0" />])}</h1>
         <p className="text-base text-slate-600">{t("区と予定日を入れるだけ。名前もログインも要りません。")}</p>

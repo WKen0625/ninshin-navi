@@ -51,7 +51,7 @@ export default async function PrivacyPage(props: PageProps) {
       <PrivacyPanel />
 
       <p className="text-base text-gray-600">
-        {rich(t("<0>利用規約</0>と<1>プライバシーポリシー</1>は、いまは下書きです。弁護士の確認のあと、正式版に差し替えます。"), [
+        {rich(t("<0>利用規約</0>は、いまは下書きです。弁護士の確認のあと、正式版に差し替えます。<1>プライバシーポリシー</1>もあわせてご覧ください。"), [
           (s) => <a key="0" href={localizeHref("/terms", lang)} className="link-inline">{s}</a>,
           (s) => <a key="1" href={localizeHref("/policy", lang)} className="link-inline">{s}</a>,
         ])}

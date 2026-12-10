@@ -29,13 +29,14 @@ export function SiteFooter() {
       <p className="notice notice-muted">{t.disclaimer}</p>
       <nav aria-label={t.about} className="flex flex-wrap gap-x-4">
         <Link href={to("/tokyo")} className="link">{t.wards}</Link>
+        <Link href={to("/yokohama")} className="link">{t.yokohama}</Link>
         <Link href={to("/junbi")} className="link">{t.junbi}</Link>
         <Link href={to("/about")} className="link">{t.about}</Link>
         <Link href={to("/contact")} className="link">{t.contact}</Link>
         {REQUEST_SERVICE.enabled ? <Link href={requestHref(null, null, lang)} className="link">{requestButtonLabel(lang)}</Link> : null}
         <Link href={to("/privacy")} className="link">{t.privacy}</Link>
         <Link href={to("/terms")} className="link">{t.terms}{t.draft}</Link>
-        <Link href={to("/policy")} className="link">{t.policy}{t.draft}</Link>
+        <Link href={to("/policy")} className="link">{t.policy}</Link>
       </nav>
     </footer>
   );
