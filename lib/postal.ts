@@ -1,5 +1,5 @@
 import "server-only";
-import { readFileSync } from "node:fs";
+import { readFileSync } from "./vfs";
 import { join } from "node:path";
 import type { PostalTable } from "./geo";
 

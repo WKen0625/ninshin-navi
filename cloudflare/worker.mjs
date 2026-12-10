@@ -1,0 +1,30 @@
+// Cloudflare Workers の入口。OpenNext が作る .open-next/worker.js に、定期の処理（Cron Triggers）を足す。
+// 定期の処理は Vercel のときと同じく /api/cron/* を Authorization: Bearer $CRON_SECRET 付きで呼ぶ。
+import { default as handler } from "../.open-next/worker.js";
+// 記事・辞書・データのファイル（scripts/build-vfs.mjs がまとめたもの）。lib/vfs.ts が読む
+import vfsFiles from "../lib/generated/vfs-data.js";
+
+globalThis.__TSUGIRAKU_VFS__ = vfsFiles;
+
+// wrangler.jsonc の triggers.crons と同じ並び（UTC）
+const CRON_PATHS = {
+  "0 23 * * 0": "/api/cron/source-watch",
+  "0 0 * * 1": "/api/cron/notify",
+  "0 1 1 * *": "/api/cron/retention",
+};
+
+export default {
+  fetch: handler.fetch,
+
+  async scheduled(event, env, ctx) {
+    const path = CRON_PATHS[event.cron];
+    if (!path) throw new Error(`知らない cron: ${event.cron}`);
+    const req = new Request(`https://www.tsugiraku.jp${path}`, { headers: { authorization: `Bearer ${env.CRON_SECRET}` } });
+    const res = await handler.fetch(req, env, ctx);
+    const body = await res.text();
+    console.log(`cron ${path}: ${res.status} ${body.slice(0, 500)}`);
+    if (!res.ok) throw new Error(`cron ${path} が失敗: ${res.status}`);
+  },
+};
+
+export { DOQueueHandler } from "../.open-next/worker.js";

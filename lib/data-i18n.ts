@@ -1,7 +1,7 @@
 import "server-only";
 // 制度データに訳を添える（サーバー専用）。訳は data/i18n/<言語>/…yaml（scripts/i18n-data.ts、決まりは lib/data-i18n-core.ts）。
 // 行は日本語のまま返し、`tr` に訳を添える（計算は日本語の欄、表示は tx()）。
-import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, statSync } from "./vfs";
 import { join } from "node:path";
 import { parse } from "yaml";
 import type { Lang } from "./i18n";

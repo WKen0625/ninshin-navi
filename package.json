@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "node scripts/prebuild.mjs && next build",
     "start": "next start",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
@@ -25,10 +25,15 @@
     "stuck:report": "tsx scripts/stuck.ts",
     "articles:export": "tsx scripts/articles-bundle.ts export",
     "articles:import": "tsx scripts/articles-bundle.ts import",
-    "retention:run": "tsx --env-file-if-exists=.env.local scripts/retention.ts"
+    "retention:run": "tsx --env-file-if-exists=.env.local scripts/retention.ts",
+    "postinstall": "node scripts/build-vfs.mjs",
+    "cf:build": "opennextjs-cloudflare build",
+    "cf:preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
+    "cf:deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.126.0",
+    "@opennextjs/cloudflare": "^1.20.20",
     "@supabase/ssr": "^0.12.7",
     "@supabase/supabase-js": "^2.116.0",
     "@vercel/analytics": "^2.0.1",
@@ -55,7 +60,8 @@
     "tailwindcss": "^4.3.3",
     "tsx": "^4.23.13",
     "typescript": "^7.0.2",
-    "vitest": "^5.0.1"
+    "vitest": "^5.0.1",
+    "wrangler": "^4.172.1"
   },
   "pnpm": {
     "onlyBuiltDependencies": [

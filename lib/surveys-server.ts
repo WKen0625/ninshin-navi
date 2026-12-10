@@ -1,6 +1,6 @@
 import "server-only";
 import { createHash } from "node:crypto";
-import { readFileSync } from "node:fs";
+import { readFileSync } from "./vfs";
 import { join } from "node:path";
 import { parse } from "yaml";
 import { loadTr } from "./data-i18n";

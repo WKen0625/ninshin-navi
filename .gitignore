@@ -8,3 +8,9 @@ next-env.d.ts
 .vercel
 .DS_Store
 content/articles/ALL.md
+
+# Cloudflare
+.open-next
+.wrangler
+.dev.vars
+lib/generated/vfs-data.js

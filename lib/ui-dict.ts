@@ -1,6 +1,6 @@
 import "server-only";
 // 画面の文言の辞書を読む（サーバー専用）。locales/ui/<言語>.json。
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "./vfs";
 import { join } from "node:path";
 import type { Lang } from "./i18n";
 import { translate, type Dict, type T } from "./ui-i18n";

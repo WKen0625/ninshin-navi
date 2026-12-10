@@ -4,7 +4,7 @@ import "server-only";
 // 外国語の画面に出す文（品目・商品名・事実・比較表の項目・絵の名前・出産準備リストの文）は content/shop/i18n/<言語>.yaml。
 // 日本語の YAML の id をキーにして、画面に出る欄だけを重ねる（リンク・ASIN・楽天の検索語・A8 の広告コードは日本語の YAML のまま。訳さない）。
 
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "./vfs";
 import { join } from "node:path";
 import { parse } from "yaml";
 import { z } from "zod";

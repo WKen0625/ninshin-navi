@@ -1,5 +1,5 @@
 import "server-only";
-import { readFileSync } from "node:fs";
+import { readFileSync } from "./vfs";
 import { join } from "node:path";
 import { parse } from "yaml";
 import master from "@/data/reference/municipalities.json";

@@ -1,0 +1,21 @@
+// Cloudflare Workers の設定（OpenNext で Next.js を動かす）。
+// 秘密の値（SUPABASE_SERVICE_ROLE_KEY など）はここに書かない。ダッシュボードか `wrangler secret put` で入れる。
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "tsugiraku",
+  "main": "cloudflare/worker.mjs",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
+  "services": [{ "binding": "WORKER_SELF_REFERENCE", "service": "tsugiraku" }],
+  // 1日ごとの作り直し（revalidate）で作ったページの置き場
+  "r2_buckets": [{ "binding": "NEXT_INC_CACHE_R2_BUCKET", "bucket_name": "tsugiraku-next-cache" }],
+  "durable_objects": { "bindings": [{ "name": "NEXT_CACHE_DO_QUEUE", "class_name": "DOQueueHandler" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["DOQueueHandler"] }],
+  // 定期の処理（UTC。cloudflare/worker.mjs が /api/cron/* を呼ぶ）
+  "triggers": { "crons": ["0 23 * * 0", "0 0 * * 1", "0 1 1 * *"] },
+  "observability": { "enabled": true },
+  // 秘密でない値だけ。秘密の値はダッシュボードで入れ、deploy で消えないようにする
+  "vars": { "NEXT_PUBLIC_SITE_URL": "https://www.tsugiraku.jp" },
+  "keep_vars": true,
+}

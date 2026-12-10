@@ -644,7 +644,7 @@
  "完了チェックの催促は、進みが無いまま3回送ったら止めます。": "Reminders to check completion stop after 3 have been sent with no progress.",
  "実際の負担の目安": "Guide to your actual cost",
  "家族と共有する": "Share with family",
- "対応している地域は{area}（{n}区）です。ほかの市区町村は準備中です。": "Areas covered: {area} ({n} wards). Other municipalities are being prepared.",
+ "対応している地域は{area}です。ほかの市区町村は準備中です。": "Areas covered: {area}. Other municipalities are being prepared.",
  "対象: ": "Who: ",
  "対象か・どこに出すか": "Whether you qualify, and where to submit",
  "対象や金額が人によって違います。条件を読んで、窓口に確認してください。": "Eligibility and amounts differ by person. Please read the conditions and check at the counter.",

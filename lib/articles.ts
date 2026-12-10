@@ -4,7 +4,7 @@ import "server-only";
 // 製品を載せる記事は pr: true を必ず付ける。表示側が先頭に「PR・広告を含みます」を出す（設計原則8）。
 // 病院の画面（/hospitals）から記事へは遷移させない。
 
-import { existsSync, readdirSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "./vfs";
 import { join } from "node:path";
 import { parse } from "yaml";
 import { z } from "zod";

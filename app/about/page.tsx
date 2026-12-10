@@ -44,7 +44,7 @@ export default async function AboutPage(props: PageProps) {
       <section className="card space-y-2">
         <SectionHeading icon="mail" tone="slate">{t("運営者")}</SectionHeading>
         <p className="text-base">{rich(t("Tsugiraku事務局（個人による運営）。連絡先は <0>{contact}</0>（返事に数日かかることがあります）。", { contact: area.contact }), [mail])}</p>
-        <p className="text-base text-slate-700">{t("対応している地域は{area}（{n}区）です。ほかの市区町村は準備中です。", { area: area.label === "東京23区" ? t("東京23区") : area.label, n: area.municipalities.length })}</p>
+        <p className="text-base text-slate-700">{t("対応している地域は{area}です。ほかの市区町村は準備中です。", { area: t(area.label) })}</p>
       </section>
 
       <section className="space-y-3">

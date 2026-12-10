@@ -39,7 +39,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <SiteFooter />
         </Suspense>
         <Nav />
-        <SiteAnalytics />
+        {/* Vercel Web Analytics は Vercel で動くときだけ（Cloudflare では別の解析にする） */}
+        {process.env.VERCEL ? <SiteAnalytics /> : null}
       </body>
     </html>
   );

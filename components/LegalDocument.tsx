@@ -1,4 +1,4 @@
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "@/lib/vfs";
 import { join } from "node:path";
 import type { Lang } from "@/lib/i18n";
 import { parseMarkdown } from "@/lib/markdown";
