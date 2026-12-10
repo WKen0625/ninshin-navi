@@ -127,7 +127,7 @@ export function PublicStepView({ p, m, lang = "ja" }: { p: PublicStep; m: Public
                 return (
                   <li key={d.name} className="flex flex-wrap items-start gap-2 text-base">
                     <span className="rounded-md border border-slate-300 bg-slate-50 px-1.5 font-bold text-slate-700">{t(DOCUMENT_FROM_LABEL[d.from])}</span>
-                    <span className="min-w-0 flex-1 [overflow-wrap:anywhere]">{d.url ? <a href={d.url} target="_blank" rel="noopener noreferrer" className="link-inline">{name}</a> : name}{note ? <span className="block text-slate-600">{note}</span> : null}</span>
+                    <span className="min-w-0 [overflow-wrap:anywhere]">{d.url ? <a href={d.url} target="_blank" rel="noopener noreferrer" className="link-inline">{name}</a> : name}{note ? <span className="block text-slate-600">{note}</span> : null}</span>
                   </li>
                 );
               })}
