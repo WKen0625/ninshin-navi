@@ -43,8 +43,8 @@ export default async function ArticlesPage({ searchParams }: { searchParams: Pro
         <p className="text-base text-slate-600">{t.lead}</p>
       </header>
 
-      {/* 外国語の一覧には、その言語で相談できる入口（lib/request-service.ts） */}
-      {lang !== "ja" ? <RequestLink variant="button" lang={lang} /> : null}
+      {/* 相談できる入口（lib/request-service.ts）。どの言語でも同じ場所に出す（2026-12-10 運営者の指示「他言語も日本語と同じ UI/UX」） */}
+      <RequestLink variant="button" lang={lang} />
 
       {/* 予定日が入っている人には、いまの時期のコラムへの近道（絞り込みなしのときだけ。どの言語でも） */}
       {stage === "all" ? <StageHint /> : null}

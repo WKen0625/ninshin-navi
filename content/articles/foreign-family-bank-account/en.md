@@ -68,13 +68,13 @@ The order is "easiest to qualify for soon after arrival" first. It is not a reco
 - The app's account opening for foreign nationals is available in Japanese, English, Simplified Chinese, Vietnamese, Indonesian, Nepali and Burmese.
 - New-format residence cards are accepted in the Yucho Procedures app (ゆうちょ手続きアプリ) from 1 October 2026.
 - If you cannot follow explanations in Japanese, the bank may ask you to bring someone who understands Japanese well.
-- [Japan Post Bank: account opening for foreign nationals](https://www.jp-bank.japanpost.jp/kaisetu/kat_gaikokujin.html)
+[[product:bank-yucho]]
 
 ### Rakuten Bank (楽天銀行)
 
 - A residence card is required. If it was issued less than 6 months ago, add a document such as your employer's health insurance qualification document.
 - There is an English application page and an English phone line (weekdays 9:00–17:00). Support after applying, and the app, are in Japanese only.
-- [Rakuten Bank: Account Opening (English)](https://www.rakuten-bank.co.jp/english/account/opening/)
+[[product:bank-rakuten]]
 
 ### PayPay Bank (PayPay銀行)
 
@@ -82,14 +82,14 @@ The order is "easiest to qualify for soon after arrival" first. It is not a reco
 - Not accepted with less than 3 months to expiry.
 - If your residence card was issued on or after 14 June 2026, you send identity documents by post.
 - The English page explains the steps. Enquiries are handled in Japanese.
-- [PayPay Bank: Steps to Opening an Account](https://www.paypay-bank.co.jp/en/account.html)
+[[product:bank-paypay]]
 
 ### Seven Bank (セブン銀行)
 
 - There is an online application only for foreign nationals. If less than 6 months have passed since you entered Japan, add a certificate of employment or an employee ID.
 - ATM screens are available in 9 languages.
 - Residence cards issued on or after 14 June 2026 cannot be used for the online application.
-- [Seven Bank: online account opening for foreign nationals](https://www.sevenbank.co.jp/personal/account/application/online-kaisetsu-foreignnational.html)
+[[product:bank-seven]]
 
 ### MUFG Bank (三菱UFJ銀行)
 

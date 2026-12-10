@@ -16,7 +16,7 @@ export function TranslationNote({ lang }: { lang: Exclude<Lang, "ja"> }) {
   const ja = `${stripLang(path)}${q.toString() ? `?${q.toString()}` : ""}`;
   const t = TRANSLATION_NOTE[lang];
   return (
-    <p className="mb-5 rounded-2xl bg-slate-100 px-4 py-2.5 text-sm text-slate-600" lang={lang}>
+    <p data-translation-note="" className="mb-5 rounded-2xl bg-slate-100 px-4 py-2.5 text-sm text-slate-600" lang={lang}>
       {t.text}{" "}
       <a href={ja} hrefLang="ja" className="link-inline whitespace-nowrap">{t.link}</a>
     </p>

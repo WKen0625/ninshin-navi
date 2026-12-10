@@ -85,8 +85,8 @@ export default async function ArticlePage({ params, searchParams }: Params) {
         products={loadProducts(lang)}
         related={new Map(relatedSlugsIn(a.blocks).flatMap((s) => { const r = getArticle(s, lang) ?? getArticle(s, "ja"); return r ? [[s, { slug: s, title: r.title, description: r.description, href: articleOf(s, r.lang) }] as const] : []; }))}
         labels={{ hint: t.hint, openAll: t.openAll, closeAll: t.closeAll, products: t.products, related: t.related }}
-        // 外国語の記事: 読んでも手続きは日本語。導入のすぐ下に、その言語で相談できる入口を置く（lib/request-service.ts）
-        afterIntro={lang !== "ja" ? <RequestLink variant="button" lang={lang} /> : null}
+        // 導入のすぐ下に、相談できる入口を置く（lib/request-service.ts）。どの言語でも同じ（2026-12-10 運営者の指示「他言語も日本語と同じ UI/UX」）
+        afterIntro={<RequestLink variant="button" lang={lang} />}
         lang={lang}
         t={ui}
       />

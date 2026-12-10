@@ -80,7 +80,7 @@ export function OfferButtons({ offer, stacked = false, t = jaT }: { offer: Offer
         </a>
       ) : null}
       {!a8 && offer.official_url ? (
-        <a href={offer.official_url} target="_blank" rel="noopener noreferrer" className="btn min-h-12 border-2 border-indigo-300 bg-indigo-50 px-3 text-base whitespace-nowrap text-indigo-900 hover:bg-indigo-100 sm:col-span-2">
+        <a href={offer.official_url} target="_blank" rel="noopener noreferrer" className="btn min-h-12 border-2 border-indigo-300 bg-indigo-50 px-3 text-base text-indigo-900 hover:bg-indigo-100 sm:col-span-2">
           {t("公式サイトで見る")}
         </a>
       ) : null}

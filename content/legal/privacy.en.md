@@ -4,7 +4,7 @@ This is a reference translation. The Japanese version is the official text.
 
 This document is a draft that has not yet been checked by a lawyer. It is published so that people taking part in the trial can be told exactly how data is handled at present.
 
-Last updated: September 22, 2026
+Last updated: December 10, 2026
 
 ## 1. Operator
 
@@ -93,12 +93,22 @@ Except where required by law, we do not provide personal information to third pa
 - Supabase, Inc. (United States; the data is stored in the Tokyo region): storage of the data in 4.
 - Resend (United States): sending email notifications. Your email address and the message are passed to that company in order to send.
 - Anthropic, PBC (United States): summarizing changes on source pages. Only the text of public web pages is passed. No user information is passed.
+- Advertising (affiliate) companies: as described in 7., information is sent to these companies when an ad image is shown or a link is clicked.
 
 [To be confirmed] How to give information and obtain consent where this counts as provision to, or outsourcing with, a third party in a foreign country.
 
-## 7. Cookies and access analysis
+## 7. Cookies, advertising and access analysis
 
-The Operator does not use cookies for advertising or for tracking behavior. No access analysis tool is installed.
+The Operator itself does not use cookies for advertising or for tracking behavior. No access analysis tool is installed.
+
+Some pages (such as columns) include affiliate (performance-based advertising) links and ad images to introduce products and services. Ads are marked "PR".
+
+- A8.net (FAN Communications, Inc.): ad images are loaded from that company's servers when you open the page. At that time, your device's IP address, browser type, the address of the page you opened and similar information are sent to that company. When you click an ad, the company may use cookies to record the result.
+- Amazon Associates (Amazon Japan G.K.) and Rakuten Affiliate (Rakuten Group, Inc.): when you click a link and move to their site, each company may use cookies to record the result. If you do not click, simply opening the page does not send information to these companies.
+
+Information collected by these companies is handled under each company's privacy policy. From these companies the Operator receives only totals such as the number and value of results, and no information that identifies individual users. You can refuse or delete cookies in your browser settings.
+
+Showing ads does not change the content or order of the procedure guidance.
 
 ## 8. How long data is kept
 
