@@ -102,7 +102,7 @@ export function PublicStepView({ p, m, lang = "ja" }: { p: PublicStep; m: Public
         {amount ? <Fact icon="money" label={t("金額")}>{amount}</Fact> : null}
         <Fact icon="heart" label={t("誰が行く（目安）")}>{t(WHO_LABEL[suggestWho(step)])}<span className="block text-base text-slate-600">{t("代理や郵送の可否は窓口で確認してください。")}</span></Fact>
         {step.action_url ? (
-          <a href={step.action_url} target="_blank" rel="noopener noreferrer" className="btn btn-ghost btn-wide">
+          <a href={step.action_url} target="_blank" rel="noopener noreferrer" className="btn btn-ghost btn-wide whitespace-normal">
             <Icon name="external" className="size-5" />
             {t("公式の手続きページを開く")}
           </a>
@@ -127,7 +127,7 @@ export function PublicStepView({ p, m, lang = "ja" }: { p: PublicStep; m: Public
                 return (
                   <li key={d.name} className="flex flex-wrap items-start gap-2 text-base">
                     <span className="rounded-md border border-slate-300 bg-slate-50 px-1.5 font-bold text-slate-700">{t(DOCUMENT_FROM_LABEL[d.from])}</span>
-                    <span>{d.url ? <a href={d.url} target="_blank" rel="noopener noreferrer" className="link-inline">{name}</a> : name}{note ? <span className="block text-slate-600">{note}</span> : null}</span>
+                    <span className="min-w-0 flex-1 [overflow-wrap:anywhere]">{d.url ? <a href={d.url} target="_blank" rel="noopener noreferrer" className="link-inline">{name}</a> : name}{note ? <span className="block text-slate-600">{note}</span> : null}</span>
                   </li>
                 );
               })}

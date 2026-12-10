@@ -76,7 +76,7 @@ function GuideBody({ owner, fallbackChannel, regionCode, sourceUrl }: { /** ã‚¬ã
             {guide.documents.map((d, i) => (
               <li key={d.name} className="flex flex-wrap items-start gap-2 text-base">
                 <span className="rounded-md border border-slate-300 bg-slate-50 px-1.5 font-bold text-slate-700">{t(DOCUMENT_FROM_LABEL[d.from])}</span>
-                <span>
+                <span className="min-w-0 flex-1 [overflow-wrap:anywhere]">
                   {d.url ? <a href={d.url} target="_blank" rel="noopener noreferrer" className="link-inline">{tx(owner, `apply_guide.documents.${i}.name`)}</a> : tx(owner, `apply_guide.documents.${i}.name`)}
                   {d.note ? <span className="block text-slate-600">{tx(owner, `apply_guide.documents.${i}.note`)}</span> : null}
                 </span>
