@@ -105,5 +105,5 @@ Card payments are debited from a Japanese account in your own name, so open the 
 ## Next steps
 
 - Once the account is open, keep a photo of the passbook or cash card for the child allowance application.
-- The other steps foreign families add (the child's residence status, registering the birth at your embassy) are in [Foreign parents in Tokyo: the big picture](/articles/foreign-parent-overview?lang=en).
+- The other steps foreign families add (the child's residence status, registering the birth at your embassy) are in [Foreign parents in Tokyo: the big picture](/articles/foreign-parent-overview).
 - Ward-by-ward steps and deadlines are in [Tsugiraku Navi](/navi) (Japanese for now).

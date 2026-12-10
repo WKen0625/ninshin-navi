@@ -3,6 +3,8 @@
 // 注意: リンクを知っている人は内容を読める。画面でそう伝える。
 
 import { parseState, type FamilyState } from "./family-state";
+import type { Lang } from "./i18n";
+import { localizeHref } from "./lang-href";
 
 const toB64url = (bytes: Uint8Array) => btoa(String.fromCharCode(...bytes)).replaceAll("+", "-").replaceAll("/", "_").replace(/=+$/, "");
 const fromB64url = (s: string) => Uint8Array.from(atob(s.replaceAll("-", "+").replaceAll("_", "/").padEnd(Math.ceil(s.length / 4) * 4, "=")), (c) => c.charCodeAt(0));
@@ -27,4 +29,5 @@ export async function decodeShare(d: string): Promise<FamilyState | null> {
   }
 }
 
-export const shareUrl = (origin: string, d: string) => `${origin}/share?d=${d}`;
+/** 受け取る側も、出した側と同じ言語のページで開く（日本語は /share、ほかは /<言語>/share） */
+export const shareUrl = (origin: string, d: string, lang: Lang = "ja") => `${origin}${localizeHref(`/share?d=${d}`, lang)}`;

@@ -1,6 +1,8 @@
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
+import type { Lang } from "@/lib/i18n";
 import { parseMarkdown } from "@/lib/markdown";
+import { getT } from "@/lib/ui-dict";
 
 /** **太字** と 【要確認】 を目立たせる */
 function Inline({ text }: { text: string }) {
@@ -14,11 +16,19 @@ function Inline({ text }: { text: string }) {
   );
 }
 
-export function LegalDocument({ file }: { file: "terms" | "privacy" }) {
-  const blocks = parseMarkdown(readFileSync(join(process.cwd(), "content", "legal", `${file}.md`), "utf8"));
+/** 規約の本文: その言語の訳（content/legal/<name>.<lang>.md）があればそれ、無ければ日本語（<name>.md） */
+function legalPath(file: string, lang: Lang): string {
+  const dir = join(process.cwd(), "content", "legal");
+  const translated = join(dir, `${file}.${lang}.md`);
+  return lang !== "ja" && existsSync(translated) ? translated : join(dir, `${file}.md`);
+}
+
+export function LegalDocument({ file, lang = "ja" }: { file: "terms" | "privacy"; lang?: Lang }) {
+  const t = getT(lang);
+  const blocks = parseMarkdown(readFileSync(legalPath(file, lang), "utf8"));
   return (
     <article className="space-y-4 text-base">
-      <p className="notice notice-warn">これは下書きです。弁護士の確認のあと、正式版に差し替えます。</p>
+      <p className="notice notice-warn">{t("これは下書きです。弁護士の確認のあと、正式版に差し替えます。")}</p>
       {blocks.map((b, i) =>
         b.type === "h1" ? <h1 key={i} className="h-page">{b.text}</h1>
         : b.type === "h2" ? <h2 key={i} className="h-section pt-2">{b.text}</h2>

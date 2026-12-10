@@ -1,11 +1,15 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import { Suspense } from "react";
 import { ArticleRows } from "@/components/ArticleRows";
+import Link from "@/components/LangLink";
 import { LangFonts } from "@/components/LangFonts";
 import { RequestLink } from "@/components/RequestLink";
 import { StageHint } from "@/components/StageHint";
+import { TranslationNote } from "@/components/TranslationNote";
+import { UiLangProvider } from "@/components/UiLang";
 import { isLang, isStage, listArticles, STAGE_LABEL, STAGES, type Lang, type Stage } from "@/lib/articles";
-import { columnsOf, ENGLISH_HINT, LANGS, LIST, pageTitle } from "@/lib/i18n";
+import { columnsOf, LANGS, LIST, pageTitle } from "@/lib/i18n";
+import { loadDict } from "@/lib/ui-dict";
 
 export async function generateMetadata({ searchParams }: { searchParams: Promise<{ lang?: string; stage?: string }> }): Promise<Metadata> {
   const { lang: raw } = await searchParams;
@@ -28,20 +32,22 @@ export default async function ArticlesPage({ searchParams }: { searchParams: Pro
   const order: Stage[] = stage === "all" ? [...STAGES.filter((s) => s !== "all"), "all"] : [stage, "all"];
   const groups = order.map((s) => ({ stage: s, items: articles.filter((a) => a.stage === s) })).filter((g) => g.items.length > 0);
   return (
+    // コラムは app/[lang] の外（?lang= の URL）なので、ここで画面の部品（StageHint・LangLink）に言語と辞書を渡す
+    <UiLangProvider lang={lang} dict={loadDict(lang)}>
+    {/* 外国語の一覧の上に「AIによる翻訳です」（日本語の版へのリンクつき） */}
+    {lang !== "ja" ? <Suspense fallback={null}><TranslationNote lang={lang} /></Suspense> : null}
     <div className="space-y-6" lang={lang}>
       <LangFonts lang={lang} />
       <header className="space-y-2">
         <h1 className="h-page">{t.title}</h1>
         <p className="text-base text-slate-600">{t.lead}</p>
-        {/* 言語が変わるリンクは、ページを読み込み直す（<a>。components/SiteHeader.tsx の言語ボタンと同じ理由） */}
-        {ENGLISH_HINT[lang] ? <p className="text-base"><a href={columnsOf("en", stage)} hrefLang="en" className="link">{ENGLISH_HINT[lang]}</a></p> : null}
       </header>
 
       {/* 外国語の一覧には、その言語で相談できる入口（lib/request-service.ts） */}
       {lang !== "ja" ? <RequestLink variant="button" lang={lang} /> : null}
 
-      {/* 予定日が入っている人には、いまの時期のコラムへの近道（日本語の一覧・絞り込みなしのときだけ） */}
-      {lang === "ja" && stage === "all" ? <StageHint /> : null}
+      {/* 予定日が入っている人には、いまの時期のコラムへの近道（絞り込みなしのときだけ。どの言語でも） */}
+      {stage === "all" ? <StageHint /> : null}
 
       {/* 時期で絞る（東京アプリの型: 文字の長さに合わせた丸いチップ。選んでいるものだけ塗る） */}
       <nav aria-label={t.filter} className="flex flex-wrap gap-2">
@@ -70,5 +76,6 @@ export default async function ArticlesPage({ searchParams }: { searchParams: Pro
 
       <p className="text-base text-slate-500">{t.note}</p>
     </div>
+    </UiLangProvider>
   );
 }

@@ -1,0 +1,38 @@
+# English translation of data/i18n/ja/facilities/13111.yaml (AI translation)
+facilities:
+  bn-10940:
+    name: "Otorii Clinic"
+    address: "3-8-16 Nishi-Kojiya, Ota-ku, Tokyo"
+    facility_type: "Clinic with beds"
+    booking_policy: "There is a limit on the number of births, and bookings are first come, first served. At your visit, submit the \"provisional birth booking application form\" at the reception (a provisional booking), then leave the stage 1 admission guarantee deposit of 50,000 yen and apply on the web by 12 weeks 0 days of pregnancy to complete the booking. The stage 2 deposit of 150,000 yen is due by 30 weeks of pregnancy. For giving birth in your home town, return home between 34 and 35 weeks of pregnancy at the latest."
+    costs.0.period: "April 2025 – September 2025"
+  bn-12193:
+    name: "Seo Clinic of Obstetrics and Gynecology"
+    address: "6-20-1 Ikegami, Ota-ku, Tokyo"
+    facility_type: "Clinic with beds"
+    booking_policy: "Pay the 100,000 yen birth guarantee deposit at the check-up at 16 to 17 weeks of pregnancy. Details are given to people who have signed the birth booking form. Book your first visit by phone from 11:00 to 12:30 on consultation days. The booking deadline (in weeks) for births is not written on the official website."
+    costs.0.period: "April 2025 – September 2025"
+  bn-10637:
+    name: "Makita General Hospital (Jinikai Social Medical Corporation Foundation)"
+    address: "8-20-1 Nishi-Kamata, Ota-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "For consultations and prenatal check-ups, book by phone on the dedicated obstetrics line and then visit. Information on birth bookings is given at the prenatal check-up at around 20 to 25 weeks of pregnancy. People who have check-ups at another hospital and give birth here have check-ups at this hospital once at 10 to 14 weeks, once at 19 to 22 weeks, and at every visit from 32 weeks (bring a referral letter at the first visit and at 32 weeks). Depending on circumstances, a birth booking can be made even from the middle or late part of pregnancy."
+    costs.0.period: "April 2025 – September 2025"
+  bn-10571:
+    name: "Tokyo Metropolitan Ebara Hospital (Tokyo Metropolitan Hospital Organization, Local Independent Administrative Agency)"
+    address: "4-5-10 Higashi-Yukigaya, Ota-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "Regular births are for people up to 16 weeks of pregnancy, and you book the first obstetrics and gynecology visit at the phone booking office (without a referral letter, a first-visit surcharge of 5,000 yen applies). Birth bookings are about 60 a month as a guide, and no waiting list is kept. Giving birth in your home town is for people who can visit once at 8 to 16 weeks, once at 24 weeks, and at every visit from 34 to 35 weeks. People who want prenatal check-ups only and people with multiple pregnancies cannot be accepted."
+    costs.0.period: "April 2025 – September 2025"
+  bn-10746:
+    name: "Toho University Omori Medical Center"
+    address: "6-11-1 Omori-Nishi, Ota-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "If you want to give birth here, always bring a referral letter (medical information form). Without a referral letter, a birth booking is not accepted. A birth booking can be made only by people at roughly 8 weeks of pregnancy or later, once the due date is confirmed. Prenatal check-ups for people planning to give birth at another facility are declined as a rule. The booking deadline (in weeks) for births is not written on the official website."
+    costs.0.period: "April 2025 – September 2025"
+  bn-10352:
+    name: "Japanese Red Cross Omori Hospital (Tokyo Chapter, Japanese Red Cross Society)"
+    address: "4-30-1 Chuo, Ota-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "If you want to give birth here, pay the birth deposit in cash by 24 weeks of pregnancy (150,000 yen if you use the direct payment system for the Childbirth and Childcare Lump-sum Allowance, 300,000 yen if you do not). Paying the deposit makes the birth booking final. If you want to give birth in your home town or use the semi-open system, visit once in early pregnancy, and from 32 weeks of pregnancy have check-ups and give birth here."
+    costs.0.period: "April 2025 – September 2025"

@@ -1,0 +1,91 @@
+# English translation of data/i18n/ja/prefectures/13.yaml (AI translation)
+region:
+  "13":
+    name: "Tokyo Metropolitan Government (Tokyo)"
+contacts:
+  tokyo.c_7119:
+    name: "Tokyo Fire Department Emergency Consultation Center (#7119)"
+    topics: "When you are unsure whether to call an ambulance (24 hours a day, every day of the year)"
+    hours: "24 hours a day, every day of the year"
+  tokyo.c_loss:
+    name: "Telephone consultation for families who have lost a baby (Tokyo)"
+    topics: "Consultation for families who have lost a baby through miscarriage, stillbirth, illness, accident and so on. Public health nurses and midwives, or families with the same experience (befrienders), listen"
+    hours: "Every Friday 10:00 to 16:00 (except holidays and the year-end/New Year holidays)"
+  tokyo.c_hotline:
+    name: "Tokyo Pregnancy Consultation Hotline"
+    topics: "Anonymous consultation with nurses and midwives about worries on pregnancy and childbirth (phone and email)"
+    hours: "Every day 10:00 to 22:00 (except January 1)"
+steps:
+  tokyo.s01:
+    title: "If you want an epidural birth, choose a facility from Tokyo's list of eligible medical institutions"
+    detail: "Tokyo's epidural birth cost subsidy (up to 100,000 yen) requires giving birth at an eligible medical institution. The list of eligible medical institutions (Excel) is updated from time to time on Tokyo's page (what we checked on 2026-09-19 was the version as of July 31, Reiwa 8 (2026)). Check before you book."
+    channel: "Check on Tokyo's page"
+  tokyo.s02:
+    title: "Apply for Tokyo's epidural birth cost subsidy (if you gave birth with an epidural)"
+    detail: "Online application. The applicant is the person who was billed for the cost (the person who gave birth). You need the receipt and the itemized statement."
+    channel: "Online (electronic application)"
+    deadline_note: "Within 1 year counting from the day after the day of birth (strictly enforced)"
+    apply_from_note: "From the day of the birth (after giving birth with an epidural)"
+  tokyo.s03:
+    title: "Apply for Tokyo's \"Akachan First\" and \"018 Support\" (you can apply for both at the same time)"
+    detail: "Akachan First is a gift where you can choose childcare goods and childcare support services. Apply together with 018 Support, complete the first-time registration on the dedicated site, and then choose your items. To be eligible, the child's address at the time of birth must be in Tokyo. Call center 0120-001-047 (9:00 to 18:00, except the year-end/New Year holidays)."
+    channel: "Online"
+    deadline_note: "For children born in fiscal year Reiwa 8 (2026) (April 1, Reiwa 8 (2026) to March 31, Reiwa 9 (2027)): applications until September 15, Reiwa 9 (2027); first-time registration until January 31, Reiwa 10 (2028); item orders until February 28, Reiwa 10 (2028)"
+    apply_from_note: "From the day of the birth (after your child's resident registration)"
+subsidies:
+  tokyo.epidural:
+    name: "Tokyo Epidural Birth Cost Subsidy"
+    amount_note: "Up to 100,000 yen. Covers the procedure, management fees and drug costs for epidural anesthesia and the like. Not covered: room charge differences, private room charges, meals, document fees, and costs that became covered by insurance. Only once per birth (the same for multiple births)."
+    conditions: "Gave birth with an epidural, or a combined spinal-epidural, at an eligible Tokyo medical institution on or after October 1, Reiwa 7 (2025). Filed the pregnancy notification in Tokyo, received the Maternal and Child Health Handbook, and have continuously been registered as a Tokyo resident until the date of application."
+    apply_via: "Online application (by yourself). Call center 0120-620-620 (weekdays 9:00 to 17:00)"
+    apply_from_note: "From the day of the birth"
+    apply_guide.submit_to: "Tokyo Metropolitan Government (online application only; mail is not accepted)"
+    apply_guide.how_to: "1. When you leave the hospital, get a receipt that states the epidural birth cost amount and an itemized statement  2. Get a copy of your resident record  3. Submit through Tokyo's application form (within 1 year from the day after the day of birth, strictly enforced). Questions: call center 0120-620-620"
+    apply_guide.documents.0.name: "Copy of the resident record (showing the names of the applicant and the child; issued within 3 months of the application date)"
+    apply_guide.documents.1.name: "Receipt from the eligible medical institution (with the \"epidural birth cost\" amount stated)"
+    apply_guide.documents.2.name: "Itemized medical statement (showing the epidural birth costs)"
+    apply_guide.documents.3.name: "Cover and page 1 of the Maternal and Child Health Handbook"
+    apply_guide.documents.4.name: "Copy of a bankbook or similar (financial institution name, branch name, account number and account holder for the transfer)"
+    apply_guide.documents.5.name: "Full certified copy of the family register (only if your name differs from when the Handbook was issued)"
+  tokyo.018support:
+    name: "018 Support (Tokyo)"
+    amount_note: "5,000 yen per month per child (up to 60,000 yen per year). Payments for fiscal year Reiwa 8 (2026) are planned for August, December and April of Reiwa 9 (2027). Application deadlines depend on the payment (for the December payment, November 1, Reiwa 8 (2026); for the April Reiwa 9 (2027) payment, March 1, Reiwa 9 (2027))."
+    conditions: "A child from age 0 up to the first March 31 on or after turning 18, who has an address (or had one) in Tokyo during fiscal year Reiwa 8 (2026)."
+    apply_via: "Apply with the My Number card (read the parent's and child's My Number cards with a smartphone) or by sending documents by mail. Call center 0120-056-018"
+    apply_from_note: "From the day of the birth (after your child's resident registration)"
+    apply_guide.submit_to: "Tokyo Metropolitan Government (018 Support site)"
+    apply_guide.how_to: "Once your child's resident registration is done, apply on the 018 Support site. You can apply for Akachan First at the same time. Questions: 0120-056-018"
+    apply_guide.form.note: "There is also a form for applying by mail (there is a deadline for requesting it)"
+    apply_guide.documents.0.name: "My Number cards of the parent and the child (read with a smartphone; if either is missing, apply by \"other methods\")"
+    apply_guide.documents.1.name: "Public benefit receiving account (register the child's or the applicant's account in advance)"
+  tokyo.babyfirst:
+    name: "Tokyo Childbirth and Childcare Support Program (Akachan First)"
+    amount_note: "A gift where you can choose childcare goods and childcare support services (not cash). The amount is not stated on Tokyo's page, so it is not included in calculations here."
+    conditions: "The child was born on or after April 1, Reiwa 8 (2026), and the address at the time of birth is in Tokyo."
+    apply_via: "Apply together with 018 Support. Complete the first-time registration on the dedicated site https://tokyobabyfirst.metro.tokyo.lg.jp/. Call center 0120-001-047"
+    apply_from_note: "From the day of the birth (at the same time as 018 Support)"
+    apply_guide.submit_to: "Tokyo Metropolitan Government (apply at the same time on the 018 Support site)"
+    apply_guide.how_to: "1. Apply at the same time as you apply for 018 Support  2. When the gift card arrives (about 4 months after applying), register for the first time on the dedicated site using the QR code on the card  3. Order items within 6 months of the first-time registration. Questions: 0120-001-047"
+    apply_guide.documents.0.name: "Apply at the same time as 018 Support (no separate documents needed)"
+    apply_guide.documents.1.name: "The ID and password written on the gift card you receive (used for first-time registration on the dedicated site)"
+  tokyo.ikusei:
+    name: "Child Raising Allowance (Tokyo, single-parent families)"
+    amount_note: "13,500 yen per month per child (Tokyo's own allowance; separate from the Child Rearing Allowance). There is an income limit."
+    conditions: "Single-parent families and the like, as with the Child Rearing Allowance. There is an income limit."
+    apply_via: "Your ward's counter (you can apply together with the Child Rearing Allowance)"
+    apply_from_note: "From the day of the birth (after the birth registration)"
+    apply_guide.submit_to: "Ward office (single-parent and Child Allowance counter)"
+    apply_guide.how_to: "Apply for it together, at the same time as the Child Rearing Allowance"
+    apply_guide.documents.0.name: "Application form (ward counter)"
+    apply_guide.documents.1.name: "Certified copy of the family register, resident record, and documents showing income (as the ward instructs)"
+  tokyo.maruoya:
+    name: "Medical Expense Subsidy for Single-Parent Families (Maru-Oya)"
+    amount_note: "Subsidizes the out-of-pocket portion of insured medical care for the single parent and child. Households subject to resident tax pay 10% out of pocket (capped at 18,000 yen per month for outpatient care and 57,600 yen per month for inpatient care); tax-exempt households pay nothing out of pocket."
+    conditions: "A mother or father in a single-parent family who lives in Tokyo and is caring for a child. Not eligible: people whose income is at or above the limit, people without health insurance, and people receiving public assistance."
+    apply_via: "Apply at the ward or city office counter and receive the Maru-Oya medical certificate"
+    apply_from_note: "From the day of the birth (after enrolling the child in health insurance)"
+    apply_guide.submit_to: "Ward office (medical expense subsidy counter)"
+    apply_guide.how_to: "Apply after enrolling your child in health insurance. It is not issued in duplicate with the child's medical certificate (Maru-Nyu, etc.), so which one you get is decided at the counter"
+    apply_guide.documents.0.name: "Application form (ward counter)"
+    apply_guide.documents.1.name: "Health insurance information of the parent and the child (My Number health insurance card or eligibility confirmation certificate)"
+    apply_guide.documents.2.name: "Certified copy of the family register and documents showing income (as the ward instructs)"

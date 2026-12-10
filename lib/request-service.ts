@@ -96,8 +96,9 @@ export function requestMailto(contact: string, o: { title?: string | null; stepI
   const lang = o.lang ?? "ja";
   const m = REQUEST_TEXT[lang].mail;
   const region = (o.regionName ?? "").replace(/^東京都/, "");
-  const title = lang === "ja" ? o.title ?? null : null;
-  const procedure = lang === "ja" ? title ?? "" : o.stepId ? `[${o.stepId}]` : "";
+  // 外国語: 手続きの名前は、その言語の訳（o.title に訳を渡す）。返事をする側のために、手続きの番号も添える
+  const title = o.title ?? null;
+  const procedure = lang === "ja" ? title ?? "" : [title, o.stepId ? `[${o.stepId}]` : ""].filter(Boolean).join(" ");
   const ward = lang === "ja" || !o.regionCode ? region : `${region} [${o.regionCode}]`.trim();
   const body = [m.intro, "", `${m.procedure}${procedure}`, `${m.ward}${ward}`, ...(o.loss ? [] : [m.due]), m.trouble, "", m.note].join("\n");
   return `mailto:${contact}?subject=${encodeURIComponent(m.subject(title, region))}&body=${encodeURIComponent(body)}`;

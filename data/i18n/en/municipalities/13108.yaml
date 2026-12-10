@@ -1,0 +1,151 @@
+# English translation of data/i18n/ja/municipalities/13108.yaml (AI translation)
+region:
+  "13108":
+    name: "Koto City"
+documents:
+  koto.hoken_bag:
+    name: "Mother and Child Health Bag (Koto City; a bag containing the Maternal and Child Health Handbook and vouchers)"
+    description: "You receive it when you file your pregnancy notification. It contains the Maternal and Child Health Handbook, the prenatal check-up vouchers, and other items."
+  koto.kenshin_ticket:
+    name: "Prenatal check-up vouchers (Koto City)"
+    description: "Vouchers for 14 prenatal check-ups, 4 pregnancy ultrasound exams, and 1 cervical cancer screening for pregnant women. Vouchers from municipalities outside Tokyo cannot be used (people who move in are issued Koto City vouchers). If you filed your pregnancy notification on or after October 1, Reiwa 6 (2024), the vouchers can also be used at midwife clinics."
+  koto.shika_kenshin_ticket:
+    name: "Prenatal dental check-up voucher (Koto City)"
+    description: "It is in the \"Mother and Child Health Bag\". Use it at contracted dental institutions in Koto City."
+  koto.shinseiji_choukaku_ticket:
+    name: "Newborn hearing test voucher (Koto City)"
+    description: "It is in the \"Mother and Child Health Bag\". Use it at contracted medical institutions in Tokyo. If you had the test outside Tokyo, you can apply for a refund until the day before the child's 1st birthday."
+  koto.shussei_tsuchihyo:
+    name: "Birth notification form (Koto City; postcard)"
+    description: "A postcard in the \"Mother and Child Health Bag\". Use it to request the newborn and postpartum visit. You can also submit it online (LoGo Form)."
+  koto.sanpu_kenshin_ticket:
+    name: "Postpartum check-up voucher (Koto City)"
+    description: "Subsidy of 5,000 yen per check-up, up to 2 check-ups. If you file your pregnancy notification on or after April, Reiwa 8 (2026), you receive it when you file. For people who filed on or before March 31, Reiwa 8 (2026) and are expected to give birth on or after September 1, it is sent in mid-July."
+  koto.ikkagetsuji_kenshin_ticket:
+    name: "One-month check-up voucher for the baby (Koto City)"
+    description: "Subsidy of 6,000 yen for 1 check-up. It is distributed in the same way as the postpartum check-up voucher."
+  koto.shien_kyufu_annai_1:
+    name: "Application guide for the Childbirth Support Benefit (1st payment of the support benefit for pregnant women) (Koto City)"
+    description: "A guide you receive after the Yurikago interview."
+  koto.akachan_homon_annai:
+    name: "Application guide for the Child-rearing Support Benefit (2nd payment of the support benefit for pregnant women) (Koto City)"
+    description: "A guide you receive at the newborn and postpartum visit."
+contacts:
+  koto.c_hoken:
+    name: "Koto City Public Health Center, Public Health and Prevention Division, Health Section"
+    topics: "Pregnancy notification, Maternal and Child Health Handbook, Mother and Child Health Bag, prenatal check-up vouchers, prenatal dental check-up, newborn hearing test, postpartum check-up, one-month check-up, refunds for check-ups paid out of pocket when giving birth in your home town and similar cases, the Childbirth and Child-rearing Support Benefit (support benefit for pregnant women) system"
+    address: "Koto City Public Health Center, 2-1-1 Toyo, Koto City, Tokyo"
+    note: "Besides the public health center, you can also file the pregnancy notification at each health consultation center, the Resident Division of the ward office, the Toyosu Special Branch Office, and each branch office (the Resident Division and branch offices may have waits when crowded). Have the Yurikago interview at the health consultation center in charge of your area or at the Toyosu Special Branch Office. For inquiries about applying for the Childbirth and Child-rearing Support Benefit: 0120-501-627."
+  koto.c_hokensodan:
+    name: "Health consultation centers (the one in charge of your area; 4 locations in the ward)"
+    topics: "Pregnancy notification, Maternal and Child Health Handbook, Yurikago interview (pregnant woman interview), refund applications for prenatal check-ups, postpartum check-ups and one-month check-ups, newborn and postpartum visit, infant and toddler check-ups, medical expense subsidy for pregnancy-induced hypertension and similar conditions, consultation on maternal and child health"
+    hours: "Weekdays 8:30–17:00 (as written on the ward pages for Joto, Fukagawa Nanbu and Joto Nanbu; Fukagawa not stated). Yurikago interview: Monday to Friday 9:00–16:30, no reservation needed"
+    note: "Joto Health Consultation Center 03-3637-6521 (3-1-3 Oshima. Kameido, Oshima, Higashi-Suna 1 to 3-chome) / Fukagawa Health Consultation Center 03-3641-1181 (3-4-3-301 Shirakawa. Kiyosumi, Tokiwa, Morishita, Hirano, Shirakawa, Monzen-Nakacho, Tomioka, Kiba, Toyo, Sumiyoshi and others) / Fukagawa Nanbu Health Consultation Center 03-5632-2291 (1-8-15-102 Edagawa. Shiohama, Edagawa, Toyosu, Shinonome, Ariake, Tatsumi, Shiomi, Oumi, Umi-no-Mori) / Joto Nanbu Health Consultation Center 03-5606-5001 (4-3-10 Minami-Suna. Kita-Suna, Higashi-Suna 4 to 8-chome, parts of Minami-Suna and Shin-Suna, Shin-Kiba, Yumenoshima, Wakasu). Check the ward's list page for the detailed town names in each area."
+  koto.c_teate:
+    name: "Koto City Office, Children and Family Support Division, Benefits Section (ward office 3rd floor, counter 14)"
+    topics: "Child Allowance, child medical expense subsidy (Maru-nyu, Maru-ko and Maru-sei medical certificates), Child Rearing Allowance, Child Development Allowance, medical expense subsidy for single-parent families and similar"
+    hours: "Weekdays 8:30–17:00. Every Wednesday (except public holidays and the year-end and New Year holidays) until 19:00, and in principle the 2nd Sunday of each month 9:00–16:00 (some services only)"
+    address: "Koto City Office, 3rd floor, 4-11-28 Toyo, Koto City, Tokyo"
+    note: "You can also apply at the Toyosu Special Branch Office, Toyosu Civic Center, 3rd floor, counter 7 (03-5859-0165). Applications by mail and online through Mynaportal are also possible (the day it reaches the ward is the application date). In some cases you can apply for the Child Allowance before your resident registration, so consult the Benefits Section."
+  koto.c_koseki:
+    name: "Koto City Office, Resident Division, Family Register Section (main building 2nd floor, counter 1)"
+    topics: "Birth registration, family register notifications, birth registration stamp in the Maternal and Child Health Handbook"
+    hours: "Weekdays 8:30–17:00. Every Wednesday (except public holidays) until 19:00, and in principle the 2nd Sunday 9:00–16:00 is also accepted (notifications that require inquiries to other municipalities are only received that day, and resident registration and the stamp in the Maternal and Child Health Handbook cannot be done that day)"
+    address: "Koto City Office, 2nd floor, 4-11-28 Toyo, Koto City, Tokyo"
+    note: "At all other times, at night and on holidays, the night and holiday reception (night-duty room) on the 1st floor of the ward office keeps your form (it is not accepted at the Toyosu Special Branch Office). The night-duty room cannot do the stamp in the Maternal and Child Health Handbook, certificates for the Childbirth and Childcare Lump-sum Allowance, or applications for allowances, and the check is done after opening (it takes several days). The Family Register Section of the Toyosu Special Branch Office (Toyosu Civic Center, 3rd floor, counter 1, 03-5859-0069) accepts only birth registrations of Japanese nationals; for people of foreign nationality and people who gave birth abroad or at home, go to the main building. You can also notify by mail."
+  koto.c_kokuho:
+    name: "Koto City Office, Medical Insurance Division, Insurance Benefits Section (ward office 2nd floor, counter 6)"
+    topics: "Childbirth and Childcare Lump-sum Allowance (for people on Koto City National Health Insurance. When not using the direct payment system, when there is a difference, and applications for the receipt agent system)"
+    hours: "Weekdays 8:30–17:00. The Wednesday extended counter (until 19:00) and the Sunday counter (in principle the 2nd Sunday 9:00–16:00) are also operated (some services only)"
+    address: "Koto City Office, 2nd floor, 4-11-28 Toyo, Koto City, Tokyo"
+    note: "For exemption of National Health Insurance premiums for the period before and after childbirth, and for enrolling the baby in National Health Insurance when the baby is born, contact the Eligibility and Assessment Section (ward office 2nd floor, counter 7, 03-3647-3167). Applications for the Childbirth and Childcare Lump-sum Allowance cannot be made at branch offices or the Toyosu Special Branch Office."
+  koto.c_kodomo_sodan:
+    name: "Child and Family Support Centers (8 locations in the ward; child-rearing consultation)"
+    topics: "Worries and anxieties about child-rearing, concerns about a child's growth, Refresh Hitotoki childcare, child-rearing hiroba"
+    hours: "Child-rearing consultation Monday to Saturday (Ariake and Sumiyoshi every day). In person 9:00–17:30, by phone 9:00–18:00"
+    note: "Consultation-only phone lines: Fukagawa Kita 03-5600-8708 / Toyosu 03-3536-7682 / Ariake 03-5962-4118 / Sumiyoshi 03-5600-3882 / Toyo 03-5665-4017 / Kameido 03-3683-1103 / Oshima 03-5836-1625 / Minami-Suna 03-5617-7772. For children's health consultation at night, call the Tokyo Metropolitan Government's \"Children's Health Consultation Room\" #8000 (03-5285-8898. Monday to Friday 18:00–23:00, weekends and public holidays 9:00–23:00)."
+steps:
+  koto.s03:
+    title: "File your pregnancy notification and receive the \"Mother and Child Health Bag\""
+    detail: "Where to file: each health consultation center, the Koto City Public Health Center Public Health and Prevention Division, and the Resident Division, special branch office and branch offices of the ward office. What to bring: a document that confirms your My Number and a document that confirms your identity. If an agent files, bring the pregnant woman's My Number document, the agent's identification, and a power of attorney. You can also file the pregnancy notification on Mynaportal. Inquiries: Public Health and Prevention Division, Health Section, 03-3647-5906. If you file at a health consultation center, you can have the Yurikago interview on the spot together with receiving the Maternal and Child Health Handbook. The Resident Division and branch offices of the ward office may have waits when crowded (ward pregnancy notification page)."
+    channel: "Counter (health consultation center, public health center, Resident Division, branch office) or online (Mynaportal)"
+    deadline_note: "The ward page does not state a deadline"
+    apply_from_note: "From the day the heartbeat is confirmed (as soon as pregnancy is confirmed at a medical institution)"
+  koto.s03b:
+    title: "Have the \"Yurikago interview\" (pregnant woman interview)"
+    detail: "An interview with a specialist such as a public health nurse. It is for pregnant women who live in Koto City. Place: the health consultation center in charge of your area, or the Toyosu Special Branch Office. Monday to Friday 9:00–16:30; no reservation is needed at the health consultation centers (reservations are preferred at the Toyosu Special Branch Office). People registered as residents of Koto City can receive a \"child gift voucher worth 10,000 yen\" on the spot. After the interview, you receive the application guide for the Childbirth Support Benefit (1st support benefit payment). If you filed your pregnancy notification somewhere other than a health consultation center, bring your copy of the pregnancy notification and your Maternal and Child Health Handbook. Inquiries: Public Health and Prevention Division, Health Section, 03-3647-5906."
+    channel: "Health consultation center or Toyosu Special Branch Office"
+    deadline_note: "The pregnant woman has it before birth (the ward page does not state a detailed deadline)"
+    apply_from_note: "After you receive the Maternal and Child Health Handbook (during pregnancy)"
+  koto.s05:
+    title: "Apply for the Childbirth Support Benefit (1st payment of the support benefit for pregnant women; 50,000 yen)"
+    detail: "Apply as guided in the information you receive after the Yurikago interview. Choose cash (bank transfer) or a gift card. This is for people whose baby's heartbeat has been confirmed at a medical institution and who are registered as residents of Koto City at the time of application. People who had a miscarriage, stillbirth, induced abortion or similar after the pregnancy notification can apply through the same process. Inquiries: 0120-501-627."
+    channel: "Apply as guided after the interview"
+    deadline_note: "2 years from the day the baby's heartbeat was confirmed at a medical institution"
+    apply_from_note: "From the day the heartbeat is confirmed (after the ward interview)"
+  koto.s05c:
+    title: "Have the prenatal dental check-up"
+    detail: "This is for people who are pregnant. Hand in the voucher in the \"Mother and Child Health Bag\" at a contracted dental institution in Koto City. Check which dentists you can use in the ward's \"List of medical institutions for prenatal dental check-ups\". The ward page does not state the number of check-ups, cost or deadline. Inquiries: Public Health and Prevention Division, Health Section, 03-3647-5906."
+    channel: "Medical institution (contracted dentist in the ward)"
+    apply_from_note: "After you receive the Maternal and Child Health Handbook (during pregnancy)"
+  koto.s06d:
+    title: "(For people on Koto City National Health Insurance) Notify the ward to be exempted from National Health Insurance premiums for the period before and after childbirth"
+    detail: "Premiums (income-based amount and per-capita amount) are reduced for 4 months, from the month before the expected birth date (birth date) month to the month after the next (for multiple births such as twins, 6 months starting 3 months before). This applies to births at 85 days of pregnancy or later, including stillbirth and miscarriage. Counter: Koto City Office, Medical Insurance Division, Eligibility and Assessment Section (2nd floor, counter 7). You can also notify the ward by mail or Mynaportal (a My Number Card is needed). Before the birth, you need your Maternal and Child Health Handbook or pregnancy notification form; after the birth, documents showing the parent-child relationship such as the birth certificate, something that shows your My Number, and identification. Inquiries: 03-3647-3167."
+    channel: "Counter / mail / online (Mynaportal)"
+    deadline_note: "You can notify the ward from 6 months before the expected birth date. You can also notify after the birth."
+    apply_from_note: "From 6 months before the expected birth date"
+  koto.s08c:
+    title: "Have the newborn hearing test"
+    detail: "This is for babies registered as residents of Koto City, up to 50 days old. Up to 3,000 yen per test is subsidized. Hand in the voucher in the \"Mother and Child Health Bag\" at a contracted medical institution in Tokyo. If you had the test outside Tokyo, for example when giving birth in your home town, gather the unused vouchers, receipts and itemized statements, your Maternal and Child Health Handbook and similar items, and apply for a refund (until the day before the child's 1st birthday)."
+    channel: "Medical institution"
+    deadline_note: "Until the baby is 50 days old (tests on or after the day the baby reaches 50 days old are not covered)"
+    apply_from_note: "From the day of birth (in principle, while you are in hospital for the birth)"
+  koto.s07c:
+    title: "Submit the birth notification form and receive the newborn and postpartum visit"
+    detail: "A midwife or public health nurse comes to your home. It is for all families with a baby until the day before the baby turns 4 months old. Apply online (LoGo Form) or with the postcard (birth notification form) in the \"Mother and Child Health Bag\". You receive the application guide for the Child-rearing Support Benefit (2nd support benefit payment) at this visit."
+    channel: "Online (LoGo Form) or postcard, then a home visit"
+    deadline_note: "The visit is for babies until the day before they turn 4 months old"
+    apply_from_note: "From the day of birth (as soon as possible)"
+  koto.s08:
+    title: "Apply for the Child-rearing Support Benefit (2nd payment of the support benefit for pregnant women; 50,000 yen per child)"
+    detail: "This is for people who gave birth on or after April 1, Reiwa 7 (2025). Apply as guided in the information you receive at the newborn and postpartum visit. Choose cash (bank transfer) or a gift card. Inquiries: 0120-501-627."
+    channel: "Apply as guided at the visit"
+    deadline_note: "2 years from 8 weeks before the expected birth date (= the expected date minus 56 days, for 730 days)"
+    apply_from_note: "From 8 weeks before the expected birth date (if you give birth earlier, from that day)"
+  koto.s08b:
+    title: "Have the postpartum check-up (up to 2 times: around 2 weeks and around 1 month after birth)"
+    detail: "5,000 yen per check-up is subsidized, up to 2 check-ups per mother. People who had a miscarriage or stillbirth are also eligible. From October 1, Reiwa 8 (2026), you can hand in the voucher at a contracted medical institution in Tokyo (midwife clinics are also fine). For check-ups you paid out of pocket without using the voucher (for people who gave birth on or after April 1, Reiwa 8 (2026)), you can apply for a refund at the counter of the public health center or a health consultation center, or by mail (from after the birth until the day before the child's 1st birthday)."
+    channel: "Medical institution / midwife clinic"
+    deadline_note: "Within 2 months after birth (1 around 2 weeks after birth, 1 around 1 month after birth)"
+    apply_from_note: "From the day of birth (the 1st is about 2 weeks after birth)"
+  koto.s08d:
+    title: "Have the one-month check-up for the baby"
+    detail: "6,000 yen is subsidized, 1 check-up per baby. From October 1, Reiwa 8 (2026), you can hand in the voucher at a contracted medical institution in Tokyo. For check-ups you paid out of pocket without using the voucher (for children born on or after April 1, Reiwa 8 (2026)), you can apply for a refund afterward (until the day before the child's 1st birthday)."
+    channel: "Medical institution"
+    deadline_note: "28 to 41 days after birth"
+    apply_from_note: "From 28 days after birth"
+  koto.s08e:
+    title: "(For people who could not use the vouchers, for example when giving birth in your home town) Apply for a refund of prenatal check-up costs"
+    detail: "This is for people who were registered as residents of Koto City on the check-up day. The limits (amounts for the Reiwa 6 (2024) fiscal year) are: 10,980 yen for the 1st prenatal check-up, 5,140 yen for check-ups 2 to 14, 5,300 yen for ultrasound exams, and 3,400 yen for cervical cancer screening. At midwife clinics, only check-ups 2 to 14 are covered. Apply at a health consultation center or the public health center. You need unused vouchers, the original receipts, your Maternal and Child Health Handbook, your personal seal, a bank passbook and similar items. You can apply only once."
+    channel: "Counter (health consultation center / public health center)"
+    deadline_note: "From after the birth until the day before the child's 1st birthday (once only)"
+    apply_from_note: "From the day of birth"
+subsidies:
+  koto.shien_kyufu_1:
+    name: "Childbirth Support Benefit (1st payment of the support benefit for pregnant women, Koto City)"
+    amount_note: "50,000 yen per pregnant woman. Choose cash (bank transfer) or a gift card."
+    conditions: "People who were pregnant as of April 1, Reiwa 7 (2025), or became pregnant after that, and had the baby's heartbeat confirmed at a medical institution. You must be registered as a resident of Koto City at the time of application. People who had a miscarriage, stillbirth, induced abortion or similar after the pregnancy notification are also eligible."
+    apply_via: "Apply as guided in the information you receive after the Yurikago interview. Inquiries: 0120-501-627"
+    apply_from_note: "From the day the heartbeat is confirmed (after the ward interview)"
+  koto.shien_kyufu_2:
+    name: "Child-rearing Support Benefit (2nd payment of the support benefit for pregnant women, Koto City)"
+    amount_note: "50,000 yen per child. Choose cash (bank transfer) or a gift card."
+    conditions: "People who gave birth on or after April 1, Reiwa 7 (2025)."
+    apply_via: "Apply as guided in the information you receive at the newborn and postpartum visit. Inquiries: 0120-501-627"
+    apply_from_note: "From 8 weeks before the expected birth date (if you give birth earlier, from that day)"
+  koto.kouketsuatsu:
+    name: "Medical expense subsidy for pregnancy-induced hypertension and similar conditions (apply in Koto City)"
+    amount_note: "Subsidizes the out-of-pocket amount of inpatient treatment using medical insurance. Meals during hospitalization (the standard burden amount of the hospitalization meal expense) are paid by you."
+    conditions: "People who need inpatient treatment for pregnancy-induced hypertension and related conditions, diabetes, anemia, obstetric hemorrhage, or heart disease. People in households whose income tax for the previous year was 30,000 yen or less, or otherwise people whose hospital stay is 26 days or more."
+    apply_via: "Apply at the health consultation center in charge of the area where you live. If you are late with the procedure, you may not receive the subsidy (the ward page does not state a detailed deadline)."
+    apply_from_note: "After receiving inpatient treatment (check the procedure on the ward page)"

@@ -1,0 +1,13 @@
+# 翻訳の元（pnpm i18n:data extract が data/facilities/13106.yaml から作る。手で直さない）
+facilities:
+  bn-10658:
+    name: 公益財団法人ライフ・エクステンション研究所付属　永寿総合病院
+    address: 東京都台東区東上野２－２３－１６
+    facility_type: 病院
+    booking_policy: まず電話で予約して受診する。妊娠16週までに分娩予約をする。予約金10,000円（税込）を支払い、出産後の1か月健診のときに返金される。里帰り出産の人は、妊娠34週までに前の病院の紹介状を持って受診する。
+    costs.0.period: 2025年4月〜2025年9月
+  bn-12065:
+    name: 吉田産婦人科医院
+    address: 東京都台東区池之端２－５－４４
+    facility_type: 有床診療所
+    costs.0.period: 2025年4月〜2025年9月

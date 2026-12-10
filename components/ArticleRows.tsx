@@ -1,5 +1,5 @@
 import Link from "next/link";
-import type { ArticleMeta } from "@/lib/articles";
+import { getArticle, type ArticleMeta } from "@/lib/articles";
 import { splitTitle } from "@/lib/article-title";
 import { articleOf } from "@/lib/i18n";
 import { Icon, IconTile, type IconName, type Tone } from "./Icon";
@@ -26,7 +26,8 @@ export function ArticleRows({ articles, prLabel = "PR" }: { articles: ArticleMet
   return (
     <ul className="divide-y divide-slate-100 overflow-hidden rounded-[1.25rem] border border-slate-200/80 bg-white">
       {articles.map((a) => {
-        const mark = markOf(a.tags);
+        // 印は日本語の版の話題で決める（外国語の版の話題が英語のままの記事があっても、どの言語でも同じ印にする）
+        const mark = markOf(a.lang === "ja" ? a.tags : (getArticle(a.slug, "ja")?.tags ?? a.tags));
         const { short, rest } = splitTitle(a.title);
         return (
           <li key={a.slug}>

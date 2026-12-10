@@ -1,0 +1,25 @@
+# English translation of data/i18n/ja/facilities/13113.yaml (AI translation)
+facilities:
+  bn-12198:
+    name: "Daikanyama Birth Clinic (Saiyokai Medical Corporation)"
+    address: "15-3 Daikanyamacho, Shibuya-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "The number of births per month is limited, so early booking is requested. Outpatient and birth bookings are accepted through the web booking of Daikanyama Women's Clinic. You leave a birth booking deposit of 100,000 yen, which is settled when you pay the hospital bill. If you want to give birth in your home town, contact them once at around 16 weeks of pregnancy and visit with a referral letter."
+    costs.0.period: "April 2025 – September 2025"
+  bn-10666:
+    name: "JR Tokyo General Hospital"
+    address: "2-1-3 Yoyogi, Shibuya-ku, Tokyo"
+    facility_type: "Hospital"
+    costs.0.period: "April 2025 – September 2025"
+  bn-10632:
+    name: "Tokyo Metropolitan Hiroo Hospital (Tokyo Metropolitan Hospital Organization, Local Independent Administrative Agency)"
+    address: "2-34-10 Ebisu, Shibuya-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "Births are by appointment. After being diagnosed as pregnant at a nearby medical institution, book an outpatient appointment through the booking center and visit early (always bring a referral letter and test results to your first visit). Depending on how booked the birth schedule is, they may not be able to meet your wishes. If you unavoidably want to give birth from 24 weeks of pregnancy or later, ask your regular doctor to consult this hospital's medical cooperation office. If there are no problems, you can visit once in early pregnancy to book the birth, have check-ups at a nearby medical institution until 31 weeks, and have check-ups at this hospital from 32 weeks."
+    costs.0.period: "April 2025 – September 2025"
+  bn-10164:
+    name: "Japanese Red Cross Medical Center"
+    address: "4-1-22 Hiroo, Shibuya-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "In principle, finish booking the birth by 20 weeks of pregnancy (inquiries are accepted even after 20 weeks). How to book is explained at your first visit, so first see the obstetrics department. The first obstetrics visit is by appointment only; bring a referral letter, your Maternal and Child Health Handbook and a profile form."
+    costs.0.period: "April 2025 – September 2025"

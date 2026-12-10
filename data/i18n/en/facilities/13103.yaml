@@ -1,0 +1,37 @@
+# English translation of data/i18n/ja/facilities/13103.yaml (AI translation)
+facilities:
+  sanno-birth-center:
+    name: "Sanno Birth Center (Junwakai Medical Corporation Foundation)"
+    address: "8-10-16 Akasaka, Minato-ku, Tokyo, 2nd and 3rd floors"
+    facility_type: "Clinic with beds"
+    booking_policy: "An advance appointment is required for the first visit; call the booking center (appointments from 6 weeks of pregnancy). Plan to visit at around 10 weeks. Giving birth in your home town (semi-open system) is not accepted, and you attend prenatal check-ups here as well."
+    costs.0.period: "April 2025 – September 2025"
+  sanno-hospital:
+    name: "Sanno Hospital (Junwakai Medical Corporation Foundation)"
+    address: "8-10-16 Akasaka, Minato-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "Birth bookings are accepted by the dedicated booking phone line (Monday to Saturday, 8:30 to 17:30) or by web booking. Giving birth in your home town is also accepted. The booking deadline (in weeks) and the booking deposit are not written on the official website, so check by phone."
+    costs.0.period: "April 2025 – September 2025"
+  toranomon-hospital:
+    name: "Toranomon Hospital (Federation of National Public Service Personnel Mutual Aid Associations)"
+    address: "2-2-2 Toranomon, Minato-ku, Tokyo"
+    facility_type: "Hospital"
+    costs.0.period: "April 2025 – September 2025"
+  jikei-hospital:
+    name: "The Jikei University Hospital (Tokyo Jikeikai Medical School)"
+    address: "3-19-18 Nishi-Shinbashi, Minato-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "If you want both prenatal check-ups and birth here, visit by 14 weeks 6 days of pregnancy. Bookings are made from your regular medical institution by FAX or on the web (if you have a referral letter, you can book on the web yourself). If you do not meet the conditions, for example you are past the week limit, the medical institution that wrote the referral letter will make the inquiry. For giving birth in your home town, visit by 33 weeks. If you want an epidural (pain-relief) birth, visit by 30 weeks (after that, inquire by phone)."
+    costs.0.period: "April 2025 – September 2025"
+  saiseikai-chuo:
+    name: "Saiseikai Central Hospital (Tokyo)"
+    address: "1-4-17 Mita, Minato-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "Once you know you are pregnant, first call the hospital's main number and ask to be connected to the obstetrics and gynecology outpatient clinic to book a visit (bookings are taken on weekdays from 1:30 pm to 4:00 pm). Bring a referral letter or a prenatal check-up voucher if you have one."
+    costs.0.period: "April 2025 – September 2025"
+  aiiku-hospital:
+    name: "Aiiku Hospital (Perinatal Medical Center)"
+    address: "1-16-10 Shibaura, Minato-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "Appointment only. If this is your first visit for this pregnancy, web booking is not available; call the dedicated booking line to book your first visit. You can also use the obstetrics semi-open system, in which you have prenatal check-ups at a nearby registered clinic and give birth here (tell the clinic that you want to give birth at Aiiku Hospital, and they will send the documents to the hospital). For people who want to give birth in their home town, visiting Aiiku Clinic for check-ups is recommended."
+    costs.0.period: "April 2025 – September 2025"

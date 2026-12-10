@@ -1,0 +1,140 @@
+# English translation of data/i18n/ja/municipalities/13115.yaml (AI translation)
+region:
+  "13115":
+    name: "Suginami City"
+documents:
+  suginami.hoken_bag:
+    name: "Mother and Child Health Bag (Suginami City; a bag received together with the Maternal and Child Health Handbook)"
+    description: "Received together with the Maternal and Child Health Handbook when you file the pregnancy notification. Contains the prenatal check-up vouchers, the newborn hearing test voucher, the Child-rearing Handy Guide, and other guides to services you need for the birth."
+  suginami.kenshin_ticket:
+    name: "Prenatal check-up vouchers, prenatal ultrasound exam vouchers and prenatal cervical cancer screening vouchers (Suginami City)"
+    description: "Included in the \"Mother and Child Health Bag\". Hand them in first at each check-up at designated medical institutions in Tokyo and similar places. They cannot be used for the test that confirms pregnancy. In principle they cannot be reissued. The number of vouchers is not clearly stated on the city's page (the explanation for people with multiple pregnancies says \"14 prenatal check-up vouchers\")."
+  suginami.shinseiji_choukaku_ticket:
+    name: "Newborn hearing test voucher (Suginami City)"
+    description: "Included in the \"Mother and Child Health Bag\". Use it by the day your baby reaches 50 days old (the birth date is day 0)."
+  suginami.shika_kenshin_ticket:
+    name: "Prenatal dental check-up voucher (Suginami City)"
+    description: "Included in the \"Mother and Child Health Bag\". It is not reissued. A list of dental institutions where you can have the check-up is given with it."
+  suginami.sanpu_kenshin_ticket:
+    name: "Postpartum check-up vouchers (Suginami City; voucher shared across Tokyo)"
+    description: "Can be used for check-ups on or after October 1, Reiwa 8 (2026). Enclosed in the \"Mother and Child Health Bag\" if you filed the pregnancy notification on or after April 1, Reiwa 8 (2026). For people who filed earlier and may be eligible, they are mailed around late August of Reiwa 8 (2026). In principle, they cannot be reissued."
+  suginami.ikkagetsuji_kenshin_ticket:
+    name: "One-month check-up voucher for the baby (Suginami City; voucher shared across Tokyo)"
+    description: "Can be used for check-ups on or after October 1, Reiwa 8 (2026). Enclosed in the \"Mother and Child Health Bag\" if you filed the pregnancy notification on or after April 1, Reiwa 8 (2026). For people who filed earlier and may be eligible, they are mailed around late August of Reiwa 8 (2026). In principle, they cannot be reissued."
+  suginami.shien_kyufu_annai_1:
+    name: "Pregnancy Support Benefit guide (1st payment; received at the Yurikago interview; with QR code)"
+    description: "A guide given to people who have the Yurikago interview. You apply for pregnancy benefit certification from the QR code on it."
+  suginami.akachan_homon_annai:
+    name: "Pregnancy Support Benefit guide (2nd payment; received at the Sukoyaka Baby Visit; with QR code)"
+    description: "A guide given to people who receive the Sukoyaka Baby Visit. You report the number of children from the QR code on it."
+contacts:
+  suginami.c_hoken_center:
+    name: "Public Health Centers (Ogikubo, Takaido, Koenji, Kamiigusa, Izumi; the public health center for your area)"
+    topics: "Pregnancy notification, Maternal and Child Health Handbook, Mother and Child Health Bag, Yurikago interview, prenatal check-ups, mothers' classes, Sukoyaka baby contact form (birth notice card), Sukoyaka Baby Visit, postpartum check-up, one-month check-up for the baby, detailed examination after the newborn hearing test, medical cost subsidy for pregnancy-induced hypertension and similar conditions, health guidance voucher, consultations about worries during pregnancy"
+    address: "5-20-1 Ogikubo, Suginami-ku, Tokyo (Ogikubo Public Health Center / Suginami Public Health Center)"
+    note: "Ogikubo 03-3391-0015 (5-20-1 Ogikubo) / Takaido 03-3334-4304 (3-20-3 Takaidohigashi) / Koenji 03-3311-0116 (3-24-15 Koenjiminami) / Kamiigusa 03-3394-1212 (3-8-19 Kamiigusa) / Izumi 03-3313-9331 (4-50-6 Izumi). The area each center covers is decided by your address (chome and ban) (Handy Guide p.129)"
+  suginami.c_boshi:
+    name: "Community Child-rearing Support Division, Maternal and Child Health Section (3rd floor, East Wing, ward office)"
+    topics: "Pregnancy notification and Maternal and Child Health Handbook (when filing at the ward office), prenatal dental check-up, subsidy for prenatal check-up and newborn hearing test costs when giving birth in your home town and similar cases, subsidy for prenatal check-up costs for multiple pregnancies, applications for the postpartum care program"
+    address: "Suginami Ward Office, 1-15-1 Asagayaminami, Suginami-ku, Tokyo"
+    note: "03-3312-2111 is the main number of the ward office. Extensions 1806, 1359 and 1829. Mail applications for the postpartum care program go to \"Suginami City Community Child-rearing Support Division, Maternal and Child Health Section, Postpartum Care Program Staff\""
+  suginami.c_shien:
+    name: "Community Child-rearing Support Division, Child-rearing Support Section"
+    topics: "Pregnancy Support Benefit, Suginami child-rearing support vouchers, Birthday Support Program, taxi vouchers for households with multiple babies"
+    address: "Suginami Ward Office, 1-15-1 Asagayaminami, Suginami-ku, Tokyo"
+  suginami.c_teate:
+    name: "Children and Family Department, Administration Division, Children's Medical Care and Allowance Section"
+    topics: "Children's medical certificate (children's medical cost subsidy), Child Allowance"
+    address: "Suginami Ward Office, 1-15-1 Asagayaminami, Suginami-ku, Tokyo"
+    note: "For questions about the Child Allowance, call the dedicated Child Allowance line 03-5913-9389. Claim the Child Allowance within 15 days counting from the day after the birth date (after 15 days, there may be months in which you cannot receive the allowance; public employees go to their workplace). To apply for the children's medical certificate, you need the baby's health insurance eligibility information"
+  suginami.c_koseki:
+    name: "Resident Division, Family Register Section (1st floor, ward office, counter 3)"
+    topics: "Birth registration, certification of birth registration in the Maternal and Child Health Handbook, family register notifications"
+    hours: "Monday to Friday 8:30-17:00"
+    address: "Suginami Ward Office, 1-15-1 Asagayaminami, Suginami-ku, Tokyo"
+    note: "The Handy Guide's contact numbers are 03-5307-0624, 03-5307-0641 and 03-5307-0642. Also accepted at the Resident Offices (Monday, Tuesday, Thursday, Friday 8:30-17:00, Wednesday 8:30-19:00; only when both parents are Japanese and the baby was born in Japan; after 17:00 on Wednesday, documents are only held). On Saturdays, documents are only held at the Resident Section of the Resident Division (1st, 3rd and 5th Saturdays 9:00-17:00) or the Resident Offices (2nd and 4th Saturdays 9:00-17:00). On holidays and at night (weekdays 17:00 to 8:30 the next morning; all day on Sundays, national holidays and December 29 to January 3), documents are only held at the basement 1st floor of the ward office (Ome Kaido side), and the contents are checked on the next business day. If you cannot bring the Maternal and Child Health Handbook, bring it later"
+  suginami.c_kokuho:
+    name: "National Health Insurance and Pension Division, National Health Insurance Eligibility Section and Benefits Section (2nd floor, East Wing, ward office)"
+    topics: "National Health Insurance enrollment (enrolling the baby), premium reduction for the period before and after birth (Eligibility Section), applications for the Childbirth and Childcare Lump-sum Allowance (Benefits Section)"
+    address: "Suginami Ward Office, 1-15-1 Asagayaminami, Suginami-ku, Tokyo"
+    note: "The Handy Guide does not give a phone number (ward office main number 03-3312-2111). If you are on health insurance other than National Health Insurance, go to the health insurance counter at your employer"
+steps:
+  suginami.s03:
+    title: "File the pregnancy notification and receive the Maternal and Child Health Handbook and the \"Mother and Child Health Bag\""
+    detail: "The counters are the public health center for your area (Ogikubo, Takaido, Koenji, Kamiigusa, Izumi) or the Maternal and Child Health Section of the Community Child-rearing Support Division at the ward office (3rd floor, East Wing). Bring documents confirming the pregnant person's My Number (My Number card, etc.; you can file even if you do not know the number) and identity documents of the person filing (1 item with a photo, or 2 items without). An agent also needs a power of attorney. If you also want to have the \"Yurikago interview\" at the same time at a public health center, book by phone. At the ward office (weekday evenings on the 2nd Wednesday) and the Ogikubo Yurikago interview corner on Saturdays, book through the application form at least 2 business days before your preferred date. You can also apply electronically through Mynaportal, but it does not end there; you must visit later to receive the Maternal and Child Health Handbook and the health bag and to have the interview. Public health center phone numbers: Ogikubo 03-3391-0015 / Takaido 03-3334-4304 / Koenji 03-3311-0116 / Kamiigusa 03-3394-1212 / Izumi 03-3313-9331. At the pregnancy notification, a questionnaire for RS virus vaccination for pregnant people is also issued (Child-rearing Handy Guide, fiscal year Reiwa 8 (2026) edition)."
+    channel: "Public health center or ward office Community Child-rearing Support Division, Maternal and Child Health Section (online application, then visit)"
+    deadline_note: "File once the pregnancy is known from a medical institution or similar (no deadline is stated on the city's page)"
+    apply_from_note: "From the day the heartbeat is confirmed (as soon as possible once the pregnancy is confirmed at a medical institution)"
+  suginami.s03b:
+    title: "Have the Yurikago interview (interview for pregnant women)"
+    detail: "For all pregnant people. An interview with a midwife, public health nurse or similar. The pregnant person must go in person. By appointment. The places are the public health center for your area (weekdays 8:30 a.m. to 4:00 p.m., book by phone), the Maternal and Child Health Section of the Community Child-rearing Support Division at the ward office (weekdays and the 2nd Wednesday evening, book through the application form), and the Ogikubo Yurikago interview corner (Saturdays, book through the application form). After the interview, you receive the \"Yurikago plan\" that summarizes the services you need, Yurikago vouchers (Suginami child-rearing support vouchers; not cash, but vouchers usable for local child-rearing services), and a guide to the Pregnancy Support Benefit. People whose doctor has told them to rest, and people staying outside the ward in their home town, can also have an online interview using Teams (first contact the public health center in charge)."
+    channel: "Public health center / ward office / Ogikubo Yurikago interview corner (online also possible under conditions)"
+    deadline_note: "You can have it at any time during pregnancy. If you feel unwell with morning sickness or similar, you can wait until you feel better"
+    apply_from_note: "After receiving the Maternal and Child Health Handbook (during pregnancy)"
+  suginami.s05:
+    title: "Apply for the Pregnancy Support Benefit (1st payment, 50,000 yen)"
+    detail: "For pregnant or postpartum people who have an address in Suginami City on the application date and whose fetal heartbeat was confirmed by a doctor or similar at an obstetric medical institution or similar. Miscarriage and stillbirth are also covered. Apply for pregnancy benefit certification from the QR code in the guide given at the Yurikago interview. 50,000 yen is transferred to an account in the pregnant person's name. People who received it in another municipality for the same pregnancy are not eligible. For questions, call the Child-rearing Support Section of the Community Child-rearing Support Division at 03-5307-0786 (8:30 a.m. to 5:00 p.m., except Saturdays, Sundays and national holidays)."
+    channel: "Online (from the QR code in the guide)"
+    deadline_note: "The application deadline is not stated on the city's page (check at the interview)"
+    apply_from_note: "After the city's interview for pregnant women"
+  suginami.s05c:
+    title: "Have the prenatal dental check-up (once during pregnancy, free)"
+    detail: "Have it at a designated dental institution in the ward, using the voucher. It consists of an interview, an examination of the mouth, and health guidance based on the results (once). It is free. The guide is the \"Guide to Suginami City prenatal dental check-ups\" in the \"Mother and Child Health Bag\". At the check-up, have it recorded on the page about dental condition during pregnancy in the Maternal and Child Health Handbook (Child-rearing Handy Guide, fiscal year Reiwa 8 (2026) edition)."
+    channel: "Medical institution (designated dental institution in the ward)"
+    deadline_note: "Once during pregnancy"
+    apply_from_note: "After receiving the Maternal and Child Health Handbook (during pregnancy)"
+  suginami.s06d:
+    title: "(For people on Suginami City National Health Insurance) Notify the city to get a reduction of National Health Insurance premiums for the period before and after birth"
+    detail: "The premium for the person giving birth (income-based and per-capita portions) is reduced for 4 months starting from the month before the expected month of birth (or the month of birth) (for multiple births, 6 months starting 3 months before). It applies to births at 85 days (4 months) of pregnancy or later, including stillbirth, miscarriage, premature birth and induced abortion. The counter is counter 9 on the 2nd floor of the East Wing of the ward office (Eligibility Section, National Health Insurance and Pension Division), and the Resident Offices also accept it. You can also do it by mail or the online application form. You need the \"Notification form for insured persons giving birth\", something showing the (expected) birth date such as the Maternal and Child Health Handbook, and identity documents of the person notifying. If the premium is already at the maximum limit, the amount may not change even with the reduction."
+    channel: "Counter / mail / online (online application form)"
+    deadline_note: "You can notify from 6 months before the due date. You can also notify after the birth"
+    apply_from_note: "From 6 months before the due date"
+  suginami.s08c:
+    title: "Have the newborn hearing test"
+    detail: "A test of the hearing of a baby just after birth. Hand in the voucher at a designated medical institution in Tokyo or similar. The ward pays part of the cost of the test items listed on the voucher (your out-of-pocket amount differs by institution). If you have it outside Tokyo, the voucher cannot be used, so apply for a cost subsidy afterward."
+    channel: "Medical institution"
+    deadline_note: "By the day your baby reaches 50 days old (the birth date is day 0)"
+    apply_from_note: "From the day of birth (in principle, while you are in the hospital for the birth)"
+  suginami.s08:
+    title: "Apply for the Pregnancy Support Benefit (2nd payment, number of children multiplied by 50,000 yen)"
+    detail: "Report the number of children from the QR code in the guide given to people who receive the Sukoyaka Baby Visit (a visit to every household until the baby is 4 months old). It is transferred to an account in the name of the mother. To receive the visit, submit the \"Sukoyaka baby contact form\" soon after the baby is born (online, or the postcard bound into the Maternal and Child Health Handbook). If you are staying in your home town, you receive the visit after you return to your home in Suginami City. The Sukoyaka baby contact form can be submitted online, by mailing the postcard, or at the ward counter (at the same time as the birth registration). After you submit it, the visiting public health nurse or other staff member will call you to arrange a date (the call may come from a mobile phone). If you want a visit at your home town, ask the municipality where you are staying (Child-rearing Handy Guide, fiscal year Reiwa 8 (2026) edition)."
+    channel: "Online (from the QR code in the guide)"
+    deadline_note: "The application deadline is not stated on the city's page (check at the visit)"
+    apply_from_note: "After birth, after the city's visit"
+  suginami.s08b:
+    title: "Have the postpartum check-up (up to 2 times)"
+    detail: "From October 1, Reiwa 8 (2026), if you have it at a designated institution in Tokyo using the voucher shared across Tokyo, the ward pays the cost of the covered test items. It is for postpartum women within 2 months after birth who are registered as residents in the ward on the day of the check-up (including people with miscarriage or stillbirth). If you have it outside Tokyo, hand in the voucher and the \"Request to carry out the postpartum check-up\" enclosed with it, and apply later; a subsidy of up to 5,000 yen per check-up, up to 2 times, is paid (apply within 1 year after birth). Until September 30, Reiwa 8 (2026), only postpartum check-ups at designated institutions in the ward are covered (within 8 weeks of the birth date)."
+    channel: "Medical institution"
+    deadline_note: "As a guide, the 1st check-up is at about 2 weeks after birth and the 2nd at about 1 month after birth. Within 2 months after birth (until the day before the day 2 months after the birth date)"
+    apply_from_note: "From the day of birth (the 1st check-up is around 2 weeks after birth)"
+  suginami.s08d:
+    title: "Have the one-month check-up for the baby"
+    detail: "From October 1, Reiwa 8 (2026), if you have it at a designated institution in Tokyo using the voucher shared across Tokyo, the ward pays the cost of the covered test items. It is for babies registered as residents in the ward on the day of the check-up. If you have it outside Tokyo, hand in the voucher and the \"Request to carry out the one-month check-up for the baby\" enclosed with it, and apply later; a subsidy of up to 6,000 yen per baby is paid (apply within 1 year after birth). For premature births, consult your doctor."
+    channel: "Medical institution"
+    deadline_note: "From day 28 to day 41 after birth (the birth date is counted as day 0)"
+    apply_from_note: "From day 28 after birth"
+  suginami.s08e:
+    title: "(For people who had check-ups outside Tokyo, for example when giving birth in your home town) Apply for the cost subsidy for prenatal check-ups and similar services"
+    detail: "The vouchers cannot be used at medical institutions outside Tokyo and similar places. Part of the actual cost you paid (with an upper limit; the limit is written on the application form) is subsidized, within the number of unused vouchers. The newborn hearing test cost can be applied for together. You can apply only once. The counter is the public health center for your area or the Maternal and Child Health Section of the Community Child-rearing Support Division at the ward office, and you can also apply by mail. You need the unused vouchers (all those issued in Tokyo), the Maternal and Child Health Handbook, a copy of the \"Progress during pregnancy\" page, receipts and itemized statements (originals and copies), a seal (one that uses red ink), and something showing the account for the transfer. At each check-up, be sure to get a receipt and itemized statement, and have the check-up recorded in the Maternal and Child Health Handbook."
+    channel: "Counter / mail"
+    deadline_note: "Within 1 year after birth (until the day before your child's 1st birthday). People moving out of the ward can apply even before the birth once the move-out date has been decided"
+    apply_from_note: "From the day of birth"
+subsidies:
+  suginami.shien_kyufu_1:
+    name: "Pregnancy Support Benefit (1st payment, at pregnancy)"
+    amount_note: "50,000 yen per pregnancy. Transferred to an account in the pregnant person's name."
+    conditions: "Pregnant or postpartum people who have an address in Suginami City on the application date and whose fetal heartbeat was confirmed by a doctor or similar at an obstetric medical institution or similar. Miscarriage and stillbirth are also covered. People who already received it in another municipality, or who received the childbirth support gift for the same pregnancy, are not eligible."
+    apply_via: "Apply for pregnancy benefit certification from the QR code in the guide given at the Yurikago interview. For questions, call the Child-rearing Support Section of the Community Child-rearing Support Division at 03-5307-0786 (8:30 a.m. to 5:00 p.m., except Saturdays, Sundays and national holidays)"
+    apply_from_note: "1st payment: after the interview after the heartbeat is confirmed. 2nd payment: after the visit and guide after birth"
+  suginami.shien_kyufu_2:
+    name: "Pregnancy Support Benefit (2nd payment, at birth)"
+    amount_note: "50,000 yen according to the number of children carried. Transferred to an account in the name of the mother."
+    conditions: "People who received pregnancy benefit certification. Miscarriage and stillbirth are also covered."
+    apply_via: "Report the number of children from the QR code in the guide given at the Sukoyaka Baby Visit"
+    apply_from_note: "1st payment: after the interview after the heartbeat is confirmed. 2nd payment: after the visit and guide after birth"
+  suginami.kouketsuatsu:
+    name: "Medical cost subsidy for pregnancy-induced hypertension and similar conditions (Suginami City)"
+    amount_note: "The city subsidizes your out-of-pocket cost, after using medical insurance, for hospital medical costs of the certified disease (up to the ceiling amount if the High-cost Medical Expense Benefit system applies). Meal costs during hospital stays and costs not covered by insurance, such as differential bed charges, are not covered."
+    conditions: "Pregnant or postpartum people who have had an address in Suginami City since before the hospital stay began, need hospital treatment for pregnancy-induced hypertension and related diseases, diabetes, anemia, obstetric hemorrhage or heart disease (and their complications), and meet certain criteria. In addition, the household's total income tax for the previous year is 30,000 yen or less, or the expected hospital stay is 26 days or more."
+    apply_via: "Apply at the public health center for your area. You cannot apply after 3 months have passed since the day of discharge. The application form, medical certificate, household survey form and consent form are available at the public health center"
+    apply_from_note: "After hospital treatment (check the procedure on the city's page)"

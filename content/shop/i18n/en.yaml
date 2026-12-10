@@ -1,0 +1,377 @@
+# English text for the product boxes and the birth-prep checklist (AI translation; docs/TRANSLATION.md).
+# Keys are the ids in content/shop/products.yaml and content/shop/junbi.yaml (lib/products.ts overlays them).
+# Only the displayed text is here. Links, ASINs, Rakuten keywords and A8 codes stay in products.yaml (never translate them).
+
+# Comparison-table row names (the Japanese specs keys)
+spec_labels:
+  型: Type
+  使える時期: Age range
+  対象体重: Weight range
+  抱き方: Carry positions
+  本体の重さ: Weight of the carrier
+  洗える: Washable
+  重さ: Weight
+  SGマーク: SG mark
+  シート: Seat
+  容器: Container
+  入り数: Count
+  対象: Age
+  飲ませ方: How to feed
+  電源: Power
+  動かし方: Moving it
+
+# Picture types (lib/illust.ts)
+illust:
+  carrier-belt: waist-belt baby carrier
+  carrier-light: light front baby carrier
+  carrier-wrap: fabric wrap carrier
+  stroller-a: two-way stroller (type A)
+  stroller-b: light stroller (type B)
+  car-seat: child car seat
+  milk-can: liquid formula (can)
+  milk-pack: liquid formula (carton)
+  nipple: nipple attachment for cans
+  bottle: baby bottle
+  bottle-straw: drink with a straw
+  diaper: disposable diaper
+  wipes: baby wipes
+  bag-roll: odor-sealing bag
+  bin: bin with a lid
+  onesie: baby underwear
+  cloth: gauze handkerchief
+  blanket: swaddle or light blanket
+  futon: futon or sheet
+  bath: baby bath
+  thermometer: thermometer
+  nail-clipper: baby nail clippers
+  pad: postpartum pad
+  shorts: postpartum underwear
+  pouch: handbook case
+  bouncer: bouncer
+  highlow: high-low chair
+  monitor: baby monitor
+  battery: power bank
+  cable: long charging cable
+  stamp: name stamp
+  label: name label
+  bank: bank account
+  bag: product
+
+products:
+  childseat:
+    item: Child car seat (from newborn)
+    name: Combi Culmove Long R129 (ISOFIX, rotating, newborn to about age 10)
+  babyseat:
+    item: Infant car seat (for a short period)
+    name: Nebio, newborn to about age 4, seat-belt installation
+  boshi-case:
+    item: Maternal and Child Health Handbook case
+    name: Elegante handbook case A6
+  straw:
+    item: Bottle with a straw (drink lying down)
+    name: Skater long straw for 500 ml PET bottles
+  cable:
+    item: Long charging cable
+    name: Anker PowerLine II Lightning cable (for iPhone)
+  diaper-nb:
+    item: Newborn diapers
+    name: Merries tape diapers, newborn, 82 pieces
+  wipes:
+    item: Baby wipes
+    name: GOO.N extra-moist baby wipes, refill, 840 sheets
+  hadagi:
+    item: Newborn underwear
+    name: Newborn underwear, set of 6, 100% cotton
+  gauze:
+    item: Gauze cloths
+    name: Gauze handkerchiefs, set of 12, 30×30 cm
+  bath:
+    item: Baby bath
+    name: Richell Fuka Fuka Baby Bath K
+  thermometer:
+    item: Thermometer
+    name: Omron Kenonkun MC-688
+  nail:
+    item: Baby nail clippers
+    name: Pigeon newborn nail scissors
+  okurumi:
+    item: Swaddle
+    name: Keratta Ibul 6-layer gauze bath towel, 105×105 cm
+  pad:
+    item: Postpartum pads (maternity pads)
+    name: Moony maternity care pads, M, 10 pieces
+  shorts:
+    item: Postpartum underwear
+    name: Rose Madame postpartum underwear
+  diaper-bin:
+    item: Diaper bin (with a lid)
+    name: Risu portable odor-proof pail, 10 L, with a lid
+  futon:
+    item: Firm mattress (baby futon)
+    name: Nitori washable firm baby futon, 70×120 cm
+  sheet:
+    item: Fitted sheets
+    name: un doudou fitted sheets, set of 2, 70×120 cm
+  waterproof:
+    item: Waterproof sheet
+    name: Keratta waterproof sheet (100% cotton, machine washable)
+  gauze-ket:
+    item: Light cover (gauze blanket)
+    name: regalo 6-layer gauze baby blanket
+  diaper-s:
+    item: Diapers, size S
+    name: Moony tape diapers, size S, 70 pieces
+  tsukurioki:
+    item: Chilled side-dish delivery (once a week)
+    name: Chef no Mutenka Tsukurioki
+    note: Delivered chilled on a fixed day each week; heat in the microwave. Best eaten within 4 days, including the delivery day. Pay by credit card. The first delivery cannot be canceled or skipped; from the second delivery on, you can cancel at any time.
+  mamaworks:
+    item: Job site for remote and shorter-hours work
+    name: Mama Works
+    note: Search jobs such as remote or shorter-hours work by work style, job type and prefecture. Free membership registration is needed to apply. Run by Aidma Holdings, Inc.
+  bank-yucho:
+    item: Bank account (counter or app)
+    name: Japan Post Bank (Yucho)
+    note: You can apply if your residence card is valid for more than 3 more months. The app application for foreign residents is available in 7 languages. You can also ask at a post office counter.
+  bank-rakuten:
+    item: Bank account (online)
+    name: Rakuten Bank
+    note: English application page and English phone line (weekdays 9:00–17:00). If less than 6 months have passed since your residence card was issued, add a document such as the eligibility certificate of your employer's health insurance. Support after you apply is in Japanese.
+  bank-paypay:
+    item: Bank account (online)
+    name: PayPay Bank
+    note: You can apply by reading the IC chip of your residence card with your smartphone. Not possible if less than 3 months remain until the card expires. Residence cards issued on or after June 14, 2026 go by mail.
+  bank-seven:
+    item: Bank account (online and ATM)
+    name: Seven Bank
+    note: Online application just for foreign residents. The ATM screens are in 9 languages. If less than 6 months have passed since you entered Japan, add a certificate of employment or an employee ID. Residence cards issued on or after June 14, 2026 cannot be used online.
+  carrier-ergo:
+    item: Baby carrier (waist-belt type, from newborn)
+    name: Ergobaby OMNI Breeze (facing in, facing out, hip carry, back carry)
+    note: Weight 3.2–20.4 kg. Facing out from 5 months. Mesh, machine washable. Official Japanese products come with a warranty.
+    specs:
+      型: Waist-belt type
+      使える時期: Newborn to 48 months (facing out from 5 months)
+      対象体重: 3.2–20.4 kg
+      抱き方: Facing in, facing out, hip carry, back carry
+      本体の重さ: Check the official site
+      洗える: Machine washable (in a net)
+  carrier-mini:
+    item: Baby carrier (light front carrier for newborns)
+    name: BabyBjörn Baby Carrier MINI Air
+    note: Newborn to about 12 months, 3.2–11 kg. About 500 g, mesh. Facing out from 5 months.
+    specs:
+      型: Light front carrier
+      使える時期: Newborn to about 12 months (facing out from 5 months)
+      対象体重: 3.2–11 kg
+      抱き方: Facing in, facing out
+      本体の重さ: About 500 g
+      洗える: Machine washable
+  carrier-konny:
+    item: Baby carrier (wrap type, for home and short outings)
+    name: Konny Baby Carrier FLEX (adjustable size)
+    note: About 195 g. Up to 20 kg (check the official guide for the minimum). Machine washable. Not an SG-marked product.
+    specs:
+      型: Wrap type (fabric)
+      使える時期: From about 2 weeks to 36 months (maker's label)
+      対象体重: Up to 20 kg
+      抱き方: Facing in
+      本体の重さ: About 195 g
+      洗える: Machine washable
+  stroller-a:
+    item: Stroller (type A, two-way, from 1 month)
+    name: Aprica Karoon Air Mesh AD
+    note: From 1 month to 36 months (15 kg or less). 3.9 kg, opens and folds with one hand, two-way facing. Passed the SG (type A) standard of the Consumer Product Safety Association. Seat is machine washable.
+    specs:
+      型: Type A (two-way)
+      使える時期: 1–36 months (15 kg or less)
+      重さ: 3.9 kg
+      SGマーク: Passed type A
+      シート: Machine washable
+  stroller-b:
+    item: Stroller (type B, from 7 months)
+    name: Combi Acbee plus AO
+    note: From 7 months to about 36 months (15 kg or less). 3.7 kg. SG (type B). Seat is machine washable.
+    specs:
+      型: Type B
+      使える時期: 7 to about 36 months (15 kg or less)
+      重さ: 3.7 kg
+      SGマーク: Type B
+      シート: Machine washable
+  milk-meiji:
+    item: Liquid infant formula (can, 240 ml)
+    name: Meiji Hohoemi Rakuraku Milk 240 ml × 24 cans
+    note: From 0 months. Stored at room temperature and used as is, no mixing. Pull-tab cans from January 2026.
+    specs:
+      容器: Can (240 ml)
+      入り数: 24 cans
+      対象: From 0 months
+      飲ませ方: Directly from the can with an attachment (sold separately), or pour into a bottle
+  milk-glico:
+    item: Liquid infant formula (carton, 125 ml)
+    name: ICREO Baby Milk 125 ml × 18 cartons
+    note: From 0 months. Stored at room temperature. Best before 10 months from manufacture (for products made from November 2025). The nipple for cartons is sold separately.
+    specs:
+      容器: Carton (125 ml)
+      入り数: 18 cartons
+      対象: From 0 months
+      飲ませ方: Carton nipple (sold separately), or pour into a bottle
+  milk-attachment:
+    item: Nipple attachment for liquid formula cans
+    name: Meiji Rakuraku Milk attachment (for the 2026 240 ml cans)
+    note: Only for 240 ml cans. Attach a Pigeon "Bonyu Jikkan" nipple (sold separately) directly to the can. Different from "Attachment II" for the older 120 ml and 200 ml cans.
+  bottle-disposable:
+    item: Disposable baby bottles
+    name: Chuboo on-the-go baby bottles (single use, 4 pieces)
+    note: Sterilized; use once without washing. The bellows lets you change the angle.
+  powerbank:
+    item: Power bank (large capacity)
+    name: Anker Zolo Power Bank (20000mAh, 30W, built-in cable)
+    note: About 270 g. A USB-C cable is attached to the body. Enough to charge a smartphone several times.
+  diaper-bag-bos:
+    item: Odor-proof bags for diapers (size SS)
+    name: BOS odor-proof bags for baby diapers, size SS, 200 bags
+    note: SS is 17×27 cm, for one newborn diaper. Unscented.
+  name-stamp:
+    item: Name stamp (for daycare)
+    name: Shachihata name stamp school-prep box (mail-order type)
+    note: After buying, you send the name and the stamp faces are delivered. 8 sizes, with a stamp pad and ink.
+  futon-nap:
+    item: Nap futon set (for daycare)
+    name: Tansu no Gen nap futon, 7-piece set (70×120 cm, with name tags)
+    note: Cover, mattress, pillow, all covers and a storage bag. Everything is washable. First check that it matches the size your daycare asks for.
+  name-seal:
+    item: Name labels for fabric (no iron needed)
+    name: Zeal name labels for fabric, no-iron (printed with your name, 186 labels)
+    note: You enter the name when ordering. Washable 48 hours after sticking. Washing machine and dryer safe.
+  bouncer:
+    item: Bouncer
+    name: BabyBjörn Bouncer Bliss Air
+    note: From about 1 month. Up to 9 kg as a bouncer (official). No power needed, 2.1 kg, folds flat. Cover is machine washable.
+    specs:
+      電源: Not needed
+      使える時期: From about 1 month (as a bouncer, up to 9 kg)
+      本体の重さ: 2.1 kg
+      動かし方: Folds to carry
+      洗える: Cover is machine washable
+  baby-monitor:
+    item: Baby monitor (no Wi-Fi needed)
+    name: Panasonic Baby Monitor KX-HC705
+    note: A camera and monitor set. No Wi-Fi or app needed. Shows the picture even in a dark room. Alerts for sound, movement and temperature.
+  highlow-chair:
+    item: Electric high-low chair
+    name: Combi Nemulila Auto DR
+    note: Newborn (2.5 kg or more) to about age 4 (18 kg or less). Electric rocking runs for 15 minutes and rocks babies up to 8 kg. 11.4 kg.
+    specs:
+      電源: Needed (electric rocking for 15 minutes)
+      使える時期: Newborn (2.5 kg or more) to about age 4 (18 kg or less)
+      本体の重さ: 11.4 kg
+      動かし方: Moves on 4 casters
+      洗える: Seat is fully machine washable
+
+junbi:
+  mid:
+    title: Get ready in the 2nd trimester (16–27 weeks)
+    items:
+      boshi-case:
+        name: Handbook case (or a zip pouch that fits A5)
+        why: Carry the Maternal and Child Health Handbook, check-up vouchers, patient cards and health insurance card together. A plain pouch is enough.
+      childseat:
+        name: Child car seat (if you go home by car)
+        why: It is required by law when a child under 6 rides in a car. Install it in the car and practice before the discharge day. You can also rent one for a short period.
+  hospital:
+    title: Hospital bag (near the front door by about week 34)
+    lead: First look at your birth facility's list of things to bring, and don't buy what the facility provides.
+    items:
+      hospital-list:
+        name: Check your birth facility's list of things to bring
+        why: Facilities often provide postpartum underwear, pads and the baby's diapers. The first step to avoid buying twice.
+      papers:
+        name: Documents (Maternal and Child Health Handbook, health insurance card or My Number health insurance card, patient card, your copy of the direct payment system agreement)
+        why: Used for the hospital admission and the birth registration.
+      cable:
+        name: Long charging cable
+        why: The outlet is often far from the bed.
+      straw:
+        name: Bottle with a straw
+        why: You can drink lying down during labor and after the birth.
+      pad:
+        name: Postpartum pads (if the facility doesn't provide them)
+        why: You also use them at home after discharge. Check the facility's list first.
+      shorts:
+        name: Postpartum underwear (if the facility doesn't provide them)
+        why: Underwear that opens at the front. 2–3 pairs make changing easy.
+  discharge:
+    title: Things for the discharge day
+    items:
+      discharge-clothes:
+        name: The baby's clothes and underwear for going home
+        why: Check whether the facility provides them or you bring them. One set for the season.
+      okurumi:
+        name: Swaddle (or a bath towel)
+        why: Keeps off cold and sun when you carry the baby.
+      childseat-install:
+        name: Install the child car seat (if you go home by car)
+        why: Installation mistakes are common. Check it in the car by the day before.
+  home:
+    title: Get ready at home (week 28 to discharge)
+    lead: Don't buy in bulk. You only learn the right size and what suits the skin after the birth.
+    items:
+      diaper-nb:
+        name: Newborn diapers, 1 pack
+        why: The size may change soon. Start with 1 pack.
+      wipes:
+        name: Baby wipes
+        why: You use a lot, so buying several at once is rarely a problem.
+      hadagi:
+        name: A few undershirts (short and long baby undershirts)
+        why: You change them many times a day. Pick the fabric for the season.
+      gauze:
+        name: Gauze cloths
+        why: For feeding, bathing and drool. Having extra is fine.
+      bath:
+        name: Baby bath (or something to use instead)
+        why: It is used only for a short time. You can wait until the bathing lesson at your birth facility and ask what to use at home.
+      thermometer:
+        name: Thermometer
+        why: You will need it before the one-month check-up.
+      nail:
+        name: Baby nail clippers
+        why: Newborn nails grow fast.
+      futon:
+        name: Firm mattress (baby futon or baby bed mattress)
+        why: The Consumer Affairs Agency advises firm bedding, sleeping on the back until age 1, and keeping things away from the baby's face.
+      sheet:
+        name: Fitted sheets, 2–3
+        why: You change them after spit-up or diaper leaks.
+      waterproof:
+        name: Waterproof sheet
+        why: Lay it on top to keep the mattress clean.
+      gauze-ket:
+        name: Light cover
+        why: Something light that the baby can push off. Avoid thick comforters.
+      diaper-bin:
+        name: Diaper bin (with a lid)
+        why: Diaper waste adds up. Before buying a special one, try whether a bin with a lid is enough.
+      carrier:
+        name: Baby carrier
+        why: Keeps your hands free at the one-month check-up and at the ward office. Choose by the "from ... months" label and let the person who will use it try it on before the birth.
+      stock:
+        name: Stock of liquid formula and diapers (disaster preparedness)
+        why: Tokyo's guideline is at least 3 days' worth. Liquid formula keeps at room temperature and needs no warming.
+      meals:
+        name: Plan dinners for the first month after the birth
+        why: Ward office procedures continue for 2 weeks after discharge. Decide before discharge who cooks, what to keep at home and whether to use delivery.
+  postpartum:
+    title: Restocking in the first month after the birth
+    lead: You can't go shopping after the birth. Order online with a delivery date.
+    items:
+      diaper-s:
+        name: Diapers, size S
+        why: When newborn size no longer fits. Check the weight on the pack and buy 1 pack at a time.
+      wipes-more:
+        name: More baby wipes
+        why: They run out faster than you think.
+      stroller:
+        name: Stroller
+        why: For the one-month check-up and outings. Type A is from 1 month (SG standard). First measure your front door and elevator.

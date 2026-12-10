@@ -1,15 +1,18 @@
 "use client";
 
-import Link from "next/link";
 import { useEffect, useState } from "react";
+import Link from "@/components/LangLink";
+import { tx } from "@/lib/data-i18n-core";
+import { apiUrl } from "@/lib/lang-href";
 import type { FamilyState } from "@/lib/family-state";
 import type { HospitalData } from "@/lib/rules";
 import type { BookingRecord } from "@/lib/archive";
 import type { Answers, Survey, SurveyField } from "@/lib/surveys";
+import { rich, tk, yen } from "@/lib/ui-i18n";
+import { useLang, useT } from "./UiLang";
 import { getDeviceId } from "./useFamilyState";
 
 const field = "field";
-const yen = (n: number) => `${Math.round(n).toLocaleString("ja-JP")}円`;
 const NOT_LISTED = "__not_listed__";
 
 type BookingStat = { facility_id: string; reports: number; booked: number; full_or_wait: number; median_week_booked: number | null };
@@ -36,6 +39,8 @@ export function SurveyCard({ survey, state, facilityId, onSave, onClose, onSaved
   /** 回答をこの端末のアーカイブに残す（同意の有無にかかわらず。sent = 運営に送ったか） */
   onRecorded?: (record: BookingRecord) => void;
 }) {
+  const t = useT();
+  const lang = useLang();
   const [facilities, setFacilities] = useState<{ id: string; name: string }[]>([]);
   const [values, setValues] = useState<Record<string, string>>(() =>
     Object.fromEntries(survey.fields.map((f) => [f.key, f.type === "select_facility" && facilityId ? facilityId : defaultOf(f, state)])),
@@ -47,10 +52,11 @@ export function SurveyCard({ survey, state, facilityId, onSave, onClose, onSaved
   const [result, setResult] = useState<Result | null>(null);
 
   useEffect(() => {
-    fetch(`/api/hospitals?region=${state.region_code}`)
+    fetch(apiUrl(`/api/hospitals?region=${state.region_code}`, lang))
       .then((r) => r.json())
-      .then((d: HospitalData) => setFacilities(d.facilities.map(({ id, name }) => ({ id, name })).sort((a, b) => a.name.localeCompare(b.name, "ja"))));
-  }, [state.region_code]);
+      // 並びは日本語の名前の順（どの言語でも同じ並び）。出す名前は画面の言語
+      .then((d: HospitalData) => setFacilities([...d.facilities].sort((a, b) => a.name.localeCompare(b.name, "ja")).map((f) => ({ id: f.id, name: tx(f, "name") }))));
+  }, [state.region_code, lang]);
 
   const hasSensitive = survey.fields.some((f) => f.requires === "profiles.consent_sensitive");
   const visible = survey.fields.filter((f) => f.requires !== "profiles.consent_sensitive" || agreeSensitive);
@@ -61,23 +67,23 @@ export function SurveyCard({ survey, state, facilityId, onSave, onClose, onSaved
     const facilityKey = survey.fields.find((f) => f.type === "select_facility")?.key;
     const fid = facilityKey ? (answers[facilityKey] as string | null) : null;
     // 要約は短く: 「妊娠9週に電話 → 満枠で断られた／言われた締切: 12週まで」。null（わからない・答えない）は省く
-    const SHORT: Record<string, string> = { contacted_week: "電話", result: "結果", told_deadline_week: "言われた締切", deposit_yen: "予約金", wants_epidural: "無痛の希望", paid_yen: "窓口で払った額", scheme: "制度", delivery: "分娩方法" };
+    const SHORT: Record<string, string> = { contacted_week: tk("電話"), result: tk("結果"), told_deadline_week: tk("言われた締切"), deposit_yen: tk("予約金"), wants_epidural: tk("無痛の希望"), paid_yen: tk("窓口で払った額"), scheme: tk("制度"), delivery: tk("分娩方法") };
     const parts: string[] = [];
     let result = "";
     for (const f of visible) {
       const v = answers[f.key];
       if (f.type === "select_facility" || f.type === "month" || v == null) continue;
       const label = f.options?.find((o) => o.value === v)?.label ?? String(v);
-      if (f.key === "contacted_week") parts.unshift(`妊娠${label}に電話`);
+      if (f.key === "contacted_week") parts.unshift(t("妊娠{week}に電話", { week: label }));
       else if (f.key === "result") result = label;
-      else parts.push(`${SHORT[f.key] ?? f.label.slice(0, 12)}: ${label}`);
+      else parts.push(`${SHORT[f.key] ? t(SHORT[f.key]) : f.label.slice(0, 12)}: ${label}`);
     }
     const head = parts[0] ? `${parts[0]}${result ? ` → ${result}` : ""}` : result;
     const summary = [head, ...parts.slice(1)].filter(Boolean).join("／");
     return {
       at: new Date().toISOString().slice(0, 10),
       facility_id: fid,
-      facility_name: fid ? nameOf(fid) : "一覧にない施設",
+      facility_name: fid ? nameOf(fid) : t("一覧にない施設"),
       answers: Object.fromEntries(Object.entries(answers).map(([k, v]) => [k, typeof v === "boolean" ? String(v) : v])),
       summary,
       sent,
@@ -86,19 +92,19 @@ export function SurveyCard({ survey, state, facilityId, onSave, onClose, onSaved
 
   async function submit(e: React.FormEvent) {
     e.preventDefault();
-    if (!agree && !onRecorded) return setError("保存してよければ、下の「同意する」にチェックを入れてください。答えない場合は「答えない」を押してください。");
+    if (!agree && !onRecorded) return setError(t("保存してよければ、下の「同意する」にチェックを入れてください。答えない場合は「答えない」を押してください。"));
     const answers: Answers = {};
     for (const f of visible) {
       const raw = values[f.key];
       if (f.type === "select_facility") {
-        if (!raw) return setError(`${f.label}を選んでください。`);
+        if (!raw) return setError(t("{label}を選んでください。", { label: f.label }));
         answers[f.key] = raw === NOT_LISTED ? null : raw;
       } else if (f.type === "month") {
-        if (!raw) return setError(`${f.label}を入れてください。`);
+        if (!raw) return setError(t("{label}を入れてください。", { label: f.label }));
         answers[f.key] = raw;
       } else {
         const option = f.options?.[Number(raw)];
-        if (raw === "" || !option) return setError(`${f.label}を選んでください。`);
+        if (raw === "" || !option) return setError(t("{label}を選んでください。", { label: f.label }));
         answers[f.key] = option.value;
       }
     }
@@ -123,7 +129,7 @@ export function SurveyCard({ survey, state, facilityId, onSave, onClose, onSaved
       setResult(r);
       onSaved?.();
     } catch {
-      setError("送れませんでした。少し待ってからもう一度押すか、「答えない」で閉じてください。");
+      setError(t("送れませんでした。少し待ってからもう一度押すか、「答えない」で閉じてください。"));
     } finally {
       setSending(false);
     }
@@ -132,43 +138,49 @@ export function SurveyCard({ survey, state, facilityId, onSave, onClose, onSaved
   if (result?.kind === "local") {
     return (
       <section className="card card-ai space-y-3">
-        <h2 className="h-section">この端末に記録しました。</h2>
-        <p className="text-base">運営には送っていません（同意がなかったため）。同じ区の人の集計は、同意して送ったときに見られます。</p>
-        <button type="button" onClick={onClose} className="btn btn-ghost">閉じる</button>
+        <h2 className="h-section">{t("この端末に記録しました。")}</h2>
+        <p className="text-base">{t("運営には送っていません（同意がなかったため）。同じ区の人の集計は、同意して送ったときに見られます。")}</p>
+        <button type="button" onClick={onClose} className="btn btn-ghost">{t("閉じる")}</button>
       </section>
     );
   }
   if (result) {
     return (
       <section className="card card-ai space-y-3">
-        <h2 className="h-section">ありがとうございます。{result.saved ? "記録しました。" : "一覧にない施設のため、運営の集計には入れていません。"}</h2>
+        <h2 className="h-section">{result.saved ? t("ありがとうございます。記録しました。") : t("ありがとうございます。一覧にない施設のため、運営の集計には入れていません。")}</h2>
         {result.kind === "booking" ? (
           result.stats.length === 0 ? (
-            <p className="text-base">同じ予定月の記録は、まだほかにありません。</p>
+            <p className="text-base">{t("同じ予定月の記録は、まだほかにありません。")}</p>
           ) : (
             <ul className="space-y-2 text-base">
               {result.stats.map((s) => (
                 <li key={s.facility_id}>
-                  <span className="font-bold">{nameOf(s.facility_id)}</span>: 記録{s.reports}件（予約できた {s.booked}件／満枠・キャンセル待ち {s.full_or_wait}件）
-                  {s.median_week_booked != null ? `。予約できた人が電話した週のまん中は妊娠${s.median_week_booked}週` : ""}
+                  {rich(t("<0>{name}</0>: 記録{reports}件（予約できた {booked}件／満枠・キャンセル待ち {full}件）", { name: nameOf(s.facility_id), reports: s.reports, booked: s.booked, full: s.full_or_wait }), [(x) => <span key="0" className="font-bold">{x}</span>])}
+                  {s.median_week_booked != null ? t("。予約できた人が電話した週のまん中は妊娠{week}週", { week: s.median_week_booked }) : ""}
                 </li>
               ))}
             </ul>
           )
         ) : result.stats.length === 0 ? (
-          <p className="text-base">金額のまん中の値（中央値）は、同じ施設の記録が{result.min_reports}件たまると表示します。まだ件数が足りません。</p>
+          <p className="text-base">{t("金額のまん中の値（中央値）は、同じ施設の記録が{n}件たまると表示します。まだ件数が足りません。", { n: result.min_reports })}</p>
         ) : (
           <ul className="space-y-2 text-base">
             {result.stats.map((s) => (
               <li key={`${s.facility_id}-${s.epidural}`}>
-                <span className="font-bold">{nameOf(s.facility_id)}</span>
-                {s.epidural == null ? "" : s.epidural ? "（無痛分娩）" : "（無痛分娩なし）"}: 窓口で払った額のまん中は {yen(s.median_paid_yen)}（記録{s.reports}件）
+                {rich(
+                  s.epidural == null
+                    ? t("<0>{name}</0>: 窓口で払った額のまん中は {amount}（記録{n}件）", { name: nameOf(s.facility_id), amount: yen(lang, s.median_paid_yen), n: s.reports })
+                    : s.epidural
+                      ? t("<0>{name}</0>（無痛分娩）: 窓口で払った額のまん中は {amount}（記録{n}件）", { name: nameOf(s.facility_id), amount: yen(lang, s.median_paid_yen), n: s.reports })
+                      : t("<0>{name}</0>（無痛分娩なし）: 窓口で払った額のまん中は {amount}（記録{n}件）", { name: nameOf(s.facility_id), amount: yen(lang, s.median_paid_yen), n: s.reports }),
+                  [(x) => <span key="0" className="font-bold">{x}</span>],
+                )}
               </li>
             ))}
           </ul>
         )}
-        <p className="text-base text-gray-700">同じ区の人の記録の集計です。最終確認は窓口・医療機関へ。</p>
-        <button type="button" onClick={onClose} className="btn btn-ghost">閉じる</button>
+        <p className="text-base text-gray-700">{t("同じ区の人の記録の集計です。最終確認は窓口・医療機関へ。")}</p>
+        <button type="button" onClick={onClose} className="btn btn-ghost">{t("閉じる")}</button>
       </section>
     );
   }
@@ -178,7 +190,7 @@ export function SurveyCard({ survey, state, facilityId, onSave, onClose, onSaved
       <header className="space-y-1">
         <h2 className="h-section">{survey.title}</h2>
         <p className="text-base">{survey.reward_text}</p>
-        <p className="text-base text-gray-700">答えなくても、このサイトは今までどおり使えます。お礼の品やポイントはありません。</p>
+        <p className="text-base text-gray-700">{t("答えなくても、このサイトは今までどおり使えます。お礼の品やポイントはありません。")}</p>
       </header>
 
       {visible.map((f) => (
@@ -188,9 +200,9 @@ export function SurveyCard({ survey, state, facilityId, onSave, onClose, onSaved
             <input type="month" className={field} value={values[f.key]} onChange={(e) => setValues({ ...values, [f.key]: e.target.value })} />
           ) : (
             <select className={field} value={values[f.key]} onChange={(e) => setValues({ ...values, [f.key]: e.target.value })}>
-              <option value="">選んでください</option>
+              <option value="">{t("選んでください")}</option>
               {f.type === "select_facility"
-                ? [...facilities.map((x) => <option key={x.id} value={x.id}>{x.name}</option>), <option key={NOT_LISTED} value={NOT_LISTED}>一覧にない施設</option>]
+                ? [...facilities.map((x) => <option key={x.id} value={x.id}>{x.name}</option>), <option key={NOT_LISTED} value={NOT_LISTED}>{t("一覧にない施設")}</option>]
                 : f.options?.map((o, i) => <option key={i} value={i}>{o.label}</option>)}
             </select>
           )}
@@ -198,20 +210,20 @@ export function SurveyCard({ survey, state, facilityId, onSave, onClose, onSaved
       ))}
 
       <fieldset className="card space-y-2">
-        <legend className="px-1 text-base font-bold">保存についての同意</legend>
+        <legend className="px-1 text-base font-bold">{t("保存についての同意")}</legend>
         <p className="text-base text-gray-700">
-          保存するのは上で選んだ内容だけです。名前・メールアドレス・住所は保存しません。ほかの人には、件数やまん中の値などの集計だけを見せます。同じ人の二重回答を防ぐため、この端末を区別する記号（名前とは結びつきません）を暗号化して一緒に保存します。
-          <Link href="/privacy" className="link-inline ml-1">くわしく・取り消す方法</Link>
+          {t("保存するのは上で選んだ内容だけです。名前・メールアドレス・住所は保存しません。ほかの人には、件数やまん中の値などの集計だけを見せます。同じ人の二重回答を防ぐため、この端末を区別する記号（名前とは結びつきません）を暗号化して一緒に保存します。")}
+          <Link href="/privacy" className="link-inline ml-1">{t("くわしく・取り消す方法")}</Link>
         </p>
         <label className="flex min-h-11 items-center gap-3 text-base">
           <input type="checkbox" className="check" checked={agree} onChange={(e) => setAgree(e.target.checked)} />
-          同意する（上の内容を保存してよい）
+          {t("同意する（上の内容を保存してよい）")}
         </label>
-        {onRecorded ? <p className="text-base text-gray-700">同意しなくても、この端末の「記録した施設」には残ります（運営には送りません）。</p> : null}
+        {onRecorded ? <p className="text-base text-gray-700">{t("同意しなくても、この端末の「記録した施設」には残ります（運営には送りません）。")}</p> : null}
         {hasSensitive ? (
           <label className="flex min-h-11 items-center gap-3 text-base">
             <input type="checkbox" className="check" checked={agreeSensitive} onChange={(e) => setAgreeSensitive(e.target.checked)} />
-            分娩方法（経腟分娩・帝王切開）も答える（任意）
+            {t("分娩方法（経腟分娩・帝王切開）も答える（任意）")}
           </label>
         ) : null}
       </fieldset>
@@ -220,9 +232,9 @@ export function SurveyCard({ survey, state, facilityId, onSave, onClose, onSaved
 
       <div className="flex flex-wrap gap-3">
         <button type="submit" disabled={sending} className="btn btn-primary">
-          {sending ? "送っています…" : "答えて集計を見る"}
+          {sending ? t("送っています…") : t("答えて集計を見る")}
         </button>
-        <button type="button" onClick={onClose} className="btn btn-ghost">答えない</button>
+        <button type="button" onClick={onClose} className="btn btn-ghost">{t("答えない")}</button>
       </div>
     </form>
   );

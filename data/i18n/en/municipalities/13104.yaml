@@ -1,0 +1,170 @@
+# English translation of data/i18n/ja/municipalities/13104.yaml (AI translation)
+region:
+  "13104":
+    name: "Shinjuku City"
+documents:
+  shinjuku.hoken_bag:
+    name: "Mother and Child Health Bag (Shinjuku City; a bag given together with the Maternal and Child Health Handbook)"
+    description: "When you file your pregnancy notification, you receive the Maternal and Child Health Handbook on the spot, together with this bag. It contains guidebooks on pregnancy, childbirth and child-rearing, and the vouchers for prenatal check-ups and others."
+  shinjuku.kenshin_ticket:
+    name: "Prenatal check-up vouchers (Shinjuku City)"
+    description: "14 prenatal check-up vouchers, 4 pregnancy ultrasound exam vouchers, and 1 cervical cancer screening voucher for pregnant women. They can be used at contracted medical institutions and contracted midwife clinics in Tokyo."
+  shinjuku.shika_kenshin_ticket:
+    name: "Prenatal dental check-up voucher (Shinjuku City)"
+    description: "Together with the Maternal and Child Health Handbook, you are given a \"voucher\" and a \"notice and list\". It can be used only once, from pregnancy until 1 year after birth. If you do not have it, contact the Health Promotion Division and it will be issued."
+  shinjuku.shinseiji_choukaku_ticket:
+    name: "Newborn hearing test voucher (Shinjuku City)"
+    description: "Given at the counter when you file your pregnancy notification. The subsidy is 3,000 yen. It can be used until the day the baby reaches 50 days old."
+  shinjuku.sanpu_kenshin_ticket:
+    name: "Postpartum check-up voucher (Shinjuku City)"
+    description: "If you filed your pregnancy notification on or after April 1, Reiwa 8 (2026), it is enclosed in the \"Mother and Child Health Bag\". For people who filed by March 31, Reiwa 8 (2026) and are likely to be eligible, it is planned to be mailed later. Up to 5,000 yen per check-up, up to 2 check-ups. It cannot be used until September 30, Reiwa 8 (2026)."
+  shinjuku.ikkagetsuji_kenshin_ticket:
+    name: "One-month check-up voucher for the baby (Shinjuku City)"
+    description: "If you filed your pregnancy notification on or after April 1, Reiwa 8 (2026), it is enclosed in the \"Mother and Child Health Bag\". Up to 6,000 yen, 1 check-up. It cannot be used until September 30, Reiwa 8 (2026)."
+  shinjuku.shien_kyufu_shinsei_1:
+    name: "Application form for the Pregnancy Support Benefit (1st payment) (Shinjuku City)"
+    description: "You receive it at the \"Yurikago Shinjuku\" interview with a nursing professional."
+  shinjuku.shien_kyufu_shinsei_2:
+    name: "Application form for the Pregnancy Support Benefit (2nd payment) (Shinjuku City)"
+    description: "You receive it at the \"Sukusuku Akachan\" baby visit after birth."
+contacts:
+  shinjuku.c_kenko:
+    name: "Shinjuku City, Health Promotion Division, Health Promotion Section"
+    topics: "Pregnancy notification, Maternal and Child Health Handbook, Mother and Child Health Bag, Yurikago Shinjuku interview, prenatal check-up and prenatal dental check-up vouchers, prenatal check-ups taken outside Tokyo, postpartum check-up, consultation about newborn hearing tests, support benefit for pregnant women, postpartum care, Sukusuku Akachan visit at your home-town address, transportation support for families with multiple babies"
+    hours: "Weekdays 8:30–17:00 (closed on weekends, public holidays and the year-end and New Year holidays). On Tuesdays, reception hours are extended until 19:00"
+    address: "Shinjuku Northwest Building, 4th floor (Second Branch Office Annex), 5-18-14 Shinjuku, Shinjuku City, Tokyo"
+    note: "Pregnancy notification, issuing of the Maternal and Child Health Handbook, and the Yurikago Shinjuku interview can also be done at each health center (Ushigome, Yotsuya, Higashi-Shinjuku, Ochiai) (special branch offices only accept the pregnancy notification). For inquiries about the Pregnancy Support Benefit, call the Shinjuku City Pregnancy Support Benefit Call Center at 0120-002-274 (free of charge, weekdays 8:30–17:00)."
+  shinjuku.c_hoken_center:
+    name: "Health centers (Ushigome, Yotsuya, Higashi-Shinjuku, Ochiai; go to the center in charge of your address)"
+    topics: "Pregnancy notification, issuing of the Maternal and Child Health Handbook, Yurikago Shinjuku interview, mother classes, parent classes, Sukusuku Akachan visit, postpartum care, postpartum health consultation, child-rearing consultation (public health nurses, dietitians, dental hygienists), medical benefit for pregnancy-induced hypertension and similar conditions, applications for medical care for premature babies"
+    hours: "Weekdays 8:30–17:00 (closed on weekends, public holidays and the year-end and New Year holidays)"
+    address: "Ushigome Health Center, 50 Bentencho, Shinjuku City, Tokyo"
+    note: "The phone number is for the Ushigome Health Center. Yotsuya Health Center (10-16 Yotsuya-Sanei-cho) 03-3351-5161 / Higashi-Shinjuku Health Center (7-26-4 Shinjuku) 03-3200-1026 / Ochiai Health Center (4-6-7 Shimoochiai) 03-3952-7161. Go to the center in charge of the area where you live."
+  shinjuku.c_teate:
+    name: "Shinjuku City, Child Development Division, Child Medical Care and Allowance Section (ward office main building, 2nd floor, counter 15)"
+    topics: "Child Allowance, child medical expense subsidy (infant medical certificate), birth celebration gift"
+    hours: "Weekdays 8:30–17:00"
+    address: "Shinjuku City Office main building, 2nd floor, counter 15, 1-4-1 Kabukicho, Shinjuku City, Tokyo"
+    note: "You can apply for the Child Allowance and the child medical expense subsidy online (Mynaportal), by mail, or at the counter (Child Development Division or any special branch office). For allowances for single-parent families and the hospital delivery assistance system, contact the Child Development Support Section of the same division at 03-5273-4558."
+  shinjuku.c_koseki:
+    name: "Shinjuku City, Family Register and Resident Division, Family Register Section (ward office main building, 1st floor, counter 9)"
+    topics: "Birth registration, family register notifications"
+    hours: "Weekdays 8:30–17:00 (except public holidays and the year-end and New Year holidays). Every Tuesday 17:00–19:00 forms are only kept (content checked on the next business day). Also open on the 4th Sunday of each month, 9:00–17:00"
+    address: "Shinjuku City Office main building, 1st floor, counter 9, 1-4-1 Kabukicho, Shinjuku City, Tokyo"
+    note: "Also accepted at each special branch office (forwarded to the Family Register Section at the main building). At all other times, every day of the year, the night-duty counter on the basement 1st floor of the main building keeps your form (kept by building management staff; the content is checked on the next business day). What you need: the birth registration form (with the birth certificate from the doctor or midwife) and your Maternal and Child Health Handbook."
+  shinjuku.c_kokuho_shikaku:
+    name: "Shinjuku City, Medical Insurance and Pension Division, National Health Insurance Eligibility Section (ward office main building, 4th floor, counter 8)"
+    topics: "Enrolling in National Health Insurance, reduction (exemption) of National Health Insurance premiums for the period before and after childbirth"
+    hours: "Weekdays 8:30–17:00"
+    address: "Shinjuku City Office main building, 4th floor, counter 8, 1-4-1 Kabukicho, Shinjuku City, Tokyo"
+    note: "You can also notify the ward at any special branch office or by mail. For the exemption of National Pension (Category 1 insured) premiums for the period before and after childbirth, contact the Pension Section of the same division at 03-5273-4338."
+  shinjuku.c_kokuho_kyufu:
+    name: "Shinjuku City, Medical Insurance and Pension Division, National Health Insurance Benefits Section (ward office main building, 4th floor, counter 4)"
+    topics: "Childbirth and Childcare Lump-sum Allowance (for people on Shinjuku City National Health Insurance. When not using the direct payment system, and applications for the difference)"
+    hours: "Weekdays 8:30–17:00"
+    address: "Shinjuku City Office main building, 4th floor, counter 4, 1-4-1 Kabukicho, Shinjuku City, Tokyo"
+    note: "If you do not use the direct payment system, apply at the 4th floor of the main building, at any special branch office, or by mail. For the difference, apply at the 4th floor of the main building or by mail. For births abroad, only at counter 4 on the 4th floor of the main building. The phone number on the ward page is written as \"5273-4149 (direct line)\"."
+  shinjuku.c_kodomo_sogo:
+    name: "Children's General Center (general consultation for children and families)"
+    topics: "Worries about pregnancy, childbirth and child-rearing, or when you do not know where to ask. Home-visit child-rearing consultation. Consultation about abuse (reporting)."
+    hours: "Phone consultation Monday to Saturday 8:30–19:00, Sundays and public holidays (phone consultation only) 8:30–17:00 (closed on the year-end and New Year holidays)"
+    address: "7-3-29 Shinjuku, Shinjuku City, Tokyo"
+    note: "You can also consult the Child and Family Support Centers (Shinanomachi 03-3357-6855 / Enokicho 03-3269-7345 / Nakaochiai 03-3952-7752 / Kita-Shinjuku 03-3362-4152; Monday to Friday 8:30–17:00). Tokyo Metropolitan Government Pregnancy Consultation Hotline: 03-5339-1133 (Monday to Sunday 10:00–22:00, except January 1)."
+steps:
+  shinjuku.s03:
+    title: "File your pregnancy notification and receive the Maternal and Child Health Handbook and the \"Mother and Child Health Bag\""
+    detail: "Where to file: each health center (Ushigome, Yotsuya, Higashi-Shinjuku, Ochiai), the Health Promotion Section of the Health Promotion Division, or any special branch office. What to bring: 1 item that confirms the pregnant woman's My Number, and identification for the person filing (1 item such as a My Number Card, or 2 items such as an eligibility confirmation certificate if you do not have one). If you have something that shows the weeks of pregnancy, the expected delivery date, and the name and address of the medical institution that diagnosed you, bring it. The pregnancy notification form is available at the counter. If the pregnant woman files in person at a health center or the Health Promotion Division, she can have an interview with a nursing professional (Yurikago Shinjuku) at the same time as receiving the handbook (the interview cannot be done at special branch offices). You can also apply online through Mynaportal, but you receive the handbook and bag later at a health center or the Health Promotion Division (they cannot be mailed). If you applied online, be sure to contact the Health Promotion Division at 03-5273-3047 to set the date, time and place of pick-up. The Maternal and Child Health Handbook has the birth notification form (Sukusuku Akachan visit request form) attached, and the Mother and Child Health Bag contains prenatal check-up vouchers, notices of mother classes and other items. Counters: health centers, the Health Promotion Division (Shinjuku Northwest Building, 4th floor, 5-18-14 Shinjuku), and special branch offices (2026 Happy Child-rearing Guide)."
+    channel: "Each health center / Health Promotion Division / each special branch office (after applying online, visit a health center or the Health Promotion Division)"
+    deadline_note: "As soon as possible (if you can, by week 11 of pregnancy). The cost of prenatal check-ups you paid for before receiving the Maternal and Child Health Handbook is not subsidized."
+    apply_from_note: "From the day the heartbeat is confirmed (as soon as pregnancy is confirmed at a medical institution)"
+  shinjuku.s03b:
+    title: "Have the \"Yurikago Shinjuku\" interview (interview with a nursing professional)"
+    detail: "This is for pregnant women who are registered as residents of Shinjuku City. If you received your Maternal and Child Health Handbook at a health center or the Health Promotion Division, you have the interview then. If you received it at a special branch office or in another municipality, make a reservation with a health center (Ushigome 03-3260-6231, Yotsuya 03-3351-5161, Higashi-Shinjuku 03-3200-1026, Ochiai 03-3952-7161) or the Health Promotion Division (03-5273-3047). What to bring: your Maternal and Child Health Handbook, your copy of the pregnancy notification form, and the Mother and Child Health Bag. Reception is weekdays 8:30–17:00. Together with issuing the handbook, it takes about 30 to 60 minutes. People who have the interview receive the application form for the Pregnancy Support Benefit (1st payment) on that day, and a \"Yurikago support gift\" (worth 10,000 yen) arrives by simple registered mail 1 to 2 months later. People who moved into Shinjuku City during pregnancy are also eligible for the interview (2026 Happy Child-rearing Guide)."
+    channel: "Each health center / Health Promotion Division (not available at special branch offices)"
+    deadline_note: "The ward page does not say by when the interview must be done."
+    apply_from_note: "After you receive the Maternal and Child Health Handbook (during pregnancy)"
+  shinjuku.s05:
+    title: "Apply for the Pregnancy Support Benefit (1st payment; worth 50,000 yen)"
+    detail: "This is for pregnant women who filed their pregnancy notification on or after April 1, Reiwa 7 (2025). You must be registered as a resident of Shinjuku City on the application day, have had a doctor confirm the baby's heartbeat, and not have received the Pregnancy Support Benefit (cash, coupons and so on) from another municipality. Choose cash or an electronic gift (a gift card issued by the Tokyo Metropolitan Government that can be used for baby goods, home appliances, child-rearing services and so on). Payment or shipping is planned for 1 to 2 months after application. You receive the application form at the \"Yurikago Shinjuku\" interview. People who had a miscarriage, stillbirth or induced abortion are also eligible. Inquiries: Shinjuku City Pregnancy Support Benefit Call Center, 0120-002-274 (free of charge, weekdays 8:30–17:00)."
+    channel: "Apply with the application form received at the interview"
+    deadline_note: "The ward page does not state an application deadline (check at the interview or with the call center)."
+    apply_from_note: "From the day the heartbeat is confirmed (after the ward interview)"
+  shinjuku.s05b:
+    title: "Answer the questionnaire that arrives around month 7 of pregnancy (interview if needed)"
+    detail: "Around month 7 of pregnancy, the ward sends a questionnaire to all pregnant women. People who have questions about childbirth or child-rearing, or who need support, are offered an interview."
+    channel: "Questionnaire sent by the ward"
+    deadline_note: "Around month 7 of pregnancy (the ward page does not state a deadline for answering)"
+    apply_from_note: "Around month 7 of pregnancy (after the ward sends the questionnaire)"
+  shinjuku.s05c:
+    title: "Have the prenatal dental check-up (no out-of-pocket cost; once)"
+    detail: "This is for pregnant women who are registered as residents of the ward (including postpartum women who could not have it during pregnancy because they moved in or gave birth in their home town). The voucher can be used only once, from pregnancy until 1 year after birth, at a cooperating dental institution listed in the \"notice and list\". The content is an examination of the inside of the mouth (checking for cavities and gum disease) and dental health guidance. There is no out-of-pocket cost (if you want other examinations or treatment, you pay for them). The ward recommends having it in the stable period, when you feel more settled."
+    channel: "Medical institution (cooperating dental institution)"
+    deadline_note: "The voucher can be used until 1 year after birth (for example, if you give birth on May 1, until April 30 of the next year)"
+    apply_from_note: "From the day of birth"
+  shinjuku.s06d:
+    title: "(For people on Shinjuku City National Health Insurance) Notify the ward to reduce National Health Insurance premiums for the period before and after childbirth"
+    detail: "The premiums (income-based portion and per-capita portion) of the person giving birth are reduced for the period from the month before the expected birth month (or birth month) to the month after the next (for multiple births, 6 months starting 3 months before). This applies to births at 85 days (4 months) of pregnancy or later, including stillbirth, miscarriage, premature birth and induced abortion. People who receive the Childbirth and Childcare Lump-sum Allowance from Shinjuku City do not need to notify the ward (the ward confirms the birth and applies the reduction). Counters: the National Health Insurance Eligibility Section of the Medical Insurance and Pension Division, ward office main building, 4th floor, counter 8, or any special branch office. You can also send it by mail. What you need: the \"Notification of premium reduction for the period before and after childbirth\", identification, documents confirming the My Number of the head of the household and the person giving birth (not needed if you do not have one), and something that shows the expected birth date, such as the Maternal and Child Health Handbook. Inquiries: Medical Insurance and Pension Division, National Health Insurance Eligibility Section, 5273-4146 (as written on the ward page, without an area code)."
+    channel: "Counter (ward office main building, 4th floor, counter 8 / any special branch office) / mail"
+    deadline_note: "You can notify the ward from 6 months before the expected birth date. After the birth is also fine, but once 2 years have passed from the day after the due date of the first premium payment of that fiscal year, the premium for that fiscal year cannot be changed."
+    apply_from_note: "From 6 months before the expected birth date"
+  shinjuku.s08c:
+    title: "Have the newborn hearing test"
+    detail: "A test of your baby's hearing. If you use the \"Newborn hearing test voucher\" at a commissioned medical institution in Tokyo, 3,000 yen is subsidized (the test fee differs by medical institution). If you pay out of pocket outside Tokyo, for example when giving birth in your home town, part of the cost is subsidized afterward. Apply by mail or at the counter of the Health Promotion Division, within 1 year from the birth date."
+    channel: "Medical institution"
+    deadline_note: "The voucher can be used until the day the baby reaches 50 days old"
+    apply_from_note: "From the day of birth (in principle, while you are in hospital for the birth)"
+  shinjuku.s07c:
+    title: "(For people who paid out of pocket for prenatal check-ups outside Tokyo, for example when giving birth in your home town) Apply for the cost subsidy"
+    detail: "For people who could not use the Tokyo-wide vouchers and paid out of pocket for prenatal check-ups, for example because they returned to their home town outside Tokyo to give birth, part of the cost is subsidized (the ward page does not state the subsidy limit). What you need: the application form for the prenatal check-up cost subsidy for home-town births and similar cases, a copy of the cover of the Maternal and Child Health Handbook, a copy of the \"Course of pregnancy\" on pages 8 to 9 of the handbook, the original receipts, and the original unused vouchers (if you lose the vouchers, you cannot apply). Submit by mail or at the counter (the counter is only the Health Promotion Division). Address: Health Promotion Section, Health Promotion Division, Shinjuku Northwest Building, 4th floor, 5-18-14 Shinjuku, Shinjuku City, 160-0022 (03-5273-3047). For the medical expense deduction, this subsidy counts as an \"amount covered by insurance payments or similar\". If you will have check-ups outside Tokyo, contact the Health Promotion Division before the check-up (2026 Happy Child-rearing Guide)."
+    channel: "Mail / counter (Health Promotion Division only)"
+    deadline_note: "1 year from the birth date"
+    apply_from_note: "From the day of birth"
+  shinjuku.s07d:
+    title: "Send the \"Sukusuku Akachan visit request form (birth notification form)\" and receive the Sukusuku Akachan visit"
+    detail: "A visiting staff member (midwife, public health nurse or similar) comes to your home, measures your baby, checks health, gives advice on the mother's health and child-rearing, and introduces the ward's child-rearing support (free). It is for families with a baby up to 4 months old. Send the \"Sukusuku Akachan visit request form (birth notification form)\" attached to the Maternal and Child Health Handbook to the Health Promotion Division right after birth. You can also apply by phone or through the online form of the health center in charge of your address. You receive the application form for the Pregnancy Support Benefit (2nd payment) at this visit. For inquiries about visits at your home-town address and similar, contact the Health Promotion Section of the Health Promotion Division; for other inquiries, contact the health center in charge of your address (2026 Happy Child-rearing Guide)."
+    channel: "Mail (request form) / phone / online"
+    deadline_note: "Send the request form right after birth. For babies up to 4 months old"
+    apply_from_note: "From the day of birth (as soon as possible)"
+  shinjuku.s08:
+    title: "Apply for the Pregnancy Support Benefit (2nd payment; worth 50,000 yen per child)"
+    detail: "This is for people who gave birth on or after April 1, Reiwa 7 (2025). The amount is the number of children you were pregnant with x 50,000 yen. Choose cash or an electronic gift. Payment or shipping is planned for 1 to 2 months after application. You receive the application form at the \"Sukusuku Akachan visit\" after birth. People who had a miscarriage, stillbirth or induced abortion and have a Maternal and Child Health Handbook can have an application form sent to them through the ward's \"Pregnancy Support Benefit application form request form\" or by contacting the Health Promotion Division. Inquiries: Shinjuku City Pregnancy Support Benefit Call Center, 0120-002-274 (free of charge, weekdays 8:30–17:00)."
+    channel: "Apply with the application form received at the visit"
+    deadline_note: "The ward page does not state an application deadline (check at the visit or with the call center)."
+    apply_from_note: "From the day of birth"
+  shinjuku.s08b:
+    title: "Have the postpartum check-up (up to 2 times)"
+    detail: "A check-up of the mother's health after childbirth. From October 1, Reiwa 8 (2026), if you hand in the voucher at a contracted medical institution in Tokyo (some midwife clinics are also covered), up to 5,000 yen per check-up, up to 2 check-ups, is subsidized. People who had a miscarriage or stillbirth are also eligible. Even if you have the voucher, it cannot be used until September 30, Reiwa 8 (2026). If you pay out of pocket without using the voucher, it is not subsidized (except when you have the check-up outside a contracted medical institution in Tokyo, for example when giving birth in your home town; in that case apply within 1 year from the check-up day). If you will have the check-up outside Tokyo, contact the Health Promotion Division (2026 Happy Child-rearing Guide)."
+    channel: "Medical institution"
+    deadline_note: "In principle, within 2 months after birth"
+    apply_from_note: "From the day of birth (the 1st is about 2 weeks after birth)"
+  shinjuku.s08d:
+    title: "Have the one-month check-up for the baby"
+    detail: "This is for babies 28 to 41 days old. From October 1, Reiwa 8 (2026), if you hand in the voucher at a contracted medical institution in Tokyo, up to 6,000 yen for 1 check-up is subsidized. Even if you have the voucher, it cannot be used until September 30, Reiwa 8 (2026). If you pay out of pocket at a medical institution other than a contracted one in Tokyo, for example when giving birth in your home town (on or after October 1, Reiwa 8 (2026)), you can apply within 1 year from the check-up day and part of the cost is subsidized."
+    channel: "Medical institution"
+    deadline_note: "28 to 41 days after birth"
+    apply_from_note: "From 28 days after birth"
+  shinjuku.s04m:
+    title: "(Twins or more) Ask the Health Promotion Division about the additional prenatal check-up subsidy (5 check-ups)"
+    detail: "For multiple pregnancies, the city subsidizes 5 additional prenatal check-ups. For details, ask the Health Promotion Division (Shinjuku 2026 Happy Child-rearing Guide, chapter 1)."
+    channel: "Health Promotion Division"
+    deadline_note: "During pregnancy (the booklet does not state a deadline)"
+    apply_from_note: "After you receive the Maternal and Child Health Handbook (during pregnancy)"
+subsidies:
+  shinjuku.shien_kyufu_1:
+    name: "Pregnancy Support Benefit (1st payment)"
+    amount_note: "Worth 50,000 yen per pregnant woman. Choose cash or an electronic gift (a gift card issued by the Tokyo Metropolitan Government). Payment or shipping is planned for 1 to 2 months after application."
+    conditions: "Pregnant women who filed their pregnancy notification on or after April 1, Reiwa 7 (2025). You must be registered as a resident of Shinjuku City on the application day, have had a doctor confirm the baby's heartbeat, and not have received the Pregnancy Support Benefit (cash, coupons and so on) from another municipality. People who had a miscarriage, stillbirth or induced abortion are also eligible."
+    apply_via: "You receive the application form at the \"Yurikago Shinjuku\" interview. Inquiries: Shinjuku City Pregnancy Support Benefit Call Center, 0120-002-274 (free of charge, weekdays 8:30–17:00)"
+    apply_from_note: "1st payment: after the interview following heartbeat confirmation. 2nd payment: after the visit or guidance following the birth."
+  shinjuku.shien_kyufu_2:
+    name: "Pregnancy Support Benefit (2nd payment)"
+    amount_note: "The number of children you were pregnant with x 50,000 yen. Choose cash or an electronic gift."
+    conditions: "People who gave birth on or after April 1, Reiwa 7 (2025). You must be registered as a resident of Shinjuku City on the application day, have had a doctor confirm the baby's heartbeat, and not have received the Pregnancy Support Benefit from another municipality."
+    apply_via: "You receive the application form at the \"Sukusuku Akachan visit\" after birth. Inquiries: Shinjuku City Pregnancy Support Benefit Call Center, 0120-002-274 (free of charge, weekdays 8:30–17:00)"
+    apply_from_note: "1st payment: after the interview following heartbeat confirmation. 2nd payment: after the visit or guidance following the birth."
+  shinjuku.kouketsuatsu:
+    name: "Medical benefit for pregnancy-induced hypertension and similar conditions"
+    amount_note: "Subsidizes the out-of-pocket amount of inpatient treatment. Each covered illness has certification criteria."
+    conditions: "Pregnant or postpartum women who need inpatient treatment for pregnancy-induced hypertension and related conditions, diabetes, anemia, obstetric hemorrhage or heart disease. People in a household whose total income tax for the previous year was 30,000 yen or less, or whose expected hospital stay is 26 days or more. People in households receiving public assistance are not eligible."
+    apply_via: "Receive the medical expense subsidy application form and documents such as the medical certificate at a health center, and apply to the health center in charge of your address (Ushigome 03-3260-6231, Yotsuya 03-3351-5161, Higashi-Shinjuku 03-3200-1026, Ochiai 03-3952-7161). The ward page does not state an application deadline."
+    apply_from_note: "After receiving inpatient treatment (check the procedure on the ward page)"

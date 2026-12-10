@@ -1,0 +1,31 @@
+# English translation of data/i18n/ja/facilities/13108.yaml (AI translation)
+facilities:
+  bn-11828:
+    name: "Midwife Ishimura (General Incorporated Association)"
+    address: "3-21-11-101 Toyo, Koto-ku, Tokyo"
+    facility_type: "Midwifery clinic without beds"
+    booking_policy: "A midwifery clinic that assists home births. First have a pregnancy test at a hospital, get your family's consent, then receive an explanation from Midwife Ishimura and sign an agreement. First visits after 28 weeks of pregnancy are declined. Only people who live within 30 minutes by car are accepted. You must have a doctor's examination and tests at least 3 times, in early, middle and late pregnancy."
+  bn-11509:
+    name: "Sunamachi Ladies Clinic (Oyukai Medical Corporation)"
+    address: "4-2-13 Minami-Suna, Koto-ku, Tokyo"
+    facility_type: "Clinic with beds"
+    booking_policy: "Always visit the outpatient clinic once to make a booking (birth bookings by phone are not accepted, including for people who want to give birth in their home town). Only people who are at 8 weeks of pregnancy or later and whose due date is decided can book. The booking is confirmed when you pay the 100,000 yen booking deposit, and cancelling for personal reasons costs 50,000 yen. If the clinic is full when you visit, you are put on a waiting list. People attending another clinic and people who became pregnant through fertility treatment need a referral letter."
+    costs.0.period: "April 2025 – September 2025"
+  bn-10949:
+    name: "Toho Women's Clinic (Toju-kai Medical Corporation)"
+    address: "5-3-10 Kiba, Koto-ku, Tokyo"
+    facility_type: "Clinic with beds"
+    booking_policy: "Make the birth booking by 16 weeks of pregnancy. At booking you leave a 200,000 yen booking deposit (if you cancel for personal reasons, it is refunded minus a 20,000 yen handling fee; there is no refund for cancellation from 34 weeks 0 days of pregnancy). When birth bookings are full, a booking may not be accepted. For giving birth in your home town, return home by 34 weeks of pregnancy at the latest and have check-ups here. Web booking is recommended for the first visit."
+    costs.0.period: "April 2025 – September 2025"
+  bn-10734:
+    name: "Showa Medical University Koto Toyosu Hospital"
+    address: "5-1-38 Toyosu, Koto-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "Visit once, see the doctor at the first visit, and then make the birth booking. You can visit for a first consultation from 9:00 to 12:00 without a booking, but you may not be seen depending on the situation, so a first-visit booking is recommended (booking center 03-6204-6489, with or without a referral letter)."
+    costs.0.period: "April 2025 – September 2025"
+  bn-11243:
+    name: "Gonohashi Ladies Clinic (Medical Corporation)"
+    address: "6-1-6 Kameido, Koto-ku, Tokyo"
+    facility_type: "Clinic with beds"
+    booking_policy: "Book by 14 weeks of pregnancy, bringing a 100,000 yen deposit and the necessary documents. The deposit is applied to the hospital charges at the bill on discharge. Giving birth in your home town is also accepted; contact the clinic early once you know you are pregnant."
+    costs.0.period: "April 2025 – September 2025"

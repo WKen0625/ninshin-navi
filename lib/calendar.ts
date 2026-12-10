@@ -4,6 +4,10 @@
 // どちらも、こちらのサーバーには何も送らない。本人の端末からカレンダーへ直接渡す（設計原則: 名前もログインも要らない）。
 
 import type { ApplyWindow } from "./apply-window";
+import { tx, type WithTr } from "./data-i18n-core";
+import type { Lang } from "./i18n";
+import { localizeHref } from "./lang-href";
+import { jaT, type T } from "./ui-i18n";
 
 export type CalendarEvent = {
   /** 予定の名前 */
@@ -91,17 +95,21 @@ export function icsOf(events: CalendarEvent[], stamp = new Date()): string {
  * 手続き1件をカレンダーの予定にする。期限の日があれば「【期限】題名」、無ければ申請できる日があれば「【申請できる】題名」。どちらも無ければ null。
  */
 export function eventOfStep(
-  step: { id: string; title: string; detail: string | null; channel: string | null; source_url: string; action_url?: string | null },
+  step: { id: string; title: string; detail: string | null; channel: string | null; source_url: string; action_url?: string | null } & WithTr,
   window: ApplyWindow,
   regionName?: string,
+  t: T = jaT,
 ): CalendarEvent | null {
-  const memo = [step.detail, step.channel ? `窓口: ${step.channel}` : null, regionName ? `地域: ${regionName}` : null, "Tsugiraku Navi（最終確認は窓口へ）"].filter(Boolean).join("\n");
+  const title = tx(step, "title");
+  const detail = step.detail ? tx(step, "detail") : null;
+  const channel = step.channel ? tx(step, "channel") : null;
+  const memo = [detail, channel ? t("窓口: {channel}", { channel }) : null, regionName ? t("地域: {region}", { region: regionName }) : null, t("Tsugiraku Navi（最終確認は窓口へ）")].filter(Boolean).join("\n");
   if (window.until?.date) {
     return {
       uid: `${step.id}.until`,
-      title: `【期限${window.until.estimated ? "・推定" : ""}】${step.title}`,
+      title: window.until.estimated ? t("【期限・推定】{title}", { title }) : t("【期限】{title}", { title }),
       date: window.until.date,
-      details: [window.until.text ? `期限: ${window.until.text}` : null, memo].filter(Boolean).join("\n"),
+      details: [window.until.text ? t("期限: {text}", { text: window.until.text }) : null, memo].filter(Boolean).join("\n"),
       url: step.action_url ?? step.source_url,
       remindDaysBefore: 7,
     };
@@ -109,9 +117,9 @@ export function eventOfStep(
   if (window.from?.date) {
     return {
       uid: `${step.id}.from`,
-      title: `【申請できる】${step.title}`,
+      title: t("【申請できる】{title}", { title }),
       date: window.from.date,
-      details: [window.from.text ? `申請可能な時期: ${window.from.text}` : null, memo].filter(Boolean).join("\n"),
+      details: [window.from.text ? t("申請可能な時期: {text}", { text: window.from.text }) : null, memo].filter(Boolean).join("\n"),
       url: step.action_url ?? step.source_url,
       remindDaysBefore: 0,
     };
@@ -123,13 +131,13 @@ export function eventOfStep(
  * 「入力を直す」時期の予定（使い続ける動機）。出産予定日に「出産したら出産日を入れる」、出産後30日に「届いた紙を足す」。
  * 妊娠を終えた（loss）ときは出さない。
  */
-export function reentryEvents(state: { due_date: string; birth_date: string | null; loss?: boolean }, origin = "https://www.tsugiraku.jp"): CalendarEvent[] {
+export function reentryEvents(state: { due_date: string; birth_date: string | null; loss?: boolean }, origin = "https://www.tsugiraku.jp", t: T = jaT, lang: Lang = "ja"): CalendarEvent[] {
   if (state.loss) return [];
-  const url = `${origin}/navi`;
+  const url = `${origin}${localizeHref("/navi", lang)}`;
   if (!state.birth_date) {
-    return [{ uid: "tsugiraku.reentry.birth", title: "【Tsugiraku】出産したら「入力を直す」で出産日を入れる", date: state.due_date, details: "出産日を入れると、出生届・児童手当・医療証など産後の手続きと期限が出ます。予定日より早く生まれたら、そのときに。", url, remindDaysBefore: 0 }];
+    return [{ uid: "tsugiraku.reentry.birth", title: t("【Tsugiraku】出産したら「入力を直す」で出産日を入れる"), date: state.due_date, details: t("出産日を入れると、出生届・児童手当・医療証など産後の手続きと期限が出ます。予定日より早く生まれたら、そのときに。"), url, remindDaysBefore: 0 }];
   }
-  return [{ uid: "tsugiraku.reentry.papers", title: "【Tsugiraku】届いた紙を「入力を直す」で足す", date: nextDays(state.birth_date, 30), details: "出生届のあとに届く紙（医療証・児童手当の通知など）を足すと、次の手続きが出ます。", url, remindDaysBefore: 0 }];
+  return [{ uid: "tsugiraku.reentry.papers", title: t("【Tsugiraku】届いた紙を「入力を直す」で足す"), date: nextDays(state.birth_date, 30), details: t("出生届のあとに届く紙（医療証・児童手当の通知など）を足すと、次の手続きが出ます。"), url, remindDaysBefore: 0 }];
 }
 
 function nextDays(d: string, n: number): string {

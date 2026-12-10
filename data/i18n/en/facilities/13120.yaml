@@ -1,0 +1,43 @@
+# English translation of data/i18n/ja/facilities/13120.yaml (AI translation)
+facilities:
+  bn-11915:
+    name: "Asanomi Midwife Center"
+    address: "1-35-12 Nakamuraminami, Nerima-ku, Tokyo"
+    facility_type: "Midwife clinic without beds"
+    booking_policy: "If you know you are pregnant and are considering a home birth, contact the midwife to consult about the birth (you can consult at whatever time suits you). From early pregnancy to 30 weeks, have check-ups at a nearby medical institution or the contracted doctor, and from 32 weeks, at a partner medical institution."
+  bn-10077:
+    name: "Kubota Obstetrics and Gynecology Hospital (Medical Corporation)"
+    address: "3-29-10 Higashioizumi, Nerima-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "If the doctor's examination shows that you can give birth here, you are told about the procedure at the payment counter. The booking becomes official when, between your first prenatal check-up and 20 weeks 0 days of pregnancy, you hand in at the reception on the same day the booking deposit of 100,000 yen (cash or credit card), the birth booking application form, and the agreement document for the direct payment system. The number of birth bookings is limited, and in months with many applications you may be put on a waiting list. People who have not had a pregnancy confirmation or prenatal check-up by 15 weeks of pregnancy cannot be accepted. If you want to give birth in your home town, inquire by phone as soon as your due date is decided."
+    costs.0.period: "April 2025 – September 2025"
+  bn-10899:
+    name: "Sakuradai Maternity Clinic (Junoukai Medical Corporation)"
+    address: "4-32-8 Sakuradai, Nerima-ku, Tokyo"
+    facility_type: "Clinic with beds"
+    booking_policy: "The number of births per month is limited. Once you know you are pregnant, book your first visit by phone as soon as possible (first-visit bookings close when a set number is reached; after that you can apply to a waiting list by phone). Make a provisional booking at around 8 to 10 weeks of pregnancy, and the formal birth booking at around 30 weeks."
+    costs.0.period: "April 2025 – September 2025"
+  bn-10836:
+    name: "Nerima General Hospital (Tokyo Medical and Health Association, Public Interest Incorporated Foundation)"
+    address: "1-24-1 Asahigaoka, Nerima-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "Epidural births (planned epidural births) have a limited number of slots, and if you want one, consult the doctor by 20 weeks of pregnancy."
+    costs.0.period: "April 2025 – September 2025"
+  bn-10402:
+    name: "Nerima Hikarigaoka Hospital (Japan Association for Development of Community Medicine, Public Interest Incorporated Association)"
+    address: "2-5-1 Hikarigaoka, Nerima-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "Booking a first visit requires a referral letter from another medical institution (you can also visit without a referral letter or an appointment). Book an obstetrics and gynecology visit by phone. If you use the semi-open system, book your first visit by phone so that you can be seen within the week of 16 weeks of pregnancy. If you want to give birth here in your home town, visit with a referral letter by around 32 to 34 weeks."
+    costs.0.period: "April 2025 – September 2025"
+  bn-10428:
+    name: "Juntendo University Nerima Hospital"
+    address: "3-1-10 Takanodai, Nerima-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "If you want to give birth here, call the booking center to book a first obstetrics visit (you can book even without a referral letter). In the semi-open system, you have prenatal check-ups at a nearby medical institution and visit this hospital from 34 weeks of pregnancy (before 32 weeks in the case of a cesarean section)."
+    costs.0.period: "April 2025 – September 2025"
+  bn-11786:
+    name: "Tsumugi Midwife Center"
+    address: "2-2-17 Shakujiidai, Nerima-ku, Tokyo"
+    facility_type: "Midwife clinic with beds"
+    booking_policy: "First consult by phone. Check-ups are by appointment only. Until 16 weeks, have check-ups at a nearby medical institution; after that, have the contracted doctor's check-ups (at 20, 30 and 36 weeks) and midwife clinic check-ups."
+    costs.0.period: "April 2025 – September 2025"

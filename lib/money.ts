@@ -7,10 +7,13 @@ import type { ApplyGuide } from "./apply-guide";
 import { evaluateFormula, formulaVariables, type FormulaVars } from "./formula";
 import { applyWindowOf, type ApplyWindow } from "./apply-window";
 import { type DeadlineBase, type DocumentDef, type Family } from "./next-actions";
+import { jaT, type T } from "./ui-i18n";
 
 export type Scheme = "lumpsum" | "new_scheme";
 
 export type Subsidy = {
+  /** 画面の言語の訳（lib/data-i18n.ts の attach が付ける。表示は tx(row, "欄")。計算には使わない） */
+  tr?: Record<string, string> | null;
   id: string;
   region_code: string;
   name: string;
@@ -48,6 +51,8 @@ export type FacilityCost = {
 };
 
 export type MoneyFacility = {
+  /** 画面の言語の訳（lib/data-i18n.ts の attach が付ける。表示は tx(row, "欄")。計算には使わない） */
+  tr?: Record<string, string> | null;
   id: string;
   name: string;
   scheme: "lumpsum" | "new_scheme" | "both";
@@ -104,6 +109,7 @@ export function latestCost(facility: MoneyFacility): MoneyResult["cost"] {
 export const schemesOf = (facility: MoneyFacility | null): Scheme[] =>
   !facility ? ["lumpsum"] : facility.scheme === "both" ? ["lumpsum", "new_scheme"] : [facility.scheme];
 
+/** t: 画面の言語の訳（申請期間の文章に使う。省略で日本語） */
 export function calculateMoney(input: {
   scheme: Scheme;
   facility: MoneyFacility | null;
@@ -114,7 +120,7 @@ export function calculateMoney(input: {
   children: number;
   wantsEpidural: boolean;
   singleParent?: boolean;
-}): MoneyResult {
+}, t: T = jaT): MoneyResult {
   const { scheme, facility, subsidies, family, documents, children, wantsEpidural, singleParent = false } = input;
 
   // 新しい制度は金額がまだ決まっていないので、出産なびの費用（今の制度での請求額）から引き算をしない
@@ -128,7 +134,7 @@ export function calculateMoney(input: {
     .sort((a, b) => (a.id < b.id ? -1 : 1));
 
   const line = (subsidy: Subsidy, vars: FormulaVars): MoneyLine => {
-    const window = applyWindowOf(subsidy, family, documents);
+    const window = applyWindowOf(subsidy, family, documents, t);
     const d = { date: window.until?.date ?? null, estimated: window.until?.estimated ?? false };
     const amount_yen = amountOf(subsidy, vars);
     const usesCost = subsidy.amount_formula != null && formulaVariables(subsidy.amount_formula).includes("cost");

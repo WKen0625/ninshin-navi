@@ -30,7 +30,7 @@ export const WARDS: Ward[] = [
 ];
 
 /**
- * 区の名前（英語・中国語・韓国語・ロシア語）。外国語の相談のメールのひな形に入れる（lib/request-service.ts）。
+ * 区の名前（英語・中国語・韓国語・ロシア語）。外国語のページの区の名前（公開ページ・トップ・相談の受付）と、外国語の相談のメールのひな形に使う（lib/request-service.ts）。
  * 英語はヘボン式（長音の記号なし）、中国語は簡体字、韓国語は外来語表記法、ロシア語はポリワーノフ式。並びは WARDS と同じ（tests/i18n.test.ts）
  */
 const WARD_NAMES: Record<"en" | "zh" | "ko" | "ru", string[]> = {

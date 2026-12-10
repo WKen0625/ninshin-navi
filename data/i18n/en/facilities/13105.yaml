@@ -1,0 +1,34 @@
+# English translation of data/i18n/ja/facilities/13105.yaml (AI translation)
+facilities:
+  bn-10409:
+    name: "Tohto Bunkyo Hospital (Otsubokai Medical Corporation)"
+    address: "3-5-7 Yushima, Bunkyo-ku, Tokyo"
+    facility_type: "Hospital"
+    costs.0.period: "April 2025 – September 2025"
+  bn-10244:
+    name: "Juntendo Hospital"
+    address: "2-1-1 Hongo, Bunkyo-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "There is a monthly limit on the number of birth bookings. From 8 weeks of pregnancy, your due date is set by ultrasound, and then you make the birth booking at the obstetrics outpatient clinic. You are asked to bring a referral letter to your first visit. You can check booking availability on the calendar of the dedicated obstetrics website."
+    costs.0.period: "April 2025 – September 2025"
+  bn-10256:
+    name: "Institute of Science Tokyo Hospital"
+    address: "1-5-45 Yushima, Bunkyo-ku, Tokyo"
+    facility_type: "Hospital"
+    costs.0.period: "April 2025 – September 2025"
+  bn-10634:
+    name: "The University of Tokyo Hospital"
+    address: "7-3-1 Hongo, Bunkyo-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "Once the baby's heartbeat is confirmed, get a referral letter and call the booking center to book your first visit. If you attend a semi-open partner facility, make your first visit by around 20 weeks of pregnancy. If you are giving birth in your home town, as a rule you have check-ups at the University of Tokyo Hospital from 34 to 35 weeks of pregnancy, and visit once before that. The outpatient booking page says there is no limit on the number of births, but a notice from January 2026 says acceptance may be limited because of a sharp rise in bookings."
+    costs.0.period: "April 2025 – September 2025"
+  bn-11811:
+    name: "Yachiyo Midwifery Clinic, Tokyo Midwives Association Hall (Public Interest Incorporated Foundation)"
+    address: "1-19-18 Otowa, Bunkyo-ku, Tokyo"
+    facility_type: "Midwifery clinic with beds"
+    costs.0.period: "April 2025 – September 2025"
+  bn-10403:
+    name: "Nippon Medical School Hospital"
+    address: "1-1-5 Sendagi, Bunkyo-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "Visit once by around 15 weeks of pregnancy and tell the hospital that you will give birth here (also book a midwife outpatient visit). After that you may have prenatal check-ups at another medical institution, but from 32 to 34 weeks you have check-ups at this hospital. If you were seen or had check-ups at another medical institution, a referral letter is needed."

@@ -1,0 +1,375 @@
+# 商品框和出产准备清单的简体中文（AI 翻译；docs/TRANSLATION.md）。
+# 键是 content/shop/products.yaml 和 content/shop/junbi.yaml 的 id（lib/products.ts 叠加使用）。
+# 这里只放画面上显示的文字。链接、ASIN、乐天搜索词、A8 代码留在 products.yaml（不翻译）。
+
+spec_labels:
+  型: 类型
+  使える時期: 适用时期
+  対象体重: 适用体重
+  抱き方: 抱法
+  本体の重さ: 本体重量
+  洗える: 清洗
+  重さ: 重量
+  SGマーク: SG标志
+  シート: 座垫
+  容器: 容器
+  入り数: 数量
+  対象: 适用月龄
+  飲ませ方: 喂法
+  電源: 电源
+  動かし方: 移动方式
+
+illust:
+  carrier-belt: 腰带式婴儿背带
+  carrier-light: 轻便前抱式婴儿背带
+  carrier-wrap: 布料缠绕式婴儿背带
+  stroller-a: 双向婴儿车（A型）
+  stroller-b: 轻便婴儿车（B型）
+  car-seat: 儿童安全座椅
+  milk-can: 液态奶（罐装）
+  milk-pack: 液态奶（纸盒装）
+  nipple: 装在罐上的奶嘴转接头
+  bottle: 奶瓶
+  bottle-straw: 带吸管的饮品
+  diaper: 纸尿裤
+  wipes: 婴儿湿巾
+  bag-roll: 锁住气味的袋子
+  bin: 带盖垃圾桶
+  onesie: 婴儿内衣
+  cloth: 纱布手帕
+  blanket: 包被、薄毯
+  futon: 被褥、床单
+  bath: 婴儿浴盆
+  thermometer: 体温计
+  nail-clipper: 婴儿指甲剪
+  pad: 产褥垫
+  shorts: 产褥内裤
+  pouch: 母子健康手册收纳包
+  bouncer: 婴儿弹跳椅
+  highlow: 可升降摇椅
+  monitor: 婴儿监视器
+  battery: 移动电源
+  cable: 长充电线
+  stamp: 姓名印章
+  label: 姓名贴
+  bank: 银行账户
+  bag: 商品
+
+products:
+  childseat:
+    item: 儿童安全座椅（新生儿起）
+    name: Combi Culmove Long R129（ISOFIX，旋转式，新生儿～10岁左右）
+  babyseat:
+    item: 婴儿提篮式座椅（只短期使用的类型）
+    name: Nebio 新生儿～4岁左右 安全带固定
+  boshi-case:
+    item: 母子健康手册收纳包
+    name: Elegante 母子健康手册收纳包 A6
+  straw:
+    item: 带吸管的瓶子（躺着也能喝）
+    name: Skater 塑料瓶用长吸管（500ml用）
+  cable:
+    item: 长充电线
+    name: Anker PowerLine II Lightning 数据线（iPhone用）
+  diaper-nb:
+    item: 新生儿纸尿裤
+    name: Merries 妙而舒 腰贴型 新生儿用 82片
+  wipes:
+    item: 婴儿湿巾
+    name: GOO.N 大王 水分充足婴儿湿巾 替换装 840片
+  hadagi:
+    item: 新生儿内衣
+    name: 新生儿内衣 6件装 棉100%
+  gauze:
+    item: 纱布巾
+    name: 纱布手帕 12条装 30×30cm
+  bath:
+    item: 婴儿浴盆
+    name: Richell 利其尔 柔软婴儿浴盆K
+  thermometer:
+    item: 体温计
+    name: Omron 欧姆龙 体温计 MC-688
+  nail:
+    item: 婴儿指甲剪
+    name: Pigeon 贝亲 新生儿指甲剪刀
+  okurumi:
+    item: 包被
+    name: Keratta Ibul 6层纱布浴巾 105×105cm
+  pad:
+    item: 产褥垫（分娩用护垫）
+    name: Moony 分娩用护理垫 M 10片
+  shorts:
+    item: 产褥内裤
+    name: Rose Madame 产褥内裤
+  diaper-bin:
+    item: 尿布垃圾桶（带盖）
+    name: Risu 可移动防臭桶 10L 带盖
+  futon:
+    item: 偏硬的褥子（婴儿褥子）
+    name: Nitori 宜得利 可洗硬棉婴儿褥子 70×120cm
+  sheet:
+    item: 床单
+    name: un doudou 床笠 2条装 70×120cm
+  waterproof:
+    item: 防水床单
+    name: Keratta 防水床单（棉100%，可整体水洗）
+  gauze-ket:
+    item: 轻薄盖被（纱布毯）
+    name: regalo 6层纱布婴儿毯
+  diaper-s:
+    item: 纸尿裤 S号
+    name: Moony 腰贴型 S号 70片
+  tsukurioki:
+    item: 冷藏配菜配送（每周1次）
+    name: Chef no Mutenka Tsukurioki（无添加常备菜）
+    note: 每周在固定的日子冷藏送达，用微波炉加热后食用。保质期为包括送达当天在内的4天。用信用卡支付。首次配送不能取消或跳过，第2次以后可随时解约。
+  mamaworks:
+    item: 居家办公、短时间工作的招聘网站
+    name: Mama Works
+    note: 可按“工作方式”“职业类别”“都道府县”搜索居家办公、短时间工作等招聘信息。应聘需要免费注册会员。运营方为 Aidma Holdings 股份有限公司。
+  bank-yucho:
+    item: 银行账户（窗口、应用程序）
+    name: 日本邮政银行（邮储银行）
+    note: 在留卡的有效期剩余超过3个月即可申请。面向外国人的应用程序申请支持7种语言。也可以在邮局窗口咨询。
+  bank-rakuten:
+    item: 银行账户（网上）
+    name: 乐天银行
+    note: 有英语申请页面和英语电话窗口（工作日9～17点）。在留卡发放未满6个月的，需补充工作单位健康保险的资格确认书等。申请后的支持服务为日语。
+  bank-paypay:
+    item: 银行账户（网上）
+    name: PayPay银行
+    note: 可用智能手机读取在留卡的IC芯片来申请。距有效期不足3个月的不能申请。2026年6月14日以后发放的在留卡采用邮寄方式。
+  bank-seven:
+    item: 银行账户（网上、ATM）
+    name: Seven银行
+    note: 有外国人专用的网上申请。ATM画面支持9种语言。入境未满6个月的，需补充在职证明或员工证。2026年6月14日以后发放的在留卡不能在网上使用。
+  carrier-ergo:
+    item: 婴儿背带（腰带式，新生儿起）
+    name: Ergobaby OMNI Breeze（面对面抱、面朝外抱、侧腰抱、背）
+    note: 适用体重3.2～20.4kg。面朝外抱从5个月起。网眼面料，可机洗。日本正规商品附保修。
+    specs:
+      型: 腰带式
+      使える時期: 新生儿～48个月（面朝外抱从5个月起）
+      対象体重: 3.2～20.4kg
+      抱き方: 面对面抱、面朝外抱、侧腰抱、背
+      本体の重さ: 请在官网确认
+      洗える: 可机洗（放入洗衣网）
+  carrier-mini:
+    item: 婴儿背带（适合新生儿的轻便前抱式）
+    name: BabyBjörn Baby Carrier MINI Air
+    note: 新生儿～约12个月，体重3.2～11kg。本体约500g，网眼面料。面朝外抱从5个月起。
+    specs:
+      型: 轻便前抱式
+      使える時期: 新生儿～约12个月（面朝外抱从5个月起）
+      対象体重: 3.2～11kg
+      抱き方: 面对面抱、面朝外抱
+      本体の重さ: 约500g
+      洗える: 可机洗
+  carrier-konny:
+    item: 婴儿背带（缠绕式，适合在家或短时间外出）
+    name: Konny 婴儿背带 FLEX（可调尺寸）
+    note: 本体约195g。适用体重最多20kg（最小体重请看官方说明）。可机洗。不是带SG标志的产品。
+    specs:
+      型: 缠绕式（布）
+      使える時期: 出生约2周～36个月（厂家标注）
+      対象体重: 最多20kg
+      抱き方: 面对面抱
+      本体の重さ: 约195g
+      洗える: 可机洗
+  stroller-a:
+    item: 婴儿车（A型，双向，出生1个月起）
+    name: Aprica Karoon Air Mesh AD
+    note: 出生1个月～36个月（15kg以下）。重3.9kg，单手开合，双向。制品安全协会的SG（A型）合格品。座垫可机洗。
+    specs:
+      型: A型（双向）
+      使える時期: 1个月～36个月（15kg以下）
+      重さ: 3.9kg
+      SGマーク: A型合格品
+      シート: 可机洗
+  stroller-b:
+    item: 婴儿车（B型，出生7个月起）
+    name: Combi Acbee plus AO
+    note: 出生7个月～36个月左右（15kg以下）。重3.7kg。SG（B型）。座垫可机洗。
+    specs:
+      型: B型
+      使える時期: 7个月～36个月左右（15kg以下）
+      重さ: 3.7kg
+      SGマーク: B型
+      シート: 可机洗
+  milk-meiji:
+    item: 婴儿液态奶（罐装，240ml）
+    name: Meiji 明治 Hohoemi 液态奶 240ml×24罐
+    note: 0个月起。可常温保存，无需冲调即可直接使用。2026年1月起改为拉环式罐。
+    specs:
+      容器: 罐（240ml）
+      入り数: 24罐
+      対象: 0个月起
+      飲ませ方: 用转接头（另售）直接从罐里喂，或倒入奶瓶
+  milk-glico:
+    item: 婴儿液态奶（纸盒装，125ml）
+    name: ICREO 婴儿液态奶 125ml×18盒
+    note: 0个月起。常温保存。保质期为生产日起10个月（2025年11月生产的产品起）。纸盒用奶嘴另售。
+    specs:
+      容器: 纸盒（125ml）
+      入り数: 18盒
+      対象: 0个月起
+      飲ませ方: 纸盒用奶嘴（另售），或倒入奶瓶
+  milk-attachment:
+    item: 装在液态奶罐上的奶嘴转接头
+    name: Meiji 明治 液态奶转接头（2026年240ml罐用）
+    note: 240ml罐专用。把 Pigeon 贝亲“母乳实感”奶嘴（另售）直接装在罐上喂。与旧的120ml、200ml罐用的“转接头Ⅱ”不是同一产品。
+  bottle-disposable:
+    item: 一次性奶瓶
+    name: Chuboo 外出用奶瓶（一次性，4个装）
+    note: 已消毒，不用洗，用完即扔。可通过波纹管改变角度。
+  powerbank:
+    item: 移动电源（大容量）
+    name: Anker Zolo Power Bank（20000mAh，30W，一体式数据线）
+    note: 约270g。本体自带USB-C数据线。容量可为智能手机充电数次。
+  diaper-bag-bos:
+    item: 尿布用防臭袋（SS号）
+    name: BOS 防臭袋 婴儿用 SS号 200个
+    note: SS号为17×27cm，可装1片新生儿纸尿裤。无香型。
+  name-stamp:
+    item: 姓名印章（保育园用）
+    name: Shachihata 旗牌 姓名印章 入学准备套装（邮购定制式）
+    note: 购买后申请名字，印面会寄到。8种尺寸，附印台和墨水。
+  futon-nap:
+    item: 午睡被褥套装（保育园用）
+    name: Tansu no Gen 午睡被褥 7件套（70×120cm，附名牌）
+    note: 盖被、褥子、枕头、各自的套子、收纳袋。全部可洗。先确认是否符合保育园指定的尺寸。
+  name-seal:
+    item: 布料用姓名贴（无需熨烫）
+    name: Zeal 姓名贴 布料用 免熨烫（印名字，186枚）
+    note: 下单时输入名字。贴上48小时后可以洗。可用洗衣机、烘干机。
+  bouncer:
+    item: 婴儿弹跳椅
+    name: BabyBjörn Bouncer Bliss Air
+    note: 出生约1个月起。作为弹跳椅使用时体重最多9kg（官方）。无需电源，本体2.1kg，可折叠。椅套可机洗。
+    specs:
+      電源: 不需要
+      使える時期: 出生约1个月起（作为弹跳椅最多9kg）
+      本体の重さ: 2.1kg
+      動かし方: 可折叠携带
+      洗える: 椅套可机洗
+  baby-monitor:
+    item: 婴儿监视器（无需Wi-Fi）
+    name: Panasonic 松下 婴儿监视器 KX-HC705
+    note: 摄像头和监视器的套装。不需要Wi-Fi，也不需要应用程序。在暗的房间里也能拍到。有声音、动作、温度提醒。
+  highlow-chair:
+    item: 电动可升降摇椅
+    name: Combi Nemulila Auto DR
+    note: 新生儿（2.5kg以上）～4岁左右（18kg以下）。电动摇摆为15分钟，可摇的体重最多8kg。重11.4kg。
+    specs:
+      電源: 需要（电动摇摆15分钟）
+      使える時期: 新生儿（2.5kg以上）～4岁左右（18kg以下）
+      本体の重さ: 11.4kg
+      動かし方: 用4个脚轮移动
+      洗える: 座垫可用洗衣机整体水洗
+
+junbi:
+  mid:
+    title: 孕中期（16～27周）要准备的
+    items:
+      boshi-case:
+        name: 母子健康手册收纳包（或能放进A5的拉链袋）
+        why: 把母子健康手册、检查券、就诊卡、保险证放在一起随身携带。不是专用的收纳包也可以。
+      childseat:
+        name: 儿童安全座椅（开车出院的人）
+        why: 让未满6岁的孩子乘车时，按规定必须使用。出院那天之前装到车上并练习。如果只用很短时间，也可以租。
+  hospital:
+    title: 住院包（34周左右之前放在门口附近）
+    lead: 先看分娩机构的“住院携带物品”，分娩机构会准备的东西不用买。
+    items:
+      hospital-list:
+        name: 确认分娩机构的携带物品清单
+        why: 产褥内裤、护垫、宝宝的纸尿裤等，很多分娩机构会准备。这是避免重复购买的第一步。
+      papers:
+        name: 文件（母子健康手册、保险证或个人编号（My Number）保险证、就诊卡、直接支付制度同意书的副本）
+        why: 用于住院手续和出生申报。
+      cable:
+        name: 长充电线
+        why: 床离插座往往很远。
+      straw:
+        name: 带吸管的瓶子
+        why: 阵痛时和产后可以躺着喝。
+      pad:
+        name: 产褥垫（分娩机构不提供时）
+        why: 出院后在家也要用。先在分娩机构的清单上确认是否需要。
+      shorts:
+        name: 产褥内裤（分娩机构不提供时）
+        why: 前面能打开的内裤。有2～3条换起来方便。
+  discharge:
+    title: 出院当天要用的东西
+    items:
+      discharge-clothes:
+        name: 宝宝出院时穿的衣服和内衣
+        why: 确认是分娩机构准备还是自己带。按季节准备1套。
+      okurumi:
+        name: 包被（或浴巾）
+        why: 抱着移动时防寒、遮阳。
+      childseat-install:
+        name: 安装儿童安全座椅（开车回家的人）
+        why: 安装出错的情况并不少见。在前一天之前到车上确认好。
+  home:
+    title: 在家准备（28周～出院）
+    lead: 不要大量囤货。尺寸和是否适合宝宝的皮肤，要出生后才知道。
+    items:
+      diaper-nb:
+        name: 新生儿纸尿裤 1包
+        why: 尺寸可能很快就变。先买1包。
+      wipes:
+        name: 婴儿湿巾
+        why: 用量大，一次多买也不太会浪费。
+      hadagi:
+        name: 内衣 几件（短款内衣、连体内衣）
+        why: 一天要换好几次。材质按季节选。
+      gauze:
+        name: 纱布巾
+        why: 喂奶、洗澡、擦口水都用得上。多一些也没关系。
+      bath:
+        name: 婴儿浴盆（或替代品）
+        why: 使用的时间很短。也可以等分娩机构教洗澡时，问好家里用什么再准备。
+      thermometer:
+        name: 体温计
+        why: 婴儿满月体检之前就会用到。
+      nail:
+        name: 婴儿指甲剪
+        why: 新生儿的指甲长得快。
+      futon:
+        name: 偏硬的褥子（婴儿褥子或婴儿床床垫）
+        why: 消费者厅呼吁：使用偏硬的寝具、1岁之前仰睡、不在脸周围放东西。
+      sheet:
+        name: 床单 2～3条
+        why: 吐奶或纸尿裤漏了时要换。
+      waterproof:
+        name: 防水床单
+        why: 铺在上面，以免弄脏褥子。
+      gauze-ket:
+        name: 轻薄盖被
+        why: 选宝宝能踢开的轻薄款。避免厚棉被。
+      diaper-bin:
+        name: 尿布垃圾桶（带盖）
+        why: 纸尿裤垃圾会变多。买专用品之前，先试试带盖的垃圾桶够不够用。
+      carrier:
+        name: 婴儿背带
+        why: 去婴儿满月体检和区政府时能空出双手。按产品上“出生○个月起”的标注来选，产前让要用的人试戴。
+      stock:
+        name: 液态奶和纸尿裤的储备（防灾）
+        why: 东京都的标准是先备3天的量。液态奶可常温保存，无需加热即可使用。
+      meals:
+        name: 产后1个月的晚饭安排
+        why: 出院后的2周会持续办理区政府的手续。出院前定好由谁做饭、家里备些什么、是否用配送。
+  postpartum:
+    title: 产后1个月的补充购买
+    lead: 产后没法去购物。用网购并指定送达日期。
+    items:
+      diaper-s:
+        name: 纸尿裤 S号
+        why: 新生儿号不合适了再买。看包装上的体重标注，一次买1包。
+      wipes-more:
+        name: 补充婴儿湿巾
+        why: 比想象的用得快。
+      stroller:
+        name: 婴儿车
+        why: 从婴儿满月体检和外出开始用。A型从出生1个月起（SG标准）。先量好门口和电梯的尺寸。

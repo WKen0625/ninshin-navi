@@ -5,6 +5,8 @@
 import type { ApplyGuide } from "./apply-guide";
 
 export type Region = {
+  /** 画面の言語の訳（lib/data-i18n.ts の attach が付ける。表示は tx(row, "欄")。計算には使わない） */
+  tr?: Record<string, string> | null;
   code: string;
   level: "national" | "prefecture" | "municipality";
   name: string;
@@ -14,6 +16,8 @@ export type Region = {
 
 /** includes = この紙に含まれる紙（例: 保健バッグ → 母子手帳・受診票） */
 export type DocumentDef = {
+  /** 画面の言語の訳（lib/data-i18n.ts の attach が付ける。表示は tx(row, "欄")。計算には使わない） */
+  tr?: Record<string, string> | null;
   id: string;
   phase: string;
   includes: string[];
@@ -32,6 +36,8 @@ export type DocumentDef = {
 
 /** 困ったときの問い合わせ先（区のハンドブック・公式ページから）。表示専用 */
 export type Contact = {
+  /** 画面の言語の訳（lib/data-i18n.ts の attach が付ける。表示は tx(row, "欄")。計算には使わない） */
+  tr?: Record<string, string> | null;
   id: string;
   region_code: string;
   name: string;
@@ -55,6 +61,8 @@ export type DeadlineBase =
   | "facility";
 
 export type Step = {
+  /** 画面の言語の訳（lib/data-i18n.ts の attach が付ける。表示は tx(row, "欄")。計算には使わない） */
+  tr?: Record<string, string> | null;
   id: string;
   region_code: string;
   phase: string;

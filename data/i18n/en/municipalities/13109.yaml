@@ -1,0 +1,160 @@
+# English translation of data/i18n/ja/municipalities/13109.yaml (AI translation)
+region:
+  "13109":
+    name: "Shinagawa City"
+documents:
+  shinagawa.hoken_bag:
+    name: "Parent and Child Health Bag (Shinagawa City; a set of the Parent and Child Health Handbook = Maternal and Child Health Handbook, and check-up vouchers)"
+    description: "Received when you file the pregnancy notification. Contains the Parent and Child Health Handbook (Maternal and Child Health Handbook), and vouchers for prenatal check-ups, prenatal ultrasound exams, prenatal cervical cancer screening, newborn hearing tests, postpartum check-ups, one-month check-ups for the baby, and prenatal and postpartum dental check-ups. The name \"Parent and Child Health Bag\" is the term used on the city's pages about dental check-ups and baby home visits."
+  shinagawa.kenshin_ticket:
+    name: "Prenatal check-up vouchers (Shinagawa City)"
+    description: "14 prenatal check-ups (light blue for the 1st, yellow for the 2nd to 14th), 4 prenatal ultrasound exams (white), and 1 prenatal cervical cancer screening (pink)."
+  shinagawa.shika_kenshin_ticket:
+    name: "Prenatal dental check-up voucher (Shinagawa City)"
+    description: "Enclosed with the booklet of prenatal check-up vouchers in the \"Parent and Child Health Bag\" when you file the pregnancy notification. Used at contracted dental clinics in the city."
+  shinagawa.shinseiji_choukaku_ticket:
+    name: "Newborn hearing test voucher (Shinagawa City)"
+    description: "Given to people who file the pregnancy notification, together with the prenatal check-up vouchers and other items. Used at contracted medical institutions in Tokyo."
+  shinagawa.shussei_tsuchihyo:
+    name: "Birth notice card (Shinagawa City; postcard)"
+    description: "A postcard in the \"Parent and Child Health Bag\". Put a stamp on it and send it to the Health Division to apply for the Sukusuku Baby Visit."
+  shinagawa.sanpu_kenshin_ticket:
+    name: "Postpartum check-up vouchers (Shinagawa City)"
+    description: "Subsidy for up to 2 check-ups, up to 5,000 yen per check-up. If you filed the pregnancy notification in April of Reiwa 8 (2026) or later, they are in the \"Parent and Child Health Bag\". If you filed in March of Reiwa 8 (2026) or earlier, they are mailed to you separately."
+  shinagawa.ikkagetsuji_kenshin_ticket:
+    name: "One-month check-up voucher for the baby (Shinagawa City)"
+    description: "Subsidy for 1 check-up, up to 6,000 yen. If you received the Parent and Child Health Handbook (Maternal and Child Health Handbook) in April of Reiwa 8 (2026) or later, it is in the \"Parent and Child Health Bag\"."
+  shinagawa.shien_kyufu_annai_1:
+    name: "Application guide for the Pregnancy Support Benefit (at pregnancy) (Shinagawa City)"
+    description: "Received at the pregnancy consultation (first interview). You apply using the QR code."
+  shinagawa.akachan_homon_annai:
+    name: "Application guide for the Pregnancy Support Benefit (after birth) (Shinagawa City)"
+    description: "Received at the Sukusuku Baby Visit. You apply using the QR code."
+contacts:
+  shinagawa.c_kenko:
+    name: "Shinagawa City Public Health Center, Health Division, Public Health Staff (Public Health Section)"
+    topics: "Pregnancy notification, Parent and Child Health Handbook (Maternal and Child Health Handbook), Parent and Child Health Bag, vouchers for prenatal check-ups / ultrasound / cervical cancer screening / newborn hearing tests / postpartum check-ups / one-month check-ups for the baby, cost subsidy when you could not use the vouchers (for example, giving birth in your home town), prenatal and postpartum dental check-up vouchers, medical cost subsidy for fertility treatment"
+    hours: "Weekdays 8:30-17:00 (for pregnancy notifications; closed on Saturdays, Sundays, national holidays and the year-end and New Year holidays)"
+    address: "Shinagawa City Office (Shinagawa City Public Health Center), 2-1-36 Hiromachi, Shinagawa-ku, Tokyo"
+    note: "You can also file the pregnancy notification at each public health center and at the community centers (Shinagawa Daiichi, Osaki Daiichi, Oi Daiichi, Ebara Daiichi, Ebara Daiyon and Yashio). At the Health Division, you can have an interview without an appointment only when you file the pregnancy notification (if you want an interview, arrive by 4 p.m.). Ebara Daiichi Community Center also accepts filings at the Tuesday extended counter (17:00-19:00) and on the 2nd and 4th Sundays (8:30-17:00). If you filed at a community center or online, make an appointment later at the public health center for your area for the interview"
+  shinagawa.c_hoken_center:
+    name: "Public health centers (Shinagawa, Oi, Ebara), Maternity Neuvola consultants for pregnant and postpartum women"
+    topics: "Pregnancy consultation (first interview, by appointment), 8-month interview, phone consultation for all postpartum households, Sukusuku Baby Visit, postpartum care, check-ups for babies and young children, maternity classes / parent classes, medical cost subsidy for pregnancy-induced hypertension and similar conditions, health consultations"
+    hours: "Monday to Friday 8:30-17:00"
+    address: "Shinagawa Public Health Center, 3-11-22 Kitashinagawa, Shinagawa-ku, Tokyo"
+    note: "Call the public health center that covers your home address to make an appointment. Oi Public Health Center 03-3772-2666 (2-27-20 Oi) / Ebara Public Health Center 03-3788-7016 (2-9-6 Ebara; the booklet says it is scheduled to move from its temporary site in early May of Reiwa 8 (2026)). Each public health center also has a Community Child and Family Support Center. Check the area each center covers in the city's \"List of areas covered by public health centers\""
+  shinagawa.c_teate:
+    name: "Shinagawa City Office, Child-rearing Support Division, Allowance and Medical Subsidy Staff"
+    topics: "Child Allowance, Sukoyaka children's medical cost subsidy (medical certificate), allowance procedures that can be done on the same day as the birth registration"
+    hours: "Weekdays 8:30-17:00"
+    address: "7th floor, Main Building, Shinagawa City Office, 2-1-36 Hiromachi, Shinagawa-ku, Tokyo"
+    note: "For questions about the children's medical cost subsidy (medical certificate), call 03-5742-9174. It is not handled at community center counters. You can also apply by mail (to 140-8715, 2-1-36 Hiromachi, Shinagawa-ku, Child-rearing Support Division, Allowance and Medical Subsidy Staff) and online (My Number card and electronic signature required). You can also apply for the Child Allowance and the children's medical certificate at the Sunday opening of the Main Building on the 2nd and 4th Sundays"
+  shinagawa.c_koseki:
+    name: "Shinagawa City Office, Family Register and Resident Division, Family Register and Resident Staff (family register notifications)"
+    topics: "Birth registration, family register notifications, certification of birth registration in the Parent and Child Health Handbook"
+    hours: "Weekdays 8:30-17:00. You can also file at the Tuesday extended counter 17:00-19:00 and at the Sunday opening on the 2nd and 4th Sundays 8:30-17:00 (the Sunday after the 1st and 3rd Saturdays, family register notifications are not accepted at the Sunday opening because of system maintenance by the Ministry of Justice)"
+    address: "Main Building, Shinagawa City Office, 2-1-36 Hiromachi, Shinagawa-ku, Tokyo"
+    note: "Family register notifications such as birth registration are accepted 24 hours a day, every day of the year, at the night and holiday desk (2nd floor, Second Building) (outside business hours, documents are held for later processing). On the same day as the birth registration, you can do the procedures for the Child Allowance and the children's medical cost subsidy (Child-rearing Support Division), and for enrolling the child in National Health Insurance and the Childbirth and Childcare Lump-sum Allowance (National Health Insurance and Pension Division). Hospitals often have the notification form ready"
+  shinagawa.c_kokuho:
+    name: "Shinagawa City Office, National Health Insurance and Pension Division (Eligibility Section, Benefits Section)"
+    topics: "Reduction of National Health Insurance premiums for the period before and after birth (Eligibility Section), enrolling the baby in National Health Insurance (Eligibility Section), Childbirth and Childcare Lump-sum Allowance (Benefits Section; when not using the direct payment system, the proxy receipt system, giving birth abroad)"
+    hours: "Weekdays 8:30-17:00. You can also do National Health Insurance enrollment and benefit procedures (such as the Childbirth and Childcare Lump-sum Allowance) at the Tuesday extended counter (17:00-19:00)"
+    address: "4th floor, Main Building, Shinagawa City Office, 2-1-36 Hiromachi, Shinagawa-ku, Tokyo (Eligibility Section is at counter 6)"
+    note: "Phone: Eligibility Section 03-5742-6676, Benefits Section (Childbirth and Childcare Lump-sum Allowance) 03-5742-6677. For exemption from National Pension premiums for the period before and after birth, call the National Pension Section 03-5742-6682. For the proxy receipt system, apply at the Benefits Section from 2 months before the due date. If you have employer-based insurance (health insurance, employees' pension), contact your employer"
+  shinagawa.c_kodomo_katei:
+    name: "Shinagawa City Child and Family Support Center (child consultation staff)"
+    topics: "All kinds of consultations about children under 18 and their families. Child-rearing Neuvola consultants give general child-rearing consultations, service information and support plan preparation"
+    hours: "Monday to Saturday 8:30-17:00 (except Sundays, national holidays and the year-end and New Year holidays)"
+    address: "4th floor, Third Building, 2-1-36 Hiromachi, Shinagawa-ku, Tokyo"
+    note: "For consultations from before birth until school age, go to the Community Child and Family Support Center in each public health center (Monday to Friday 8:30-17:00). Shinagawa 03-3471-5570 / Oi 03-3772-9090 / Ebara 03-3490-6070. Online consultations are also available. For child-rearing consultations and information (Child-rearing Support Coordination Staff), call 03-6421-5237"
+  shinagawa.c_shien_call:
+    name: "Shinagawa City Call Center for the Pregnancy Support Benefit Program"
+    topics: "How to apply for the Pregnancy Support Benefit (at pregnancy and after birth) and inquiries about application status"
+    hours: "Monday to Friday 8:30-17:15 (except national holidays)"
+    note: "You apply for the benefit using the QR code given at the pregnancy consultation (first interview) and at the Sukusuku Baby Visit. The booklet has a guide to the benefit (page 11) but no call center number; the number was copied from the city's official page"
+steps:
+  shinagawa.s03:
+    title: "File the pregnancy notification and receive the Parent and Child Health Handbook (Maternal and Child Health Handbook) and vouchers"
+    detail: "File at the Shinagawa, Oi or Ebara public health center, the Health Division at the city office, or a community center (Shinagawa Daiichi, Osaki Daiichi, Oi Daiichi, Ebara Daiichi, Ebara Daiyon, Yashio). Bring something that confirms the pregnant person's individual number (My Number) and something that confirms the identity of the person filing (1 item with a photo, or 2 items without). If an agent files, a power of attorney is also needed. You can also file online. In that case, the city checks it on the next business day and mails the Parent and Child Health Handbook, vouchers and other items by Yu-Mail (it may take 2 to 3 days or more depending on postal conditions). At the Health Division and the public health centers, you can have an interview (pregnancy consultation) together with the pregnancy notification. For questions, call the Health Division Public Health Staff at 03-5742-6745. If you want an interview at the Health Division, arrive by 4 p.m. (depending on how busy it is, an interview on the same day may not be possible). Ebara Daiichi Community Center also accepts filings at the Tuesday extended counter and at the Sunday opening on the 2nd and 4th Sundays."
+    channel: "Counter (public health center, Health Division, community center) or online (online application, then mail)"
+    deadline_note: "No deadline is stated on the city's page"
+    apply_from_note: "From the day the heartbeat is confirmed (as soon as possible once the pregnancy is confirmed at a medical institution)"
+  shinagawa.s03b:
+    title: "Have the pregnancy consultation (first interview)"
+    detail: "An interview with a Maternity Neuvola consultant (midwife) or a public health nurse. It is for pregnant people who are registered as residents of Shinagawa City and have filed the pregnancy notification. The public health centers (Shinagawa 03-3474-2903 / Oi 03-3772-2666 / Ebara 03-3788-7016) work by appointment; call the center that covers your home address. After the first interview, you receive a congratulatory gift (a catalog gift of baby items) and a guide to applying for the Pregnancy Support Benefit (at pregnancy). If it is hard to come in person (for example, bed rest for threatened premature labor at 22 weeks or later, or staying in your home town), an online (ZOOM) interview is also available. The Health Division offers interviews without an appointment only when you file the pregnancy notification. Around the 8th month of pregnancy after the first interview, a questionnaire arrives, and if you wish you can also have an individual consultation about preparing for birth (8-month interview)."
+    channel: "Public health center (by appointment; online interview also available)"
+    deadline_note: "No deadline is stated on the city's page (the target is \"people who are pregnant\")"
+    apply_from_note: "After receiving the Maternal and Child Health Handbook (during pregnancy)"
+  shinagawa.s05:
+    title: "Apply for the Pregnancy Support Benefit (at pregnancy, 50,000 yen)"
+    detail: "For pregnant people who filed the pregnancy notification on or after April 1, Reiwa 7 (2025), applied for pregnancy benefit certification, and had an interview with a midwife, public health nurse or similar. Apply using the QR code in the guide given at the interview. The benefit is transferred to a bank account in the name of the pregnant person. People who had a miscarriage, an induced abortion or a stillbirth after the fetal heartbeat was confirmed are eligible even before the interview. For questions, call the Shinagawa City Call Center for the Pregnancy Support Benefit Program at 03-6731-6732 (Monday to Friday 8:30-17:15, except national holidays)."
+    channel: "Online (apply using the QR code)"
+    deadline_note: "2 years from when the fetal heartbeat is confirmed"
+    apply_from_note: "From the day the heartbeat is confirmed"
+  shinagawa.s05c:
+    title: "Have the prenatal dental check-up"
+    detail: "For pregnant people, and can be used at any time during pregnancy. Show the voucher at a contracted dental clinic in the city (check which dentists take part in the city's list of participating medical institutions). After birth there is a separate \"postpartum dental check-up\", which you should have within 1 year after giving birth (you receive the voucher at the pregnancy notification and other procedures, or at the public health center at the baby's 4-month check-up)."
+    channel: "Medical institution (contracted dental clinic in the city)"
+    deadline_note: "Prenatal dental: any time during pregnancy. Postpartum dental: within 1 year after birth"
+    apply_from_note: "After receiving the Maternal and Child Health Handbook (during pregnancy)"
+  shinagawa.s06d:
+    title: "(For people on Shinagawa City National Health Insurance) Notify the city to reduce National Health Insurance premiums for the period before and after birth"
+    detail: "Premiums are reduced for 4 months, from the month before the month of the due date (birth date) through the month after next (6 months for multiple births such as twins). It applies to births at 85 days of pregnancy or later. The counter is counter 6 on the 4th floor of the Main Building, Shinagawa City Office (Eligibility Section, National Health Insurance and Pension Division). You can also notify by mail. You need the \"Notification form for premium reduction for the period before and after birth\", your My Number card or National Health Insurance eligibility certificate, the Parent and Child Health Handbook (to confirm the due date or birth date), and something showing the My Number of the person giving birth. For questions, call the National Health Insurance and Pension Division at 03-5742-6676. You can also notify after the birth. For exemption from National Pension premiums for the period before and after birth, notify the National Pension Section separately. If you have employer-based insurance, ask your employer."
+    channel: "Counter / mail"
+    deadline_note: "You can notify from 6 months before the due date"
+    apply_from_note: "From 6 months before the due date"
+  shinagawa.s08c:
+    title: "Have the newborn hearing test"
+    detail: "A test of the baby's hearing. Show the voucher at a contracted medical institution in Tokyo. If you give birth in your home town outside Tokyo, there is a separate subsidy application system (subsidy for check-up and test costs when giving birth in your home town). The subsidy amount is not stated on this page."
+    channel: "Medical institution"
+    deadline_note: "The city's page recommends having it done by 1 week after birth"
+    apply_from_note: "From the day of birth (in principle, while you are in the hospital for the birth)"
+  shinagawa.s07c:
+    title: "Send the birth notice card and receive the \"Sukusuku Baby Visit\""
+    detail: "A midwife, public health nurse, child center staff member or similar visits your home. It is for babies and mothers after birth, until the baby is 4 months old. Put a stamp on the postcard (birth notice card) in the \"Parent and Child Health Bag\" and send it to the Health Division. The guide to the Pregnancy Support Benefit (after birth) is given at this visit, so apply soon after your baby is born. The birth notice card can be submitted online as well as by postcard."
+    channel: "Mail (birth notice card), then a visit to your home"
+    deadline_note: "Soon after your baby is born. The visit is until the baby is 4 months old"
+    apply_from_note: "From the day of birth (as soon as possible)"
+  shinagawa.s08:
+    title: "Apply for the Pregnancy Support Benefit (after birth, 50,000 yen per child)"
+    detail: "For mothers who gave birth on or after April 1, Reiwa 7 (2025), received the \"Sukusuku Baby Visit\", and reported the number of fetuses. Apply using the QR code in the guide given at the visit. The benefit is transferred to a bank account in the name of the pregnant or postpartum person. For questions, call the Shinagawa City Call Center for the Pregnancy Support Benefit Program at 03-6731-6732."
+    channel: "Online (apply using the QR code)"
+    deadline_note: "2 years from 8 weeks before the due date (= from due date minus 56 days, for 730 days)"
+    apply_from_note: "From 8 weeks before the due date (if you give birth earlier than that, from the day of birth)"
+  shinagawa.s08b:
+    title: "Have the postpartum check-up (up to 2 times, at about 2 weeks and 1 month after birth)"
+    detail: "For people who gave birth on or after April 1, Reiwa 8 (2026) (including stillbirth and miscarriage) and are registered as residents of Shinagawa City on the day of the check-up. Subsidy of up to 5,000 yen per check-up, for a total of up to 2 check-ups. Show the voucher at a medical institution or midwifery clinic in Tokyo. For check-ups you paid for yourself from April to September of Reiwa 8 (2026), you can apply for a refund online (within 1 year of the birth)."
+    channel: "Medical institution / midwifery clinic"
+    deadline_note: "In principle, within 2 months after birth"
+    apply_from_note: "From the day of birth (the 1st check-up is around 2 weeks after birth)"
+  shinagawa.s08d:
+    title: "Have the one-month check-up for the baby"
+    detail: "For babies born on or after April 1, Reiwa 8 (2026) who are registered as residents of Shinagawa City on the day of the check-up. Subsidy for 1 check-up, up to 6,000 yen. Show the voucher at a medical institution in Tokyo. For check-ups you paid for yourself from April to September of Reiwa 8 (2026), you can apply for a refund online (within 1 year of the birth)."
+    channel: "Medical institution"
+    deadline_note: "Once, from day 28 to day 41 after birth"
+    apply_from_note: "From day 28 after birth"
+  shinagawa.s08e:
+    title: "(For people who could not use the vouchers, for example when giving birth in your home town) Apply for a refund of check-up and test costs"
+    detail: "For people who were registered as residents of Shinagawa City on the day of the check-up and had it outside Tokyo, or at a medical institution in Tokyo that has no contract with the city. The upper limits (fiscal year Reiwa 8 (2026)) are: prenatal check-up 11,670 yen for the 1st, and 5,460 yen each for the 2nd and later (up to 13 times); ultrasound exam 5,300 yen; cervical cancer screening 3,400 yen; newborn hearing test 3,000 yen; postpartum check-up 5,000 yen (up to 2 times); one-month check-up for the baby 6,000 yen. The postpartum check-up and one-month check-up are for people who gave birth in April of Reiwa 8 (2026) or later. Prepare the application form, the vouchers you did not use, the Parent and Child Health Handbook, and the receipts and itemized statements, and bring them to the counter or mail them."
+    channel: "Counter / mail"
+    deadline_note: "Within 1 year of the day of birth (until the day before the baby's 1st birthday)"
+    apply_from_note: "From the day of birth (in principle, while you are in the hospital for the birth)"
+subsidies:
+  shinagawa.shien_kyufu_1:
+    name: "Pregnancy Support Benefit (at pregnancy, Shinagawa City)"
+    amount_note: "Transferred to a bank account in the name of the pregnant person."
+    conditions: "Pregnant people who filed the pregnancy notification on or after April 1, Reiwa 7 (2025), applied for pregnancy benefit certification, and had an interview with a midwife, public health nurse or similar. People who had a miscarriage, an induced abortion or a stillbirth after the fetal heartbeat was confirmed are eligible even before the interview."
+    apply_via: "Apply using the QR code in the guide given at the pregnancy consultation (first interview). For questions, call the call center at 03-6731-6732 (Monday to Friday 8:30-17:15, except national holidays)"
+    apply_from_note: "From the day the heartbeat is confirmed (after the city's interview)"
+  shinagawa.shien_kyufu_2:
+    name: "Pregnancy Support Benefit (after birth, Shinagawa City)"
+    amount_note: "50,000 yen per child. Transferred to a bank account in the name of the pregnant or postpartum person."
+    conditions: "Mothers who gave birth on or after April 1, Reiwa 7 (2025), received the \"Sukusuku Baby Visit\", and reported the number of fetuses. People whose child died after birth are eligible even before the interview."
+    apply_via: "Apply using the QR code in the guide given at the Sukusuku Baby Visit. For questions, call the call center at 03-6731-6732"
+    apply_from_note: "From 8 weeks before the due date (if you give birth earlier than that, from the day of birth)"
+  shinagawa.kouketsuatsu:
+    name: "Medical cost subsidy for pregnancy-induced hypertension and similar conditions (apply in Shinagawa City)"
+    amount_note: "The city subsidizes your out-of-pocket cost for treatment using medical insurance (the amount after subtracting the High-cost Medical Expense Benefit and any additional benefit). Meal costs during hospital stays (the standard burden for hospital meals) are paid by you."
+    conditions: "People who live in Shinagawa City and need hospital treatment for pregnancy-induced hypertension and related diseases, obstetric hemorrhage, diabetes and gestational diabetes, heart disease, or anemia (including their complications). The condition must meet the certification criteria, and either the household's income tax for the previous year is 30,000 yen or less, or the expected hospital stay is 26 days or more."
+    apply_via: "Shinagawa, Oi and Ebara public health centers. In principle, apply before admission (once the expected length of stay is decided) or during the stay. If you apply after discharge, apply within 3 months of the day you were discharged."
+    apply_from_note: "After hospital treatment (check the procedure on the city's page)"

@@ -4,30 +4,24 @@ import Link from "next/link";
 import { usePathname, useSearchParams } from "next/navigation";
 import { useRef, useState } from "react";
 import { isAppPath } from "@/lib/app-paths";
-import { columnsOf, contactOf, HEADER, homeOf, isLang, LANG_NAME, LANG_SWITCH, langOf, LANGS, type Lang } from "@/lib/i18n";
+import { columnsOf, HEADER, homeOf, isLang, LANG_NAME, LANG_SWITCH, langOf, LANGS, type Lang } from "@/lib/i18n";
+import { localizeHref, stripLang } from "@/lib/lang-href";
 import { langTarget } from "@/lib/lang-target";
 
 type Tab = { label: string; href: string; active: boolean };
 
 /**
  * 上のタブ（公開ページだけ。アプリの画面では出さず、下のタブを使う）。タップ領域は 44px 以上。
- * - 日本語: Tsugiraku Navi（/navi）／負担軽減コラム／コンタクト
- * - 外国語: ホーム（その言語のトップ）／コラム／コンタクト（その言語）。どのタブも、その言語のページへ送る（1ページ＝1言語。lib/i18n.ts）
+ * どの言語も Tsugiraku Navi（/navi）／コラム／コンタクト。行き先は、その言語の版（/en/navi など。lib/lang-href.ts）
  */
 function tabsOf(lang: Lang, path: string): Tab[] {
   const t = HEADER[lang];
-  const under = (...roots: string[]) => roots.some((m) => path === m || path.startsWith(`${m}/`));
-  if (lang === "ja") {
-    return [
-      { label: t.start, href: "/navi", active: under("/navi", "/tokyo") },
-      { label: t.columns, href: columnsOf(lang), active: under("/articles") },
-      { label: t.contact, href: contactOf(lang), active: under("/contact", "/about") },
-    ];
-  }
+  const base = stripLang(path);
+  const under = (...roots: string[]) => roots.some((m) => base === m || base.startsWith(`${m}/`));
   return [
-    { label: t.start, href: homeOf(lang), active: path === homeOf(lang) },
+    { label: t.start, href: localizeHref("/navi", lang), active: under("/navi", "/tokyo") },
     { label: t.columns, href: columnsOf(lang), active: under("/articles") },
-    { label: t.contact, href: contactOf(lang), active: under(contactOf(lang)) },
+    { label: t.contact, href: localizeHref("/contact", lang), active: under("/contact", "/about") },
   ];
 }
 

@@ -2,6 +2,8 @@
 //  bag = 袋（中に紙が入っている）／ booklet = 手帳・冊子 ／ ticket = 受診票・券（ミシン目つき）／ card = 医療証・保険証（横長のカード）
 //  envelope = 通知・案内・はがき ／ form = 申請書・届・同意書（記入欄あり）／ sheet = そのほかの紙
 
+import { tk } from "./ui-i18n";
+
 export type PaperVariant = "bag" | "booklet" | "ticket" | "card" | "envelope" | "form" | "sheet";
 
 export function paperVariantOf(d: { id: string; name?: string | null; includes?: string[] }): PaperVariant {
@@ -15,6 +17,7 @@ export function paperVariantOf(d: { id: string; name?: string | null; includes?:
   return "sheet";
 }
 
+/** 画面では t(PAPER_VARIANT_LABEL[v]) で訳して出す（判定 paperVariantOf は日本語の名前で行う） */
 export const PAPER_VARIANT_LABEL: Record<PaperVariant, string> = {
-  bag: "袋・束", booklet: "手帳・冊子", ticket: "券・受診票", card: "証・カード", envelope: "通知・証明", form: "記入する紙", sheet: "紙",
+  bag: tk("袋・束"), booklet: tk("手帳・冊子"), ticket: tk("券・受診票"), card: tk("証・カード"), envelope: tk("通知・証明"), form: tk("記入する紙"), sheet: tk("紙"),
 };

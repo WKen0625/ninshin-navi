@@ -1,4 +1,6 @@
+import type { Lang } from "@/lib/i18n";
 import { absUrl, SITE_URL } from "@/lib/site";
+import { getT } from "@/lib/ui-dict";
 import { JsonLd } from "./JsonLd";
 
 /** 運営者（構造化データ）。コラムの author/publisher と、トップ・このサイトについて のページで同じものを使う */
@@ -12,7 +14,8 @@ export const ORGANIZATION = {
 } as const;
 
 /** トップページの構造化データ: サイトの名前・言語・運営者。検索エンジンがサイト名を正しく出すため */
-export function SiteJsonLd({ lang = "ja" }: { lang?: string }) {
+export function SiteJsonLd({ lang = "ja" }: { lang?: Lang }) {
+  const t = getT(lang);
   return (
     <JsonLd
       data={{
@@ -25,7 +28,7 @@ export function SiteJsonLd({ lang = "ja" }: { lang?: string }) {
             alternateName: "Tsugiraku Navi",
             url: SITE_URL,
             inLanguage: lang,
-            description: "東京23区の妊娠・出産の手続き（窓口・期限・持ち物・お金）を、区・東京都・国の公式ページをもとに、出典と確認日つきで案内するサイト。",
+            description: t("東京23区の妊娠・出産の手続き（窓口・期限・持ち物・お金）を、区・東京都・国の公式ページをもとに、出典と確認日つきで案内するサイト。"),
             publisher: { "@id": `${SITE_URL}/#organization` },
           },
           ORGANIZATION,

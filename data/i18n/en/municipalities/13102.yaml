@@ -1,0 +1,178 @@
+# English translation of data/i18n/ja/municipalities/13102.yaml (AI translation)
+region:
+  "13102":
+    name: "Chuo City"
+documents:
+  chuo.hoken_bag:
+    name: "Mother and Child Health Bag (Chuo City; a bag containing the Maternal and Child Health Handbook)"
+    description: "You receive this when you file your pregnancy notification. It contains the Maternal and Child Health Handbook, the vouchers for prenatal check-ups and prenatal dental check-ups, the birth notification form (postcard for requesting a baby visit), notices of Pre-Mama classes and Papa-Mama classes, and other items."
+  chuo.kenshin_ticket:
+    name: "Prenatal check-up vouchers (Chuo City)"
+    description: "Vouchers for 14 prenatal check-ups (light blue for the 1st, yellow for 2 to 14), 4 pregnancy ultrasound exams (white), and 1 cervical cancer screening for pregnant women (pink). Hand them in at the reception of a contracted medical institution in Tokyo before the check-up. If you filed your pregnancy notification on or after October 1, Reiwa 6 (2024), they can also be used at midwife clinics in Tokyo (the 1st check-up, ultrasound exams, cervical cancer screening and others are done at a medical institution)."
+  chuo.shika_kenshin_ticket:
+    name: "Prenatal dental check-up voucher (Chuo City)"
+    description: "It is in the \"Mother and Child Health Bag\". The voucher for after birth is enclosed with the mailed notice of the check-up for babies aged 3 to 4 months."
+  chuo.shussei_tsuchisho:
+    name: "Birth notification form (postcard for requesting a baby visit) (Chuo City)"
+    description: "It is in the \"Mother and Child Health Bag\". If you mail it after the birth, you can request a newborn home visit (baby visit). You can also request it online."
+  chuo.shinseiji_choukaku_ticket:
+    name: "Newborn hearing test voucher (Chuo City)"
+    description: "It is in the \"Mother and Child Health Bag\". Limit of 3,000 yen (1 test per baby)."
+  chuo.sanpu_kenshin_ticket:
+    name: "Postpartum check-up voucher (Chuo City)"
+    description: "If you file your pregnancy notification in April, Reiwa 8 (2026) or later, it is enclosed in the \"Mother and Child Health Bag\". If you filed in March, Reiwa 8 (2026) or earlier and your expected birth date is August 15, Reiwa 8 (2026) or later, it is mailed to you around month 7 of pregnancy together with the \"Month 8 of pregnancy questionnaire\". Up to 5,000 yen per check-up, up to 2 check-ups."
+  chuo.ikkagetsuji_kenshin_ticket:
+    name: "One-month check-up voucher for the baby (Chuo City)"
+    description: "If you file your pregnancy notification in April, Reiwa 8 (2026) or later, it is enclosed in the \"Mother and Child Health Bag\". If you filed in March, Reiwa 8 (2026) or earlier and your expected birth date is August 15, Reiwa 8 (2026) or later, it is mailed to you around month 7 of pregnancy. Up to 6,000 yen for 1 check-up."
+  chuo.shien_kyufu_annai_1:
+    name: "Guidance notice for the Pregnancy Support Benefit (1st payment) (Chuo City)"
+    description: "You receive it at the pregnant woman interview. It has the QR code and URL of the application site. Do not give it to other people or post it on social media."
+  chuo.shien_kyufu_annai_2:
+    name: "Guidance notice for the Pregnancy Support Benefit (2nd payment) (Chuo City)"
+    description: "You receive it at the newborn home visit (baby visit). As with the 1st payment, you apply on the dedicated application site."
+contacts:
+  chuo.c_hoken:
+    name: "Chuo City Public Health Center, Health Promotion Division, Health Section"
+    topics: "Pregnancy notification, Maternal and Child Health Handbook (Mother and Child Health Bag), prenatal check-up and postpartum check-up vouchers, pregnant woman interview (maternal and child health coordinator), Anone Mama-Papa email, Pre-Mama classes, postpartum care, newborn home visit (baby visit), subsidy for check-up costs when giving birth in your home town and similar cases, mental health consultation"
+    hours: "Consultation hours are weekdays 9:00–17:00 (from the consultation counter listing on p.19 of the booklet; check the ward page for the counter's reception hours)"
+    address: "12-1 Akashicho, Chuo City, Tokyo"
+    note: "You can do the same procedures at the health center in charge of your area (Nihonbashi Health Center, Health Section, 03-3661-5071, 1-1-1 Nihonbashi-Horidomecho / Tsukishima Health Center, Health Section, 03-5560-0765, 2-10-3 Tsukishima / Harumi Health Center, Health Section, 03-6381-2972, 4-8-1 Harumi). Pregnancy notifications and issuing of the Maternal and Child Health Handbook are also accepted by the Residents Records Section of the Resident Life Division at the ward office, 03-3546-5320, and by the Resident Section of the special branch offices (Nihonbashi 03-3666-4253 / Tsukishima 03-3531-1153 / Harumi 03-3520-8096). Mental health consultation (reservation required): public health center 03-3541-5963."
+  chuo.c_hoken_kyufu:
+    name: "Chuo City Public Health Center, Health Promotion Division, Benefits Section"
+    topics: "Support benefit for pregnant women (Pregnancy Support Benefit), free Edo Bus ride tickets for pregnant and postpartum women, medical expense subsidy for pregnancy-induced hypertension and similar conditions, subsidy for smoking cessation outpatient costs, procedures after miscarriage or stillbirth"
+    address: "12-1 Akashicho, Chuo City, Tokyo"
+    note: "Also accepted by the Health Section of the Nihonbashi, Tsukishima and Harumi health centers (phone numbers are in the note of c_hoken). For help with the online application for the Pregnancy Support Benefit, call the dedicated call center at 050-3821-1200 (as written in the existing steps)."
+  chuo.c_teate:
+    name: "Chuo City Office, Welfare and Health Department, Children and Child-rearing Support Division, Child-rearing Benefits Section"
+    topics: "Child Allowance, child medical expense subsidy (infant medical certificate, child medical certificate, high school student medical certificate), newborn celebration gift (ward-wide shopping and dining vouchers), childbirth support gift (taxi vouchers)"
+    hours: "Weekdays 8:30–17:00. Every Wednesday until 19:00 (for applications for Child Allowance and other allowances and child medical certificates. Except public holidays and December 28 to January 4)"
+    address: "Chuo City Office main building, 6th floor, 1-1-1 Tsukiji, Chuo City, Tokyo"
+    note: "You can also call 03-3546-5351. Counters: besides the 6th floor of the ward office, the Community Activities Section of the special branch offices in Nihonbashi, Tsukishima and Harumi. You can also apply by mail and through \"Pittari Service\" (Chuo City online procedure portal). If you apply for a medical certificate at a special branch office, by mail or online, the certificate is mailed to you later."
+  chuo.c_koseki:
+    name: "Chuo City Office, Resident Department, Resident Life Division, Family Register Section"
+    topics: "Birth registration, family register notifications, birth registration stamp in the Maternal and Child Health Handbook"
+    hours: "Monday, Tuesday, Thursday and Friday 8:30–17:00, Wednesday 8:30–19:00 (except public holidays). On Sunday opening days 9:00–17:00 (family register forms are only received)"
+    address: "Chuo City Office main building, 1st floor, 1-1-1 Tsukiji, Chuo City, Tokyo"
+    note: "On weekday daytimes you can also file at the Resident Section of the special branch offices in Nihonbashi, Tsukishima and Harumi (Nihonbashi 03-3666-4253 / Tsukishima 03-3531-1153 / Harumi 03-3520-8096). On holidays and at night, the night-duty room on the 1st floor of the ward office main building only keeps your form, and the check is done on the next business day (except Sundays). It accepts forms outside the opening hours on weekdays and Sundays (17:00 to 8:30 the next day, Wednesday 19:00 to 8:30 the next day) and all day on Saturdays and public holidays. The night-duty room cannot do the stamp in the Maternal and Child Health Handbook, the Child Allowance and other procedures, so later, during opening hours, take your Maternal and Child Health Handbook to the Family Register Section or a special branch office."
+  chuo.c_kokuho_kyufu:
+    name: "Chuo City Office, Welfare and Health Department, Insurance and Pension Division, Benefits Section"
+    topics: "Childbirth and Childcare Lump-sum Allowance (for people on Chuo City National Health Insurance. The difference under the direct payment system, the receipt agent system, and births abroad)"
+    hours: "Weekdays 8:30–17:00"
+    address: "Chuo City Office main building, 4th floor, 1-1-1 Tsukiji, Chuo City, Tokyo"
+    note: "If you are enrolled in an employer's health insurance or similar, ask your employer or health insurance association. For the receipt agent system, the head of the household applies before the birth (you cannot apply after the birth)."
+  chuo.c_kokuho_shikaku:
+    name: "Chuo City Office, Welfare and Health Department, Insurance and Pension Division, Eligibility Section"
+    topics: "Notification for reduction (exemption) of National Health Insurance premiums for the period before and after childbirth, enrolling in National Health Insurance (enrolling the baby)"
+    hours: "Weekdays 8:30–17:00. Every Wednesday until 19:00, and on Sunday opening days 9:00–17:00 (for National Health Insurance enrollment and withdrawal notifications)"
+    address: "Chuo City Office main building, 4th floor, 1-1-1 Tsukiji, Chuo City, Tokyo"
+    note: "The phone number in the booklet is 03-3546-5362. It differs in the last digit from 03-3546-5363 in the detail of the existing s06d (needs checking)."
+  chuo.c_kirara:
+    name: "Child and Family Support Center \"Kirara Chuo\" (general consultation for children and child-rearing families)"
+    topics: "Worries and problems about pregnancy, childbirth and child-rearing, or when you do not know where to ask. Dispatch of child-rearing support helpers. Online consultation is also available."
+    hours: "Every day 9:00–17:00 (closed on public holidays and the year-end and New Year holidays)"
+    address: "Chuo City Public Health Center and other facilities complex, 4th floor, 12-1 Akashicho, Chuo City, Tokyo"
+    note: "To have a child-rearing support helper dispatched, call 03-3542-6321. Child abuse information line \"Kodomo Hotline\": 03-3542-6328 (Monday to Friday 9:00–17:00). Online consultation: https://logoform.jp/form/CxKB/364806 . For children's health consultation at night and on holidays, call the Tokyo Metropolitan Government's \"Children's Health Consultation Room\" at 03-5285-8898 (weekdays 18:00 to 8:00 the next day, weekends, public holidays and the year-end and New Year holidays 8:00 to 8:00 the next day)."
+steps:
+  chuo.s03:
+    title: "File your pregnancy notification and receive the \"Mother and Child Health Bag\" (with the Maternal and Child Health Handbook)"
+    detail: "Counters: the public health center and health centers (Chuo City Public Health Center, and the Nihonbashi, Tsukishima and Harumi health centers), the ward office, and the special branch offices. File after you have been examined by a doctor or midwife. What to bring: identification, and your My Number Card or notification card. A patient card or similar is helpful, because you will write the hospital name, weeks of pregnancy, expected birth date and so on (not required). If an agent files for you, a power of attorney and similar documents are also needed. You can also apply online through Mynaportal, but in that case you cannot receive the items at the Chuo City Office or at the Nihonbashi and Tsukishima special branch offices; go to the public health center or health center in charge of your address 3 days or more after applying. Inquiries: 03-3541-5930 (Chuo City Public Health Center, Health Promotion Division, Health Section). If you have worries about your pregnancy, you can consult the maternal and child health coordinators (midwives and others) and public health nurses at the public health center or health center in charge of your address (Child-rearing Guidebook)."
+    channel: "Public health center / health center / ward office / special branch office (after applying online, visit the public health center or health center)"
+    deadline_note: "The ward page does not state a deadline (file after you have been examined by a doctor or midwife)."
+    apply_from_note: "From the day the heartbeat is confirmed (as soon as pregnancy is confirmed at a medical institution)"
+  chuo.s03b:
+    title: "Have the pregnant woman interview (interview with a maternal and child health coordinator)"
+    detail: "This is an interview with a specialist (maternal and child health coordinator), by reservation. Reserve a date and time in the pregnant woman interview reservation system inside the \"Chuo Child-rearing Navi app\". If you filed your pregnancy notification at the ward office or a special branch office, reserve 3 days or more after filing. If you want an online interview, call the public health center or health center in charge of your address before reserving. At the interview you receive the \"guidance notice\" for the Pregnancy Support Benefit (1st payment). The ward page does not say whether any items are given at the interview."
+    channel: "Public health center / health center (for an online interview, call beforehand)"
+    deadline_note: "The ward page does not state a deadline. The ward recommends having it from week 15 of pregnancy, when your health is more stable."
+    apply_from_note: "After you receive the Maternal and Child Health Handbook (during pregnancy)"
+  chuo.s03c:
+    title: "Apply for the childbirth support gift (taxi vouchers worth 12,000 yen)"
+    detail: "Taxi vouchers worth 12,000 yen (24,000 yen if you are pregnant with multiple babies) to ease the burden of visiting the obstetrics and gynecology clinic and similar trips. This is for people who live in Chuo City on the application day and whose pregnancy can be confirmed with the Maternal and Child Health Handbook or similar. You or a relative living with you applies at the counter, online (Pittari Service) or by mail. Counters: the Child-rearing Benefits Section on the 6th floor of the ward office, the special branch offices in Nihonbashi, Tsukishima and Harumi, the Health Promotion Division of the Chuo City Public Health Center, and the health centers in Nihonbashi, Tsukishima and Harumi. What to bring: something that shows your pregnancy (such as the Maternal and Child Health Handbook; for multiple births, several handbooks) and identification. At the counter you can in principle receive them the same day. The vouchers are valid for about 1 year from issue."
+    channel: "Counter / online (Pittari Service) / mail"
+    deadline_note: "Until the day before the birth date"
+    apply_from_note: "After you receive the Maternal and Child Health Handbook (during pregnancy)"
+  chuo.s05:
+    title: "Apply for the Pregnancy Support Benefit (1st payment; 50,000 yen) on the dedicated site"
+    detail: "This is for people who are registered as residents of Chuo City on the application day and who have been pregnant on or after April 1, Reiwa 7 (2025) (a doctor confirmed the baby's heartbeat). For the 1st payment, you must have filed the pregnancy notification and, in principle, had the pregnant woman interview. Apply on the dedicated application site using the QR code or URL on the \"guidance notice\" you received at the interview. The money is paid into an account in the pregnant woman's own name. Applications close at the end of each month, and if there are no errors, in principle the money is paid on the 24th of the month 2 months after the application date. In the case of miscarriage, stillbirth or induced abortion you are also eligible; ask the Chuo City Public Health Center. For help with the online application, call the dedicated call center at 050-3821-1200 (weekdays 9:00–17:00)."
+    channel: "Online (the dedicated application site written on the guidance notice)"
+    deadline_note: "2 years from the day the baby's heartbeat was confirmed at a medical institution and the pregnancy was established"
+    apply_from_note: "From the day the heartbeat is confirmed"
+  chuo.s05b:
+    title: "Answer the \"questionnaire for people around month 8 of pregnancy\" (interview if you wish)"
+    detail: "A questionnaire arrives from the public health center around month 7 of pregnancy. Answer it online (LoGo Form). If you want the \"interview around month 8 of pregnancy\", answer \"yes\" to the question, and the public health center or health center will contact you later. The interview is only for people who want it. If it has not arrived by around month 8 of pregnancy, contact the public health center."
+    channel: "Online (LoGo Form)"
+    deadline_note: "The questionnaire arrives around month 7 of pregnancy. The interview is around month 8 of pregnancy."
+    apply_from_note: "Around month 7 of pregnancy (after the ward sends the questionnaire)"
+  chuo.s05c:
+    title: "Have the prenatal dental check-up (free)"
+    detail: "This is for residents who are pregnant, once before birth (and once more within 1 year after birth). It is done at a cooperating medical institution in Chuo City. It is free of charge (treatment for cavities, tartar removal and similar are paid by you). Make a reservation with the medical institution beforehand. What to bring: the voucher, your Maternal and Child Health Handbook, and the toothbrush you use."
+    channel: "Medical institution (dental; reserve beforehand)"
+    deadline_note: "Once during pregnancy before birth"
+    apply_from_note: "After you receive the Maternal and Child Health Handbook (during pregnancy)"
+  chuo.s06d:
+    title: "(For people on Chuo City National Health Insurance) Notify the ward to reduce National Health Insurance premiums for the period before and after childbirth"
+    detail: "The premiums (income-based portion and per-capita portion) of the person giving birth are exempted for 4 months, from the month before the expected birth month to the month after the next (for multiple births, 6 months starting 3 months before). This applies to births at 85 days of pregnancy or later, including stillbirth, miscarriage and induced abortion. Submit the notification to the Eligibility Section of the Insurance and Pension Division, 4th floor of the ward office. You can also send it by mail. What you need: the notification form, your Maternal and Child Health Handbook and similar. Inquiries: 03-3546-5363. If the household's premium has reached the maximum limit, or falls under a time limit on premiums, the exemption may not be possible (Child-rearing Guidebook)."
+    channel: "Counter (Eligibility Section, Insurance and Pension Division, 4th floor of the ward office) / mail"
+    deadline_note: "You can notify the ward from 6 months before the expected birth date (after the birth is also fine)"
+    apply_from_note: "From 6 months before the expected birth date"
+  chuo.s08c:
+    title: "Have the newborn hearing test"
+    detail: "A test of your baby's hearing. If you hand in the \"Newborn hearing test voucher\" at a contracted medical institution in Tokyo, up to 3,000 yen (1 test per baby) is covered by public funds. It is for the automated ABR or OAE test taken for the first time by the day the baby reaches 50 days old. The ward advises having the test, in principle, during the hospital stay after birth, or by about 1 month after birth if possible."
+    channel: "Medical institution"
+    deadline_note: "Until the day the baby reaches 50 days old (in principle, during the hospital stay after birth or by about 1 month after birth)"
+    apply_from_note: "From the day of birth (in principle, while you are in hospital for the birth)"
+  chuo.s07c:
+    title: "(For people who paid out of pocket because the vouchers could not be used, for example when giving birth in your home town) Apply for the check-up cost subsidy"
+    detail: "This is for people who were registered as residents of Chuo City on the check-up day and who paid out of pocket at a medical institution or midwife clinic in Japan where the vouchers cannot be used, for example when giving birth in your home town. The Reiwa 8 (2026) fiscal year limits are: 11,670 yen for the 1st prenatal check-up, 5,460 yen each for check-ups 2 to 14, 5,300 yen each for ultrasound exams, 3,400 yen for cervical cancer screening, and 3,000 yen for the newborn hearing test. The postpartum check-up (5,000 yen each) and the one-month check-up (6,000 yen) are covered from check-ups in October, Reiwa 8 (2026). The 1st prenatal check-up, ultrasound exams, cervical cancer screening, newborn hearing test and one-month check-up done at a midwife clinic are not covered. Apply at the counter of the public health center or a health center. What to bring: unused vouchers (for postpartum check-ups, the voucher with the results filled in and the medical institution's stamp or signature), the original receipts and itemized statements, your Maternal and Child Health Handbook, something that shows your bank account for payment, and identification."
+    channel: "Counter (public health center / health center)"
+    deadline_note: "For prenatal and postpartum check-ups, within 1 year from the last check-up day or the birth date. For the newborn hearing test and the one-month check-up, within 1 year from the check-up day."
+    apply_from_note: "From the day of birth"
+  chuo.s07d:
+    title: "Apply for the newborn celebration gift (ward-wide shopping and dining vouchers)"
+    detail: "Ward-wide shopping and dining vouchers worth 30,000 yen. At present, together with the additional price-rise support of 20,000 yen, you receive a total of 50,000 yen (you can apply for both with 1 application form). This is for families where the parent and baby had an address in the ward on the birth date (except people who do not have an address in the ward on the application day). The applicant must be a parent or relative in the same household as the baby. Counters: the Children and Child-rearing Support Division on the 6th floor of the ward office, and the special branch offices in Nihonbashi, Tsukishima and Harumi. You can also apply by mail and through \"Pittari Service\". The time you receive the vouchers and their expiry date depend on when you apply. They cannot be used at large retail stores. If you are giving birth abroad, consult the Children and Child-rearing Support Division before the birth. If someone other than a parent or relative living with the baby applies, a power of attorney is needed (Child-rearing Guidebook)."
+    channel: "Counter / mail / online (Pittari Service)"
+    deadline_note: "Until the day before the child turns 1 year old"
+    apply_from_note: "From the day of birth"
+  chuo.s07e:
+    title: "Request the newborn home visit (baby visit) with the birth notification form (postcard) or online"
+    detail: "A public health nurse, midwife or other staff member visits your home, weighs your baby, checks health, gives advice on child-rearing and the mother's health, and introduces child-rearing services. It is for all families with a baby up to 4 months old (you can also consult if you are giving birth in your home town). Request it by mailing the birth notification form (postcard for requesting a baby visit) in the \"Mother and Child Health Bag\", or online. It takes about 10 days to 2 weeks from your request until you are told the schedule. You receive the \"guidance notice\" for the Pregnancy Support Benefit (2nd payment) at this visit."
+    channel: "Mail (postcard) / online"
+    deadline_note: "For babies up to 4 months old"
+    apply_from_note: "From the day of birth (as soon as possible)"
+  chuo.s08:
+    title: "Apply for the Pregnancy Support Benefit (2nd payment; 50,000 yen per baby) on the dedicated site"
+    detail: "For the 2nd payment, you must, in principle, have had the newborn home visit after the birth. Apply on the dedicated application site in the same way as the 1st payment, using the \"guidance notice\" you received at the visit. For twins, the 2nd payment is 100,000 yen. The money is paid into an account in your own name. If you are registered as a resident of Chuo City on the application day, Chuo City pays it even if you move out afterward (if you apply after moving out, you receive it from the municipality you moved to). People whose child died after birth are also eligible. For help with the online application, call the dedicated call center at 050-3821-1200 (weekdays 9:00–17:00)."
+    channel: "Online (the dedicated application site written on the guidance notice)"
+    deadline_note: "2 years from the day 8 weeks before the expected birth date (in the case of miscarriage and similar, 2 years from the day the pregnancy ended)"
+    apply_from_note: "From 8 weeks before the expected birth date (if you give birth earlier, from that day)"
+  chuo.s08b:
+    title: "Have the postpartum check-up (up to 2 times)"
+    detail: "A check-up of the mother's physical and mental health after childbirth. For check-ups from October, Reiwa 8 (2026), if you hand in the voucher at a contracted medical institution in Tokyo, up to 5,000 yen per check-up, up to 2 check-ups, is subsidized (check-ups up to September, Reiwa 8 (2026) are not covered). As a guide, the 1st is about 2 weeks after birth and the 2nd is about 1 month after birth. Depending on the content of the tests, there may be an out-of-pocket cost."
+    channel: "Medical institution"
+    deadline_note: "In principle, within 2 months after birth"
+    apply_from_note: "From the day of birth (the 1st is about 2 weeks after birth)"
+  chuo.s08d:
+    title: "Have the one-month check-up for the baby"
+    detail: "For check-ups from October, Reiwa 8 (2026), if you hand in the voucher at a contracted medical institution in Tokyo, up to 6,000 yen per check-up is subsidized (check-ups up to September, Reiwa 8 (2026) are not covered). If you have check-ups or treatment other than the items written on the voucher, there is an out-of-pocket cost."
+    channel: "Medical institution"
+    deadline_note: "Between 28 and 41 days after birth (the day of birth is counted as day 0)"
+    apply_from_note: "From 28 days after birth"
+subsidies:
+  chuo.shien_kyufu_1:
+    name: "Pregnancy Support Benefit (1st payment)"
+    amount_note: "50,000 yen per pregnancy. Paid into an account in the pregnant woman's own name."
+    conditions: "You must be registered as a resident of Chuo City on the application day and have been pregnant on or after April 1, Reiwa 7 (2025) (a doctor at a medical institution confirmed the baby's heartbeat). You must have filed the pregnancy notification with the ward and, in principle, had the pregnant woman interview. In the case of miscarriage, stillbirth or induced abortion, you are eligible even without the interview (not eligible if it happened on or before March 31, Reiwa 7 (2025))."
+    apply_via: "Apply on the dedicated application site using the QR code or URL on the guidance notice you receive at the pregnant woman interview. Help with the online application: 050-3821-1200 (weekdays 9:00–17:00). To check on payment, call the Chuo City Public Health Center, Health Promotion Division, 03-3541-5930"
+    apply_from_note: "From the day the heartbeat is confirmed (after the ward interview)"
+  chuo.shien_kyufu_2:
+    name: "Pregnancy Support Benefit (2nd payment)"
+    amount_note: "50,000 yen per baby (100,000 yen for twins). Paid into an account in your own name."
+    conditions: "You must be registered as a resident of Chuo City on the application day. In principle, you must have had the newborn home visit after the birth. Miscarriage, stillbirth, induced abortion, and the death of the child after birth are also covered."
+    apply_via: "Apply on the dedicated application site using the guidance notice you receive at the newborn home visit. Help with the online application: 050-3821-1200 (weekdays 9:00–17:00)"
+    apply_from_note: "From 8 weeks before the expected birth date (if you give birth earlier, from that day)"
+  chuo.kouketsuatsu:
+    name: "Medical expense subsidy for pregnancy-induced hypertension and similar conditions"
+    amount_note: "Subsidizes the out-of-pocket amount when you receive inpatient treatment using health insurance."
+    conditions: "Pregnant or postpartum women who need hospitalization for pregnancy-induced hypertension, diabetes, anemia, obstetric hemorrhage or heart disease, and their complications. You must be in a household whose total income tax for the previous year was 30,000 yen or less, or the expected hospital stay must be 26 days or more."
+    apply_via: "The ward page does not state the counter or deadline for applying. Inquiries: Chuo City Public Health Center, Health Promotion Division, Benefits Section, 03-3541-5930, or the Nihonbashi, Tsukishima and Harumi health centers"
+    apply_from_note: "After receiving inpatient treatment (check the procedure on the ward page)"

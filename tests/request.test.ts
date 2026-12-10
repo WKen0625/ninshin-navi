@@ -100,8 +100,8 @@ describe("言語", () => {
     for (const file of ["components/RequestLink.tsx", "components/TodoList.tsx", "components/EntryForm.tsx", "components/SiteHeader.tsx", "components/SiteFooter.tsx", "components/RequestStart.tsx"]) {
       expect(readFileSync(file, "utf8"), file).not.toMatch(/navigator\.languages?\b/);
     }
-    // 日本語の画面に置く相談ボタンは、言語を渡さない（＝日本語）
-    expect(readFileSync("components/RequestLink.tsx", "utf8")).toContain('lang = "ja"');
+    // 相談ボタンの言語は、ページの言語（useLang: URL の /en… で決まる）
+    expect(readFileSync("components/RequestLink.tsx", "utf8")).toMatch(/useLang\(\)/);
   });
   it("受付の画面の場所: 日本語は /request、ほかは /<lang>/request。手続きの id と区のコードだけを付ける（題名の文字は付けない）", () => {
     expect(requestHref("jp.s12", "13112")).toBe("/request?step=jp.s12&region=13112");
@@ -147,18 +147,19 @@ describe("相談のメール", () => {
       expect(/マイナンバー|My Number|마이넘버/.test(note), lang).toBe(true);
     }
   });
-  it("日本語のひな形には手続きの名前と区の名前。外国語のひな形には日本語を入れず、手続きの番号と、その言語の区の名前＋区のコード", () => {
+  it("ひな形には、その言語の手続きの名前と区の名前。外国語は手続きの番号と区のコードも添える（返事をする側のため）", () => {
+    const TITLE = { ja: "児童手当を申請する", en: "Apply for the Child Allowance", zh: "申请儿童津贴", ko: "아동수당을 신청한다", ru: "Подать заявление на детское пособие" } as const;
     const body = (lang: (typeof LANGS)[number]) => {
-      const q = new URLSearchParams(requestMailto("info@tsugiraku.jp", { title: "児童手当を申請する", stepId: "jp.s09", regionName: wardNameIn("13103", lang), regionCode: "13103", lang }).split("?")[1]);
+      const q = new URLSearchParams(requestMailto("info@tsugiraku.jp", { title: TITLE[lang], stepId: "jp.s09", regionName: wardNameIn("13103", lang), regionCode: "13103", lang }).split("?")[1]);
       return { subject: q.get("subject") ?? "", lines: (q.get("body") ?? "").split("\n") };
     };
     const ja = body("ja");
     expect(ja.subject).toBe("【相談】児童手当を申請する（港区）");
     expect(ja.lines).toContain("■ 相談したい手続き: 児童手当を申請する");
     expect(ja.lines).toContain("■ お住まいの区: 港区");
-    expect(body("en").lines).toContain("- Procedure: [jp.s09]");
+    expect(body("en").lines).toContain("- Procedure: Apply for the Child Allowance [jp.s09]");
     expect(body("en").lines).toContain("- Ward you live in: Minato [13103]");
-    expect(body("en").subject).toBe("[Question] Pregnancy and childbirth paperwork (Minato)");
+    expect(body("en").subject).toBe("[Question] Apply for the Child Allowance (Minato)");
     expect(body("zh").lines).toContain("■ 居住的区: 港区 [13103]");
     expect(body("ko").lines).toContain("■ 사는 구: 미나토구 [13103]");
     expect(body("ru").lines).toContain("- Район проживания: Минато [13103]");

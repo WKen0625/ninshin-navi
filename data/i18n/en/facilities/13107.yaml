@@ -1,0 +1,20 @@
+# English translation of data/i18n/ja/facilities/13107.yaml (AI translation)
+facilities:
+  bn-10154:
+    name: "Nakabayashi Hospital (Medical Corporation)"
+    address: "3-29-9 Higashi-Mukojima, Sumida-ku, Tokyo"
+    facility_type: "Clinic with beds"
+    booking_policy: "You cannot book a first visit, so come to the clinic directly. If the doctor decides at your visit that you can give birth here, you receive an application form and apply by 12 weeks of pregnancy. If birth bookings are full, a booking may not be accepted. If you are being seen at another medical institution, bring a referral letter and test results."
+    costs.0.period: "April 2025 – September 2025"
+  bn-10679:
+    name: "Sanikukai Hospital (Sanikukai Social Welfare Corporation)"
+    address: "3-20-2 Taihei, Sumida-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "There is currently no limit on the number of births. After you receive the \"Guide for Expectant and New Mothers\" at the obstetrics outpatient clinic, submit the \"admission application form\" inside it to the obstetrics outpatient clinic as early as possible, and that becomes your birth booking. Pay the advance payment (100,000 yen if you use the direct payment system, 600,000 yen if you do not) at the admission and discharge counter between 30 and 32 weeks of pregnancy. For giving birth in your home town or changing hospitals, visit by around 34 weeks of pregnancy with a referral letter."
+    costs.0.period: "April 2025 – September 2025"
+  bn-10725:
+    name: "Tokyo Metropolitan Bokutoh Hospital (Tokyo Metropolitan Hospital Organization, Local Independent Administrative Agency)"
+    address: "4-23-15 Koto-bashi, Sumida-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "As a rule, the hospital cares for people with high-risk pregnancies in Koto City, Sumida City and Edogawa City. First have the pregnancy diagnosed at a nearby medical institution, prepare their referral letter, book a consultation at the booking center (03-3633-5511), and then visit. The admission application form is given at the health guidance session at 32 weeks of pregnancy."
+    costs.0.period: "April 2025 – September 2025"

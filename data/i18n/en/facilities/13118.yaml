@@ -1,0 +1,19 @@
+# English translation of data/i18n/ja/facilities/13118.yaml (AI translation)
+facilities:
+  bn-11110:
+    name: "Arakawa Ladies Clinic"
+    address: "1-8-8 Machiya, Arakawa-ku, Tokyo"
+    facility_type: "Clinic with beds"
+    booking_policy: "You can apply to book the birth once your due date is confirmed (once the baby has grown beyond the size equivalent to 8 weeks on ultrasound). Bookings are first come, first served, and a booking may not be possible even when the due date is confirmed. After applying, the booking is complete when you pay the booking deposit (50,000 yen for a normal birth, 100,000 yen for an epidural birth; cash or credit card) by the day prenatal check-ups using the Maternal and Child Health Handbook begin (around 10 to 11 weeks of pregnancy). If payment cannot be confirmed, the booking is cancelled."
+    costs.0.period: "April 2025 – September 2025"
+  bn-10096:
+    name: "Araki Memorial Tokyo Riverside Hospital"
+    address: "8-4-4 Minamisenju, Arakawa-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "Whether you are referred from another hospital or giving birth in your home town, book by 23 weeks 6 days of pregnancy. Bookings are accepted by phone. If you cannot come in, consult them by phone. Return to this hospital by 32 weeks. Depending on your weight or the nature of any complications, they may not be able to accept the birth."
+    costs.0.period: "April 2025 – September 2025"
+  bn-11903:
+    name: "Tanpopo Midwife Clinic"
+    address: "1-31-8 Arakawa, Arakawa-ku, Tokyo"
+    facility_type: "Midwife clinic with beds"
+    booking_policy: "Once you know you are pregnant, go to a tour or information session. Have your first visit at this clinic at around 20 weeks of pregnancy. In the middle and late stages, visit a partner medical institution."

@@ -7,11 +7,14 @@
 // 中身は data/（Supabase）と同じ制度データ。ここでは並べ方と URL だけを決める。
 
 import { applyWindowOf } from "./apply-window";
+import { tx } from "./data-i18n-core";
 import { matchScore } from "./benefit";
 import { amountOf, type Subsidy } from "./money";
 import { regionChain, type Contact, type DocumentDef, type Family, type Region, type Step } from "./next-actions";
 import { topicOf, TOPICS, type Topic } from "./topics";
 import { WARDS, type Ward } from "./wards";
+import type { Lang } from "./i18n";
+import { jaT, localeOf, yen, type T } from "./ui-i18n";
 
 export type PublicFacility = { id: string; region_code: string; name: string; has_epidural: boolean | null };
 
@@ -114,9 +117,13 @@ export function buildPublicModel(data: AllData, wards: Ward[] = WARDS): PublicMo
 
 /** 個人の日付に頼らない「いつから・いつまで」の文章（公開ページは予定日を知らない） */
 const PLACEHOLDER: Family = { region_code: "13103", due_date: "2027-01-01", confirmation_date: null, birth_date: null, held_documents: [], completed_step_ids: [], not_applicable_step_ids: [] };
-export function windowText(rule: Step | Subsidy, documents: DocumentDef[]): { from: string | null; until: string | null } {
-  const w = applyWindowOf(rule as Step, PLACEHOLDER, documents);
-  return { from: w.from?.text || null, until: w.until?.text || null };
+export function windowText(rule: Step | Subsidy, documents: DocumentDef[], t: T = jaT): { from: string | null; until: string | null } {
+  const w = applyWindowOf(rule as Step, PLACEHOLDER, documents, t);
+  // データにある文（deadline_note・apply_from_note）は、その言語の訳で（訳が無ければ日本語）
+  const r = rule as Step;
+  const until = r.deadline_note ? tx(r, "deadline_note") : w.until?.text;
+  const from = r.apply_from_note ? tx(r, "apply_from_note") : w.from?.text;
+  return { from: from || null, until: until || null };
 }
 
 /** 区に当てはまる助成の中から、この手続きのことを指すもの（名前で照合。lib/benefit.ts と同じ決まり） */
@@ -131,13 +138,14 @@ export function subsidyForStep(step: Step, wardCode: string | null, data: AllDat
   return best?.s ?? null;
 }
 
-const yen = (n: number) => `${n.toLocaleString("ja-JP")}円`;
-
-/** 助成の金額の短い文章。計算できないもの（費用で決まる・人による）は null（amount_note を出す） */
-export function amountText(s: Subsidy): string | null {
-  if (s.amount_yen != null) return `${s.amount_is_upper_limit ? "最大" : ""}${yen(s.amount_yen)}${s.kind === "recurring" ? "（毎月）" : ""}`;
+/** 助成の金額の短い文章。計算できないもの（費用で決まる・人による）は null（amount_note を出す）。t・lang はページの言語（日本語が既定） */
+export function amountText(s: Subsidy, t: T = jaT, lang: Lang = "ja"): string | null {
+  if (s.amount_yen != null) {
+    const amount = s.amount_is_upper_limit ? t("最大{amount}", { amount: yen(lang, s.amount_yen) }) : yen(lang, s.amount_yen);
+    return s.kind === "recurring" ? t("{amount}（毎月）", { amount }) : amount;
+  }
   const v = amountOf(s, { children: 1, cost: null, lumpsum: 500000 });
-  return v != null ? `${yen(v)}（子ども1人のとき）` : null;
+  return v != null ? t("{amount}（子ども1人のとき）", { amount: yen(lang, v) }) : null;
 }
 
 /** 区の代表の問い合わせ先（手続きに contact_id が無いとき） */
@@ -153,9 +161,10 @@ export function contactForStep(step: Step, wardCode: string | null, data: AllDat
 export const latestVerified = (rows: { verified_at: string }[]): string | null =>
   rows.reduce<string | null>((m, r) => (m == null || r.verified_at > m ? r.verified_at : m), null);
 
-/** 「2026年9月」 */
-export const ym = (d: string | null) => {
+/** 「2026年9月」。外国語はその言語の書き方（September 2026 など） */
+export const ym = (d: string | null, lang: Lang = "ja") => {
   if (!d) return "";
   const [y, m] = d.split("-").map(Number);
-  return `${y}年${m}月`;
+  if (lang === "ja") return `${y}年${m}月`;
+  return new Intl.DateTimeFormat(localeOf(lang), { year: "numeric", month: "long", timeZone: "UTC" }).format(new Date(Date.UTC(y, m - 1, 1)));
 };

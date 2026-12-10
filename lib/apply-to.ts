@@ -2,14 +2,17 @@
 // steps.channel・subsidies.apply_via は自由な文章なので、言葉で見分ける（表示のためだけ。解決ロジックは使わない）。
 // 迷ったら「区役所」にはしない: 東京都・国・勤務先・医療機関の言葉が無いときだけ区役所とみなす。
 
+import { tk } from "./ui-i18n";
+
 export type ApplyTo = "ward" | "tokyo" | "national" | "employer" | "facility";
 
+/** 窓口の名前（日本語）。画面では t(APPLY_TO_LABEL[x]) で訳す */
 export const APPLY_TO_LABEL: Record<ApplyTo, string> = {
-  ward: "区役所（区の窓口）",
-  tokyo: "東京都",
-  national: "国",
-  employer: "勤務先・健康保険",
-  facility: "医療機関",
+  ward: tk("区役所（区の窓口）"),
+  tokyo: tk("東京都"),
+  national: tk("国"),
+  employer: tk("勤務先・健康保険"),
+  facility: tk("医療機関"),
 };
 
 const RULES: [ApplyTo, RegExp][] = [

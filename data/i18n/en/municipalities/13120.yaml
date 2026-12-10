@@ -1,0 +1,148 @@
+# English translation of data/i18n/ja/municipalities/13120.yaml (AI translation)
+region:
+  "13120":
+    name: "Nerima City"
+documents:
+  nerima.hoken_bag:
+    name: "Maternal and Child Health Handbook set (Nerima City; the Maternal and Child Health Handbook and the \"Mother and Child Health Bag\")"
+    description: "You receive it when you submit the pregnancy notification. It includes the Maternal and Child Health Handbook, the baby visit contact form (birth notification form), and the Mother and Child Health Bag (prenatal check-up vouchers, prenatal ultrasound vouchers, prenatal cervical cancer screening vouchers, newborn hearing test vouchers, postpartum check-up vouchers, one-month check-up vouchers for the baby, a guide to the baby preparation class, a guide to the dental check-up for pregnant and postpartum women, a guide to the subsidy for prenatal check-up costs when giving birth in your home town and similar cases, the Nerima Child-rearing Support Handbook, a maternity strap, and more)."
+  nerima.kenshin_ticket:
+    name: "Prenatal check-up voucher (Nerima City)"
+    description: "14 prenatal check-ups (subsidy ceiling for Reiwa 8 (2026): 11,670 yen for the 1st, 5,460 yen each for the 2nd to 14th), 4 prenatal ultrasound exams (5,300 yen each) and 1 prenatal cervical cancer screening (3,400 yen). They can be used at contracted medical institutions in Tokyo and at some medical institutions in Saitama Prefecture (Makita Obstetrics and Gynecology Clinic and Otsuka Obstetrics, Gynecology and Pediatrics Clinic in Niiza City, National Hospital Organization Saitama Hospital in Wako City, and Seto Hospital in Tokorozawa City). If you submitted your pregnancy notification on or after October 1, Reiwa 6 (2024), you can also use them at some midwife clinics in Tokyo (in principle up to 7 times)."
+  nerima.shinseiji_choukaku_ticket:
+    name: "Newborn hearing test voucher (Nerima City)"
+    description: "It is given together with the prenatal check-up vouchers. The cost of the test is subsidized up to a ceiling of 3,000 yen."
+  nerima.sanpu_kenshin_ticket:
+    name: "Postpartum check-up voucher (Nerima City, for 2 check-ups)"
+    description: "If you received your Maternal and Child Health Handbook on or after April 1, Reiwa 8 (2026), it is in the \"Mother and Child Health Bag\". It can be used on or after October 1, Reiwa 8 (2026). If you received your handbook by March 31, Reiwa 8 (2026) and are likely to have a check-up on or after October 1, it is scheduled to be mailed to you. If it has not arrived, contact the Maternal and Child Health Section (03-5984-4621)."
+  nerima.ikkagetsuji_kenshin_ticket:
+    name: "One-month check-up voucher for the baby (Nerima City, for 1 check-up)"
+    description: "If you received your Maternal and Child Health Handbook on or after April 1, Reiwa 8 (2026), it is in the \"Mother and Child Health Bag\". It can be used on or after October 1, Reiwa 8 (2026). It has already been mailed to people who received their handbook before then. If it has not arrived, contact the Maternal and Child Health Section (03-5984-4621)."
+  nerima.shien_kyufu_annai_1:
+    name: "Application guide for the Nerimama Childbirth Support Money (Pregnancy Support Benefit, 1st payment) (Nerima City; QR code received at the interview for pregnant women)"
+    description: "It is explained at the interview with a pregnancy and child-rearing counselor (interview for pregnant women). You apply online using the QR code."
+  nerima.akachan_homon_annai:
+    name: "Application guide for the Nerimama Child-rearing Support Money (Pregnancy Support Benefit, 2nd payment) (Nerima City; received at the newborn home visit)"
+    description: "It is given to people who have had the newborn home visit. You apply online using the QR code."
+contacts:
+  nerima.c_hoken_sodan:
+    name: "Health Consultation Center (the center in charge of the area where you live: Toyotama, Kita, Hikarigaoka, Shakujii, Oizumi, Seki)"
+    topics: "Pregnancy notification, issuing the Maternal and Child Health Handbook set, interview with a pregnancy and child-rearing counselor (public health nurse), visits to pregnant women, baby preparation class, newborn home visit, consultation during pregnancy, after birth and about child-rearing (by phone, in person or by visit), additional vouchers when multiples are identified, reissuing the Maternal and Child Health Handbook and vouchers, health guidance form"
+    hours: "Monday to Friday 8:30–17:00 (excluding national holidays and the year-end and New Year holidays). If you want reception from 17:00 to 18:30, reserve by phone by the day before"
+    address: "Toyotama Health Consultation Center, inside Toyotama Sukoyaka Center, 5-15-19 Toyotamakita, Nerima-ku, Tokyo (covers Asahigaoka, Mukoyama, Kotakecho, Sakaecho, Sakuradai, Toyotamakami, Toyotamakita, Toyotamanaka, Toyotamaminami, Nakamura, Nakamurakita, Nakamuraminami, Nukui, Nerima, Hanezawa)"
+    note: "The phone number is that of the Toyotama Health Consultation Center. Kita 03-3931-1347 (6-35-7 Kitamachi) / Hikarigaoka 03-5997-7722 (Hikarigaoka Ward Residents' Center, 1st floor, 2-9-6 Hikarigaoka) / Shakujii 03-3996-0634 (7-3-28 Shakujiimachi) / Oizumi 03-3921-0217 (5-8-8 Oizumigakuencho) / Seki 03-3929-5381 (1-27-4 Sekimachihigashi). Check the covered areas (town names) on the ward's page. You can also submit the pregnancy notification at the Community Child and Family Support Centers (Nerima, Hikarigaoka, Oizumi, Seki; Monday to Saturday 9:00–17:00), but they have no counselors, so you have the interview later at a Health Consultation Center."
+  nerima.c_boshi:
+    name: "Nerima City Ward Office, Health Promotion Division, Maternal and Child Health Section (East Building, 6th floor)"
+    topics: "Pregnancy notification at the ward office, issuing the Maternal and Child Health Handbook set, temporary Saturday issuing counter (2nd and 4th Saturdays, by reservation), vouchers for prenatal check-ups / newborn hearing tests / postpartum check-ups / one-month check-ups for the baby, subsidy for prenatal check-up costs when giving birth in your home town and similar cases, medical expense subsidy for pregnancy-induced hypertension and related conditions, postpartum care program, address to send the baby visit contact form (birth notification form) postcard, mailing the Maternal and Child Health Handbook set to people who submitted the pregnancy notification through Pittari Service"
+    hours: "Monday to Friday 8:30–17:00 (excluding national holidays, the year-end and New Year holidays and ward office closure days; no reception after 17:00)"
+    address: "Nerima City Ward Office East Building, 6th floor, 6-12-1 Toyotamakita, Nerima-ku, Tokyo"
+    note: "For the childcare package (gift) and the Nerimama Childbirth and Child-rearing Support Money (Pregnancy Support Benefit), contact the Health Promotion Division, Childbirth and Child-rearing Support Staff 03-5984-1336. The ward office counters are crowded, so the ward recommends using the Health Consultation Centers where possible."
+  nerima.c_teate:
+    name: "Nerima City Ward Office, Child-rearing Support Division, Child Allowance Section (Main Building, 10th floor)"
+    topics: "Child Allowance, children's medical expense subsidy (medical certificates for infants, children and youths), child-raising allowance, child-rearing support allowance, medical expense subsidy for single-parent families and similar households, third child birth celebration gift"
+    hours: "Weekdays 8:30–17:15 (not accepted on Saturdays, Sundays, national holidays and the year-end and New Year holidays)"
+    address: "Nerima City Ward Office Main Building, 10th floor, 6-12-1 Toyotamakita, Nerima-ku, Tokyo"
+    note: "You can also apply for the Child Allowance at the counter at the Welfare Affairs Sections on the 2nd floor of the Hikarigaoka Ward Residents' Center, the 4th floor of the Shakujii Government Building, and Oizumigakuen Yumeria 1 (4th floor) (ward residents' offices do not accept it). You can also apply by post (addressed to the Child Allowance Section) and online through Pittari Service. Applications for the medical certificate are in principle made online through the LoGo Form (no application paper is sent to you), and the certificate is mailed to the address on your resident record about 1 week after application."
+  nerima.c_koseki:
+    name: "Nerima City Ward Office, Family Register and Resident Division, Family Register Section 1 (Main Building, 2nd floor)"
+    topics: "Birth registration, family register notifications, birth registration certificate in the Maternal and Child Health Handbook"
+    hours: "Weekdays 8:30–17:00"
+    address: "Nerima City Ward Office Main Building, 2nd floor, 6-12-1 Toyotamakita, Nerima-ku, Tokyo"
+    note: "Family Register Section 2 (Shakujii Government Building, 2nd floor) 03-3995-1105 also accepts on weekdays. On weekdays 17:00 to 8:30 the next morning, and on Saturdays, Sundays, national holidays and the year-end and New Year holidays, the holiday and night counter on the 1st floor of the ward office West Building (no reservation needed) only keeps the notification form, and the review takes place on the next business day. In that case your Maternal and Child Health Handbook is kept for the time being, and you pick it up later or it is returned by simple registered mail (charged). Bring the birth registration form (with the doctor's or midwife's entry in the birth certificate section), the Maternal and Child Health Handbook, and, if you are on National Health Insurance, something showing your eligibility."
+  nerima.c_kokuho:
+    name: "Nerima City Ward Office, National Health Insurance and Pension Division, National Health Insurance Benefits Section (Main Building, 3rd floor)"
+    topics: "Childbirth and Childcare Lump-sum Allowance (when you did not use the direct payment system; applying for the difference), High-cost Medical Expense Benefit, National Health Insurance benefits"
+    address: "Nerima City Ward Office Main Building, 3rd floor, 6-12-1 Toyotamakita, Nerima-ku, Tokyo"
+    note: "For enrolling the baby in National Health Insurance and the reduction of premiums for the period before and after birth, contact the National Health Insurance Eligibility Section 03-5984-4554. At the Shakujii Government Building, contact the Shakujii National Health Insurance Section 03-3995-1114 to 1116. For evenings on weekdays 17:15–19:30, you can apply if you reserve by phone with the National Health Insurance Benefits Section by 17:00 on that day (not available on weekends, national holidays and the year-end and New Year holidays). To apply for the Childbirth and Childcare Lump-sum Allowance, you need identification, the household head's account number, the Maternal and Child Health Handbook with the birth registration certificate, the written agreement for the direct payment system, and the receipt and itemized statement for the childbirth costs."
+steps:
+  nerima.s03:
+    title: "Submit your pregnancy notification and receive the Maternal and Child Health Handbook set"
+    detail: "Submit it after a medical institution has made a definite diagnosis of pregnancy (confirmation of the fetal heartbeat). The counters with a pregnancy and child-rearing counselor, where you can also have the interview (about 40 minutes) at the same time as the notification, are the Health Consultation Centers (Toyotama, Kita, Hikarigaoka, Shakujii, Oizumi, Seki; Monday to Friday 8:30–17:00), the Health Promotion Division (ward office East Building, 6th floor), and the temporary Saturday issuing counter (2nd and 4th Saturdays; by reservation). You can also submit at the Community Child and Family Support Centers (Nerima, Hikarigaoka, Oizumi, Seki; Monday to Saturday 9:00–17:00), but you have the interview later at a Health Consultation Center. Bring 1 item showing the pregnant woman's individual number (My Number) and identification. If the pregnant woman has a My Number card, you can also apply online through Pittari Service (Mynaportal). In that case, send an unused Letter Pack Plus to the Maternal and Child Health Section so that the Maternal and Child Health Handbook set can be sent to you. If you want reception at a Health Consultation Center from 17:00 to 18:30, reserve by phone by the day before. The Community Child and Family Support Centers have no pregnancy and child-rearing counselors, so you have the interview at a Health Consultation Center (Nerima Child-rearing Support Handbook and the ward's page)."
+    channel: "Counter (Health Consultation Center, etc.) or online (Pittari Service)"
+    deadline_note: "Once a medical institution has made a definite diagnosis of pregnancy (confirmation of the fetal heartbeat). The ward's page gives no date by which to do it"
+    apply_from_note: "From the day the heartbeat is confirmed (as soon as possible after a medical institution confirms the pregnancy)"
+  nerima.s03b:
+    title: "Have the interview with a pregnancy and child-rearing counselor (interview for pregnant women)"
+    detail: "People who submitted the pregnancy notification at a Health Consultation Center, the Health Promotion Division or the temporary Saturday issuing counter have the interview at the same time as the notification. People who submitted at a Community Child and Family Support Center, through an agent, or online take the whole Maternal and Child Health Handbook set later to the Health Consultation Center in charge and have the interview there. Pregnant women who have the interview receive the childcare package (an e-gift worth 10,000 yen; the deadline to receive it is April 30, Reiwa 9 (2027)) and the guide to the Nerimama Childbirth Support Money (Pregnancy Support Benefit). The gift cannot be reissued. For inquiries, contact the Health Promotion Division, Childbirth and Child-rearing Support Staff 03-5984-1336."
+    channel: "Health Consultation Center / Health Promotion Division (ward office East Building, 6th floor)"
+    deadline_note: "People who had the interview during pregnancy are eligible for the gift (people who could not have the interview for unavoidable reasons should consult the staff in charge)"
+    apply_from_note: "After receiving the Maternal and Child Health Handbook (during pregnancy)"
+  nerima.s05:
+    title: "Apply online for the Nerimama Childbirth Support Money (Pregnancy Support Benefit, 1st payment, 50,000 yen)"
+    detail: "Apply online using the QR code explained at the interview for pregnant women. It is for pregnant women who are on the resident register of Nerima City on the application date. You choose cash (paid into an account in the pregnant woman's own name) or a gift card. People who had a miscarriage or stillbirth are also eligible (contact the Childbirth and Child-rearing Support Staff). For inquiries, contact the Health Promotion Division, Childbirth and Child-rearing Support Staff 03-5984-1336."
+    channel: "Online (electronic application)"
+    deadline_note: "2 years from the day the fetal heartbeat was confirmed at a medical institution"
+    apply_from_note: "From the day the heartbeat is confirmed"
+  nerima.s05c:
+    title: "Have the dental check-up for pregnant and postpartum women (free, 1 time)"
+    detail: "You can have it once, free of charge, from during pregnancy until less than 1 year after the birth. Phone and book directly with a check-up venue (dental clinic) on the ward's page. Bring the Maternal and Child Health Handbook and a document that confirms your address (My Number card, driver's license, etc.). It includes an interview, an examination of the mouth, an overall assessment, and tooth-brushing guidance."
+    channel: "Ward check-up venue (dental clinic)"
+    deadline_note: "Once, from during pregnancy until less than 1 year after the birth"
+    apply_from_note: "After receiving the Maternal and Child Health Handbook (during pregnancy)"
+  nerima.s06d:
+    title: "(For people on Nerima City's National Health Insurance) Notify the ward to reduce National Health Insurance premiums for the period before and after birth"
+    detail: "Premiums (per capita portion and income-based portion) are reduced for 4 months starting from the month before the month of the due date (or the month of birth) (for multiple births, 6 months starting 3 months before). It covers births at 85 days (12 weeks) of pregnancy or later (including stillbirth, miscarriage, premature birth and induced abortion). You can notify the ward in 3 ways: online (attach an image of the Maternal and Child Health Handbook), by post, or at the counter (National Health Insurance Eligibility Section of the National Health Insurance and Pension Division, ward office Main Building, 3rd floor). At the counter, bring items such as the Maternal and Child Health Handbook, the certificate of eligibility or notice of eligibility information of the woman giving birth, and the reduction notification form. People who applied to Nerima City for the Childbirth and Childcare Lump-sum Allowance and were approved are reduced automatically, so no notification is needed (however, the application can be delayed). For inquiries, 03-5984-4554."
+    channel: "Online (electronic application) / post / counter"
+    deadline_note: "The ward's page gives no notification deadline"
+    apply_from_note: "From 6 months before the due date"
+  nerima.s08c:
+    title: "Have the newborn hearing test (hand in the voucher)"
+    detail: "The first test that is not covered by insurance (self-paid) (automated ABR method or OAE method) is covered, with a subsidy ceiling of 3,000 yen. At contracted medical institutions in Tokyo and at medical institutions in Saitama Prefecture that the ward has contracted individually, you use the voucher. The voucher cannot be used at midwife clinics or medical institutions outside Tokyo, so pay the full amount and apply for the subsidy afterward (receipt required). If the test cost is included in the childbirth cost and you have no self-paid cost, the voucher cannot be used."
+    channel: "Contracted medical institution in Tokyo, etc."
+    deadline_note: "Tests taken by the day the baby reaches 50 days old are covered"
+    apply_from_note: "From the day of birth (in principle, while the mother is in the hospital after the birth)"
+  nerima.s07c:
+    title: "(For people having a 3rd or later child) Apply for Nerima City's third child birth celebration gift"
+    detail: "100,000 yen per child born as the 3rd or later child. The conditions include that the parent and the children have been registered as residents of Nerima City for at least 1 year before the date of birth (people with less than 1 year can apply once at least 1 year has passed since the day they moved in). You cannot apply if you register the child's residence outside Nerima City, for example when giving birth in your home town. You apply at the counter (Child Allowance Section of the Child-rearing Support Division on the 10th floor of the ward office Main Building, or the General Welfare Offices in Shakujii, Hikarigaoka and Oizumi), by post, or online (LoGo Form; a My Number card and the xID app are required). At the counter, bring identification and a passbook or cash card in the applicant's name. For inquiries, contact the Child Allowance Section of the Child-rearing Support Division 03-5984-5824."
+    channel: "Counter / post / online (LoGo Form)"
+    deadline_note: "1 year from the date of birth of the 3rd or later child (if the time from the day you moved in to the date of birth is less than 1 year, 1 year starting 1 year after the day you moved in)"
+    apply_from_note: "From the day of birth"
+  nerima.s08:
+    title: "Apply online for the Nerimama Child-rearing Support Money (Pregnancy Support Benefit, 2nd payment, number of children x 50,000 yen)"
+    detail: "After the birth, when you submit the \"baby visit contact form (birth notification form)\" through the LoGo Form (the ward's online application) or by postcard, a midwife or public health nurse comes for the \"newborn home visit\". Apply online using the QR code explained at that visit. The condition is that you are on the resident register of Nerima City on the day of notification. You choose cash (an account in your own name) or a gift card. The address to send the baby visit contact form (birth notification form) postcard is the Maternal and Child Health Section of the Health Promotion Division. The visit is for all households with babies up to 4 months old, and if you are in a hurry or want the visit in your home town, call the Health Consultation Center in charge (Nerima Child-rearing Support Handbook and the ward's page)."
+    channel: "Online (electronic application)"
+    deadline_note: "2 years from the day 8 weeks before the due date (if the birth, stillbirth or miscarriage is earlier, from that day) (= 730 days starting from the due date minus 56 days)"
+    apply_from_note: "From 8 weeks before the due date (if the birth is earlier, from the day of birth)"
+  nerima.s08b:
+    title: "Have the postpartum check-up (up to 2 times)"
+    detail: "Subsidized with a ceiling of 5,000 yen per check-up, up to 2 check-ups per woman for 1 birth. On or after October 1, Reiwa 8 (2026), hand in the voucher at the medical institution or similar facility first and then have the check-up (contracted medical institutions and contracted midwife clinics in Tokyo, and some medical institutions in Saitama Prefecture). For check-ups up to September 30, Reiwa 8 (2026), pay out of pocket and then apply for the cost subsidy. Miscarriage and stillbirth are also covered."
+    channel: "Medical institution / midwife clinic"
+    deadline_note: "Within 2 months (60 days) after the birth"
+    apply_from_note: "From the day of birth"
+  nerima.s08d:
+    title: "Have the one-month check-up for the baby"
+    detail: "Subsidized with a ceiling of 6,000 yen per check-up, 1 check-up per baby. On or after October 1, Reiwa 8 (2026), hand in the voucher at the medical institution first and then have the check-up (contracted medical institutions in Tokyo and some medical institutions in Saitama Prefecture; not available at midwife clinics). For check-ups up to September 30, Reiwa 8 (2026), pay out of pocket and then apply for the cost subsidy."
+    channel: "Medical institution"
+    deadline_note: "From 28 days to 41 days after birth (the day of birth is counted as day 0)"
+    apply_from_note: "From 28 days after birth"
+  nerima.s08e:
+    title: "(For people who had check-ups outside Tokyo and similar cases) Apply for the subsidy for prenatal check-up costs when giving birth in your home town and similar cases"
+    detail: "Part of the cost of prenatal check-ups and newborn hearing tests (and, for people who gave birth on or after April 1, Reiwa 8 (2026), postpartum check-ups and one-month check-ups for the baby) that you paid for yourself at midwife clinics or medical institutions outside Tokyo where the vouchers cannot be used is subsidized. The ceilings are the same as for the vouchers (for check-ups on or after April 1, Reiwa 8 (2026): prenatal check-up 11,670 yen for the 1st and 5,460 yen for the 2nd to 14th, ultrasound 5,300 yen, cervical cancer screening 3,400 yen, newborn hearing test 3,000 yen, postpartum check-up 5,000 yen, one-month check-up for the baby 6,000 yen). The conditions are that you were registered as a resident of Nerima City on the day of the check-up and that the vouchers remain unused. Apply once, for everything together, at the counter of a Health Consultation Center or the Health Promotion Division (ward office East Building, 6th floor), or by post. If you plan to claim the medical expense deduction in your tax return, file the tax return after receiving this subsidy."
+    channel: "Health Consultation Center / Health Promotion Division (counter) / post"
+    deadline_note: "From the day of birth until the day before the baby turns 1 (not more than 1 year from the day of birth)"
+    apply_from_note: "From the day of birth"
+subsidies:
+  nerima.shien_kyufu_1:
+    name: "Nerimama Childbirth Support Money (Pregnancy Support Benefit, 1st payment)"
+    amount_note: "You choose cash (paid into an account in the pregnant woman's own name) or a gift card issued by Tokyo."
+    conditions: "Pregnant women who are on the resident register of Nerima City on the application date, who submitted a pregnancy notification on or after April 1, Reiwa 7 (2025) and received pregnancy benefit certification (people who submitted a pregnancy notification by March 31, Reiwa 7 (2025) and have not applied for the childbirth support gift are also eligible). A pregnancy is counted when the fetal heartbeat has been confirmed by a doctor or similar. People who had a miscarriage, stillbirth or induced abortion are also eligible."
+    apply_via: "Apply online using the QR code explained at the interview for pregnant women. For inquiries, contact the Health Promotion Division, Childbirth and Child-rearing Support Staff 03-5984-1336"
+    apply_from_note: "From the day the heartbeat is confirmed (after the ward interview)"
+  nerima.shien_kyufu_2:
+    name: "Nerimama Child-rearing Support Money (Pregnancy Support Benefit, 2nd payment)"
+    amount_note: "Number of fetuses (children) x 50,000 yen. You choose cash or a gift card."
+    conditions: "Pregnant women (women who gave birth) who gave birth on or after April 1, Reiwa 7 (2025) and are on the resident register of Nerima City on the date of notifying the number of fetuses (children)."
+    apply_via: "Apply online using the QR code explained at the newborn home visit"
+    apply_from_note: "From 8 weeks before the due date (if the birth is earlier, from the day of birth)"
+  nerima.daisanshi_iwaikin:
+    name: "Nerima City third child birth celebration gift"
+    amount_note: "100,000 yen per child born as the 3rd or later child. It is only for people having a 3rd or later child, so it is not included in the out-of-pocket cost calculation. Paid by the end of the month after the month of application."
+    conditions: "A father or mother who lives in Nerima City, had a 3rd or later child, and meets all of the following. (1) Lives with and raises children (up to March 31 after the child turns 18) including the child born this time. (2) The parent and the children have been registered as residents of Nerima City for at least 1 year before the date of birth (if less than 1 year, you can apply once at least 1 year has passed since the day you moved in). (3) Intends to keep living in Nerima City for at least 1 more year after receiving the gift. You cannot apply if you register the child's residence outside Nerima City, for example when giving birth in your home town."
+    apply_via: "Counter (Child Allowance Section of the Child-rearing Support Division, or the General Welfare Offices in Shakujii, Hikarigaoka and Oizumi) / post / online (LoGo Form). For inquiries, 03-5984-5824"
+    apply_from_note: "From the day of birth"
+  nerima.kouketsuatsu:
+    name: "Medical expense subsidy for pregnancy-induced hypertension and related conditions"
+    amount_note: "Subsidizes hospital costs (the out-of-pocket portion under medical insurance)."
+    conditions: "Pregnant and postpartum women who are registered as residents of Nerima City and need hospitalization for pregnancy-induced hypertension, gestational diabetes, anemia, obstetric hemorrhage or heart disease (some symptoms are not covered). In addition, people whose total household income tax for the previous year is 30,000 yen or less, or people whose expected hospitalization is 26 days or more. People receiving public assistance cannot apply."
+    apply_via: "Counter (Health Promotion Division, Maternal and Child Health Section, ward office East Building, 6th floor; weekdays 8:30–17:15), post, or LoGo Form (the xID app and a My Number card are required). In principle, apply before or during hospitalization. If it unavoidably happens after discharge, within 3 months of the discharge date. For inquiries, 03-5984-4621"
+    apply_from_note: "After receiving hospital treatment (check the procedure on the ward's page)"

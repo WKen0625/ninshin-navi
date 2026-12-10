@@ -46,4 +46,4 @@ If you spot a mistake, use "report an error" on any screen. No name or e-mail ne
 
 ## Start
 
-[Open the Navi (Japanese)](/navi). It takes about a minute to see your next step.
+[Open the Navi](/navi). It takes about a minute to see your next step.

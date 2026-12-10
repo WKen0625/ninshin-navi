@@ -1,0 +1,8 @@
+# English translation of data/i18n/ja/facilities/13101.yaml (AI translation)
+facilities:
+  bn-10350:
+    name: "Mitsui Memorial Hospital (Social Welfare Corporation)"
+    address: "1 Kanda Izumicho, Chiyoda-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "If your due date is not yet decided, visit by 10 weeks of pregnancy. If your due date is decided, visit by 12 weeks (if you are past 12 weeks, consult the obstetrics and gynecology outpatient clinic). A birth booking may not be accepted because of complications or other reasons. Prenatal check-ups are not provided for people who will not give birth here."
+    costs.0.period: "April 2025 – September 2025"

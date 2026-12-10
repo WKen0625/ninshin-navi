@@ -1,0 +1,2 @@
+// /navi の外国語の版（/<言語>/navi）。中身は日本語のページと同じ部品（言語は params.lang。app/[lang]/layout.tsx）
+export { default, generateMetadata } from "@/app/navi/page";

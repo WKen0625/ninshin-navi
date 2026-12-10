@@ -1,0 +1,8 @@
+# English translation of data/i18n/ja/facilities/13102.yaml (AI translation)
+facilities:
+  bn-10433:
+    name: "St. Luke's International Hospital"
+    address: "9-1 Akashicho, Chuo-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "Birth bookings are very crowded. Once you decide to give birth here, call the booking center as soon as possible from 8 weeks 0 days of pregnancy (Monday to Friday, 8:30 to 17:00). Always bring a referral letter to your first visit. Depending on complications or other conditions, you may not be accepted after the visit. For giving birth in your home town, visit once in early pregnancy to make a birth booking, and have your check-ups here from around 34 weeks."
+    costs.0.period: "April 2025 – September 2025"

@@ -1,11 +1,13 @@
 "use client";
 
-import Link from "next/link";
 import { useState } from "react";
+import Link from "./LangLink";
+import { useT } from "./UiLang";
 import { setNotifyRegistration } from "./useFamilyState";
 
 /** メールのリンク先。リンクを開いただけでは何もせず、ボタンを押したときだけ実行する（メールソフトの自動の下見で誤作動しないように）。 */
 export function LinkAction({ purpose, id, sig }: { purpose: "confirm" | "unsubscribe"; id: string; sig: string }) {
+  const t = useT();
   const [state, setState] = useState<"idle" | "busy" | "done" | "error">("idle");
   const [error, setError] = useState("");
   const confirm = purpose === "confirm";
@@ -17,7 +19,7 @@ export function LinkAction({ purpose, id, sig }: { purpose: "confirm" | "unsubsc
       if (!confirm) setNotifyRegistration(null);
       return setState("done");
     }
-    setError(((await res?.json().catch(() => null)) as { error?: string } | null)?.error ?? "うまくいきませんでした。少し待ってからもう一度お試しください。");
+    setError(((await res?.json().catch(() => null)) as { error?: string } | null)?.error ?? t("うまくいきませんでした。少し待ってからもう一度お試しください。"));
     setState("error");
   }
 
@@ -25,9 +27,9 @@ export function LinkAction({ purpose, id, sig }: { purpose: "confirm" | "unsubsc
     return (
       <div className="space-y-4">
         <p role="status" className="notice notice-done">
-          {confirm ? "登録が完了しました。申請の期限が近いときなどに、週1回までメールでお知らせします。" : "通知をやめました。メールアドレスと、預かっていた内容を消しました。"}
+          {confirm ? t("登録が完了しました。申請の期限が近いときなどに、週1回までメールでお知らせします。") : t("通知をやめました。メールアドレスと、預かっていた内容を消しました。")}
         </p>
-        <Link href="/todo" className="link">今週やることを見る</Link>
+        <Link href="/todo" className="link">{t("今週やることを見る")}</Link>
       </div>
     );
   }
@@ -35,7 +37,7 @@ export function LinkAction({ purpose, id, sig }: { purpose: "confirm" | "unsubsc
     <div className="space-y-4">
       {state === "error" ? <p role="alert" className="notice notice-warn">{error}</p> : null}
       <button type="button" onClick={run} disabled={state === "busy"} className="btn btn-primary w-full text-lg">
-        {state === "busy" ? "処理しています…" : confirm ? "登録を完了する" : "通知をやめる（登録を消す）"}
+        {state === "busy" ? t("処理しています…") : confirm ? t("登録を完了する") : t("通知をやめる（登録を消す）")}
       </button>
     </div>
   );

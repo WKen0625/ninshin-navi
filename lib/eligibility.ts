@@ -4,6 +4,7 @@
 // 所得は聞かない。「制限に当たりそうか」だけを聞き、わからなければ「要確認」にする。
 
 import type { Preferences } from "./family-state";
+import { tk } from "./ui-i18n";
 
 export const ELIGIBILITY_KEYS = [
   "insurance_employer", "insurance_national", "insurance_any",
@@ -14,19 +15,20 @@ export const ELIGIBILITY_KEYS = [
 export type EligibilityKey = (typeof ELIGIBILITY_KEYS)[number];
 export const isEligibilityKey = (v: unknown): v is EligibilityKey => (ELIGIBILITY_KEYS as readonly string[]).includes(v as string);
 
+/** 画面では t(ELIGIBILITY_LABEL[key]) で訳す */
 export const ELIGIBILITY_LABEL: Record<EligibilityKey, string> = {
-  insurance_employer: "勤務先の健康保険（健保組合・協会けんぽ・共済）に入っている",
-  insurance_national: "国民健康保険に入っている",
-  insurance_any: "日本の公的な健康保険に入っている",
-  work_employee: "会社員・公務員（雇われて働いている）",
-  work_self_employed: "自営業・フリーランス",
-  pension_national: "国民年金（第1号）の人（自営業・働いていない人など）",
-  single_parent: "ひとり親",
-  income_under_limit: "所得が制限の範囲内",
-  multiple: "双子以上",
-  epidural: "無痛分娩を希望している",
-  satogaeri: "里帰り出産の予定がある",
-  foreign_parent: "子が日本国籍にならない（両親とも外国籍など）",
+  insurance_employer: tk("勤務先の健康保険（健保組合・協会けんぽ・共済）に入っている"),
+  insurance_national: tk("国民健康保険に入っている"),
+  insurance_any: tk("日本の公的な健康保険に入っている"),
+  work_employee: tk("会社員・公務員（雇われて働いている）"),
+  work_self_employed: tk("自営業・フリーランス"),
+  pension_national: tk("国民年金（第1号）の人（自営業・働いていない人など）"),
+  single_parent: tk("ひとり親"),
+  income_under_limit: tk("所得が制限の範囲内"),
+  multiple: tk("双子以上"),
+  epidural: tk("無痛分娩を希望している"),
+  satogaeri: tk("里帰り出産の予定がある"),
+  foreign_parent: tk("子が日本国籍にならない（両親とも外国籍など）"),
 };
 
 export type Check = "yes" | "no" | "unknown";
@@ -62,4 +64,4 @@ export function judgeEligibility(keys: readonly EligibilityKey[] | null | undefi
   return { status, checks };
 }
 
-export const STATUS_LABEL: Record<EligibilityStatus, string> = { eligible: "あなたは対象", not_eligible: "対象外", check: "要確認" };
+export const STATUS_LABEL: Record<EligibilityStatus, string> = { eligible: tk("あなたは対象"), not_eligible: tk("対象外"), check: tk("要確認") };

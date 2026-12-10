@@ -1,0 +1,18 @@
+# English translation of data/i18n/ja/facilities/13110.yaml (AI translation)
+facilities:
+  bn-12132:
+    name: "Ikura Clinic (Seikokai Medical Corporation)"
+    address: "Nakameguro Atlas Tower 4F and 5F, 1-26-1 Kami-Meguro, Meguro-ku, Tokyo"
+    facility_type: "Clinic with beds"
+  bn-10488:
+    name: "Kosei Chuo General Hospital"
+    address: "1-11-7 Mita, Meguro-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "Book a first birth consultation by phone (03-3716-8124, weekdays 9:00 to 16:00) and visit. After it is decided that you can give birth here, complete the birth booking procedure at the admission booking center. A 100,000 yen birth booking deposit is required (by 20 weeks). People who have check-ups at another facility (semi-open) and people giving birth in their home town also visit once by 20 weeks to make the birth booking. Giving birth in your home town may not be accepted depending on availability, and may not be accepted for high-risk people."
+    costs.0.period: "April 2025 – September 2025"
+  bn-10724:
+    name: "National Hospital Organization Tokyo Medical Center"
+    address: "2-5-1 Higashigaoka, Meguro-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "You can book a first visit even without a referral letter, and birth bookings are accepted at any time. There is no limit on births. There is no advance booking deposit, and payment is made after the birth."
+    costs.0.period: "April 2025 – September 2025"

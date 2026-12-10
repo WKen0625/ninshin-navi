@@ -1,4 +1,5 @@
 import { ILLUST_LABELS, type IllustKind } from "@/lib/illust";
+import { jaT, type T } from "@/lib/ui-i18n";
 
 // 商品の絵（線のイラスト）。商品ボックスと比較表で、写真が無いときに出す。
 // 写真（content/shop/product-photos.json。楽天の公式APIで取ったもの）があれば写真が優先。
@@ -405,7 +406,8 @@ const ART = {
   },
 } satisfies Record<IllustKind, { tone: Tone; el: React.ReactNode }>;
 
-export const illustLabel = (kind: IllustKind) => ILLUST_LABELS[kind];
+/** 絵の種類の名前（t を渡すと、その言語で） */
+export const illustLabel = (kind: IllustKind, t: T = jaT) => t(ILLUST_LABELS[kind]);
 
 /** 商品の絵のタイル。size は外側の箱の大きさ（Tailwind のクラス） */
 export function ProductIllust({ kind, size = "size-24" }: { kind: IllustKind; size?: string }) {

@@ -1,0 +1,13 @@
+# English translation of data/i18n/ja/facilities/13106.yaml (AI translation)
+facilities:
+  bn-10658:
+    name: "Eiju General Hospital (affiliated with the Life Extension Institute, Public Interest Incorporated Foundation)"
+    address: "2-23-16 Higashi-Ueno, Taito-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "First book a visit by phone, then visit. Make the birth booking by 16 weeks of pregnancy. You pay a booking deposit of 10,000 yen (tax included), which is refunded at the one-month check-up after the birth. If you are giving birth in your home town, visit by 34 weeks of pregnancy with a referral letter from your previous hospital."
+    costs.0.period: "April 2025 – September 2025"
+  bn-12065:
+    name: "Yoshida Ladies Clinic"
+    address: "2-5-44 Ikenohata, Taito-ku, Tokyo"
+    facility_type: "Clinic with beds"
+    costs.0.period: "April 2025 – September 2025"

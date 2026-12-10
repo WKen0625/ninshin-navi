@@ -3,18 +3,19 @@
 import Link from "next/link";
 import { usePathname, useSearchParams } from "next/navigation";
 import { useEffect } from "react";
-import { ABOUT_ARTICLE, articleOf, contactOf, FOOTER, langOf } from "@/lib/i18n";
+import { FOOTER, langOf } from "@/lib/i18n";
+import { localizeHref } from "@/lib/lang-href";
 import { REQUEST_SERVICE, requestButtonLabel, requestHref } from "@/lib/request-service";
 
 /**
  * 画面下の共通部分。言語に合わせた文言と、<html lang> と書体（globals.css の [data-lang]）の切り替え。
- * 言語は URL から決める（ブラウザの言語では決めない）。外国語では、「このサイトについて」「コンタクト」「相談」はその言語のページへ送り、
- * 日本語だけのページ（区の一覧・記録と同意・規約）には、文言の中で「（日本語）」と書いてある（lib/i18n.ts FOOTER）
+ * 言語は URL から決める（ブラウザの言語では決めない）。リンクは、その言語の版へ（2026-12-10 から、すべてのページが5言語にある）
  */
 export function SiteFooter() {
   const path = usePathname();
   const lang = langOf(path, useSearchParams().get("lang"));
   const t = FOOTER[lang];
+  const to = (href: string) => localizeHref(href, lang);
 
   // 言語ごとの書体と、読み上げ・ハイフネーションのために <html lang> を合わせる
   useEffect(() => {
@@ -27,14 +28,14 @@ export function SiteFooter() {
       {/* 設計原則10: 医療的判断を返さない。全画面に添える。 */}
       <p className="notice notice-muted">{t.disclaimer}</p>
       <nav aria-label={t.about} className="flex flex-wrap gap-x-4">
-        <Link href="/tokyo" className="link">{t.wards}</Link>
-        {lang === "ja" ? <Link href="/junbi" className="link">出産準備リスト</Link> : null}
-        <Link href={lang === "ja" ? "/about" : articleOf(ABOUT_ARTICLE, lang)} className="link">{t.about}</Link>
-        <Link href={contactOf(lang)} className="link">{t.contact}</Link>
+        <Link href={to("/tokyo")} className="link">{t.wards}</Link>
+        <Link href={to("/junbi")} className="link">{t.junbi}</Link>
+        <Link href={to("/about")} className="link">{t.about}</Link>
+        <Link href={to("/contact")} className="link">{t.contact}</Link>
         {REQUEST_SERVICE.enabled ? <Link href={requestHref(null, null, lang)} className="link">{requestButtonLabel(lang)}</Link> : null}
-        <Link href="/privacy" className="link">{t.privacy}</Link>
-        <Link href="/terms" className="link">{t.terms}{t.draft}</Link>
-        <Link href="/policy" className="link">{t.policy}{t.draft}</Link>
+        <Link href={to("/privacy")} className="link">{t.privacy}</Link>
+        <Link href={to("/terms")} className="link">{t.terms}{t.draft}</Link>
+        <Link href={to("/policy")} className="link">{t.policy}{t.draft}</Link>
       </nav>
     </footer>
   );

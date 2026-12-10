@@ -1,0 +1,30 @@
+# English translation of data/i18n/ja/facilities/13122.yaml (AI translation)
+facilities:
+  bn-11014:
+    name: "Tootake Obstetrics and Gynecology Clinic (Medical Corporation)"
+    address: "6-34-11 Tateishi, Katsushika-ku, Tokyo"
+    facility_type: "Clinic with beds"
+    booking_policy: "By 12 to 13 weeks of pregnancy, submit the birth booking deposit of 100,000 yen and the birth booking application form (the deadline may change depending on how booked the clinic is, so ask the clinic). Cancellations for personal reasons are not refunded. If you want to give birth in your home town, visit once by around 20 weeks of pregnancy and return home by 33 weeks."
+    costs.0.period: "April 2025 – September 2025"
+  bn-11330:
+    name: "Masuda Obstetrics and Gynecology Clinic (Keifukai Medical Corporation)"
+    address: "1-13-5 Higashikanamachi, Katsushika-ku, Tokyo"
+    facility_type: "Clinic with beds"
+    booking_policy: "Births are by appointment. When you book, leave an admission booking deposit of 100,000 yen and submit the birth booking application form by 15 weeks (the end of the 4th month). When there are many bookings, people who are 6 months or more pregnant at their first examination and have had no check-ups until then cannot be accepted. If you want to give birth in your home town, contact them by phone by 18 weeks if possible, and visit with your Maternal and Child Health Handbook and a referral letter."
+    costs.0.period: "April 2025 – September 2025"
+  bn-10160:
+    name: "Tokyo Katsushika Red Cross Maternal and Child Medical Center"
+    address: "3-7-1 Shinjuku, Katsushika-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "Book admission by 30 weeks of pregnancy and pay the booking deposit (advance payment). The deposit is 150,000 yen if you use the direct payment system for the Childbirth and Childcare Lump-sum Allowance, and 300,000 yen if you do not. There is no limit based on the number of birth applications. People transferring or giving birth in their home town should also visit by 30 weeks of pregnancy."
+    costs.0.period: "April 2025 – September 2025"
+  bn-10112:
+    name: "The Jikei University Katsushika Medical Center (Tokyo Jikeikai Medical School)"
+    address: "6-41-2 Aoto, Katsushika-ku, Tokyo"
+    facility_type: "Hospital"
+  bn-11334:
+    name: "Tokyo Felicia Ladies Clinic"
+    address: "8-9-6 Tateishi, Katsushika-ku, Tokyo"
+    facility_type: "Clinic with beds"
+    booking_policy: "You can book the birth after the heartbeat is confirmed at 8 weeks of pregnancy or later, you are examined at this clinic, and your due date is confirmed. You cannot book the birth by phone without being examined. Booking slots may fill up suddenly, so an early visit is recommended. If you want to give birth in your home town, a visit in advance is also required (bring your early test results)."
+    costs.0.period: "April 2025 – September 2025"

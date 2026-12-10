@@ -1,0 +1,175 @@
+# English translation of data/i18n/ja/municipalities/13103.yaml (AI translation)
+region:
+  "13103":
+    name: "Minato City"
+documents:
+  minato.hoken_bag:
+    name: "Mother and Child Health Bag (Minato City; a bag given together with the Maternal and Child Health Handbook)"
+    description: "When you file your pregnancy notification, you receive this together with the Maternal and Child Health Handbook and the Minato City pregnancy and child-rearing information clip file. It contains the Minato City Child-rearing Handbook, the prenatal check-up vouchers, the newborn hearing test voucher, and other items."
+  minato.kenshin_ticket:
+    name: "Prenatal check-up vouchers (Minato City)"
+    description: "Vouchers for 14 prenatal check-ups (subsidy of 11,670 yen for the 1st and 5,460 yen each for 2 to 14), 4 ultrasound exams (5,300 yen each), and 1 cervical cancer screening (3,400 yen)."
+  minato.shinseiji_choukaku_ticket:
+    name: "Newborn hearing test voucher (Minato City)"
+    description: "It is in the \"Mother and Child Health Bag\"."
+  minato.sanpu_kenshin_ticket:
+    name: "Postpartum check-up voucher (Minato City)"
+    description: "Subsidy of 5,000 yen per check-up, up to 2 check-ups (starting April 1, Reiwa 8 (2026)). If you filed your pregnancy notification on or after April 1, Reiwa 8 (2026), it is enclosed in the \"Mother and Child Health Bag\". For people who filed before that, the ward mails an application form around 2 months after birth."
+  minato.shien_kyufu_shinsei_1:
+    name: "Application form for the Pregnancy Support Benefit (1st payment) (Minato City)"
+    description: "You receive it at the Minato Pre-Mama Support Program (interview for all pregnant women)."
+  minato.akachan_homon_annai:
+    name: "Guide to the newborn home visit (Konnichiwa Akachan visit) (Minato City)"
+    description: "How to apply for the 2nd payment of the Pregnancy Support Benefit is explained at this visit."
+  minato.ikkagetsuji_kenshin_ticket:
+    name: "One-month check-up voucher for the baby (Minato City)"
+    description: "Subsidy of 6,000 yen for 1 check-up (starting April 1, Reiwa 8 (2026)). It is in the \"Mother and Child Health Bag\" you receive on or after April 1, Reiwa 8 (2026). For people who filed their pregnancy notification before that, the ward mails a refund application form around 2 months after birth."
+contacts:
+  minato.c_hoken:
+    name: "Minato Public Health Center, Health Promotion Division, Community Health Section"
+    topics: "Prenatal check-up vouchers, Minato Pre-Mama Support Program (interview for all pregnant women), Pregnancy Support Benefit, pregnant woman visit, mother classes, parent classes, medical expense subsidy for pregnancy-induced hypertension and similar conditions, birth notification form, newborn hearing test, newborn home visit (Konnichiwa Akachan), postpartum mother and baby care, postpartum check-up, one-month check-up, subsidy for check-up costs when giving birth in your home town and similar cases"
+    address: "1-4-10 Mita, Minato City, Tokyo"
+    note: "Direct line for the Minato Pre-Mama Support Program: 03-3455-4464. Maternal and child health consultation counter with midwives (consultation phone line): 03-3455-4431 (Monday to Friday 9:00–17:00, except public holidays and the year-end and New Year holidays). Dental check-ups for pregnant and postpartum women: Health Promotion Division, Health Promotion Section, 03-6400-0083. Minato Mother and Child (Parent and Child) Handbook app and vaccinations: Public Health and Prevention Division, Public Health and Prevention Section, 03-6400-0081."
+  minato.c_shisho_hoken:
+    name: "District General Branch Offices, Resident Division, Health and Welfare Section (Shiba, Azabu, Akasaka, Takanawa, Shibaura-Konan, and the Odaiba annex)"
+    topics: "Pregnancy notification, Maternal and Child Health Handbook (Parent and Child Handbook), Mother and Child Health Bag, Minato City pregnancy and child-rearing information file, community bus ride tickets, childbirth cost subsidy, Child Allowance, applying in person for the child medical certificate, daycare enrollment consultation"
+    hours: "Weekdays 8:30–17:00. Wednesdays until 19:00 (Resident Division counter service section and Health and Welfare Section). Closed on weekends, public holidays and the year-end and New Year holidays (December 29 to January 3)"
+    address: "Shiba District General Branch Office, 1-5-25 Shibakoen, Minato City, Tokyo"
+    note: "The phone number is for the Health and Welfare Section of the Shiba district. Other branch offices: Azabu 03-5114-8822 (5-16-45 Roppongi) / Akasaka 03-5413-7276 (4-18-13 Akasaka) / Takanawa 03-5421-7085 (1-16-25 Takanawa) / Shibaura-Konan 03-6400-0022 (1-16-1 Shibaura) / Odaiba annex 03-5500-2352 (1-5-1 Daiba). Go to the branch office for your address."
+  minato.c_teate:
+    name: "Children and Family Support Department, Children and Youth Support Division, Child Benefits Section"
+    topics: "Child Allowance, child medical expense subsidy (medical certificate), childbirth cost subsidy"
+    note: "The phone number is the one for the Child Allowance. Child medical expense subsidy: 03-3578-2430. Childbirth cost subsidy: 03-3578-2433. Apply in any of these ways: by mail to the Child Benefits Section, in person at the Health and Welfare Section of the Resident Division of a district general branch office, or online through Mynaportal."
+  minato.c_koseki:
+    name: "District General Branch Offices, Resident Division, Counter Service Section (at the Shiba District General Branch Office, the Resident Division Family Register Section)"
+    topics: "Birth registration, birth registration stamp in the Maternal and Child Health Handbook (Parent and Child Handbook), the baby's My Number Card"
+    hours: "Weekdays 8:30–17:00. Wednesdays until 19:00. Closed on weekends, public holidays and the year-end and New Year holidays"
+    address: "Shiba District General Branch Office, 1-5-25 Shibakoen, Minato City, Tokyo"
+    note: "The phone number is for the Family Register Section of the Shiba district. Counter Service Sections of other branch offices: Azabu 03-5114-8821 / Akasaka 03-5413-7012 / Takanawa 03-5421-7612 / Shibaura-Konan 03-6400-0021 / Odaiba annex 03-5500-2351 (the Odaiba annex cannot handle some notifications). At night and on holidays, the night-duty counter at the ward office main building only keeps your form and does not check its content (the district general branch offices and the Odaiba annex do not handle this). Write on the form a phone number where you can be reached on weekday daytimes. The ward recommends having your form checked at the counter beforehand. If you cannot bring your Maternal and Child Health Handbook, bring it later."
+  minato.c_kokuho_kyufu:
+    name: "Health and Welfare Support Department, National Health Insurance and Pension Division, Benefits Section"
+    topics: "Childbirth and Childcare Lump-sum Allowance (for people on Minato City National Health Insurance. When not using the receipt agent system or the direct payment system, and for births abroad)"
+    note: "The phone numbers are 03-3578-2640 to 2642. If you do not use the direct payment system, or give birth abroad, apply at the Counter Service Section of the Resident Division of a district general branch office. If you are on an employer's health insurance or similar, ask the health insurance you are enrolled in."
+  minato.c_kokuho_shikaku:
+    name: "Health and Welfare Support Department, National Health Insurance and Pension Division, Eligibility and Premiums Section"
+    topics: "Exemption from National Health Insurance premiums for the period before and after childbirth, enrolling in National Health Insurance"
+    note: "The phone numbers are 03-3578-2574 to 2578 (from the ward's official page; the handbook does not mention the National Health Insurance exemption for the period before and after childbirth). Submit the notification to the Counter Service Section of the Resident Division of each district general branch office (at the Shiba District General Branch Office, the consultation staff). For the National Pension exemption for the period before and after childbirth, contact the National Pension Section of the National Health Insurance and Pension Division, 03-3578-2662 to 2666 (handbook p.10)."
+  minato.c_kodomo_sodan:
+    name: "Minato City Child and Family Consultation Dial (Child and Family Support Center)"
+    topics: "General consultation about children, child-rearing and families (worries about child-rearing, violence from a partner, divorce, single-parent matters and so on). By phone, in person, or home visit."
+    hours: "Monday to Friday 8:30–18:00, Saturday 8:30–17:00 (except public holidays and the year-end and New Year holidays)"
+    address: "Minato City Child and Family Comprehensive Support Center, 5-7-11 Minamiaoyama, Minato City, Tokyo"
+    note: "Specialist consultation with public health nurses and psychologists: 03-5962-7202. Housework and childcare support services before and after childbirth: Child and Family Services Section, 03-5962-7201. Hospital delivery assistance: Family Consultation Section, 03-5962-7214. Tokyo Metropolitan Government \"Pregnancy Consultation Hotline\": 03-5339-1133 (Monday to Sunday 10:00–22:00, except January 1). The online consultation for parents and pregnant women, \"Minato City Adults' Child-rearing Consultation Net\", is at url"
+steps:
+  minato.s03:
+    title: "File your pregnancy notification and receive the Maternal and Child Health Handbook and the \"Mother and Child Health Bag\""
+    detail: "Counters: the Health and Welfare Section of the Resident Division at each district general branch office (Shiba, Azabu, Akasaka, Takanawa, Shibaura-Konan). What to bring: identification, a document that confirms your My Number, and the patient card of the doctor or midwife who examined you or similar. You can also apply online through Mynaportal, but in that case too you must go to the counter to receive the Maternal and Child Health Handbook and other items. You can also file at the counter of the Odaiba annex. Together with the Maternal and Child Health Handbook you also receive the \"Minato City pregnancy and child-rearing information file\" (Child-rearing Handbook \"Minna to KIDS\")."
+    channel: "Health and Welfare Section, Resident Division, each district general branch office (visit after applying online)"
+    deadline_note: "As soon as possible after pregnancy is diagnosed at a medical institution"
+    apply_from_note: "From the day the heartbeat is confirmed (as soon as pregnancy is confirmed at a medical institution)"
+  minato.s03b:
+    title: "Have the Minato Pre-Mama Support Program interview (interview for all pregnant women)"
+    detail: "An interview with a midwife or similar staff. Place: Minato Public Health Center (1-4-10 Mita). If it is hard to come in person, an online interview is possible. Make a reservation from the \"Minato Mother and Child (Parent and Child) Handbook app\". After the interview, you receive the application form for the Pregnancy Support Benefit (1st payment) and a child gift voucher (worth 10,000 yen)."
+    channel: "Minato Public Health Center (online interview also possible)"
+    deadline_note: "Recommended from month 5 of pregnancy (stable period) onward. You cannot have it after birth."
+    apply_from_note: "After you receive the Maternal and Child Health Handbook (during pregnancy)"
+  minato.s05:
+    title: "Apply for the Pregnancy Support Benefit (1st payment; 50,000 yen)"
+    detail: "This is for people who filed their pregnancy notification on or after April 1, Reiwa 7 (2025) and had the Pre-Mama interview. Choose cash (transferred to an account in the pregnant woman's name) or an electronic coupon. How to apply is explained at the interview. Miscarriage and stillbirth are also covered. Inquiries: 03-6722-0310 (weekdays 9:00–17:00)."
+    channel: "Apply as guided at the interview"
+    deadline_note: "The ward page does not state an application deadline (check at the interview)."
+    apply_from_note: "After the ward interview"
+  minato.s05c:
+    title: "Have the dental check-up for pregnant and postpartum women (once during pregnancy)"
+    detail: "This is for residents who are pregnant or whose baby is under 1 year old, once during pregnancy and once after birth. Place: 3rd floor of the Minato Public Health Center. It is held once a month, on Wednesday afternoons, with online reservation (Minato City mila-e reservation, first come first served)."
+    channel: "Minato Public Health Center"
+    apply_from_note: "After you receive the Maternal and Child Health Handbook (during pregnancy)"
+  minato.s07b:
+    title: "Apply for Minato City's childbirth cost subsidy"
+    detail: "The subsidy covers the actual cost of delivery, hospital stay and similar (the limit is 810,000 yen for 1 baby) minus the Childbirth and Childcare Lump-sum Allowance and similar amounts (up to 310,000 yen for 1 baby). Counters: the Health and Welfare Section of the Resident Division at each district general branch office. You can also apply by mail (Children and Youth Support Division, Child Benefits Section) and online through Mynaportal. You need the application form, receipts and itemized statements, the mother's insurance information, and a document showing receipt of the Childbirth and Childcare Lump-sum Allowance. A copy of the notice of the supplementary lump-sum allowance or High-cost Medical Expense Benefit decision may also be needed (Child-rearing Handbook \"Minna to KIDS\")."
+    channel: "Counter / mail / online (Mynaportal)"
+    deadline_note: "Within 1 year from the birth date"
+    apply_from_note: "From the day of birth"
+  minato.s08:
+    title: "Apply for the Pregnancy Support Benefit (2nd payment; 50,000 yen per child)"
+    detail: "This is for people who gave birth on or after April 1, Reiwa 7 (2025) and had the Konnichiwa Akachan home visit. How to apply is explained at the visit. Choose cash or an electronic coupon."
+    channel: "Apply as guided at the visit"
+    deadline_note: "The ward page does not state an application deadline (check at the visit)."
+    apply_from_note: "After the birth, after the ward's visit"
+  minato.s08b:
+    title: "Have the postpartum check-up (up to 2 times)"
+    detail: "This is for resident mothers within 2 months after birth. 5,000 yen per check-up is subsidized, up to 2 check-ups. From October 1, Reiwa 8 (2026), you hand in the voucher at a contracted medical institution in Tokyo (for check-ups up to September 30, you are refunded afterward)."
+    channel: "Medical institution"
+    deadline_note: "In principle, within 2 months after birth"
+    apply_from_note: "From the day of birth (the 1st is about 2 weeks after birth)"
+  minato.s03c:
+    title: "Receive community bus tickets (tickets for free rides on the Chii-bus and Odaiba Rainbow Bus)"
+    detail: "This is for pregnant and postpartum women. Show your Maternal and Child Health Handbook to be issued a ticket (1 per person). When you show it as you board, up to 2 of the people named on the ticket ride free per trip. You can use it from the day the Maternal and Child Health Handbook was issued until the end of the month before the date 1 year after the birth date (for multiple births such as twins, until the end of the month before the date 3 years after; after the birth you can receive additional tickets so that the number matches the number of children)."
+    channel: "Health and Welfare Section, Resident Division, each district general branch office (also at the Odaiba annex)"
+    apply_from_note: "After you receive the Maternal and Child Health Handbook (during pregnancy)"
+  minato.s06d:
+    title: "(For people on Minato City National Health Insurance) Notify the ward to be exempted from National Health Insurance premiums for the period before and after childbirth"
+    detail: "The premiums (income-based amount and per-capita amount) of the person giving birth are exempted for 4 months, from the month before the expected birth month (or birth month) to the month after the next (for multiple pregnancies, 6 months starting 3 months before). This applies to births at 85 days (4 months) of pregnancy or later, including stillbirth, miscarriage, premature birth and induced abortion. Submit the notification to the Counter Service Section of the Resident Division of each district general branch office (at the Shiba District General Branch Office, the consultation staff). What to bring: your eligibility confirmation certificate or eligibility information notice, documents confirming My Number (for the head of the household and the person herself), identification, and something that shows the birth, such as the Maternal and Child Health Handbook (after the birth, documents showing the birth date and the parent-child relationship). Households whose premiums have reached the limit may not get a reduction. Inquiries: National Health Insurance and Pension Division, Eligibility and Premiums Section, 03-3578-2574 to 2578."
+    channel: "Counter Service Section, Resident Division, each district general branch office"
+    deadline_note: "You can notify the ward from 6 months before the expected birth date. After the birth, do it promptly."
+    apply_from_note: "From 6 months before the expected birth date"
+  minato.s08c:
+    title: "Have the newborn hearing test"
+    detail: "A test that checks your baby's hearing while the baby is asleep. The cost of the first test is subsidized up to 3,000 yen (1 voucher per child). You have it at a contracted medical institution in Tokyo by handing in the voucher that is in the \"Mother and Child Health Bag\". Any amount over the limit is paid by you. Check beforehand with the medical institution whether the voucher can be used. If you have the test at a medical institution outside Tokyo, you can apply afterward for a partial subsidy of the cost."
+    channel: "Medical institution"
+    deadline_note: "The first test taken by the day the baby reaches 50 days old is covered."
+    apply_from_note: "From the day of birth (in principle, while you are in hospital for the birth)"
+  minato.s07c:
+    title: "(For people who had check-ups at a medical institution or midwife clinic outside Tokyo, for example when giving birth in your home town) Apply for the cost subsidy"
+    detail: "The vouchers can only be used at contracted medical institutions in Tokyo, so for prenatal check-ups, ultrasound exams, cervical cancer screening, newborn hearing tests, postpartum check-ups and one-month check-ups that you paid for yourself at a medical institution outside Tokyo, you can apply for a partial subsidy of the cost (the limit is the same amount as the voucher; if the actual cost is lower than the limit, the actual cost). Check-ups after the day you received the vouchers, while you are registered as a resident of Minato City, are covered. Check-ups abroad are not covered. At midwife clinics, only prenatal check-ups 2 to 14 and postpartum check-ups are covered. What you need: the Minato City Prenatal Check-up Cost Subsidy Application Form, unused vouchers, copies of the receipts, and copies of the relevant pages of the Maternal and Child Health Handbook. Submit to the Health Promotion Division of the Minato Public Health Center (by mail or in person; 1-4-10 Mita, Minato City, 108-8315) or to the Health and Welfare Section of the Resident Division of each district general branch office (in person only). You can apply even after moving out of Minato City, and also before the birth. Inquiries: 03-6400-0084."
+    channel: "Mail / counter (Health Promotion Division, Minato Public Health Center. The Health and Welfare Section of each district general branch office accepts in-person submissions only)"
+    deadline_note: "Within 1 year from the birth date (if the pregnancy did not end in birth, within 1 year from the last check-up day)"
+    apply_from_note: "From the day of birth"
+  minato.s07d:
+    title: "Send the \"birth notification form\" (postcard) and receive the Konnichiwa Akachan home visit"
+    detail: "For every family with a newborn, a midwife or public health nurse visits your home, weighs your baby, gives advice on child-rearing and your health after birth, and introduces maternal and child health services (free). It is for families with a baby roughly up to 120 days old, and can be used for the 2nd child and later too. To apply, put the privacy protection sticker on the \"birth notification form\" (postcard) bound into the Minato City Maternal and Child Health Handbook and mail it to the public health center. If you do not have it, for example because you moved in, apply by phone (Minato Public Health Center, Health Promotion Division, Community Health Section, 03-6400-0084). If you want to receive the visit where you are staying in your home town, ask the municipality where you are staying. You receive the application form for the Pregnancy Support Benefit (2nd payment) at this visit."
+    channel: "Mail (birth notification form) / phone"
+    deadline_note: "For babies roughly up to 120 days old (after 120 days, the visit becomes a \"mother's health consultation\")"
+    apply_from_note: "From the day of birth (as soon as possible)"
+  minato.s08d:
+    title: "Have the one-month check-up for the baby"
+    detail: "This is for babies of residents. 6,000 yen is subsidized (starting April 1, Reiwa 8 (2026)). From October 1, Reiwa 8 (2026), you hand in the voucher at a contracted medical institution in Tokyo (for check-ups up to September 30, you first pay out of pocket and then apply afterward for the subsidy). Any amount over the limit is paid by you. If you do not have the voucher, or you had the check-up at a medical institution outside Tokyo, you can be subsidized by submitting the Minato City Prenatal Check-up Cost Subsidy Application Form."
+    channel: "Medical institution"
+    deadline_note: "Have it between 27 and 41 days after birth (check-ups outside this period are not covered)"
+    apply_from_note: "From the day of birth"
+  minato.s08e:
+    title: "Have the dental check-up for pregnant and postpartum women (once after birth)"
+    detail: "This is for residents whose baby is under 1 year old (separate from the 1 check-up during pregnancy, you can also have 1 after birth). Place: 3rd floor of the Minato Public Health Center (1-4-10 Mita). It is held once a month, on Wednesday afternoons, with online reservation (Minato City mila-e reservation, first come first served; reservations are accepted from the 1st of the previous month until 3 days before the session). What to bring: your Maternal and Child Health Handbook. If you wish, you can also have dental health consultation and nutrition consultation. If you cannot reserve online, call the Minato Public Health Center, Health Promotion Division, Health Promotion Section, 03-6400-0083."
+    channel: "Minato Public Health Center"
+    deadline_note: "Once while the baby is under 1 year old"
+subsidies:
+  minato.shien_kyufu_1:
+    name: "Pregnancy Support Benefit (1st payment)"
+    amount_note: "Choose cash or an electronic coupon."
+    conditions: "People who filed their pregnancy notification on or after April 1, Reiwa 7 (2025) and had the Minato Pre-Mama Support Program (Pre-Mama interview). Miscarriage and stillbirth are also covered."
+    apply_via: "Explained at the Pre-Mama interview. Inquiries: 03-6722-0310 (weekdays 9:00–17:00)"
+    apply_from_note: "1st payment: after the interview following heartbeat confirmation. 2nd payment: after the visit or guidance following the birth."
+  minato.shien_kyufu_2:
+    name: "Pregnancy Support Benefit (2nd payment)"
+    amount_note: "50,000 yen per child. Choose cash or an electronic coupon."
+    conditions: "People who gave birth on or after April 1, Reiwa 7 (2025) and had the Konnichiwa Akachan home visit."
+    apply_via: "Explained at the Konnichiwa Akachan home visit"
+    apply_from_note: "1st payment: after the interview following heartbeat confirmation. 2nd payment: after the visit or guidance following the birth."
+  minato.shussanhi:
+    name: "Minato City childbirth cost subsidy"
+    amount_note: "The full amount of the actual cost of delivery, hospital stay and similar (limit: 810,000 yen for 1 baby, 1,290,000 yen for twins, 1,770,000 yen for triplets) minus the Childbirth and Childcare Lump-sum Allowance, supplementary allowance and similar amounts (up to 310,000 yen for 1 baby). Here the cost shown on Shussan Navi is used as a guide for the actual cost in the calculation. The part that corresponds to the High-cost Medical Expense Benefit is excluded."
+    conditions: "The parent must have had an address in Minato City since before the birth date and must have continuously lived in Minato City for 1 year or more on the application day. The child must have had an address in Minato City from the birth date and live with the parent. The mother must be enrolled in a public health insurance in Japan."
+    apply_via: "Health and Welfare Section, Resident Division, each district general branch office (counter) / Children and Youth Support Division, Child Benefits Section (mail) / Mynaportal (online)"
+    apply_from_note: "From the day of birth"
+  minato.kouketsuatsu:
+    name: "Medical expense subsidy for pregnancy-induced hypertension and similar conditions"
+    amount_note: "Subsidizes the out-of-pocket amount of the cost of inpatient treatment after health insurance is applied (meals during hospitalization and costs not covered by insurance are not covered)."
+    conditions: "Pregnant women who are registered as residents of Minato City and whom a doctor has determined need hospitalization for pregnancy-induced hypertension and related conditions, diabetes and gestational diabetes, anemia, obstetric hemorrhage, or heart disease (and their complications). Households whose total income tax for the previous year was 30,000 yen or less, or otherwise people whose expected hospital stay is 26 days or more. Households receiving public assistance and similar are excluded."
+    apply_via: "Minato Public Health Center, Health Promotion Division, Community Health Section (03-6400-0084; mail also accepted) or the Health and Welfare Section of the Resident Division of each district general branch office. Submit the application form, medical certificate, treatment certificate, household statement, something that shows your insurance information, and receipts within 3 months from the discharge date (you cannot apply after 3 months). The High-cost Medical Expense Benefit decision notice can be submitted later."
+    apply_from_note: "After receiving inpatient treatment (check the procedure on the ward page)"
+  minato.tatai_kenshin:
+    name: "Prenatal check-up cost subsidy for multiple pregnancies"
+    amount_note: "For a pregnancy with twins or more (multiple pregnancy), subsidizes the cost of prenatal check-ups you paid for yourself beyond the 14 vouchers (check-ups 15 to 19). Up to 5,460 yen per check-up (5,280 yen for check-ups in the Reiwa 7 (2025) fiscal year), up to 5 check-ups per person."
+    conditions: "People who were pregnant with multiple babies and had an address in Minato City on the check-up day. Check-ups abroad, parts covered by insurance, check-ups before receiving the Maternal and Child Health Handbook, and ultrasound exams or cervical cancer screening done without a check-up are not covered."
+    apply_via: "By mail or at the counter (Minato Public Health Center, Health Promotion Division, Community Health Section, 1-4-10 Mita, Minato City, 108-8315, 03-6400-0084). Submit the application form, copies of the receipts and itemized statements for check-up 15 and later, and copies of the Maternal and Child Health Handbooks for all the children."
+    apply_from_note: "From the day of birth"

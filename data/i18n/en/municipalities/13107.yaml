@@ -1,0 +1,153 @@
+# English translation of data/i18n/ja/municipalities/13107.yaml (AI translation)
+region:
+  "13107":
+    name: "Sumida City"
+documents:
+  sumida.hoken_bag:
+    name: "Mother and Child Health Bag (Sumida City; a bag given together with the Parent and Child Health Handbook (Maternal and Child Health Handbook))"
+    description: "When you file your pregnancy notification, you receive this together with the Parent and Child Health Handbook (Maternal and Child Health Handbook). It contains the prenatal check-up vouchers, the newborn hearing test voucher, the dental check-up voucher for pregnant and postpartum women, a maternity mark, booklets useful before and after birth, and other items. If you filed online, it arrives by Letter Pack in about 1 week."
+  sumida.kenshin_ticket:
+    name: "Check-up vouchers for pregnant and postpartum women (Sumida City)"
+    description: "A Tokyo-wide voucher book given when you receive your Parent and Child Health Handbook. It combines 14 prenatal check-ups, 4 pregnancy ultrasound exams, 1 cervical cancer screening for pregnant women, and 1 newborn hearing test in 1 booklet. From April, Reiwa 8 (2026), vouchers for 2 postpartum check-ups and 1 one-month check-up for the baby are also given. In principle, they cannot be reissued."
+  sumida.shika_kenshin_ticket:
+    name: "Sumida City dental check-up voucher for pregnant and postpartum women"
+    description: "You receive it together with a list of participating medical institutions when you receive your Parent and Child Health Handbook. It can be used once during pregnancy and once within 1 year after birth."
+  sumida.shinseiji_choukaku_ticket:
+    name: "Newborn hearing test voucher (Sumida City)"
+    description: "It is in the \"Mother and Child Health Bag\". In principle, it can be used at commissioned medical institutions in Tokyo."
+  sumida.sanpu_kenshin_ticket:
+    name: "Postpartum check-up voucher (Sumida City)"
+    description: "2 vouchers. They can be used for check-ups on or after October 1, Reiwa 8 (2026). Given from April, Reiwa 8 (2026) when you receive your Parent and Child Health Handbook. If you filed your pregnancy notification in March, Reiwa 8 (2026) or earlier and do not have it, contact the Health Promotion Division, Maternal and Child Health Section (03-3622-9139) and it will be mailed to you."
+  sumida.ikkagetsuji_kenshin_ticket:
+    name: "One-month check-up voucher for the baby (Sumida City)"
+    description: "1 voucher. It can be used for check-ups on or after October 1, Reiwa 8 (2026). Given from April, Reiwa 8 (2026) when you receive your Parent and Child Health Handbook."
+  sumida.shussei_tsuchihyo:
+    name: "Birth notification form (baby visit request form) (Sumida City)"
+    description: "A postcard bound into the Parent and Child Health Handbook (Maternal and Child Health Handbook). It is separate from the birth registration."
+  sumida.shien_kyufu_annai_1:
+    name: "Application guide for the support benefit for pregnant women (before birth, 1st payment) (Sumida City; arrives by mail)"
+    description: "It arrives by mail some days after you have the Yurikago Sumida interview (pregnant woman interview). Apply online from the QR code."
+  sumida.shien_kyufu_annai_2:
+    name: "Application guide for the support benefit for pregnant women (after birth, 2nd payment) (Sumida City; arrives by mail)"
+    description: "It arrives by mail after you submit the birth notification form and have the \"baby visit\". Apply online from the QR code."
+contacts:
+  sumida.c_hoken:
+    name: "Health Promotion Division (inside the Sumida Health and Child-rearing General Center), Maternal and Child Health Section"
+    topics: "Pregnancy notification, Parent and Child Health Handbook (Maternal and Child Health Handbook), Mother and Child Health Bag, prenatal check-up vouchers, \"Yurikago Sumida\" interview, support benefit for pregnant women, cost subsidy for prenatal check-ups and newborn hearing tests paid out of pocket outside Tokyo and similar cases, birth notification form (baby visit request form), Konnichiwa Akachan visit, postpartum care program, infant and toddler check-ups, Birthday Support Program"
+    address: "Sumida Health and Child-rearing General Center, 2nd floor, 5-7-4 Yokokawa, Sumida City, Tokyo"
+    note: "Health consultation for pregnant and postpartum women and children, home-visit guidance for pregnant and postpartum women, and birth preparation classes: Health Consultation 03-3622-9152. Nutrition consultation: 03-3622-9165. Dental consultation such as dental check-ups for pregnant and postpartum women: 03-5608-1462. Medical expense subsidy for pregnancy-induced hypertension and similar conditions, and medical care for premature babies: Community Health Section 03-3622-9130. 8 minutes on foot from exit B1 of Oshiage Station, 12 minutes on foot from exit 4 of Kinshicho Station (reception hours are not written in the booklet)."
+  sumida.c_kosodate_sodan:
+    name: "Child-rearing Support General Center (inside the Sumida Health and Child-rearing General Center)"
+    topics: "Information on child-rearing support services, all child-rearing worries, matters about abuse, Issho ni Hoiku (home visits by childcare workers), housework and childcare supporter program, home help service for child-rearing families, support for families with multiple babies"
+    address: "Sumida Health and Child-rearing General Center, 1st floor, 5-7-4 Yokokawa, Sumida City, Tokyo"
+    note: "Consultation-only line: 03-3622-1154. You can also consult childcare workers, midwives and others at the Ryogoku Child-rearing Hiroba 03-3621-6455 (consultation-only line 03-3621-1314) and the Bunka Child-rearing Hiroba 03-5630-6027 (consultation-only line 03-3616-0393). For worries about physical and mental health, call the Health Promotion Division, 03-3622-9152."
+  sumida.c_teate:
+    name: "Sumida City Office, Child-rearing Support Division, Child Allowance and Medical Subsidy Section (ward office 4th floor)"
+    topics: "Child Allowance, child medical expense subsidy (medical certificate), Child Rearing Allowance, Child Development Allowance, medical expense subsidy for single-parent families and similar"
+    hours: "Weekdays 8:30–17:00. On the 1st and 3rd Wednesdays until 19:00, and on the 2nd Sunday 9:00–16:30 (some services only)"
+    address: "Sumida City Office, 4th floor, 1-23-20 Azumabashi, Sumida City, Tokyo"
+    note: "For inquiries about the child medical expense subsidy: 03-5608-1439. The Child Allowance and child medical certificate support the \"no-visit counter\" (online application) and the \"no-writing counter\" (enter details on a PC at the ward office counter). The child medical expense subsidy can also be applied for at each branch office."
+  sumida.c_koseki:
+    name: "Sumida City Office, Counter Services Division, Family Register Section (ward office 1st floor, counter 4)"
+    topics: "Birth registration, family register notifications, birth registration stamp in the Parent and Child Health Handbook (Maternal and Child Health Handbook)"
+    hours: "Weekdays 9:00–16:30. On the 1st and 3rd Wednesdays until 19:00, and also accepted on the 2nd Sunday 9:00–16:30 (after 17:00 and on Sundays, forms are only kept if inquiries to other municipalities are needed)"
+    address: "Sumida City Office, 1st floor, 1-23-20 Azumabashi, Sumida City, Tokyo"
+    note: "At all other times (including public holidays and the year-end and New Year holidays), the night and holiday reception (night duty) on the 1st floor of the ward office only keeps your form and cannot issue certificates. Branch offices do not accept family register notifications. Family Register and Resident Certificate Call Center: 03-5608-6912."
+  sumida.c_kokuho:
+    name: "Sumida City Office, National Health Insurance and Pension Division, National Health Insurance Benefits Section (ward office 2nd floor)"
+    topics: "Childbirth and Childcare Lump-sum Allowance (for people on Sumida City National Health Insurance), loans for childbirth costs"
+    hours: "Weekdays 9:00–16:30. On the 1st and 3rd Wednesdays until 19:00, and on the 2nd Sunday 9:00–16:30 (some services only)"
+    address: "Sumida City Office, 2nd floor, 1-23-20 Azumabashi, Sumida City, Tokyo"
+    note: "For exemption of National Health Insurance premiums for the period before and after childbirth and for enrolling in National Health Insurance, contact the National Health Insurance Eligibility Section, 03-5608-6121 (direct line). For the exemption of National Pension premiums for Category 1 insured people for the period before and after childbirth, contact the National Pension Section, 03-5608-6130 (direct line). For hospital delivery assistance for people having difficulty with childbirth costs for financial reasons, contact the Public Assistance and Welfare Division, Consultation Section, 03-5608-1295 (you must apply before the birth)."
+steps:
+  sumida.s03:
+    title: "File your pregnancy notification and receive the Parent and Child Health Handbook (Maternal and Child Health Handbook) and the \"Mother and Child Health Bag\""
+    detail: "This is for people whom a doctor or midwife diagnosed as pregnant (the baby's heartbeat must be confirmed) and who are registered as residents of Sumida City on the day of filing. If you file online (Mynaportal or the LoGo Form), the items arrive by Letter Pack in about 1 week. If you are in a hurry, go to the counter. The counter is the Health Promotion Division (03-3622-9139) at the Sumida Health and Child-rearing General Center (5-7-4 Yokokawa), where you can receive the items on the spot. What to bring: a document that confirms the pregnant woman's My Number, identification of the person filing, and the pregnancy notification form (you can also fill it in at the counter). An agent also needs a power of attorney. There are fields to write the name and address of the medical institution that diagnosed you and the doctor's name. According to the booklet, the bag also contains the Ikumen dental check-up voucher (for partners) and a maternity mark. Check the ward page for how to file online (2025 and 2026 Sumida Lively Child-rearing Guidebook)."
+    channel: "Online (Mynaportal / LoGo Form; received by mail) / counter (Health Promotion Division, Sumida Health and Child-rearing General Center)"
+    deadline_note: "As soon as you know you are pregnant (the ward page does not state a date deadline)"
+    apply_from_note: "From the day the heartbeat is confirmed (as soon as pregnancy is confirmed at a medical institution)"
+  sumida.s03b:
+    title: "Have the \"Yurikago Sumida\" interview (pregnant woman interview; by reservation)"
+    detail: "An interview with a midwife, public health nurse or similar staff (about 45 minutes). It is for pregnant women who are registered as residents of Sumida City on the interview day and have filed a pregnancy notification, and cannot be had after birth. Venue: the Sumida Health and Child-rearing General Center (5-7-4 Yokokawa; not the ward office). Weekdays 9:00–15:15, with some Saturday sessions. You can reserve from 45 days before using the reservation form (LoGo Form). It is in principle face to face, so if you are giving birth in your home town, have it before you go. What to bring: your Parent and Child Health Handbook (if you forget it, you cannot receive the voucher that day) and the Sumida Lively Child-rearing Guidebook. After the interview, you receive a \"child-rearing package\" (child gift vouchers worth 20,000 yen) on the spot, and the application guide for the support benefit (1st payment) arrives by mail later. People who have the interview are given the child-rearing package. The booklet presents the interview as a place to consult about pregnancy and childbirth (2025 and 2026 Sumida Lively Child-rearing Guidebook)."
+    channel: "Sumida Health and Child-rearing General Center (reservation required)"
+    deadline_note: "Have it during pregnancy. People who have given birth are not eligible. Choose a day when you feel well."
+    apply_from_note: "After you receive the Maternal and Child Health Handbook (during pregnancy)"
+  sumida.s05:
+    title: "Apply for the support benefit for pregnant women (before birth, 1st payment; 50,000 yen)"
+    detail: "This is for people who are registered as residents of Sumida City on the application day, filed a pregnancy notification on or after April, Reiwa 7 (2025), and had the Yurikago Sumida interview (people who moved in must not have received it from their previous municipality). Apply online using the QR code on the application guide that arrives by mail after the interview. Choose 50,000 yen in cash (bank transfer) or an electronic coupon worth 50,000 yen. In the case of miscarriage, stillbirth and similar cases, or if you cannot have the interview for special reasons, the guide does not arrive automatically, so contact the dedicated call center at 0120-600-127 (weekdays 9:00–17:00)."
+    channel: "Online (from the QR code in the guide that arrives by mail)"
+    deadline_note: "Until the day 2 years have passed from the day the baby's heartbeat was confirmed at a medical institution"
+    apply_from_note: "From the day the heartbeat is confirmed"
+  sumida.s05c:
+    title: "Have the dental check-up for pregnant and postpartum women (once during pregnancy; free)"
+    detail: "You can have 1 free check-up during pregnancy and 1 within 1 year after birth. Make a reservation by phone or similar at a participating dental institution in Sumida City. At the visit, show the \"Sumida City dental check-up voucher for pregnant and postpartum women\" and your Parent and Child Health Handbook. You cannot have it if you move out of the ward."
+    channel: "Participating dental institutions in Sumida City (reservation required)"
+    deadline_note: "During pregnancy, as early as possible on a day when you feel well. The postpartum one is once within 1 year after birth."
+    apply_from_note: "After you receive the Maternal and Child Health Handbook (during pregnancy)"
+  sumida.s06d:
+    title: "(For people on Sumida City National Health Insurance) Notify the ward to be exempted from National Health Insurance premiums for the period before and after childbirth"
+    detail: "The income-based and per-capita premium amounts of the person giving birth are exempted for 4 months starting from the month before the expected birth date or birth month (for multiple births, 6 months starting 3 months before). This applies to deliveries at 85 days of pregnancy or later. Counter: the National Health Insurance Eligibility Section of the National Health Insurance and Pension Division on the 2nd floor of the ward office (03-5608-6121, 03-5608-6122). You can also use mail (National Health Insurance Eligibility Section, National Health Insurance and Pension Division, Sumida City Office, 1-23-20 Azumabashi, 130-8640) and the online application on the LoGo Form. What you need: the exemption notification form, your Parent and Child (Maternal and Child) Health Handbook, and the My Number Card or eligibility confirmation certificate of the person giving birth. People who are Category 1 insured under the National Pension must also notify separately to be exempted from National Pension premiums for the period before and after childbirth (National Pension Section of the National Health Insurance and Pension Division 03-5608-6130, or the Sumida Pension Office. 2025 and 2026 Sumida Lively Child-rearing Guidebook)."
+    channel: "Counter / mail / online (LoGo Form)"
+    deadline_note: "You can notify the ward from 6 months before the expected birth date. You can also notify after the birth."
+    apply_from_note: "From 6 months before the expected birth date"
+  sumida.s08c:
+    title: "Have the newborn hearing test"
+    detail: "A test of your baby's hearing (it takes a few minutes and is painless). If you use the voucher, part of the test cost is subsidized. In principle, the voucher can be used at commissioned medical institutions in Tokyo. If you paid out of pocket outside Tokyo or similar, you can apply afterward for a subsidy of up to 3,000 yen."
+    channel: "Medical institution"
+    deadline_note: "By about 1 month after birth if possible. If there are circumstances, it can be used until the baby reaches 50 days old"
+    apply_from_note: "From the day of birth (in principle, while you are in hospital for the birth)"
+  sumida.s07c:
+    title: "Mail the birth notification form and receive the Konnichiwa Akachan program (newborn visit)"
+    detail: "A public health nurse or midwife visits every baby until the baby is 120 days old. When your baby is born, fill in the \"birth notification form (baby visit request form)\" bound into the Parent and Child Health Handbook and mail it as soon as possible (if you have not decided on a name, you can leave it blank; it is separate from the birth registration). When it arrives, the Health Promotion Division calls you to arrange the date. If you want the visit where you are staying in your home town, write it in the \"place where you want the visit\" field. After the visit, the application guide for the support benefit (2nd payment) arrives by mail. Inquiries: Health Promotion Division, 03-3622-9152. The birth notification form is also accepted by phone. If you want a visit in your home town, contact the Health Promotion Division early (2025 and 2026 Sumida Lively Child-rearing Guidebook)."
+    channel: "Mail (birth notification form), then a home visit"
+    deadline_note: "Mail the birth notification form as early as possible. The visit is for babies until they are 120 days old."
+    apply_from_note: "From the day of birth (as soon as possible)"
+  sumida.s08:
+    title: "Apply for the support benefit for pregnant women (after birth, 2nd payment; 50,000 yen per child)"
+    detail: "This is for people who are registered as residents of Sumida City on the application day, gave birth on or after April, Reiwa 7 (2025), and had the baby visit (newborn visit) (people who moved in must not have received it from their previous municipality). Apply online using the QR code on the application guide that arrives by mail after the visit. Per child, choose 50,000 yen in cash (bank transfer) or an electronic coupon worth 50,000 yen. In the case of miscarriage, stillbirth and similar cases, or if there are special circumstances, contact the dedicated call center at 0120-600-127 (weekdays 9:00–17:00). For the Tokyo Metropolitan Government's \"018 Support\" and \"Akachan First\", apply separately to the Tokyo Metropolitan Government."
+    channel: "Online (from the QR code in the guide that arrives by mail)"
+    deadline_note: "Until the day 2 years have passed from 8 weeks before the expected birth date (week 32)"
+    apply_from_note: "From 8 weeks before the expected birth date (if you give birth earlier, from that day)"
+  sumida.s08b:
+    title: "Have the postpartum check-up (up to 2 times)"
+    detail: "Check-ups within 2 months after birth (mainly around 2 weeks and around 1 month after birth) are covered, up to 5,000 yen per check-up, up to 2 check-ups. From October 1, Reiwa 8 (2026), hand in the Tokyo-wide voucher at a contracted medical institution or midwife clinic in Tokyo (if you pay out of pocket at an institution where the voucher can be used, without using the voucher, you are not eligible for a refund). For check-ups from April to September, Reiwa 8 (2026), and those paid out of pocket outside Tokyo from October on, you can apply online for the ward's subsidy (refund afterward). The mother must be registered as a resident of Sumida City on the check-up day."
+    channel: "Medical institution / midwife clinic"
+    deadline_note: "Within 2 months after birth. Apply for a refund within 1 year from the birth date"
+    apply_from_note: "From the day of birth (the 1st is about 2 weeks after birth)"
+  sumida.s08d:
+    title: "Have the one-month check-up for the baby (1 time)"
+    detail: "Up to 6,000 yen, 1 check-up. From October 1, Reiwa 8 (2026), hand in the Tokyo-wide voucher at a contracted medical institution in Tokyo (one-month check-ups done at midwife clinics are not covered). For check-ups from April to September, Reiwa 8 (2026), and those paid out of pocket outside Tokyo from October on, you can apply online for the ward's subsidy (refund afterward). The child must be registered as a resident of Sumida City on the check-up day."
+    channel: "Medical institution"
+    deadline_note: "28 to 41 days after birth (the day of birth is counted as day 0). Apply for a refund within 1 year from the birth date"
+    apply_from_note: "From 28 days after birth"
+  sumida.s08e:
+    title: "(For people who paid out of pocket for check-ups outside Tokyo or at a non-contracted medical institution or midwife clinic) Apply for the subsidy for prenatal check-ups and newborn hearing test"
+    detail: "Part of the cost of prenatal check-ups and tests that you paid for yourself, at a medical institution outside Tokyo where the vouchers cannot be used, or at a medical institution or midwife clinic without a contract with Tokyo, is transferred to your account. The limits are: 11,670 yen for the 1st prenatal check-up and 5,460 yen each for check-ups 2 to 14 (both for check-ups on or after April 1, Reiwa 8 (2026)), 5,300 yen each for ultrasound exams, 3,400 yen for cervical cancer screening, and 3,000 yen for the newborn hearing test. If the cost is lower than the limit, that cost is the subsidy amount. The 1st check-up, ultrasound exams and cervical cancer screening done at a midwife clinic are not covered. Take or mail the application form, copies of the relevant pages of the Parent and Child Health Handbook, unused vouchers, a copy of something that shows your account, and copies of the receipts and itemized statements to the counter of the Health Promotion Division on the 2nd floor of the Sumida Health and Child-rearing General Center (5-7-4 Yokokawa, 03-3622-9139). It takes about 2 to 3 months until the money is transferred."
+    channel: "Counter / mail"
+    deadline_note: "Within 1 year from the birth date"
+    apply_from_note: "From the day of birth (in principle, while you are in hospital for the birth)"
+  sumida.s04m:
+    title: "(Twins or more) Apply for the cost subsidy for prenatal check-ups from the 15th on (up to 5 check-ups; refund after payment)"
+    detail: "For multiple pregnancies, part of the cost of up to 5 general check-ups from the 15th on is subsidized by refund after payment (Sumida Lively Child-rearing Guidebook p.34). Check the application method and deadline with the Health Promotion Division."
+    channel: "Health Promotion Division"
+    deadline_note: "The booklet does not state a deadline (check with the Health Promotion Division)"
+    apply_from_note: "After you receive the Maternal and Child Health Handbook (after you have had the check-up 15 or later)"
+subsidies:
+  sumida.shien_kyufu_1:
+    name: "Support benefit for pregnant women (before birth, 1st payment)"
+    amount_note: "Choose 50,000 yen in cash (bank transfer) or an electronic coupon worth 50,000 yen when you apply."
+    conditions: "You must be registered as a resident of Sumida City on the application day. You must have filed a pregnancy notification on or after April, Reiwa 7 (2025) (miscarriage, stillbirth and induced abortion may also be covered). You must have had the Yurikago Sumida interview (pregnant woman interview) (this may be skipped for people with special circumstances). People who moved in must not have received the same benefit from their previous municipality."
+    apply_via: "Apply online from the QR code in the application guide that arrives by mail after the interview. Dedicated call center: 0120-600-127 (weekdays 9:00–17:00)"
+    apply_from_note: "From the day the heartbeat is confirmed (after the ward interview)"
+  sumida.shien_kyufu_2:
+    name: "Support benefit for pregnant women (after birth, 2nd payment)"
+    amount_note: "Per child, choose 50,000 yen in cash (bank transfer) or an electronic coupon worth 50,000 yen when you apply."
+    conditions: "You must be registered as a resident of Sumida City on the application day. You must have given birth on or after April, Reiwa 7 (2025) (miscarriage, stillbirth and induced abortion are also covered). You must have had the baby visit (newborn visit) (not needed for people with special circumstances). People who moved in must not have received the same benefit from their previous municipality."
+    apply_via: "Apply online from the QR code in the application guide that arrives by mail after the baby visit. Dedicated call center: 0120-600-127 (weekdays 9:00–17:00)"
+    apply_from_note: "From 8 weeks before the expected birth date (if you give birth earlier, from that day)"
+  sumida.kouketsuatsu:
+    name: "Medical expense subsidy for pregnancy-induced hypertension and similar conditions"
+    amount_note: "Subsidizes the out-of-pocket amount of inpatient treatment using medical insurance. Meals during hospitalization (standard burden amount) are paid by you."
+    conditions: "People who live in Sumida City, meet the certification criteria, and need inpatient treatment for pregnancy-induced hypertension and related conditions, diabetes, anemia, obstetric hemorrhage, or heart disease. Households whose income tax for the previous year (the year before the previous year for applications from January to June) was 30,000 yen or less, or whose expected hospital stay is 26 days or more."
+    apply_via: "Sumida City Public Health Center, Health Promotion Division, Community Health Section (Sumida Health and Child-rearing General Center, 2nd floor, 5-7-4 Yokokawa, 03-3622-9130). If you are late with the procedure, you may not receive the subsidy (the ward page does not state a deadline in days)."
+    apply_from_note: "After receiving inpatient treatment (check the procedure on the ward page)"

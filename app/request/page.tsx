@@ -1,17 +1,22 @@
 import type { Metadata } from "next";
 import { RequestPageView } from "@/components/RequestPageView";
-import { FOREIGN_LANGS } from "@/lib/i18n";
+import { pageTitle } from "@/lib/i18n";
+import { pageLang, type PageProps } from "@/lib/page-lang";
+import { alternatesOf } from "@/lib/public-meta";
 import { REQUEST_TEXT } from "@/lib/request-i18n";
 
-// 「Tsugirakuチームに相談する」の受付（日本語）。ほかの言語は /<lang>/request（app/[lang]/request/page.tsx）。
+// 「Tsugirakuチームに相談する」の受付（/request と /<言語>/request。app/[lang]/request/page.tsx がこのページを使う）。文言は lib/request-i18n.ts。
 // 2026-12-07 に「案内だけ」（書類は作らない・いまは無料）で公開。始めたばかりなので、まだ検索には出さない
-export const metadata: Metadata = {
-  title: `${REQUEST_TEXT.ja.title}｜Tsugiraku`,
-  description: REQUEST_TEXT.ja.lead,
-  alternates: { canonical: "/request", languages: { ja: "/request", ...Object.fromEntries(FOREIGN_LANGS.map((l) => [l, `/${l}/request`])) } },
-  robots: { index: false, follow: true },
-};
+export async function generateMetadata(props: PageProps): Promise<Metadata> {
+  const lang = await pageLang(props);
+  return {
+    title: pageTitle(lang, REQUEST_TEXT[lang].title),
+    description: REQUEST_TEXT[lang].lead,
+    alternates: alternatesOf("/request", lang),
+    robots: { index: false, follow: true },
+  };
+}
 
-export default function RequestPage() {
-  return <RequestPageView lang="ja" />;
+export default async function RequestPage(props: PageProps) {
+  return <RequestPageView lang={await pageLang(props)} />;
 }

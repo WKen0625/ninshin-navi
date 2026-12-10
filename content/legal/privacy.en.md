@@ -1,0 +1,122 @@
+This is a reference translation. The Japanese version is the official text.
+
+# Privacy Policy (draft)
+
+This document is a draft that has not yet been checked by a lawyer. It is published so that people taking part in the trial can be told exactly how data is handled at present.
+
+Last updated: September 22, 2026
+
+## 1. Operator
+
+Tsugiraku Office (run by an individual; below, the "Operator") runs Tsugiraku Navi (below, the "Service").
+Contact: info@tsugiraku.jp
+
+## 2. Basic approach
+
+- We do not ask for or store your name, address, phone number, or check-up results. There is no function for sending photos.
+- You do not need to log in. In principle, what you enter is saved only inside your own device.
+- Data is saved on a server only in the cases described in "4." below.
+
+## 3. What is saved only inside your device
+
+It is saved in your browser's storage area (localStorage). It is not sent to the Operator's server.
+
+- Your city, ward, town or village; your due date; the date a heartbeat was confirmed; the date you gave birth
+- Your preferences (epidural birth, travel time to the hospital), your home postal code (optional), the facilities you chose, the number of babies you are expecting
+- The papers you have on hand, and your completion checks (done / does not apply)
+- The state of your consent to records, and the questions you answered (or decided not to answer)
+- Procedures you marked "I don't know", and your reasons
+- Procedures you marked "does not apply", and your reasons (if you chose to give them)
+- The basis for your due date (what the hospital said / the day your last period started / the day a test turned positive), and the date it was based on
+- The mark that a pregnancy ended (miscarriage, stillbirth), and its date
+- Changes in who is in charge of each procedure (you / your partner)
+- The checks on the birth preparation list (which items you checked)
+- Your answers used to judge subsidies (the type of health insurance you have, how you work, whether you are a single parent, whether you may be over an income limit; the amount of your income is not asked) and the "applied" mark
+- The archive of birth facility booking records (the facilities you tried to book, and the result of your calls; kept together for each pregnancy; whether you agreed to send it to the Operator is also recorded)
+
+Only the city, ward, town or village code (a 5-digit number) is sent to the server, so that information about the systems can be shown.
+Your postal code is used only to give a rough travel time to a hospital. It is not sent to the server. A table of postal code locations for that ward (public data from Japan Post and the Geospatial Information Authority of Japan) is fetched to your device, and the match is made inside your device.
+You can delete everything at any time from the "Records and consent" screen. It is also deleted when you clear your browser data.
+
+"Show on your partner's device too" (QR code or link) compresses the information above and puts it inside the link. It is not sent to the server. Anyone who knows the link can read the content, so check who you send it to.
+
+## 4. What is saved on the server
+
+### 4.1 Names of papers not on the list (optional)
+
+The name of a paper you wrote in "Other (paper not on the list)", and the city, ward, town or village code. These are used as a reference for adding to the list of documents.
+
+### 4.2 Records (only if you agreed and answered the optional single question)
+
+- Birth facility booking record: the facility, the expected birth month, your week of pregnancy when you called, the result, the booking deadline week told by the facility, the approximate amount of the booking deposit, whether you wanted an epidural birth
+- Cost record: the facility, the birth month, the cost system, the range of the amount paid at the counter, whether it was an epidural birth
+- Birth method (vaginal birth or cesarean section): only if you agreed separately
+- "I don't know" record (only if you agreed and sent it): the name of the procedure, the city, ward, town or village code, the reason (chosen from a list), your week of pregnancy at that time. It is used to fix the parts of the procedure guide that are hard to understand
+- Reason for "does not apply" (only if you agreed and sent it): the name of the procedure, the city, ward, town or village code, the reason (chosen from a list), your week of pregnancy at that time. It is used as a reference for people who are unsure whether they are really excluded (totals of numbers and reasons), and to fix the guide
+- A mark to prevent the same person from answering twice (a random ID for each device, hashed together with a secret value kept on the server; the ID itself is not saved)
+
+Only totals, such as numbers and medians, are shown to other users. Totals of amounts are not shown until 3 records from the same facility have accumulated.
+From the "Records and consent" screen, you can withdraw your consent and delete the records sent from that device.
+
+### 4.3 Email notifications (only if you ask for them)
+
+- Your email address
+- The input needed to calculate deadlines: your city, ward, town or village, due date, the date a heartbeat was confirmed, the date you gave birth, the papers you have on hand, your completion checks
+
+If you stop the notifications, both your email address and the content we hold are all deleted. A sign-up whose confirmation email link is not opened for 7 days is deleted automatically.
+
+### 4.4 Reports of mistakes (optional)
+
+The text you write in "Report a mistake in this information", the item concerned, and the city, ward, town or village code. Only the Operator reads them, and they are used to correct the information.
+
+### 4.5 Information for limiting the number of posts
+
+To prevent many posts in a short time, we save the IP address hashed together with a secret value kept on the server, along with the count for each hour. The IP address itself is not saved, and the data is deleted in 1 day.
+
+### 4.6 Requests and inquiries by email (only if you send them)
+
+If you send an email from "Ask the Tsugiraku team" or "Contact", the Operator receives your email address and what is written in the message in the Operator's own email. It is not saved on the site's server. It is used only to respond to your request or inquiry. Please do not write your full name, address, or My Number in the first email.
+
+## 5. Purposes of use
+
+- Providing the Service (what to do this week, hospitals and deadlines, a rough guide to money, email notifications)
+- Providing totals to users in the same area (4.2)
+- Correcting mistakes in system data, and improving the list of documents
+- Responding to requests and inquiries received by email (4.6)
+- Preventing improper use
+
+## 6. Provision to third parties, and outsourcing
+
+Except where required by law, we do not provide personal information to third parties. To run the Service, we use the services of the following companies.
+
+- Vercel Inc. (United States): delivery of the site. Access records (IP address and so on) remain with that company.
+- Supabase, Inc. (United States; the data is stored in the Tokyo region): storage of the data in 4.
+- Resend (United States): sending email notifications. Your email address and the message are passed to that company in order to send.
+- Anthropic, PBC (United States): summarizing changes on source pages. Only the text of public web pages is passed. No user information is passed.
+
+[To be confirmed] How to give information and obtain consent where this counts as provision to, or outsourcing with, a third party in a foreign country.
+
+## 7. Cookies and access analysis
+
+The Operator does not use cookies for advertising or for tracking behavior. No access analysis tool is installed.
+
+## 8. How long data is kept
+
+- 4.1, 4.4: Deleted 2 years after the response is finished (deleted automatically once a month).
+- 4.2: Kept for the totals. It can be deleted at any time by withdrawing your consent.
+- 4.3: Until you stop the notifications.
+- 4.5: 1 day.
+- 4.6: Deleted by the Operator within 2 years after the response is finished.
+
+## 9. Requests for disclosure, correction, deletion, and so on
+
+You can delete 4.2 and 4.3 yourself from the screen. For other requests, please contact the address in 1.
+Please note that the Service does not hold names and the like, so the Operator may not be able to identify which record belongs to whom.
+
+## 10. Minors
+
+[To be confirmed] How use by minors and the consent of a parent or guardian are handled.
+
+## 11. Changes to this document
+
+When the content changes, we will announce it on the Service's screen.

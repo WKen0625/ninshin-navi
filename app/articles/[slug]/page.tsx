@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
+import { Suspense } from "react";
+import Link from "@/components/LangLink";
 import { LangFonts } from "@/components/LangFonts";
 import { Disclosure } from "@/components/Disclosure";
 import { Icon } from "@/components/Icon";
@@ -8,11 +9,15 @@ import { ArticleBody } from "@/components/Markdown";
 import { RequestLink } from "@/components/RequestLink";
 import { JsonLd } from "@/components/public/JsonLd";
 import { ORGANIZATION } from "@/components/public/SiteJsonLd";
+import { TranslationNote } from "@/components/TranslationNote";
+import { UiLangProvider } from "@/components/UiLang";
 import { getArticle, isLang, STAGE_LABEL, type Lang } from "@/lib/articles";
 import { relatedSlugsIn } from "@/lib/markdown";
 import { ARTICLE, articleOf, columnsOf, homeOf, LIST, pageTitle, PROGRAM_TEXT } from "@/lib/i18n";
 import { loadProducts } from "@/lib/products";
 import { absUrl, OG_IMAGE } from "@/lib/site";
+import { fmtDate } from "@/lib/ui-i18n";
+import { getT, loadDict } from "@/lib/ui-dict";
 
 type Params = { params: Promise<{ slug: string }>; searchParams: Promise<{ lang?: string }> };
 
@@ -37,14 +42,21 @@ export default async function ArticlePage({ params, searchParams }: Params) {
   const a = getArticle(slug, lang);
   if (!a) notFound();
   const t = ARTICLE[lang];
-  const fmt = (d: string) => d.replaceAll("-", "/");
+  // 部品（囲み・吹き出し・商品の箱・比較表）の文言（locales/ui/<言語>.json）
+  const ui = getT(lang);
+  // 日付: 日本語はいままでどおり「2026/11/09」。ほかの言語は、その言語の書き方
+  const fmt = (d: string) => (lang === "ja" ? d.replaceAll("-", "/") : fmtDate(lang, d));
   // 本文が段落から始まる記事は、その段落が導入になる。要約（description）は検索結果用にだけ使い、画面には重ねて出さない（文字を減らす）
   const first = a.blocks.find((x) => x.type !== "h1");
   // かっこと区切りの記号は、その言語のもの（韓国語・英語・ロシア語は半角。日本語の「・」を外国語のページに出さない）
   const paren = (n: number) => (lang === "ja" || lang === "zh" ? `（${n}）` : ` (${n})`);
   const sep = lang === "ja" ? "・" : " · ";
   return (
-    // data-langs: この記事がある言語。右上の言語ボタン（components/SiteHeader.tsx）が読み、同じ記事のその言語の版へ送る
+    // コラムは app/[lang] の外（?lang= の URL）なので、ここで画面の部品（useT・LangLink）に言語と辞書を渡す
+    <UiLangProvider lang={lang} dict={loadDict(lang)}>
+    {/* 外国語の記事の上に「AIによる翻訳です」（日本語の版へのリンクつき） */}
+    {lang !== "ja" ? <Suspense fallback={null}><TranslationNote lang={lang} /></Suspense> : null}
+    {/* data-langs: この記事がある言語。右上の言語ボタン（components/SiteHeader.tsx）が読み、同じ記事のその言語の版へ送る */}
     <article className="space-y-6 text-base" lang={lang} data-langs={a.langs.join(",")}>
       <LangFonts lang={lang} />
       {/* 上の部分（東京アプリの型）: もどる・時期の印・題名・日付だけ */}
@@ -70,11 +82,13 @@ export default async function ArticlePage({ params, searchParams }: Params) {
       <ArticleBody
         blocks={a.blocks}
         sponsored={a.pr}
-        products={loadProducts()}
+        products={loadProducts(lang)}
         related={new Map(relatedSlugsIn(a.blocks).flatMap((s) => { const r = getArticle(s, lang) ?? getArticle(s, "ja"); return r ? [[s, { slug: s, title: r.title, description: r.description, href: articleOf(s, r.lang) }] as const] : []; }))}
         labels={{ hint: t.hint, openAll: t.openAll, closeAll: t.closeAll, products: t.products, related: t.related }}
         // 外国語の記事: 読んでも手続きは日本語。導入のすぐ下に、その言語で相談できる入口を置く（lib/request-service.ts）
         afterIntro={lang !== "ja" ? <RequestLink variant="button" lang={lang} /> : null}
+        lang={lang}
+        t={ui}
       />
 
       {a.pr ? (
@@ -134,5 +148,6 @@ export default async function ArticlePage({ params, searchParams }: Params) {
         }}
       />
     </article>
+    </UiLangProvider>
   );
 }

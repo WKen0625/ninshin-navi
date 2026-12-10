@@ -1,0 +1,25 @@
+# English translation of data/i18n/ja/facilities/13114.yaml (AI translation)
+facilities:
+  bn-10779:
+    name: "Tokyo Metropolitan Police Hospital (Jikeikai General Incorporated Foundation)"
+    address: "4-22-1 Nakano, Nakano-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "For your first examination after becoming pregnant, visit the gynecology outpatient clinic on a weekday morning (arrive between 8:30 and 11:30). With a referral letter you can book even a first visit; for the first visit booking, contact the Medical Cooperation Office (03-5343-5760). If you want to give birth in your home town, visit once as early in pregnancy as possible (by 29 weeks even if you live far away) and have check-ups at this hospital from 34 weeks."
+    costs.0.period: "April 2025 – September 2025"
+  bn-11193:
+    name: "Shin-Nakano Women's Clinic (Senbokai Medical Corporation)"
+    address: "4-48-23 Honcho, Nakano-ku, Tokyo"
+    facility_type: "Clinic with beds"
+    booking_policy: "Book and inquire by phone (03-3384-3281). Leave a deposit of 100,000 yen before admission (it is deducted from the hospital bill). If you want to give birth in your home town, contact them once by around 20 weeks of pregnancy; the first visit after returning home should be by around 34 weeks."
+    costs.0.period: "April 2025 – September 2025"
+  bn-11790:
+    name: "Shirasagi Fureai Midwife Clinic"
+    address: "3-3-6 Saginomiya, Nakano-ku, Tokyo, Spoor 101"
+    facility_type: "Midwife clinic with beds"
+    booking_policy: "If you want to give birth here, first call the midwife clinic (03-3339-5356, weekdays 9:30 to 15:00). After you have early tests at an obstetrics and gynecology clinic and your due date is set, attend the Michi class (an information session on birth). The first visit to the midwife clinic is from week 13 onward. It is limited to people with no concerns about the health of the mother and baby."
+    costs.0.period: "April 2025 – September 2025"
+  bn-11796:
+    name: "Matsugaoka Midwife Clinic"
+    address: "1-10-13 Matsugaoka, Nakano-ku, Tokyo"
+    facility_type: "Midwife clinic with beds"
+    booking_policy: "If you want to give birth here, first attend a midwife clinic tour (web booking; if the schedule does not suit you, call 03-5343-6071, 9:00 to 17:00). There are conditions under which birth is not possible at this clinic, and cases where you must inquire by phone first, so check the facility's page."

@@ -1,0 +1,49 @@
+# English translation of data/i18n/ja/facilities/13123.yaml (AI translation)
+facilities:
+  bn-12016:
+    name: "Shimizu MC (Seigakai Medical Corporation)"
+    address: "6-2-30 Hirai, Edogawa-ku, Tokyo"
+    facility_type: "Clinic with beds"
+    booking_policy: "The birth booking is confirmed when the birth booking deposit of 50,000 yen is paid by 12 weeks of pregnancy. If you are returning home to give birth and find it hard to come in, call as soon as your due date is decided and transfer the booking deposit. If you transfer to another hospital for personal reasons (including moving), the booking deposit is not refunded. Separately, pay the birth guarantee deposit (100,000 yen if you use the direct payment system, 450,000 yen if you do not) by 34 weeks of pregnancy."
+    costs.0.period: "April 2025 – September 2025"
+  bn-11608:
+    name: "Famille Maternity Hospital Edogawa (Giekai Medical Corporation)"
+    address: "8-15-3 Ichinoe, Edogawa-ku, Tokyo"
+    facility_type: "Clinic with beds"
+    booking_policy: "If your pregnancy test is positive, apply through the \"dedicated web booking for people who think they may be pregnant\" and visit the outpatient clinic. If you are giving birth in your home town, apply through the same web booking, and return home by 34 weeks."
+    costs.0.period: "April 2025 – September 2025"
+  bn-11212:
+    name: "Saegusa Obstetrics and Gynecology Clinic (Seiikukai Medical Corporation)"
+    address: "3-18-1 Nishikasai, Edogawa-ku, Tokyo"
+    facility_type: "Clinic with beds"
+    booking_policy: "Bookings are accepted at any time, but everyone is by appointment. If bookings are over capacity you may be turned away, so early booking is recommended."
+  bn-10003:
+    name: "Matsushima Hospital (Himawarikai Medical Corporation)"
+    address: "1-41-29 Matsushima, Edogawa-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "If you are thinking of giving birth here, book by 20 weeks of pregnancy. If you are giving birth in your home town, visit once by 20 weeks to book, and pay the birth booking deposit on the same day (bring a referral letter)."
+    costs.0.period: "April 2025 – September 2025"
+  bn-10282:
+    name: "Iwakura Hospital (Rikokai Medical Corporation)"
+    address: "7-28-4 Minamikoiwa, Edogawa-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "Examinations are by appointment (web or phone). If you give birth here in your home town, phone in the necessary details such as your due date, and visit once by 28 weeks (bring a referral letter from the maternity hospital you have been attending)."
+    costs.0.period: "April 2025 – September 2025"
+  bn-11408:
+    name: "Kasai Obstetrics and Gynecology (Kunseikai Medical Corporation)"
+    address: "6-8-6 Higashikasai, Edogawa-ku, Tokyo"
+    facility_type: "Clinic with beds"
+    booking_policy: "At prenatal check-ups from 16 weeks of pregnancy, you are asked whether you want to give birth here, and if you do, fill in a birth booking card and hand it in at the payment counter. No appointment is needed for the first visit. If you return home from another hospital to give birth here, visit by 30 weeks with a referral letter and your Maternal and Child Health Handbook (if you cannot attend from 30 weeks, visit to book the birth by 30 weeks, and have check-ups here from 34 weeks). The hospitalization deposit is 100,000 yen if you use the direct payment system and 400,000 yen if you do not."
+    costs.0.period: "April 2025 – September 2025"
+  bn-10978:
+    name: "Sugiura Women's Clinic"
+    address: "1-6-11 Minamishinozakicho, Edogawa-ku, Tokyo"
+    facility_type: "Clinic with beds"
+    booking_policy: "The birth booking is made at your first visit. Book an outpatient visit by phone or on the internet and come in. The range of due dates currently accepted is shown under \"Birth booking status\" on the official website. If you give birth in your home town, in principle you visit once when you book and have a prenatal check-up."
+    costs.0.period: "April 2025 – September 2025"
+  bn-10376:
+    name: "Tokyo Rinkai Hospital (Promotion and Mutual Aid Corporation for Private Schools of Japan)"
+    address: "1-4-2 Rinkaicho, Edogawa-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "By 24 weeks of pregnancy, complete the procedure at the admission and discharge counter (booking deposit and filling in the agreement document), and then book the birth at the obstetrics outpatient clinic. The booking deposit is 100,000 yen if you use the direct payment system for the Childbirth and Childcare Lump-sum Allowance, and 600,000 yen if you do not (cash only). If you are giving birth in your home town, visit once by 24 weeks of pregnancy to complete the birth booking procedure, and return to this hospital by 35 weeks."
+    costs.0.period: "April 2025 – September 2025"

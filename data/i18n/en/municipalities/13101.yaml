@@ -1,0 +1,161 @@
+# English translation of data/i18n/ja/municipalities/13101.yaml (AI translation)
+region:
+  "13101":
+    name: "Chiyoda City"
+documents:
+  chiyoda.hoken_bag:
+    name: "Mother and Child Health Bag (Chiyoda City; a bag given together with the Maternal and Child Health Handbook)"
+    description: "When you file your pregnancy notification, you receive this bag together with the Maternal and Child Health Handbook (also called the \"Parent and Child Health Handbook\" in Chiyoda City). It contains the prenatal check-up vouchers and other items."
+  chiyoda.kenshin_ticket:
+    name: "Prenatal check-up vouchers (Chiyoda City)"
+    description: "Vouchers for 14 prenatal check-ups (1 light blue voucher for the first visit, 13 yellow vouchers for visits 2 to 14), 4 ultrasound exams (4 white vouchers), and 1 cervical cancer screening (1 pink voucher). They can be used at designated medical institutions in Tokyo and some midwife clinics."
+  chiyoda.shinseiji_choukaku_ticket:
+    name: "Newborn hearing test voucher (Chiyoda City)"
+    description: "Given out when you file your pregnancy notification. It is used for a hearing test for your baby at a designated medical institution in Tokyo, up to the day the baby reaches 50 days old."
+  chiyoda.sanpu_kenshin_ticket:
+    name: "Postpartum check-up voucher (Chiyoda City)"
+    description: "If you filed your pregnancy notification on or after April 1, Reiwa 8 (2026), you receive this together with the prenatal check-up vouchers and others. It can be used for check-ups on or after October 1, Reiwa 8 (2026). If you do not have it, ask the ward."
+  chiyoda.ikkagetsuji_kenshin_ticket:
+    name: "One-month check-up voucher for the baby (Chiyoda City)"
+    description: "If you filed your pregnancy notification on or after April 1, Reiwa 8 (2026), you receive this together with the prenatal check-up and postpartum check-up vouchers. It can be used for check-ups on or after October 1, Reiwa 8 (2026)."
+  chiyoda.shien_kyufu_annai_1:
+    name: "Guide to applying for the Pregnancy Support Benefit (1st payment) (Chiyoda City)"
+    description: "At the Mama-Papa interview (interview for all pregnant women), you are told how to apply."
+  chiyoda.akachan_homon_annai:
+    name: "Guide to applying for the Pregnancy Support Benefit (2nd payment) (Chiyoda City; given at the infant home visit)"
+    description: "At the infant home visit (baby visit), you are told how to apply for the 2nd payment."
+contacts:
+  chiyoda.c_hoken_service:
+    name: "Chiyoda Public Health Center, Health Services Division, Health Services Section"
+    topics: "Pregnancy notification, Maternal and Child Health Handbook (Parent and Child Health Handbook), Mother and Child Health Bag, prenatal check-up vouchers, subsidy for prenatal check-ups paid out of pocket (for example when giving birth in your home town), subsidy for the cost of newborn hearing tests, postpartum check-ups and one-month check-ups, fertility treatment subsidy"
+    hours: "Weekdays 8:30–17:00 (except public holidays and the year-end and New Year holidays)"
+    address: "Chiyoda Public Health Center, 6th floor, 1-2-14 Kudankita, Chiyoda City, Tokyo"
+    note: "You can file the pregnancy notification at the Chiyoda Public Health Center, at the General Services Division on the 2nd floor of the ward office, or at any branch office. For dental check-ups (for pregnant and postpartum women), call the Dental Health staff of the Health Services Section at 03-5211-8178."
+  chiyoda.c_hoken_sodan:
+    name: "Chiyoda Public Health Center, Health Services Division, Health Consultation Section"
+    topics: "Mama-Papa interview (interview for all pregnant women), support benefit for pregnant women, late-pregnancy visit, postpartum care, birth notification card, baby visit (infant home visit), infant check-ups (newborn hearing test, one-month check-up, and others), consultation about pregnancy and child-rearing"
+    hours: "Weekdays 8:30–17:00 (except public holidays and the year-end and New Year holidays). Mama-Papa interviews: weekdays 9:00–16:30 (Saturdays at the public health center only, by advance reservation)"
+    address: "Chiyoda Public Health Center, 6th floor, 1-2-14 Kudankita, Chiyoda City, Tokyo"
+    note: "The support benefit for pregnant women, postpartum care and late-pregnancy visit support are also handled by the Maternal and Child Health Section, 03-6380-8552. Mama-Papa interviews can also be done at the Child and Family Support Center on the 2nd floor of the ward office (online interview with the public health center)."
+  chiyoda.c_teate:
+    name: "Chiyoda City Office, Child-rearing Promotion Division, Allowance and Medical Care Section"
+    topics: "Child Allowance, child medical expense subsidy (medical certificate), childbirth cost subsidy, support allowance for junior high and high school age children, allowances and medical expense subsidy for single-parent families"
+    hours: "Weekdays 8:30–17:00 (also open on the 3rd Saturday; some services differ)"
+    address: "Chiyoda City Office, 2nd floor, 1-2-1 Kudanminami, Chiyoda City, Tokyo"
+    note: "Apply for the Child Allowance and the child medical expense subsidy at the counter of the Child-rearing Promotion Division or at a branch office. The childbirth cost subsidy can also be applied for on the Chiyoda City portal site, by mail, at branch offices, or at the counter of the Health Services Section."
+  chiyoda.c_koseki:
+    name: "Chiyoda City Office, General Services Division (Family Register Section)"
+    topics: "Birth registration, family register notifications, birth registration stamp in the Maternal and Child Health Handbook"
+    hours: "Weekdays 8:30–17:00. Also open on the 3rd Saturday of each month, 8:30–17:00 (if the 3rd Saturday is a public holiday, the 4th Saturday; some services differ)"
+    address: "Chiyoda City Office, 2nd floor, 1-2-1 Kudanminami, Chiyoda City, Tokyo"
+    note: "At night and on holidays, the night and holiday counter on the 1st floor of the ward office only keeps your form; the content is checked on the next business day. If you also want to do the stamp in the Maternal and Child Health Handbook, allowances and other procedures at the same time, come on a weekday between 8:30 and 17:00 (if you file at any other time, you have to visit again for the other procedures related to the birth)."
+  chiyoda.c_kokuho:
+    name: "Chiyoda City Office, Insurance and Pension Division, National Health Insurance Section"
+    topics: "Enrolling in National Health Insurance, premium exemption for the period before and after childbirth, Childbirth and Childcare Lump-sum Allowance (for people on Chiyoda City National Health Insurance)"
+    hours: "Weekdays 8:30–17:00"
+    address: "Chiyoda City Office, 2nd floor, 1-2-1 Kudanminami, Chiyoda City, Tokyo"
+    note: "The guidebook has no information on National Health Insurance, so this was copied from the ward's official page. Bring the application for the Childbirth and Childcare Lump-sum Allowance directly to the National Health Insurance Section counter on the 2nd floor of the ward office."
+  chiyoda.c_kodomo_sodan:
+    name: "Child and Family Support Center, Child Consultation Counter (2nd floor of the ward office)"
+    topics: "Worries and problems about pregnancy, childbirth and child-rearing, or when you do not know where to ask. Information on child-rearing support services from child-rearing coordinators"
+    hours: "Weekdays 9:00–17:00 (except public holidays and the year-end and New Year holidays. Make an appointment by phone before visiting)"
+    address: "Chiyoda City Office, 2nd floor, 1-2-1 Kudanminami, Chiyoda City, Tokyo"
+    note: "For general consultation about children and families, call the Child and Family Consultation Section at 03-5298-5521. The 24-hour consultation phone line \"Chiyoda-kko Hotline\" is 03-3256-8150 (24 hours, 365 days; at night and on holidays a contracted operator answers, and ongoing consultation is not available)."
+steps:
+  chiyoda.s03:
+    title: "File your pregnancy notification and receive the Maternal and Child Health Handbook and the \"Mother and Child Health Bag\""
+    detail: "Counters: the Health Services Division (6th floor of the Chiyoda Public Health Center), the General Services Division (2nd floor of the ward office), and the branch offices. What to bring: identification (1 item if it has a photo, 2 items if it has no photo), a document that confirms your My Number, something that shows the name and address of the medical institution that diagnosed you, such as a patient card, and the \"Questionnaire for pregnant women\" filled in by the pregnant woman herself. No certificate from the medical institution is needed. You can also apply online through \"Pittari Service\" on Mynaportal, but in that case too you must go to the counter to receive the items within 10 days after the day following your application (they are not sent by mail). If you file at the public health center, you can have the \"Mama-Papa interview\" on the spot. Inquiries: 03-6256-8477. The Mother and Child Health Bag contains the birth notification card (postcard), the vouchers for prenatal check-ups, pregnancy ultrasound exams, cervical cancer screening, newborn hearing test, postpartum check-up and one-month check-up, the RSV vaccination questionnaire, and other items (2026 Child-rearing Support Guidebook)."
+    channel: "Chiyoda Public Health Center, 6th floor, Health Services Division / General Services Division on the 2nd floor of the ward office / branch offices (visit after applying online)"
+    deadline_note: "As soon as you know you are pregnant. Prenatal check-ups you had before filing the notification are not subsidized."
+    apply_from_note: "From the day the heartbeat is confirmed (as soon as pregnancy is confirmed at a medical institution)"
+  chiyoda.s03b:
+    title: "Have the Mama-Papa interview (interview for all pregnant women)"
+    detail: "This is for pregnant women who are registered as residents of the ward and have filed a pregnancy notification. Places: the Health Services Division on the 6th floor of the Chiyoda Public Health Center, or the Child Consultation Counter of the Child and Family Support Center on the 2nd floor of the ward office (at the ward office, the interview is held online with the public health center). If you filed the pregnancy notification at the ward office or the public health center, you can have the interview on the spot. If you filed at a branch office, go to an interview place later. Reception hours are weekdays 9:00–12:00 and 13:00–16:15. The public health center works by reservation and is also open on Saturdays; reserve on the Chiyoda City portal site or by phone at 03-5211-8175. Bring your Maternal and Child Health Handbook. When you have the first interview, you receive a \"child gift voucher worth 10,000 yen\". At this time you are also told how to apply for the Pregnancy Support Benefit (1st payment). No reservation is needed on weekdays, but make one if you want to talk without hurry (2026 Child-rearing Support Guidebook)."
+    channel: "Chiyoda Public Health Center, 6th floor, Health Services Division / Child and Family Support Center on the 2nd floor of the ward office"
+    deadline_note: "The ward page does not say by when the interview must be done."
+    apply_from_note: "After you receive the Maternal and Child Health Handbook (during pregnancy)"
+  chiyoda.s05:
+    title: "Apply for the Pregnancy Support Benefit (1st payment; 50,000 yen in cash)"
+    detail: "This is for people who are registered as residents of Chiyoda City on the application day, had a doctor confirm the baby's heartbeat, and received \"pregnancy benefit certification\" in Chiyoda City (the ward's recognition that you are eligible for the benefit). People who received the 1st payment from another municipality are not eligible. How to apply is explained at the Mama-Papa interview. The money is paid into an account in the pregnant woman's own name, and it takes about 2 months from application to payment. In the case of miscarriage, stillbirth or induced abortion, you are also eligible if the heartbeat was confirmed, and you apply through the ward's online form. Inquiries: 03-6380-8552 (Health Services Division, Maternal and Child Health Section)."
+    channel: "Apply as guided at the Mama-Papa interview"
+    deadline_note: "The ward page does not state an application deadline (in the case of miscarriage, stillbirth or induced abortion, up to 2 years from the day a doctor confirmed it)."
+    apply_from_note: "From the day the heartbeat is confirmed (after the ward interview)"
+  chiyoda.s05c:
+    title: "Have a dental check-up at the public health center (free)"
+    detail: "This is for people living in Chiyoda City who are pregnant or whose baby is under 1 year old. Place: the \"Teeth and Mouth Consultation Room\" on the 4th floor of the Chiyoda Public Health Center (1-2-14 Kudankita). It is free of charge. Sessions are held on set days (such as weekday afternoons and Saturday mornings); reserve on the Chiyoda City portal site or by phone at 03-5211-8178. Bring your Maternal and Child Health Handbook."
+    channel: "Chiyoda Public Health Center, 4th floor, Teeth and Mouth Consultation Room (by reservation)"
+    deadline_note: "From pregnancy until the baby is under 1 year old. The ward page does not say how many times you can have it."
+    apply_from_note: "After you receive the Maternal and Child Health Handbook (during pregnancy)"
+  chiyoda.s06d:
+    title: "(For people on Chiyoda City National Health Insurance) Notify the ward to be exempted from National Health Insurance premiums for the period before and after childbirth"
+    detail: "Premiums are exempted for 4 months, from the month before the expected birth month (or birth month) to the month after the next (for multiple births, 6 months starting 3 months before). This applies to births at 85 days (4 months) of pregnancy or later, including stillbirth, miscarriage, premature birth and induced abortion. Counter: the National Health Insurance counter on the 2nd floor of the ward office main building. Bring photo identification and your Maternal and Child Health Handbook. You can also apply by mail (the \"Notification of premium reduction for the period before and after childbirth\", a copy of your identification, and copies of the handbook's cover and the page showing the birth date or expected date). Inquiries: 03-5211-4204 (Insurance and Pension Division, National Health Insurance Section)."
+    channel: "Counter (2nd floor, ward office main building) / mail"
+    deadline_note: "You can notify the ward from 6 months before the expected birth date. You can also do it after the birth, but the period in which premiums can be changed is limited, so do it early."
+    apply_from_note: "From 6 months before the expected birth date"
+  chiyoda.s08c:
+    title: "Have the newborn hearing test"
+    detail: "A test of your baby's hearing. If you hand in the \"Newborn hearing test voucher\" at a designated medical institution in Tokyo, part of the cost is subsidized (the ward page does not state the subsidy limit). It is for babies who are registered residents on the test day, up to the day they reach 50 days old. The covered test methods are automated ABR and OAE. If you have the test outside Tokyo, for example when giving birth in your home town, pay the full amount first and apply afterward for a refund (there is a limit)."
+    channel: "Medical institution"
+    deadline_note: "Until the day the baby reaches 50 days old"
+    apply_from_note: "From the day of birth (in principle, while you are in hospital for the birth)"
+  chiyoda.s07b:
+    title: "Apply for Chiyoda City's childbirth cost subsidy (up to 310,000 yen)"
+    detail: "The subsidy covers your out-of-pocket amount, which is the actual childbirth cost minus the Childbirth and Childcare Lump-sum Allowance (up to 310,000 yen per childbirth, also up to 310,000 yen for twins or more). If you received a supplementary benefit from your health insurance, the High-cost Medical Expense Benefit, the Tokyo Metropolitan Government's epidural (pain-relief) birth cost subsidy, or similar, those amounts are also subtracted from the actual cost. Transportation and similar costs are not covered. Counters: the Child-rearing Promotion Division on the 2nd floor of the ward office, the Health Services Division on the 6th floor of the Chiyoda Public Health Center, and the branch offices. You can also apply by mail (addressed to the Child-rearing Promotion Division) and on the Chiyoda City portal site. What you need: the application form, receipts and itemized statements, a document showing the health insurance of the person who gave birth, and a document showing that you received the Childbirth and Childcare Lump-sum Allowance (such as the statement for the direct payment system). If you are moving out of the ward, be sure to apply before you move. Inquiries: 03-5211-4230 (Child-rearing Promotion Division, Allowance and Medical Care Section). The guidebook lists these required documents: the receipt from the obstetric facility, the applicant's financial institution information, a document showing that the Childbirth and Childcare Lump-sum Allowance was received, and a document showing the health insurance information of the person who gave birth (2026 Child-rearing Support Guidebook)."
+    channel: "Counter / mail / online (Chiyoda City portal site)"
+    deadline_note: "2 years from the day of birth. If you have lived in the ward for less than 1 year, you can apply after the 1 year has passed."
+    apply_from_note: "From the day of birth"
+  chiyoda.s07c:
+    title: "(For people who paid out of pocket for prenatal check-ups outside Tokyo or at a midwife clinic, for example when giving birth in your home town) Apply for the cost subsidy"
+    detail: "This is for people who were registered as residents of Chiyoda City on the check-up day and, after filing the pregnancy notification, paid out of pocket for prenatal check-ups at a medical institution outside Tokyo or at a midwife clinic where the vouchers cannot be used (within Japan only). The Reiwa 8 (2026) fiscal year limits are: 11,670 yen for the 1st prenatal check-up, 5,460 yen each for check-ups 2 to 14, 5,300 yen each for ultrasound exams, and 3,400 yen for cervical cancer screening (at midwife clinics, the 1st check-up, ultrasound exams and cervical cancer screening are not covered). Apply online using the form on the Chiyoda City portal site. What you need: unused vouchers, receipts and itemized medical statements, and the cover of the Maternal and Child Health Handbook and the \"Course of pregnancy\" page. If you have several visits, apply for them all together. Payment takes 2 to 3 months. If you want to apply at the counter or by mail, call 03-6256-8477."
+    channel: "Online (Chiyoda City portal site)"
+    deadline_note: "Within 1 year from the day of birth (if the pregnancy did not end in birth, within 1 year from the day of the last prenatal check-up)"
+    apply_from_note: "From the day of birth"
+  chiyoda.s07d:
+    title: "Send the \"birth notification card (postcard)\" and receive the infant home visit (baby visit)"
+    detail: "A public health nurse or other staff member visits your home, checks your baby's growth and health, and gives advice on child-rearing. It is for all babies up to 4 months old (if you are giving birth in your home town, consult the ward). Apply by sending the \"birth notification card (postcard)\" bound into your Maternal and Child Health Handbook to the Chiyoda Public Health Center. How to apply for the Pregnancy Support Benefit (2nd payment) is explained at this visit. Inquiries: 03-5211-8175 (Health Services Division, Health Consultation Section). The birth notification card (postcard) can also be submitted from the Chiyoda City portal site. At the visit, a public health nurse or other staff member weighs the baby, checks growth, and gives information about child-rearing (2026 Child-rearing Support Guidebook)."
+    channel: "Mail (birth notification postcard)"
+    deadline_note: "For babies up to 4 months old"
+    apply_from_note: "From the day of birth (as soon as possible)"
+  chiyoda.s08:
+    title: "Apply for the Pregnancy Support Benefit (2nd payment; 50,000 yen in cash per child)"
+    detail: "This is for people who are registered as residents of Chiyoda City on the application day, whose birth date is April 1, Reiwa 7 (2025) or later, who received pregnancy benefit certification in Chiyoda City, and who notified the ward of the number of children they are pregnant with. People who received the 2nd payment from another municipality are not eligible. How to apply is explained at the infant home visit. The money is paid into an account in your own name, and it takes about 2 months from application to payment. Inquiries: 03-6380-8552 (Health Services Division, Maternal and Child Health Section)."
+    channel: "Apply as guided at the infant home visit"
+    deadline_note: "The ward page does not state an application deadline (check at the visit)."
+    apply_from_note: "After the birth, after the ward's visit"
+  chiyoda.s08b:
+    title: "Have the postpartum check-up (up to 2 times)"
+    detail: "A check-up of the mother's physical and mental health after childbirth. It is for people registered as residents of Chiyoda City within 2 months after giving birth (including those who had a miscarriage or stillbirth). From October 1, Reiwa 8 (2026), if you hand in the voucher at a designated medical institution in Tokyo or at some midwife clinics, the cost is subsidized up to 2 times (the ward page does not state the subsidy limit). As a guide, the 1st is about 2 weeks after birth and the 2nd is about 1 month after birth. Check-ups up to September 30, Reiwa 8 (2026) are paid in full by you. If you pay out of pocket outside Tokyo (on or after October 1, Reiwa 8 (2026)), you are subsidized afterward up to the limit."
+    channel: "Medical institution"
+    deadline_note: "In principle, within 2 months after birth"
+    apply_from_note: "From the day of birth (the 1st is about 2 weeks after birth)"
+  chiyoda.s08d:
+    title: "Have the one-month check-up for the baby"
+    detail: "This is for babies registered as residents of Chiyoda City who are 28 to 41 days old (the day of birth is counted as day 0). From October 1, Reiwa 8 (2026), if you hand in the voucher at a designated medical institution in Tokyo, the cost of 1 check-up is subsidized (the ward page does not state the subsidy limit). Check-ups up to September 30, Reiwa 8 (2026) are paid in full by you. If you pay out of pocket outside Tokyo (on or after October 1, Reiwa 8 (2026)), you are subsidized afterward up to the limit."
+    channel: "Medical institution"
+    deadline_note: "Between 28 and 41 days after birth (the day of birth is counted as day 0)"
+    apply_from_note: "From 28 days after birth"
+subsidies:
+  chiyoda.shien_kyufu_1:
+    name: "Pregnancy Support Benefit (1st payment)"
+    amount_note: "50,000 yen in cash. Paid into an account in the pregnant woman's own name. About 2 months from application to payment."
+    conditions: "You must be registered as a resident of Chiyoda City on the application day. A doctor at an obstetric medical institution or similar must have confirmed the baby's heartbeat, and you must have received pregnancy benefit certification in Chiyoda City. You must not have received a gift card worth 50,000 yen under the national government's childbirth and child-rearing program, or the 1st payment of the benefit (including from other municipalities). Miscarriage, stillbirth or induced abortion on or after April 1, Reiwa 7 (2025) is also covered if the heartbeat was confirmed."
+    apply_via: "How to apply is explained at the Mama-Papa interview. Inquiries: 03-6380-8552 (Chiyoda Public Health Center, Health Services Division, Maternal and Child Health Section)"
+    apply_from_note: "1st payment: after the interview following heartbeat confirmation. 2nd payment: after the visit or guidance following the birth."
+  chiyoda.shien_kyufu_2:
+    name: "Pregnancy Support Benefit (2nd payment)"
+    amount_note: "50,000 yen in cash x the number of children you are pregnant with. Paid into an account in your own name."
+    conditions: "You must be registered as a resident of Chiyoda City on the application day. The birth date must be April 1, Reiwa 7 (2025) or later. You must have received pregnancy benefit certification in Chiyoda City and notified the ward of the number of children you are pregnant with. You must not have received the 2nd payment of the benefit (including from other municipalities)."
+    apply_via: "How to apply is explained at the infant home visit. Inquiries: 03-6380-8552 (Chiyoda Public Health Center, Health Services Division, Maternal and Child Health Section)"
+    apply_from_note: "1st payment: after the interview following heartbeat confirmation. 2nd payment: after the visit or guidance following the birth."
+  chiyoda.shussanhi:
+    name: "Chiyoda City childbirth cost subsidy (ward's own program)"
+    amount_note: "The actual childbirth cost (hospital stay, delivery fee, newborn care fee and so on) minus the Childbirth and Childcare Lump-sum Allowance, up to 310,000 yen per childbirth (also up to 310,000 yen for twins or more). If you received a supplementary benefit from your health insurance, a refund under the High-cost Medical Expense Benefit, the Tokyo Metropolitan Government's epidural (pain-relief) birth cost subsidy, or similar, those amounts are also subtracted from the actual cost. Here the cost shown on Shussan Navi is used as a guide for the actual cost in the calculation. The subsidized amount cannot be claimed under the medical expense deduction."
+    conditions: "People who gave birth on or after April 1, Reiwa 7 (2025). You must have lived in the ward since before the birth date and must have continuously lived in the ward for 1 year or more on the application day. You must be enrolled in a health insurance in Japan and have received the Childbirth and Childcare Lump-sum Allowance for that birth. The baby must be registered as a resident at the same address from the birth date. Stillbirth or miscarriage at 85 days of pregnancy or later (including induced abortion) is also covered. People receiving public assistance are not eligible. You cannot apply after moving out of the ward."
+    apply_via: "Child-rearing Promotion Division, 2nd floor of the ward office / Health Services Division, 6th floor of the Chiyoda Public Health Center / branch offices (counter), mail (addressed to the Child-rearing Promotion Division), or the Chiyoda City portal site. Inquiries: 03-5211-4230"
+    apply_from_note: "From the day of birth"
+  chiyoda.kouketsuatsu:
+    name: "Medical expense subsidy for pregnancy-induced hypertension and similar conditions"
+    amount_note: "Subsidizes the out-of-pocket amount of inpatient medical costs for treating the covered illnesses, after health insurance is applied. Meals during hospitalization, medical costs outside the certified period, and costs not covered by insurance (such as the extra charge for a private room) are not covered."
+    conditions: "You must live in Chiyoda City and be hospitalized for pregnancy-induced hypertension and related conditions, diabetes and gestational diabetes, anemia, obstetric hemorrhage, or heart disease (certification criteria apply). You must be in a household whose total income tax for the previous year was 30,000 yen or less, or the expected hospital stay must be 26 days or more. People receiving public assistance are not eligible."
+    apply_via: "Chiyoda Public Health Center. Apply before or during hospitalization. After discharge, apply within 3 months from the discharge date with a statement of the reason for the delay and other documents. Inquiries: 03-6256-8477"
+    apply_from_note: "After receiving inpatient treatment (check the procedure on the ward page)"

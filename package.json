@@ -19,6 +19,8 @@
     "preflight": "pnpm seed:check && pnpm typecheck && pnpm test && pnpm db:check-rls && pnpm watch:report",
     "layout:check": "node scripts/layout-check.cjs",
     "lang:check": "node scripts/lang-check.cjs",
+    "i18n:data": "tsx scripts/i18n-data.ts",
+    "i18n:ui": "tsx scripts/i18n-ui.ts",
     "build:postal": "tsx scripts/build-postal.ts",
     "stuck:report": "tsx scripts/stuck.ts",
     "articles:export": "tsx scripts/articles-bundle.ts export",

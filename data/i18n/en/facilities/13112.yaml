@@ -1,0 +1,71 @@
+# English translation of data/i18n/ja/facilities/13112.yaml (AI translation)
+facilities:
+  ncchd:
+    name: "National Center for Child Health and Development"
+    address: "2-10-1 Okura, Setagaya-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "People who want to give birth here visit once by around 16 weeks of pregnancy to have a fetal examination card made and make the birth booking. If there are no problems with your progress, call the booking center and have prenatal check-ups at this center by 34 weeks 6 days. For people with a history of cesarean section or uterine surgery, the second visit must be by 32 weeks 6 days, and for placenta previa or low-lying placenta, by 30 weeks 6 days. If you are being seen at another medical institution, first consult your current medical institution."
+    costs.0.period: "April 2025 – September 2025"
+  aoki-sanfujinka:
+    name: "Aoki Clinic of Obstetrics and Gynecology"
+    address: "5-30-15 Akatsutsumi, Setagaya-ku, Tokyo"
+    facility_type: "Clinic with beds"
+    costs.0.period: "April 2025 – September 2025"
+  sugiyama-sanfujinka:
+    name: "Sugiyama Clinic (Sugishikai Medical Corporation)"
+    address: "1-53-1 Ohara, Setagaya-ku, Tokyo"
+    facility_type: "Clinic with beds"
+    booking_policy: "Bookings are accepted by phone or at the 2nd floor reception, in order, starting with people whose baby's heartbeat has been confirmed. If the number of available bookings is exceeded, you may be turned away."
+    costs.0.period: "April 2025 – September 2025"
+  seijo-kinoshita:
+    name: "Seijo Kinoshita Hospital (Kyuosetsukai Medical Corporation)"
+    address: "6-13-20 Seijo, Setagaya-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "Book at a visit or by phone. Pay the birth booking deposit of 50,000 yen by 13 weeks 0 days of pregnancy (at the counter in cash or by credit card, or by bank transfer)."
+    costs.0.period: "April 2025 – September 2025"
+  tokyo-mothers:
+    name: "Tokyo Mothers Clinic (Junwakai Medical Corporation)"
+    address: "4-5-1 Kami-Yoga, Setagaya-ku, Tokyo"
+    facility_type: "Clinic with beds"
+    booking_policy: "Appointment only. Consult by phone during reception hours. The birth booking deposit is 100,000 yen (the same for epidural (pain-relief) births and natural births)."
+    costs.0.period: "April 2025 – September 2025"
+  tamagawa-hospital:
+    name: "Tamagawa Hospital (Nissan Kouseikai Public Interest Incorporated Foundation)"
+    address: "4-8-1 Seta, Setagaya-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "Birth bookings are accepted once the gestational sac (the sac the baby is in) is confirmed. For inquiries, call the obstetrics and gynecology outpatient clinic (weekdays 10:00 to 16:00, 03-3700-1151). The first visit is without a booking; come during reception hours. Giving birth in your home town is also accepted (ask the obstetrics and gynecology outpatient clinic for details)."
+    costs.0.period: "April 2025 – September 2025"
+  shiseikai-daini:
+    name: "Shiseikai Daini Hospital"
+    address: "5-19-1 Kami-Soshigaya, Setagaya-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "Make the birth booking by 16 weeks. The birth booking deposit is 50,000 yen. Everything including the first visit is by appointment; book by phone (03-3300-0366) on weekdays from 14:00 to 16:00. For giving birth in your home town, visit and make the birth booking by 30 to 34 weeks (a referral letter is needed)."
+    costs.0.period: "April 2025 – September 2025"
+  kugayama-hospital:
+    name: "Kugayama Hospital (Kowakai Social Welfare Corporation)"
+    address: "2-14-20 Kita-Karasuyama, Setagaya-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "At your outpatient visit, receive the booking form and complete the procedure at the admission and discharge counter on the 1st floor. The birth booking deposit is 10,000 yen (deducted at the bill on discharge). Bookings made by 21 weeks 6 days get an early-booking benefit. Depending on the number of bookings, you may be turned away. For giving birth in your home town, visit by 34 weeks (by 32 weeks if you want a cesarean section or an epidural (pain-relief) birth)."
+    costs.0.period: "April 2025 – September 2025"
+  mukaiyachi-josanjo:
+    name: "Sachiko Mukaiyachi (Visiting Midwife Only)"
+    address: "Setagaya-ku, Tokyo"
+    facility_type: "Midwifery clinic without beds"
+    costs.0.period: "April 2025 – September 2025"
+  jsdf-chuo-hospital:
+    name: "Self-Defense Forces Central Hospital"
+    address: "1-2-24 Ikejiri, Setagaya-ku, Tokyo"
+    facility_type: "Hospital"
+    costs.0.period: "April 2025 – September 2025"
+  seijo-maternity:
+    name: "Seijo Maternity Clinic"
+    address: "1-1-2 Seijo, Setagaya-ku, Tokyo"
+    facility_type: "Clinic with beds"
+    booking_policy: "Pregnant women making a first visit book by phone (03-5727-5335, during daytime outpatient hours). Giving birth in your home town is possible, but the clinic advises making the birth booking early. There are conditions under which you cannot be accepted and cases that need individual consultation, so check the facility's page."
+    costs.0.period: "April 2025 – September 2025"
+  todoroki-sanfujinka:
+    name: "Todoroki Clinic of Obstetrics and Gynecology"
+    address: "7-3-20 Todoroki, Setagaya-ku, Tokyo"
+    facility_type: "Clinic with beds"
+    booking_policy: "Because birth slots fill up at around 6 weeks of pregnancy, the clinic advises visiting early, as soon as you know you are pregnant. For the first visit, book the director's outpatient clinic (Monday afternoon, Tuesday and Friday morning), and if the slots are full, book by phone (03-3701-3033). The formal application is made at the second visit (within 2 weeks), when you leave a 120,000 yen booking deposit (part of the birth cost). If you change hospitals for your own reasons, the booking deposit is not refunded."
+    costs.0.period: "April 2025 – September 2025"

@@ -93,4 +93,4 @@ Some wards hand out multilingual versions of the maternal and child health handb
 4. Within 30 days of birth: if the child is a foreign national, apply for residence status at immigration
 5. In parallel: embassy birth registration and the child's passport
 
-[Open Tsugiraku Navi for your ward's steps and deadlines (Japanese)](/navi)
+[Open Tsugiraku Navi for your ward's steps and deadlines](/navi)

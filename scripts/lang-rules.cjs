@@ -63,8 +63,9 @@ function foreignIn(text, lang, o = {}) {
   if (lang === "zh") { take(KANA, "かな"); take(HANGUL, "ハングル"); take(CYRILLIC, "キリル文字"); }
   if (lang === "ko") { take(KANA, "かな"); take(HAN, "漢字"); take(CYRILLIC, "キリル文字"); }
   if (lang === "ru") { take(KANA, "かな"); take(HAN, "漢字"); take(HANGUL, "ハングル"); }
-  // 英字: ブランド名・固有名詞（ALLOW）のほかは、その言語で書く
-  if (!o.product) for (const w of t.match(LATIN_WORD) || []) if (!ALLOW.has(w.toLowerCase())) bad.push(`英字「${w}」`);
+  // 英字: ブランド名・固有名詞（ALLOW）と、大文字で始まる名前（製品・会社の名前。Ergobaby・ISOFIX など）のほかは、その言語で書く。
+  // 小文字だけの英単語（"the"・"guide" など）は、訳し忘れとして数える
+  if (!o.product) for (const w of t.match(LATIN_WORD) || []) if (!ALLOW.has(w.toLowerCase()) && !/^[A-Z]/.test(w)) bad.push(`英字「${w}」`);
   return bad;
 }
 

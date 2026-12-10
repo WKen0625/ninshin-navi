@@ -1,0 +1,37 @@
+# English translation of data/i18n/ja/facilities/13115.yaml (AI translation)
+facilities:
+  bn-10045:
+    name: "Ogikubo Hospital (Medical Foundation)"
+    address: "3-1-24 Imagawa, Suginami-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "If you are less than 12 weeks pregnant, visit directly during first-visit reception hours (8:00 to 11:30), Monday to Saturday. If you are 12 weeks or more pregnant (changing hospitals, giving birth in your home town, etc.), call the booking center to book the obstetrics outpatient clinic and visit with a referral letter. The birth booking is made at your visit. The number of births is limited, so once your due date is set, check \"Birth booking status\" on the website and visit early. First visits from 35 weeks are not accepted; have your first visit by 34 weeks 6 days (if you plan an epidural birth or a cesarean section, visit by the 30s of weeks)."
+    costs.0.period: "April 2025 – September 2025"
+  bn-10619:
+    name: "Tokyo Adventist Hospital (Adventist Medical Foundation)"
+    address: "3-17-3 Amanuma, Suginami-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "You can apply to give birth here once the fetal heartbeat is confirmed and your due date is known. You or someone on your behalf must come to the hospital and complete the procedure at the general reception or the obstetrics outpatient reception (phone applications are not accepted). After applying, book your first obstetrics visit; you are advised to have the first visit by 15 weeks of pregnancy if at all possible. If no first visit is booked, or if you cancel the first visit without notice, your application is cancelled. They do not handle multiple pregnancies or pregnancies after egg donation, and if the risk is high you may be turned away at the first visit."
+    costs.0.period: "April 2025 – September 2025"
+  bn-11601:
+    name: "Akagawa Clinic (Sekikeikai Medical Corporation)"
+    address: "1-24-6 Kamiogi, Suginami-ku, Tokyo"
+    facility_type: "Clinic with beds"
+    booking_policy: "After your examination, you are guided through the birth booking procedure. For the first visit, book the day of your visit by phone. If it is hard to come in, for example because you live far away, consult them by phone. There is no deadline for booking the birth, but early booking is recommended. The birth booking deposit is 8,000 yen, paid at around 38 weeks of pregnancy. There is no age limit, but depending on a chronic condition you may not be accepted, which the director decides."
+    costs.0.period: "April 2025 – September 2025"
+  bn-10502:
+    name: "Kawakita General Hospital"
+    address: "1-6-1 Asagayakita, Suginami-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "Visit for a prenatal check-up and complete the birth booking procedure then. Birth booking is open until 34 weeks of pregnancy. If you have a referral letter, call the referral booking center to book (a first visit before 14 weeks of pregnancy goes to the gynecology department and can be made without a referral letter). If you want to give birth in your home town, visit once by around 20 to 24 weeks of pregnancy and return home so that you can have check-ups at this hospital from 32 to 34 weeks. If it is hard to visit in advance because you live far away, you can consult by phone."
+    costs.0.period: "April 2025 – September 2025"
+  bn-10321:
+    name: "Kyorin University Suginami Hospital"
+    address: "2-25-1 Wada, Suginami-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "At around 16 to 20 weeks of pregnancy, book the birth at the L reception of the obstetrics and gynecology outpatient clinic on the 3rd floor, attaching the application form for the Obstetric Compensation System. If this is not your regular hospital, get a referral letter addressed to this hospital from a nearby medical institution and book an outpatient visit (without a referral letter, a selected medical care fee of 7,700 yen is charged). If you are transferring, for example to give birth in your home town, visit once by 16 weeks of pregnancy with a referral letter, and if there are no problems, visit again by around 34 weeks."
+    costs.0.period: "April 2025 – September 2025"
+  bn-11598:
+    name: "Toshima Obstetrics and Gynecology Clinic"
+    address: "4-3-19 Nishiogiminami, Suginami-ku, Tokyo"
+    facility_type: "Clinic with beds"
+    booking_policy: "See the director at the outpatient clinic, and if it is judged that you can give birth here, you can book the birth (birth booking by phone is not available). Bookings are first come, first served in the order of visits, with a guide of about 30 people per month. When the limit is reached you are put on a waiting list, and if you have not moved up by around 16 weeks of pregnancy, you are referred to another facility. Birth bookings for August are usually suspended. There are acceptance criteria such as age, body size and chronic conditions. Even if you plan to give birth in your home town, first visit yourself in early pregnancy, and visit again at around 20 weeks to complete the procedure."

@@ -1,0 +1,37 @@
+# English translation of data/i18n/ja/facilities/13119.yaml (AI translation)
+facilities:
+  bn-10629:
+    name: "Nihon University Itabashi Hospital"
+    address: "30-1 Oyaguchikamicho, Itabashi-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "Births are not restricted. The guide for giving birth in your home town says that anyone who wants to give birth here can book the birth without limit (no advance payment needed). If you plan a vaginal birth, have check-ups at this hospital by 34 weeks, and if you plan a cesarean section, by 32 weeks, bringing a referral letter. First visits are by appointment first: have your referring medical institution FAX the medical information form, then book by phone on the dedicated booking line the next day."
+    costs.0.period: "April 2025 – September 2025"
+  bn-10791:
+    name: "Itabashi Medical Association Hospital"
+    address: "3-12-6 Takashimadaira, Itabashi-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "Accepts giving birth in your home town. Visit by 34 weeks of pregnancy with a referral letter from your regular doctor."
+    costs.0.period: "April 2025 – September 2025"
+  bn-10697:
+    name: "Itabashi Chuo General Hospital"
+    address: "2-12-7 Azusawa, Itabashi-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "Birth bookings are accepted at any time. If this is your first visit for this pregnancy (even if you have been having prenatal check-ups elsewhere), first see the gynecology department. If you are coming from another hospital to give birth here in your home town, inquire once early on, apply for the birth by 24 weeks of pregnancy, and start visiting this hospital from around 33 weeks. If you have your health insurance card, no hospitalization deposit is taken when you book the birth."
+    costs.0.period: "April 2025 – September 2025"
+  bn-10197:
+    name: "Sho Hospital (Jinjukai Medical Foundation)"
+    address: "1-41-14 Itabashi, Itabashi-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "You can book the birth after the fetal heartbeat has been confirmed at this hospital. Bookings are accepted only when you come in. For people whose due date is in October 2026 or later, a limit on accepting births applies, and you may be turned away once the number of available bookings is exceeded. After booking, pay the birth booking deposit of 100,000 yen (cash only) at the reception between 20 and 30 weeks of pregnancy. If you live far away, for example to give birth in your home town, consult them by phone in advance."
+    costs.0.period: "April 2025 – September 2025"
+  bn-10783:
+    name: "Teikyo University Hospital (Teikyo University School of Medicine)"
+    address: "2-11-1 Kaga, Itabashi-ku, Tokyo"
+    facility_type: "Hospital"
+    costs.0.period: "April 2025 – September 2025"
+  bn-10516:
+    name: "Tokyo Metropolitan Toshima Hospital (Tokyo Metropolitan Hospital Organization, Local Independent Administrative Agency)"
+    address: "33-1 Sakaecho, Itabashi-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "The first pregnancy visit is by appointment (dedicated booking line; weekdays 9:00 to 14:00). If you are not seeing anyone yet, first see another medical institution, and book the birth after your due date is decided. If you are already seeing another hospital, you will be asked your due date and whether you want an epidural birth when you call. Depending on the due date, bookings may have reached the limit and you may not be able to book. You cannot book the birth on a day when you make a first visit without an appointment."
+    costs.0.period: "April 2025 – September 2025"

@@ -1,0 +1,58 @@
+# 翻訳の元（pnpm i18n:data extract が data/surveys.yaml から作る。手で直さない）
+surveys:
+  booking_result:
+    title: 分娩予約、どうでしたか？（30秒・任意）
+    reward_text: 答えると、同じ区の人が「何週で予約できたか」の集計が見られます。
+    fields.0.label: 電話した施設
+    fields.1.label: 出産予定月
+    fields.2.label: 電話したときの妊娠週数
+    fields.2.option_suffix: 週
+    fields.2.options.17.label: 21週以上
+    fields.3.label: 結果
+    fields.3.options.0.label: 予約できた
+    fields.3.options.1.label: 満枠で断られた
+    fields.3.options.2.label: キャンセル待ちになった
+    fields.3.options.3.label: 条件（ハイリスク等）で断られた
+    fields.4.label: 施設から「妊娠◯週までに予約を」と言われましたか（サイトに書いてあった場合も）
+    fields.4.option_suffix: 週まで
+    fields.4.options.0.label: 言われなかった・覚えていない
+    fields.5.label: 分娩予約金（予約のときに払うお金）
+    fields.5.options.0.label: わからない・まだ払っていない
+    fields.5.options.1.label: なし（0円）
+    fields.5.options.2.label: 1万円くらい
+    fields.5.options.3.label: 3万円くらい
+    fields.5.options.4.label: 5万円くらい
+    fields.5.options.5.label: 10万円くらい
+    fields.5.options.6.label: 20万円以上
+    fields.6.label: 無痛分娩を希望していましたか
+    fields.6.options.0.label: はい
+    fields.6.options.1.label: いいえ
+    fields.6.options.2.label: 答えない
+  cost_paid:
+    title: 病院に払った金額を教えてください（1分・任意）
+    reward_text: 答えると、同じ施設の実負担の中央値が見られます。
+    fields.0.label: 出産した施設
+    fields.1.label: 出産月
+    fields.2.label: 費用の制度
+    fields.2.options.0.label: 出産育児一時金（50万円）を使った
+    fields.2.options.1.label: 新しい制度（窓口で分娩費を払わない仕組み）だった
+    fields.3.label: 退院時に病院の窓口で払った額（一時金を引いた後）
+    fields.3.options.0.label: 0円（払わなかった）
+    fields.3.options.1.label: 5万円未満
+    fields.3.options.2.label: 5万〜10万円
+    fields.3.options.3.label: 10万〜15万円
+    fields.3.options.4.label: 15万〜20万円
+    fields.3.options.5.label: 20万〜30万円
+    fields.3.options.6.label: 30万円以上
+    fields.4.label: 無痛分娩でしたか
+    fields.4.options.0.label: はい
+    fields.4.options.1.label: いいえ
+    fields.4.options.2.label: 答えない
+    fields.5.label: 分娩方法（任意・同意した方のみ）
+    fields.5.options.0.label: 経腟分娩
+    fields.5.options.1.label: 帝王切開
+    fields.5.options.2.label: 答えない
+  products_used:
+    title: 使ってよかった物を3つまで（任意）
+    reward_text: 答えると、同じ区の人の集計が見られます。
+    fields.0.label: 製品

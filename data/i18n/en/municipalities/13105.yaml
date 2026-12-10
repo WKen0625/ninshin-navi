@@ -1,0 +1,156 @@
+# English translation of data/i18n/ja/municipalities/13105.yaml (AI translation)
+region:
+  "13105":
+    name: "Bunkyo City"
+documents:
+  bunkyo.hoken_bag:
+    name: "Mother and Child Health Bag (Bunkyo City; a bag given together with the Maternal and Child Health Handbook)"
+    description: "When you file your pregnancy notification, you receive this together with the Maternal and Child Health Handbook. It contains the prenatal check-up vouchers, various guides, a maternity mark strap, and other items."
+  bunkyo.kenshin_ticket:
+    name: "Prenatal check-up vouchers (Bunkyo City)"
+    description: "14 prenatal check-up vouchers, 4 pregnancy ultrasound exam vouchers, and 1 cervical cancer screening voucher for pregnant women. In principle, they cannot be reissued."
+  bunkyo.shika_kenshin_ticket:
+    name: "Prenatal gum disease check-up voucher (Bunkyo City)"
+    description: "Enclosed in the \"Mother and Child Health Bag\". It can only be used at designated dental institutions in the ward."
+  bunkyo.shinseiji_choukaku_ticket:
+    name: "Newborn hearing test voucher (Bunkyo City)"
+    description: "Given out when you file your pregnancy notification. The cost of the first test taken by the day the baby reaches 50 days old is subsidized, up to 3,000 yen."
+  bunkyo.sanpu_kenshin_ticket:
+    name: "Postpartum check-up voucher (Bunkyo City)"
+    description: "If you filed your pregnancy notification on or after April 1, Reiwa 8 (2026), it is in the \"Mother and Child Health Bag\". Use it at contracted medical institutions and midwife clinics in Tokyo for check-ups from October, Reiwa 8 (2026). Up to 2 check-ups."
+  bunkyo.ikkagetsuji_kenshin_ticket:
+    name: "One-month check-up voucher for the baby (Bunkyo City)"
+    description: "If you filed your pregnancy notification on or after April 1, Reiwa 8 (2026), it is in the \"Mother and Child Health Bag\". Use it at contracted medical institutions in Tokyo for check-ups from October, Reiwa 8 (2026). 1 check-up."
+  bunkyo.shien_kyufu_annai:
+    name: "Information flyer on the support benefit for pregnant women (Bunkyo City; it has the online application form)"
+    description: "If you filed your pregnancy notification on or after April 1, Reiwa 7 (2025), flyers for both the 1st and 2nd payments are enclosed in the \"Mother and Child Health Bag\". If you filed before that, you receive the flyer for the 2nd payment at the Konnichiwa Akachan visit."
+  bunkyo.shussei_tsuchihyo:
+    name: "Birth notification form (Bunkyo City; postcard to request the Konnichiwa Akachan visit)"
+    description: "It is in the \"Mother and Child Health Bag\" or the Maternal and Child Health Handbook. Mail it as soon as the baby is born."
+contacts:
+  bunkyo.c_hoken:
+    name: "Health Service Center (Bunkyo Public Health Center)"
+    topics: "Pregnancy notification, Maternal and Child Health Handbook, Mother and Child Health Bag, Neuvola interview, Neuvola consultation (public health nurses), mother classes, parent classes, birth notification form, newborn visit, postpartum care, baby bathing guidance, breastfeeding consultation"
+    hours: "Monday to Friday (weekdays) 8:30–17:00"
+    address: "Bunkyo Civic Center, 3rd floor (check-up floor) and 8th floor north side (office), 1-16-21 Kasuga, Bunkyo City, Tokyo"
+    note: "Which center handles you depends on your address. This center handles Koraku, Kasuga, Koishikawa, Hakusan 2 to 4-chome, Sengoku, Suido, Kohinata, Otsuka, Sekiguchi, Mejirodai, Otowa, Hongo 1, 2 and 4 to 6-chome, and Nishikata 1-chome. All other areas go to the Hongo Branch (bunkyo.c_hongo). The check-up and class guide also lists 03-5803-1805."
+  bunkyo.c_hongo:
+    name: "Health Service Center, Hongo Branch"
+    topics: "Pregnancy notification, Maternal and Child Health Handbook, Neuvola interview, Neuvola consultation, mother classes, parent classes, newborn visit, postpartum care (for people in the Hongo Branch's area)"
+    hours: "Monday to Friday (weekdays) 8:30–17:00"
+    address: "5-20-18 Sendagi, Bunkyo City, Tokyo"
+    note: "Areas handled: Hakusan 1 and 5-chome / Hongo 3 and 7-chome / Yushima / Nishikata 2-chome / Mukogaoka / Yayoi / Nezu / Sendagi / Honkomagome"
+  bunkyo.c_kenko:
+    name: "Health Promotion Division, Health Promotion Section"
+    topics: "Support benefit for pregnant women (Pregnancy Support Benefit), vouchers and refunds for prenatal check-ups, postpartum check-ups, one-month check-ups and newborn hearing tests, medical expense subsidy for pregnancy-induced hypertension and similar conditions, medical care for premature babies, directions to the Resident Service Corner"
+    address: "Bunkyo Civic Center, 8th floor south side, 1-16-21 Kasuga, Bunkyo City, Tokyo"
+  bunkyo.c_jido:
+    name: "Child-rearing Support Call Center (Child-rearing Support Division, Child Benefits Section)"
+    topics: "Child Allowance, child medical expense subsidy (medical certificate), Child Rearing Allowance, Ikusei Allowance and other allowances"
+    hours: "Monday to Friday 8:30–17:00"
+    address: "Bunkyo Civic Center, 5th floor south side (Child Benefits Section), 1-16-21 Kasuga, Bunkyo City, Tokyo"
+  bunkyo.c_koseki:
+    name: "Family Register and Resident Division, Family Register Section"
+    topics: "Birth registration"
+    address: "Bunkyo Civic Center, 2nd floor north side, 1-16-21 Kasuga, Bunkyo City, Tokyo"
+    note: "File the birth registration within 14 days from the birth date (counting the birth date). What to bring: the birth registration form with the certification of a doctor or midwife, and your Maternal and Child Health Handbook. If you file at night or on a holiday, the birth registration certificate is mailed to you the next day or later. Someone other than the parents may bring it."
+  bunkyo.c_kokuho:
+    name: "National Health Insurance and Pension Division, National Health Insurance Eligibility Section and Benefits Section"
+    topics: "Enrolling in National Health Insurance (enrolling the baby), Childbirth and Childcare Lump-sum Allowance, High-cost Medical Expense Benefit, premium reduction for the period before and after childbirth (for people on Bunkyo City National Health Insurance)"
+    address: "Bunkyo Civic Center, 11th floor south side, 1-16-21 Kasuga, Bunkyo City, Tokyo"
+    note: "The phone is an automated answering system. If you are in a National Health Insurance association or social insurance, contact the counter of the health insurance you are enrolled in."
+  bunkyo.c_kodomo:
+    name: "Child and Family Support Center (general consultation for children and families)"
+    topics: "Consultation about worries on children, families and child-rearing (by phone, in person, or the consultation form on the ward website)"
+    hours: "Monday to Friday 9:00–17:00 (except public holidays and the year-end and New Year holidays. Outside these hours, an answering machine takes messages)"
+    address: "Bunkyo Civic Center, 5th floor, 1-16-21 Kasuga, Bunkyo City, Tokyo"
+    note: "If you want to visit, call beforehand."
+  bunkyo.c_neuvola:
+    name: "Neuvola consultation (Yachiyo Midwifery Clinic)"
+    topics: "Consultation with midwives on health and child-rearing from pregnancy through the child-rearing period (365 days a year)"
+    hours: "9:00–17:00 (365 days a year)"
+    address: "Tokyo Midwives Association Hall, 1-19-18 Otowa, Bunkyo City, Tokyo"
+steps:
+  bunkyo.s03:
+    title: "File your pregnancy notification and receive the Maternal and Child Health Handbook and the \"Mother and Child Health Bag\""
+    detail: "Counters: the Health Service Center (Bunkyo Civic Center, 8th floor) and the Health Service Center Hongo Branch (Monday to Friday 8:30–17:00). No reservation is needed. At the Resident Service Corner you can also receive them on weekday evenings, weekends and public holidays, but there are no public health nurses. What to bring: identification of the person filing, and a document confirming the pregnant woman's My Number. If someone not in the same household goes, a power of attorney is also needed. You can file the pregnancy notification first on the LoGo Form (the ward's online application), but in that case too you go to the Health Service Center in charge of the district where you live to receive the Maternal and Child Health Handbook. The cost of check-ups before you receive the handbook is not subsidized. The \"Mother and Child Health Bag\" contains the vouchers and guides for prenatal check-ups, pregnancy ultrasound exams, cervical cancer screening for pregnant women, prenatal gum disease check-ups, newborn hearing tests, postpartum check-ups and one-month check-ups, the birth notification form, a supplementary reader for the handbook, and a maternity mark strap (Child-rearing Guide 2026). The Health Service Center in charge depends on your address (the Hongo Branch handles Hakusan 1 and 5-chome, Hongo 3 and 7-chome, Yushima, Nishikata 2-chome, Mukogaoka, Yayoi, Nezu, Sendagi and Honkomagome)."
+    channel: "Health Service Center / Hongo Branch / Resident Service Corner (after applying online, visit in person)"
+    deadline_note: "As soon as possible after pregnancy is diagnosed (the ward page does not state a date deadline)"
+    apply_from_note: "From the day the heartbeat is confirmed (as soon as pregnancy is confirmed at a medical institution)"
+  bunkyo.s03b:
+    title: "Have the Neuvola interview (interview for pregnant women)"
+    detail: "An interview with a maternal and child health coordinator (public health nurse). If the pregnant woman files the pregnancy notification herself at the Health Service Center or the Hongo Branch, she can have it on the spot (no reservation needed). People who filed at the Resident Service Corner, whose notification was filed by someone other than themselves, or who moved in, go to the Health Service Center in charge during pregnancy between 8:30 and 17:00 with the Maternal and Child Health Handbook (no reservation needed). Pregnant women who have the interview receive a \"child-rearing package (child gift voucher)\" (the amount is not written in the body text of the ward page). Inquiries: Health Service Center 03-5803-1807, Hongo Branch 03-3821-5106. The Child-rearing Guide 2026 says that public health nurses and midwives interview all pregnant women and give the child-rearing package afterward. Counter locations: Civic Center (Health Service Center) and 5-20-18 Sendagi (Hongo Branch)."
+    channel: "Health Service Center / Hongo Branch"
+    deadline_note: "Have it during pregnancy. People who have already given birth are not eligible."
+    apply_from_note: "After you receive the Maternal and Child Health Handbook (during pregnancy)"
+  bunkyo.s05:
+    title: "Apply for the support benefit for pregnant women (1st payment; 50,000 yen)"
+    detail: "This is for people who are registered as residents of Bunkyo City and have been pregnant on or after April 1, Reiwa 7 (2025) (pregnancy means the baby's heartbeat has been confirmed at a medical institution). After the pregnancy is confirmed, apply online using the LoGo Form. The form is on the information flyer in the \"Mother and Child Health Bag\". The money is paid into an account in the applicant's (pregnant woman's) name around the end of the month 2 months after the month of application. People who received it in another city, ward, town or village are not eligible. Miscarriage, stillbirth and similar cases are also covered, so ask the Health Promotion Section of the Health Promotion Division (03-5803-1961)."
+    channel: "Online (LoGo Form)"
+    deadline_note: "Within 2 years from the day pregnancy was confirmed"
+    apply_from_note: "From the day the heartbeat is confirmed"
+  bunkyo.s05c:
+    title: "Have the prenatal gum disease check-up (gum check-up during pregnancy)"
+    detail: "This is for pregnant women living in Bunkyo City. Use the voucher in the \"Mother and Child Health Bag\" at a designated dental institution in the ward on the ward's list. The content is a periodontal tissue test (gum test), an examination inside the mouth, and health guidance. It cannot be used outside the ward, and there is no refund system. Inquiries: Health Promotion Division, Health Section, 03-5803-1229."
+    channel: "Designated dental institutions in the ward"
+  bunkyo.s06d:
+    title: "(For people on Bunkyo City National Health Insurance) Check the premium reduction for the period before and after childbirth"
+    detail: "The income-based and per-capita premium amounts are exempted for 4 months starting from the month before the expected birth date or birth month (for multiple births, 6 months starting 3 months before). This applies to births at 85 days of pregnancy or later. People who applied to Bunkyo City for the Childbirth and Childcare Lump-sum Allowance get the reduction automatically and do not need to notify the ward. People who did not apply to Bunkyo City for the Childbirth and Childcare Lump-sum Allowance need to apply separately, so ask the National Health Insurance Eligibility Section of the National Health Insurance and Pension Division (050-1725-5006, automated answering). The Child-rearing Guide 2026 says the phone of the National Health Insurance and Pension Division (Civic Center, 11th floor south side) is an automated answering system, and that the procedure to enroll the baby in National Health Insurance is at the same counter."
+    channel: "National Health Insurance Eligibility Section, National Health Insurance and Pension Division (Bunkyo Civic Center, 11th floor)"
+    deadline_note: "The ward page does not state a deadline"
+    apply_from_note: "From 6 months before the expected birth date"
+  bunkyo.s08c:
+    title: "Have the newborn hearing test"
+    detail: "A test of your baby's hearing. The cost of the first test is subsidized up to 3,000 yen. Bring the newborn hearing test voucher, your Maternal and Child Health Handbook, and your My Number health insurance card. If you had the test outside Tokyo or at a medical institution without a contract, you can apply afterward for a refund."
+    channel: "Medical institution"
+    deadline_note: "The first test taken by the day the baby reaches 50 days old is covered."
+    apply_from_note: "From the day of birth (in principle, while you are in hospital for the birth)"
+  bunkyo.s07c:
+    title: "Mail the birth notification form and receive the Konnichiwa Akachan visit (newborn visit)"
+    detail: "A midwife or public health nurse visits every family with a newborn (free). It is for babies up to 4 months old living in the ward and their parents. If you mail the \"birth notification form\" as soon as the baby is born, you will get a phone call to arrange the date. You can have the baby weighed and ask for advice on child-rearing and your health after birth. People who filed their pregnancy notification on or before March 31, Reiwa 7 (2025) receive the information flyer for the 2nd support benefit at this visit. The Child-rearing Guide 2026 says you can submit the birth notification form through the QR code in the Maternal and Child Health Handbook, or apply by phone. At the visit, you are also told about baby bathing guidance and consultation and breastfeeding consultation (midwife home-visit type and outpatient type)."
+    channel: "Mail (birth notification form), then a home visit"
+    deadline_note: "Mail it as soon as the baby is born. The visit is for babies up to 4 months old."
+    apply_from_note: "From the day of birth (as soon as possible)"
+  bunkyo.s08:
+    title: "Apply for the support benefit for pregnant women (2nd payment; 50,000 yen per baby)"
+    detail: "This is for people who are registered as residents of Bunkyo City and gave birth on or after April 1, Reiwa 7 (2025). After the birth, apply online using the LoGo Form. The form is on the information flyer in the \"Mother and Child Health Bag\" (people who filed their pregnancy notification on or before March 31, Reiwa 7 (2025) receive the flyer at the Konnichiwa Akachan visit). The money is paid into an account in the applicant's (mother's) name around the end of the month 2 months after the month of application. Inquiries: Health Promotion Division, Health Promotion Section, 03-5803-1961."
+    channel: "Online (LoGo Form)"
+    deadline_note: "Within 2 years from 8 weeks before the expected birth date (if you gave birth, had a stillbirth or miscarriage and so on before the expected date, within 2 years from that day)"
+    apply_from_note: "From 8 weeks before the expected birth date (if you give birth earlier, from that day)"
+  bunkyo.s08b:
+    title: "Have the postpartum check-up (up to 2 times)"
+    detail: "This is for mothers living in the ward within 2 months after birth (also covers miscarriage and stillbirth). The subsidy started for people who gave birth on or after April 1, Reiwa 8 (2026). From October, Reiwa 8 (2026), hand in the voucher at a contracted medical institution or midwife clinic in Tokyo. For check-ups up to September, Reiwa 8 (2026), and those done outside Tokyo or at non-contracted institutions, you are refunded afterward (limit 5,000 yen per check-up). Bring your Maternal and Child Health Handbook and My Number health insurance card (or eligibility confirmation certificate)."
+    channel: "Medical institution / midwife clinic"
+    deadline_note: "As a guide, about 2 weeks after birth (1st) and about 1 month after birth (2nd). In principle, within 2 months after birth."
+    apply_from_note: "From the day of birth (the 1st is about 2 weeks after birth)"
+  bunkyo.s08d:
+    title: "Have the one-month check-up for the baby (1 time)"
+    detail: "The subsidy started for babies born on or after April 1, Reiwa 8 (2026). From October, Reiwa 8 (2026), hand in the voucher at a contracted medical institution in Tokyo. For check-ups up to September, Reiwa 8 (2026), and those done outside Tokyo or at non-contracted institutions, you are refunded afterward (limit 6,000 yen). Bring your Maternal and Child Health Handbook and My Number health insurance card (or eligibility confirmation certificate)."
+    channel: "Medical institution"
+    deadline_note: "For babies more than 27 days old and not yet 6 weeks old"
+    apply_from_note: "From 28 days after birth"
+  bunkyo.s08e:
+    title: "(For people who had check-ups outside Tokyo or at a non-contracted medical institution or midwife clinic) Apply for a refund of check-up costs"
+    detail: "At medical institutions in Japan where the ward's vouchers cannot be used, part of the cost of prenatal check-ups and similar that you paid yourself is returned (refund after payment = the money is transferred to your account later). The Reiwa 8 (2026) fiscal year limits are: 11,670 yen for the 1st prenatal check-up, 5,460 yen each for check-ups 2 to 14, 5,300 yen each for ultrasound exams (4 exams), 3,400 yen for cervical cancer screening, 3,000 yen for the newborn hearing test, 5,000 yen each for postpartum check-ups (2 check-ups), and 6,000 yen for the one-month check-up. Midwife clinics are covered only for prenatal check-ups 2 to 14 and postpartum check-ups. After the birth, apply all together at the counter of the Health Promotion Section, Health Promotion Division (Bunkyo Civic Center, 8th floor south side), or by mail. You need unused vouchers, receipts, your Maternal and Child Health Handbook, your personal seal, something that shows your bank account, and similar items."
+    channel: "Counter / mail (must arrive within the deadline)"
+    deadline_note: "Within 1 year from the birth date (until the day before the child's 1st birthday)"
+    apply_from_note: "From the day of birth"
+subsidies:
+  bunkyo.shien_kyufu_1:
+    name: "Support benefit for pregnant women (1st payment)"
+    amount_note: "Paid into an account in the applicant's name around the end of the month 2 months after the month of application."
+    conditions: "People who are registered as residents of Bunkyo City and have been pregnant on or after April 1, Reiwa 7 (2025) (the baby's heartbeat has been confirmed at a medical institution). People who filed their pregnancy notification by March 31, Reiwa 7 (2025) and already applied for the Childbirth Support Gift are not eligible. People who received it in another city, ward, town or village are also not eligible."
+    apply_via: "Apply online on the LoGo Form (the information flyer is enclosed in the \"Mother and Child Health Bag\"). Inquiries: Health Promotion Division, Health Promotion Section, 03-5803-1961"
+    apply_from_note: "From the day the heartbeat is confirmed"
+  bunkyo.shien_kyufu_2:
+    name: "Support benefit for pregnant women (2nd payment)"
+    amount_note: "50,000 yen per baby. Paid into an account in the applicant's name around the end of the month 2 months after the month of application."
+    conditions: "People who are registered as residents of Bunkyo City and gave birth on or after April 1, Reiwa 7 (2025). People who received it in another city, ward, town or village are not eligible."
+    apply_via: "Apply online on the LoGo Form (the information flyer is enclosed in the \"Mother and Child Health Bag\". People who filed their pregnancy notification on or before March 31, Reiwa 7 (2025) receive it at the Konnichiwa Akachan visit)"
+    apply_from_note: "From 8 weeks before the expected birth date (if you give birth earlier, from that day)"
+  bunkyo.kouketsuatsu:
+    name: "Medical expense subsidy for pregnancy-induced hypertension and similar conditions"
+    amount_note: "Subsidizes the out-of-pocket amount of inpatient treatment for illnesses that meet the certification criteria (only within the validity period of the medical ticket). Meal costs during hospitalization are not covered."
+    conditions: "Pregnant or postpartum women registered as residents of Bunkyo City who need inpatient treatment for pregnancy-induced hypertension and related illnesses, diabetes and gestational diabetes, anemia, obstetric hemorrhage, or heart disease. The household's total income tax for the previous year must be 30,000 yen or less, or the expected hospital stay must be 26 days or more."
+    apply_via: "By mail or at the counter of the Health Promotion Section, Health Promotion Division (03-5803-1961). In principle, apply before or during hospitalization. If it unavoidably becomes after discharge, within 3 months from the discharge date (a statement of the reason for the delay is needed)."
+    apply_from_note: "After receiving inpatient treatment (check the procedure on the ward page)"

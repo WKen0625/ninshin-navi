@@ -1,0 +1,146 @@
+# English translation of data/i18n/ja/municipalities/13119.yaml (AI translation)
+region:
+  "13119":
+    name: "Itabashi City"
+documents:
+  itabashi.hoken_bag:
+    name: "Mother and Child Health Bag (Itabashi City; the bag you receive together with the Oyako Health Handbook, which is the Maternal and Child Health Handbook)"
+    description: "You receive it when you submit the pregnancy notification. It contains the Oyako Health Handbook (Maternal and Child Health Handbook), a maternity key holder, prenatal check-up vouchers (14), a newborn hearing test voucher (1), a prenatal cervical cancer screening voucher (1), prenatal ultrasound vouchers (4), postpartum check-up vouchers (2), a one-month check-up voucher for the baby (1), a supplementary reader for the Maternal and Child Health Handbook, the Itabashi Child-rearing Information Book, and more. If you submit the notification by post or online, the whole set is sent to you (this can take about 1 week)."
+  itabashi.kenshin_ticket:
+    name: "Prenatal check-up voucher (Itabashi City)"
+    description: "14 prenatal check-up vouchers (public funds for Reiwa 8 (2026): 11,670 yen for the 1st, 5,460 yen each for the 2nd to 14th), 4 prenatal ultrasound vouchers (5,300 yen each) and 1 prenatal cervical cancer screening voucher (3,400 yen). They can be used at contracted medical institutions in Tokyo and similar facilities. If you submitted your pregnancy notification on or after October 1, Reiwa 6 (2024), you can also use them at some midwife clinics in Tokyo. In principle, they cannot be reissued."
+  itabashi.shinseiji_choukaku_ticket:
+    name: "Newborn hearing test voucher (Itabashi City)"
+    description: "You receive 1 together with the Maternal and Child Health Handbook when you submit the pregnancy notification. The public funds amount is 3,000 yen. For multiple births, you need one for each child."
+  itabashi.shika_kenshin_ticket:
+    name: "Itabashi City dental check-up coupon for pregnant women (yellow)"
+    description: "It is in the \"Mother and Child Health Bag\". You can have a dental check-up free of charge once during pregnancy. If you have lost it, you can start the reissue procedure from the ward's application form."
+  itabashi.sanpu_kenshin_ticket:
+    name: "Postpartum check-up voucher (Itabashi City)"
+    description: "Subsidized for up to 2 check-ups, with a ceiling of 5,000 yen per check-up. The voucher can be used on or after October 1, Reiwa 8 (2026). If you submitted your pregnancy notification on or after April, Reiwa 8 (2026), it is in the \"Mother and Child Health Bag\". If you submitted it in fiscal year Reiwa 7 (2025) and your due date is September, Reiwa 8 (2026) or later, it is scheduled to be mailed separately."
+  itabashi.ikkagetsuji_kenshin_ticket:
+    name: "One-month check-up voucher for the baby (Itabashi City)"
+    description: "Subsidized for up to 1 check-up, with a ceiling of 6,000 yen. The voucher can be used on or after October 1, Reiwa 8 (2026)."
+  itabashi.shien_kyufu_annai_1:
+    name: "Application guide for the Pregnancy Support Benefit (1st payment) (Itabashi City; received after the interview for pregnant women)"
+    description: "A guide given after the Pregnancy and Childbirth Navigation Program (interview for all pregnant women). You apply by following it."
+  itabashi.shien_kyufu_annai_2:
+    name: "Notification guide for the Pregnancy Support Benefit (2nd payment) (Itabashi City; arrives together with the 8-month pregnancy questionnaire)"
+    description: "A guide sent by the ward together with the \"8-month pregnancy questionnaire\". You notify the ward of the number of fetuses by following it."
+contacts:
+  itabashi.c_hoken_center:
+    name: "Health and Welfare Center (the center in charge of the area where you live: Itabashi, Kamiitabashi, Akatsuka, Shimura, Takashimadaira)"
+    topics: "Pregnancy notification, Oyako Health Handbook (Maternal and Child Health Handbook), Mother and Child Health Bag, reservations for the interview for pregnant women (Pregnancy and Childbirth Navigation Program), birth notification form, home visits to newborns and postpartum women (baby visit), child-rearing consultation, medical expense subsidy for pregnancy-induced hypertension and related conditions, health guidance form, applications for the subsidy for prenatal check-ups when giving birth in your home town and similar cases"
+    hours: "Weekdays 8:30–17:00 (reception for the interview for pregnant women: weekdays 8:30–16:30. Baby visit contact and visits: weekdays 9:00–17:00)"
+    address: "Itabashi Health and Welfare Center, 32-15 Oyamahigashicho, Itabashi-ku, Tokyo (covers areas such as Itabashi, Inaridai, Otaniguchi, Oyamacho, Kaga, Nakajuku, Honcho)"
+    note: "The phone number is that of the Itabashi Health and Welfare Center. Kamiitabashi 03-3937-1041 (3-18-6 Sakuragawa) / Akatsuka 03-3979-0511 (1-10-13 Akatsuka) / Shimura 03-3969-3836 (2-5-5 Hasune) / Takashimadaira 03-3938-8621 (3-13-28 Takashimadaira). Check the covered areas (town names) on the ward's page. To book the interview for pregnant women, use the reservation form for 3 days ahead or later, and the phone for the same day to 2 days ahead."
+  itabashi.c_boshi:
+    name: "Itabashi City Ward Office, Health Promotion Division, Maternal and Child Health Section (South Building, 3rd floor, counter 21)"
+    topics: "Oyako Health Handbook (Maternal and Child Health Handbook), interview for pregnant women who submitted the pregnancy notification at the ward office, Pregnancy Support Benefit, newborn hearing test, postpartum check-up, one-month check-up for the baby, support program for families with multiples, inquiries about the medical expense subsidy for pregnancy-induced hypertension and related conditions"
+    hours: "Weekdays 8:30–17:00 (excluding national holidays and the year-end and New Year holidays)"
+    address: "Itabashi City Ward Office South Building, 3rd floor, 2-66-1 Itabashi, Itabashi-ku, Tokyo"
+    note: "For inquiries about the Pregnancy Support Benefit, call the Tsunagaru ITABASHI Call Center 0120-100-619 (weekdays 9:00–17:00). For the dental check-up for pregnant women, contact the Health Promotion Division, Health Promotion and Women's Health Section 03-3579-2727."
+  itabashi.c_teate:
+    name: "Itabashi City Ward Office, Child-rearing Support Division, Children's Allowance and Medical Care Section (North Building, 1st floor, counter 6)"
+    topics: "Child Allowance, children's medical expense subsidy (medical certificate for infants and young children), child-raising allowance, child-rearing support allowance, allowances and medical expense subsidies for single-parent families"
+    hours: "Weekdays 8:30–17:00. Also open 9:00–17:00 on the 2nd Sunday of each month (excluding national holidays and the year-end and New Year holidays)"
+    address: "Itabashi City Ward Office North Building, 1st floor, 2-66-1 Itabashi, Itabashi-ku, Tokyo"
+    note: "You can also apply at the Resident Services Section on the 1st floor of the Akatsuka Branch Office, 03-3938-5113. You can also apply for the medical certificate for infants and young children by post (the postal application form and a copy of something showing your insurance eligibility) or through the national online application (Pittari Service)."
+  itabashi.c_koseki:
+    name: "Itabashi City Ward Office, Family Register and Resident Division, Family Register Section (Main Building, 1st floor)"
+    topics: "Birth registration, family register notifications, birth registration certificate in the Oyako Health Handbook (Maternal and Child Health Handbook)"
+    hours: "Weekdays 8:30–17:00 (excluding national holidays). On the 2nd Sunday of each month, 9:00–17:00, only the Family Register Section on the Main Building 1st floor accepts"
+    address: "Itabashi City Ward Office Main Building, 1st floor, 2-66-1 Itabashi, Itabashi-ku, Tokyo"
+    note: "The Resident Services Section on the 1st floor of the Akatsuka Branch Office, 03-3938-5113, also accepts on weekdays (the Akatsuka Branch Office and the ward residents' offices have no holiday or night reception). At other times (weekdays 17:00 to 8:30 the next morning, weekends and national holidays), a guard at the night reception at the east entrance on the 1st floor of the ward office Main Building only keeps the notification form, and the review takes place on the next business day or later (if there is a problem, the Family Register Section calls within 2 business days). Do procedures such as the birth registration certificate sticker and allowances during business hours."
+  itabashi.c_kokuho:
+    name: "Itabashi City Ward Office, National Health Insurance and Pension Division (South Building, 2nd floor, counters 20 to 25)"
+    topics: "Enrolling the baby in National Health Insurance, Childbirth and Childcare Lump-sum Allowance, High-cost Medical Expense Benefit (National Health Insurance Benefits Section), reduction of National Health Insurance premiums for the period before and after birth (National Health Insurance Eligibility Section), exemption of National Pension premiums before and after birth (National Pension Section)"
+    hours: "Weekdays 8:30–17:00. Only some services are available on Tuesdays 17:00–19:00 and on the 2nd Sunday of each month 9:00–17:00 (excluding national holidays and the year-end and New Year holidays)"
+    address: "Itabashi City Ward Office South Building, 2nd floor, 2-66-1 Itabashi, Itabashi-ku, Tokyo"
+    note: "The phone number is that of the National Health Insurance Benefits Section (Childbirth and Childcare Lump-sum Allowance, High-cost Medical Expense Benefit). For the reduction of premiums before and after birth and for enrolling the baby, contact the National Health Insurance Eligibility Section 03-3579-2406 (automated voice response). For the National Pension exemption before and after birth, contact the National Pension Section 03-3579-2431. To apply for the Childbirth and Childcare Lump-sum Allowance, you need the identification of the woman who gave birth, the Oyako Health Handbook with the birth registration certificate, the household head's account number, the medical institution's receipt and itemized statement, and the written agreement for the direct payment system (all originals)."
+  itabashi.c_josei_sodan:
+    name: "Itabashi City Women's Health Support Center (Ward Office South Building, 3rd floor)"
+    topics: "Consultation on women's mental and physical worries such as pregnancy, childbirth and the postpartum period (public health nurse or female gynecologist)"
+    hours: "Monday to Friday 9:00–17:00 (excluding Saturdays, Sundays, national holidays and the year-end and New Year holidays)"
+    address: "Itabashi City Ward Office South Building, 3rd floor, 2-66-1 Itabashi, Itabashi-ku, Tokyo"
+    note: "For worries about pregnancy and childbirth, you can also use the Tokyo Pregnancy Consultation Hotline 03-5339-1133 (all year, 10:00–22:00, except January 1; email consultation available). For consultation with a midwife, you can also use the Tokyo Midwives Association Child-rearing and Women's Health Support Center 080-3915-9923 (Tuesdays and Thursdays 10:00–16:00). For child-rearing consultation, contact the Health and Welfare Center for the area where you live."
+steps:
+  itabashi.s03:
+    title: "Submit your pregnancy notification and receive the Oyako Health Handbook (Maternal and Child Health Handbook) and the \"Mother and Child Health Bag\""
+    detail: "The counters are the Health and Welfare Centers (Itabashi, Kamiitabashi, Akatsuka, Shimura, Takashimadaira), the ward residents' offices (Nakacho, Tokiwadai, Shimurasakaue, Hasune, Shimoakatsuka, Takashimadaira), and the Family Register and Resident Division on the 1st floor of the ward office Main Building. At a Health and Welfare Center, you can book the pregnancy notification and the interview for pregnant women at the same time. Bring a document showing the pregnant woman's individual number (My Number), identification of the person submitting, and an eco bag or similar to carry what you receive. You can also submit by post (addressed to the Health and Welfare Center in charge of your area) and online through Mynaportal, and in that case the set is sent to you (this can take about 1 week). If it turns out that twins or more will be born, you receive a new Oyako Health Handbook (Reiwa 8 (2026) edition Itabashi Child-rearing Information Book)."
+    channel: "Counter / post / online (Mynaportal)"
+    deadline_note: "Once a medical institution has diagnosed your pregnancy. The ward's page gives no date by which to do it"
+    apply_from_note: "From the day the heartbeat is confirmed (as soon as possible after a medical institution confirms the pregnancy)"
+  itabashi.s03b:
+    title: "Have the Pregnancy and Childbirth Navigation Program interview (interview for pregnant women)"
+    detail: "An interview with a specialist such as a public health nurse (about 30 to 40 minutes; your husband or partner can join). If you submitted the pregnancy notification at a Health and Welfare Center, you have it then; if you submitted at the Family Register and Resident Division of the ward office, you have it at the Health Promotion Division (3rd floor, counter 21). If you submitted at a ward residents' office, by post, through an agent, or at the Family Register and Resident Division's night or Sunday counter, you book and have it at a Health and Welfare Center or online (Webex). Reserve with the reservation form for 3 days ahead or later, or by phone (the Health and Welfare Center in charge of your area) for the same day to 2 days ahead. Reception is on weekdays 8:30–16:30. Bring the Oyako Health Handbook, the \"Pregnant Women's Peace of Mind Mini Guide Book\", the \"Itabashi Child-rearing Information Book\" and a smartphone. Pregnant women who have the interview receive the Itabashi City Childcare Package (an e-gift; it cannot be redistributed) and the application guide for the Pregnancy Support Benefit (1st payment). The interview is not held at ward residents' offices. If you want to have the interview on the same day as the pregnancy notification, allow plenty of time (Reiwa 8 (2026) edition Itabashi Child-rearing Information Book and the ward's page)."
+    channel: "Health and Welfare Center / Ward Office Health Promotion Division / online"
+    deadline_note: "The ward's page gives no deadline"
+    apply_from_note: "After receiving the Maternal and Child Health Handbook (during pregnancy)"
+  itabashi.s05:
+    title: "Apply for the Pregnancy Support Benefit (1st payment, 50,000 yen)"
+    detail: "Apply by following the guide given after the interview for pregnant women. The conditions are that the fetal heartbeat has been confirmed at a medical institution and that you are registered as a resident of Itabashi City on the application date. The money is paid into an account in the pregnant woman's own name (the guideline is about 2 to 3 months after your application is accepted). Cases such as miscarriage or stillbirth are also covered. For inquiries, contact the Tsunagaru ITABASHI Call Center 0120-100-619 (Monday to Friday 9:00–17:00; excluding national holidays and the year-end and New Year holidays)."
+    channel: "Apply by following the guide given after the interview for pregnant women"
+    deadline_note: "2 years from the day the fetal heartbeat was confirmed at a medical institution"
+    apply_from_note: "From the day the heartbeat is confirmed (after the ward interview)"
+  itabashi.s05c:
+    title: "Have the dental check-up for pregnant women (once during pregnancy, free)"
+    detail: "It is for pregnant women who are registered as residents of Itabashi City on the day of the check-up. Phone and book yourself with a dental clinic on the ward's \"list of participating medical institutions\". On the day, hand in the \"Itabashi City dental check-up coupon for pregnant women\" (yellow) and the Oyako Health Handbook (Maternal and Child Health Handbook). You cannot have it with the handbook alone. The coupon cannot be used at dental clinics not on the list or at dental clinics in other municipalities, such as in your home town."
+    channel: "Participating medical institution in the ward (dental clinic)"
+    deadline_note: "Once only, during pregnancy"
+    apply_from_note: "After receiving the Maternal and Child Health Handbook (during pregnancy)"
+  itabashi.s06d:
+    title: "(For people on Itabashi City's National Health Insurance) Notify the ward to reduce National Health Insurance premiums for the period before and after birth"
+    detail: "Premiums are reduced for 4 months starting from the month before the month of the birth (or due date) (for multiple births, 6 months starting 3 months before). It covers births at 85 days (4 months) of pregnancy or later (including stillbirth, miscarriage, premature birth and induced abortion). The counters are the National Health Insurance and Pension Division (South Building, 2nd floor, counter 22) and the ward residents' offices. You can also do the procedure by post. You need the reduction notification form, documents showing the birth (or due) date and the woman giving birth (such as the Oyako Health Handbook), identification, and documents showing the My Number of the household head and the woman giving birth. If the notification is late, the premiums may not be changed. The contact in the booklet is the National Health Insurance Eligibility Section of the National Health Insurance and Pension Division 03-3579-2406 [automated voice response] (Reiwa 8 (2026) edition Itabashi Child-rearing Information Book)."
+    channel: "Counter / post"
+    deadline_note: "You can notify the ward from 6 months before the due date. Notification after the birth is also possible"
+    apply_from_note: "From 6 months before the due date"
+  itabashi.s08c:
+    title: "Have the newborn hearing test (hand in the voucher)"
+    detail: "The condition is that a parent is registered as a resident of Itabashi City on the day of the test. 1 test per baby, with public funds of 3,000 yen. The voucher can be used at contracted medical institutions in Tokyo and at Saitama National Hospital, which the ward has contracted individually. For people who had the test elsewhere (medical institutions or midwife clinics outside Tokyo, etc.), there is a program that subsidizes part of the cost afterward. If possible, have the test before leaving the hospital where you gave birth. The voucher is in the \"Mother and Child Health Bag\" given when you submit the pregnancy notification (Reiwa 8 (2026) edition Itabashi Child-rearing Information Book)."
+    channel: "Contracted medical institution in Tokyo"
+    deadline_note: "Until 50 days after birth (the day of birth is counted as day 0)"
+    apply_from_note: "From the day of birth (in principle, while the mother is in the hospital after the birth)"
+  itabashi.s08:
+    title: "Notify the ward for the Pregnancy Support Benefit (2nd payment, 50,000 yen per child)"
+    detail: "Notify the ward of the number of fetuses by following the guide sent by the ward together with the \"8-month pregnancy questionnaire\". You can notify from the day 8 weeks before the due date. The conditions are that you are registered as a resident of Itabashi City at the time of notification and have received Itabashi City's pregnancy support benefit certification. The money is paid into an account in the pregnant woman's own name (the guideline is about 2 to 3 months after your notification is accepted). For inquiries, contact the Tsunagaru ITABASHI Call Center 0120-100-619."
+    channel: "Notify by following the guide that arrives together with the 8-month pregnancy questionnaire"
+    deadline_note: "2 years from the day 8 weeks before the due date (= 730 days starting from the due date minus 56 days)"
+    apply_from_note: "From 8 weeks before the due date (if the birth is earlier, from the day of birth)"
+  itabashi.s08b:
+    title: "Have the postpartum check-up (up to 2 times)"
+    detail: "It is for people who gave birth on or after April 1, Reiwa 8 (2026) and are registered as residents of Itabashi City on the day of the check-up. Subsidized for up to 2 check-ups, with a ceiling of 5,000 yen per check-up. On or after October 1, Reiwa 8 (2026), hand in the voucher at a contracted medical institution in Tokyo or similar facility. For check-ups taken in Tokyo from April 1 to September 30, Reiwa 8 (2026), pay first and then apply for a refund through the ward's online application form (in principle once only; within 1 year from the day of birth)."
+    channel: "Medical institution"
+    deadline_note: "Check-ups taken up to 2 months after the birth are covered"
+    apply_from_note: "From the day of birth (the 1st check-up is around 2 weeks after the birth)"
+  itabashi.s08d:
+    title: "Have the one-month check-up for the baby"
+    detail: "It is for babies born on or after April 1, Reiwa 8 (2026) who are registered as residents of Itabashi City on the day of the check-up. 1 check-up is subsidized, with a ceiling of 6,000 yen. On or after October 1, Reiwa 8 (2026), hand in the voucher at a contracted medical institution in Tokyo."
+    channel: "Medical institution"
+    deadline_note: "Have it between 28 days and 41 days after birth (the day of birth is counted as day 0)"
+    apply_from_note: "From 28 days after birth"
+  itabashi.s08e:
+    title: "(For people who had check-ups outside Tokyo and similar cases) Apply for the subsidy for prenatal check-ups when giving birth in your home town and similar cases"
+    detail: "Part of the cost of prenatal check-ups, newborn hearing tests, postpartum check-ups and one-month check-ups for the baby for which you could not use the vouchers because you had them at places other than contracted medical institutions (medical institutions or midwife clinics outside Tokyo, etc.) is subsidized afterward. The ceilings are the same as for the vouchers (for Reiwa 8 (2026): prenatal check-up 11,670 yen for the 1st and 5,460 yen for the 2nd to 14th, ultrasound 5,300 yen, cervical cancer screening 3,400 yen, newborn hearing test 3,000 yen, postpartum check-up 5,000 yen, one-month check-up for the baby 6,000 yen). In principle you can apply only once, so apply at the counter of the Health and Welfare Center after you have finished all the check-ups. Insured medical treatment and check-ups taken abroad (for people who submitted the pregnancy notification on or after April 1, Reiwa 7 (2025)) are not covered."
+    channel: "Counter of the Health and Welfare Center"
+    deadline_note: "Within 1 year from the day of birth"
+    apply_from_note: "From the day of birth"
+subsidies:
+  itabashi.shien_kyufu_1:
+    name: "Pregnancy Support Benefit (1st payment)"
+    amount_note: "50,000 yen per pregnant woman. Paid into an account in the pregnant woman's own name (the guideline is about 2 to 3 months after your application is accepted)."
+    conditions: "People who were pregnant as of April 1, Reiwa 7 (2025), or who became pregnant on or after April 1, Reiwa 7 (2025). The fetal heartbeat must have been confirmed at a medical institution. You must be registered as a resident of Itabashi City on the application date. People who received a benefit for the same pregnancy under the former program (Childbirth and Child-rearing Support Benefit) or from another municipality are not eligible."
+    apply_via: "Apply by following the guide given after the interview for pregnant women. For inquiries, contact the Tsunagaru ITABASHI Call Center 0120-100-619 (Monday to Friday 9:00–17:00)"
+    apply_from_note: "From the day the heartbeat is confirmed (after the ward interview)"
+  itabashi.shien_kyufu_2:
+    name: "Pregnancy Support Benefit (2nd payment)"
+    amount_note: "50,000 yen per child. Paid into an account in the pregnant woman's own name."
+    conditions: "People whose due date is on or after April 1, Reiwa 7 (2025), or who gave birth on or after that date. You must be registered as a resident of Itabashi City at the time of notifying the number of fetuses and have received Itabashi City's pregnancy support benefit certification."
+    apply_via: "Notify by following the guide that arrives together with the 8-month pregnancy questionnaire"
+    apply_from_note: "From 8 weeks before the due date (if the birth is earlier, from the day of birth)"
+  itabashi.kouketsuatsu:
+    name: "Medical expense subsidy for pregnancy-induced hypertension and related conditions"
+    amount_note: "Subsidizes your out-of-pocket cost when you are hospitalized and treated using medical insurance. However, the portion of the High-cost Medical Expense Benefit paid by a health insurance association or similar is deducted, and meal costs during hospitalization (standard burden amount) are paid by you."
+    conditions: "People who live in Itabashi City, who meet the certification criteria for pregnancy-induced hypertension and related diseases, diabetes, anemia, obstetric hemorrhage or heart disease, and who need hospital treatment. In addition, people whose household income tax for the previous year totals 30,000 yen or less, or people whose expected hospitalization is 26 days or more. Households receiving public assistance are not eligible."
+    apply_via: "Apply at each Health and Welfare Center. If you apply after discharge, within 3 months of the discharge date (a written reason for the delay is required). For inquiries, contact the Maternal and Child Health Section of the Health Promotion Division 03-3579-2313"
+    apply_from_note: "After receiving hospital treatment (check the procedure on the ward's page)"

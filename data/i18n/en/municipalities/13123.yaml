@@ -1,0 +1,143 @@
+# English translation of data/i18n/ja/municipalities/13123.yaml (AI translation)
+region:
+  "13123":
+    name: "Edogawa City"
+documents:
+  edogawa.hoken_bag:
+    name: "Mother and Child Health Bag (Edogawa City; the bag you receive together with the Oyako Health Handbook)"
+    description: "You receive it together with the Oyako Health Handbook (Maternal and Child Health Handbook) when you submit the pregnancy notification. It contains the prenatal check-up vouchers, the dental check-up voucher for pregnant women, the newborn hearing test voucher, pamphlets, a maternity mark, and more."
+  edogawa.kenshin_ticket:
+    name: "Prenatal check-up voucher (Edogawa City)"
+    description: "14 prenatal check-ups (ceiling 11,670 yen for the 1st, 5,460 yen for the 2nd and after), 4 ultrasound exams (abdominal method; ceiling 5,300 yen) and 1 cervical cancer screening (ceiling 3,400 yen). If you had check-ups at places other than contracted medical institutions in Tokyo, part of the cost is subsidized for up to 14 check-ups if you apply within 1 year of the last check-up date or the birth."
+  edogawa.shika_kenshin_ticket:
+    name: "Dental check-up voucher for pregnant women (Edogawa City)"
+    description: "The dental check-up voucher or coupon for pregnant women. You receive it when the Maternal and Child Health Handbook is issued."
+  edogawa.shinseiji_choukaku_ticket:
+    name: "Newborn hearing test voucher (Edogawa City)"
+    description: "It is handed out when you submit the pregnancy notification."
+  edogawa.sanpu_kenshin_ticket:
+    name: "Postpartum check-up voucher (Edogawa City)"
+    description: "Distributed (including by post) when you submit a pregnancy notification on or after April 1, Reiwa 8 (2026). Others apply for issuance online or at the counter. It can be used only at contracted medical institutions and midwife clinics in Tokyo, on or after October 1, Reiwa 8 (2026)."
+  edogawa.ikkagetsuji_kenshin_ticket:
+    name: "One-month check-up voucher for the baby (Edogawa City)"
+    description: "People whose due date is on or after September 1, Reiwa 8 (2026) receive it when they submit the pregnancy notification. Others apply for issuance online or at the counter of their local Health Support Center. It can be used only at contracted medical institutions in Tokyo, on or after October 1, Reiwa 8 (2026)."
+  edogawa.shien_kyufu_annai_1:
+    name: "Application guide for the \"Pregnancy Support Benefit\" (Edogawa City, 1st payment)"
+    description: "You receive it at the Piyo Mama consultation."
+  edogawa.akachan_homon_annai:
+    name: "Guide to the \"Pregnancy Support Benefit (2nd payment)\" (Edogawa City)"
+    description: "It is explained at the newborn home visit."
+contacts:
+  edogawa.c_support_center:
+    name: "Health Support Center (the center in charge of the area where you live: Chuo, Koiwa, Tobu, Seishincho, Kasai, Shishibone, Komatsugawa, Nagisa)"
+    topics: "Pregnancy notification, issuing the Oyako Health Handbook (Maternal and Child Health Handbook) and the Mother and Child Health Bag, Piyo Mama consultation (interview for all pregnant women), Piyo Mama Gift, Hello Baby class (weekday course), infant check-ups, consultation during pregnancy and about child-rearing"
+    hours: "Pregnancy notification reception is Monday to Friday 8:30–16:30 (excluding national holidays and the year-end and New Year holidays)"
+    address: "Chuo Health Support Center, inside the Edogawa Public Health Center, 4-24-19 Chuo, Edogawa-ku, Tokyo (the covered areas are those under the Resident Affairs Division of the ward office)"
+    note: "The phone number is that of the Chuo Health Support Center. Koiwa 03-3658-3171 (3-23-3 Higashikoiwa) / Tobu 03-3678-6441 (inside Tobu Friend Hall, 2-5-7 Mizue) / Seishincho 03-3878-1221 (1-3-11 Seishincho) / Kasai 03-3688-0154 (3-10-1 Nakakasai) / Shishibone 03-3678-8711 (1-55-10 Shishibone) / Komatsugawa 03-3683-5531 (3-6-1 Komatsugawa) / Nagisa 03-5675-2515 (7-1-27 Minamikasai). Check the covered areas (town names) in the ward's \"List of areas covered by each Health Support Center\"."
+  edogawa.c_boshi:
+    name: "Health Services Division, Maternal and Child Health Section (inside the Edogawa Public Health Center)"
+    topics: "Contact point after applying for the pregnancy notification by post or online (Pittari Service), newborn home visit (birth contact form), postpartum care program, hospital delivery assistance, newborn hearing test / postpartum check-up / one-month check-up vouchers, child-rearing seminar for dads and partners"
+    address: "Inside the Edogawa Public Health Center, 4-24-19 Chuo, Edogawa-ku, Tokyo"
+    note: "The postal address for the pregnancy notification is \"Maternal and Child Health Section, Health Services Division, 4-24-19 Chuo, Edogawa-ku, Tokyo 132-8507\" (send the pregnancy notification form, a copy of your identification, and a Letter Pack Light for the return. It takes 10 days to 2 weeks to arrive). The Piyo Mama Gift is not handed out for applications by post or online only, so have the Piyo Mama consultation at a Health Support Center before the birth."
+  edogawa.c_teate:
+    name: "Edogawa City Ward Office, Children and Family Division, Allowance and Subsidy Section (Main Building East Wing, 2nd floor, counter 4)"
+    topics: "Child Allowance, infant care allowance (age 0), child-raising allowance"
+    hours: "Weekdays 8:30–17:00 (excluding national holidays and the year-end and New Year holidays)"
+    address: "Edogawa City Ward Office Main Building East Wing, 2nd floor, 1-4-1 Chuo, Edogawa-ku, Tokyo"
+    note: "Applications for the Child Allowance at the counter are accepted only at the Children and Family Division counter in the Main Building (branch offices do not accept them). You can also apply by post (addressed to the Allowance and Subsidy Section of the Children and Family Division) and online through Mynaportal. For the children's medical certificate (children's medical expense subsidy), contact the Children and Family Division, Medical Expense Subsidy Section 03-5662-8578. If you apply for the medical certificate at the Children and Family Division counter at the ward office or at the insurance and pension counter of a branch office (Komatsugawa, Kasai, Koiwa, Tobu, Shishibone), it is issued on the spot; online or postal applications are answered by mail in about 1 week."
+  edogawa.c_koseki:
+    name: "Edogawa City Ward Office, Resident Affairs Division, Family Register and Resident Section (Main Building South Wing, 1st floor)"
+    topics: "Birth registration, family register notifications, birth registration certificate in the Oyako Health Handbook (Maternal and Child Health Handbook)"
+    hours: "Weekdays 8:30–17:00 (excluding national holidays and the year-end and New Year holidays). On the 1st and 3rd Wednesdays, only the Resident Affairs Division (Main Building) is extended until 19:30"
+    address: "Edogawa City Ward Office Main Building South Wing, 1st floor, 1-4-1 Chuo, Edogawa-ku, Tokyo"
+    note: "The Family Register and Resident Sections of the branch offices also accept (Komatsugawa 03-3683-5184 / Kasai 03-3688-0437 / Koiwa 03-3657-7837 / Tobu 03-3679-1125 / Shishibone 03-3678-6115). At other times, the ward office security room (East Wing 1st floor; weekdays 17:00 to 8:30 the next morning, all day on weekends, national holidays and the year-end and New Year holidays) or the reception of a ward community hall (weekdays 17:00–21:30, weekends and national holidays 9:00–21:30; excluding closure days and December 28 to January 4) only keeps the form, and the review takes place on the next business day or later (if there is a problem you will get a phone call, so write a daytime contact number on the form). At night and on holidays, the Maternal and Child Health Handbook cannot be certified, so there is no need to bring it. The Resident Affairs Division counter can be reserved in advance online or by phone (03-5662-0591)."
+  edogawa.c_kokuho:
+    name: "Edogawa City Ward Office, Medical Insurance and Pension Division, National Health Insurance Benefits Section"
+    topics: "Childbirth and Childcare Lump-sum Allowance (when you did not use the direct payment system; applying for the difference; agent receipt system), High-cost Medical Expense Benefit"
+    address: "Edogawa City Ward Office, 1-4-1 Chuo, Edogawa-ku, Tokyo"
+    note: "The application counters are the Resident Affairs Division of the ward office and the insurance and pension sections of the branch offices. For the exemption of National Health Insurance premiums for the period before and after birth and for enrolling the baby, contact the National Health Insurance Eligibility Section 03-5662-0560; for the exemption of National Pension premiums before and after birth, contact the National Pension Section 03-5662-0574. To apply for the Childbirth and Childcare Lump-sum Allowance, you need something showing the My Number of the household head and the woman who gave birth, identification of the person coming, the Maternal and Child Health Handbook, the receipt and itemized statement for the childbirth costs, a written agreement stating that you are not using the direct payment system, and something showing the household head's account."
+  edogawa.c_kyufu_call:
+    name: "Pregnancy Support Benefit Call Center (Edogawa City)"
+    topics: "Inquiries about applying for the Pregnancy Support Benefit (1st and 2nd payments) and how to use the \"Mama Page\""
+    hours: "Weekdays 9:00–17:00"
+    note: "For consultation about pregnancy, childbirth and child-rearing, contact the Health Support Center (public health nurse) for the area where you live. The ward office's main phone number is 03-3652-1151"
+steps:
+  edogawa.s03:
+    title: "Submit your pregnancy notification and receive the Oyako Health Handbook (Maternal and Child Health Handbook) and the \"Mother and Child Health Bag\""
+    detail: "The counter is the Health Support Center for the area where you live (Monday to Friday 8:30–16:30; excluding national holidays and the year-end and New Year holidays). If the pregnant woman goes herself, bring identification (1 item if it has a photo, 2 items if not) and a My Number card or notification card. You can also apply online through Mynaportal's \"Pittari Service\" (the person herself only). In that case, after applying, contact the Maternal and Child Health Section (03-5661-2466) and go to the Health Support Center with the items to bring. For inquiries, Maternal and Child Health Section of the Health Services Division 03-5661-2466. You can also submit by post (send the pregnancy notification form, a copy of your identification and a Letter Pack Light for the return to the Maternal and Child Health Section of the Health Services Division; the handbook arrives in 10 days to 2 weeks). The Piyo Mama Gift is not handed out for applications by post or online only, so have the Piyo Mama consultation at a Health Support Center before the birth (fiscal year Reiwa 8 (2026) Edogawa Child-rearing Guide and the ward's page)."
+    channel: "Health Support Center for the area where you live (visit after an online application)"
+    deadline_note: "Submit it once a medical institution has confirmed your pregnancy"
+    apply_from_note: "From the day the heartbeat is confirmed (as soon as possible after a medical institution confirms the pregnancy)"
+  edogawa.s03b:
+    title: "Have the Piyo Mama consultation (interview for all pregnant women)"
+    detail: "It is for pregnant women with an address in Edogawa City (including pregnant women who moved in after submitting a pregnancy notification in another municipality). Professionals such as public health nurses talk with every pregnant woman. The place is the Health Support Center for the area where you live. The ward's page does not give the reservation method. At the consultation, you receive the \"Piyo Mama Gift\" (a gift card; if you apply on the dedicated website within the registration period, you can receive childcare goods, child-rearing support services and similar items worth 10,000 yen) and the application guide for the \"Pregnancy Support Benefit\"."
+    channel: "Health Support Center for the area where you live"
+    deadline_note: "The ward's page gives no deadline for when to have it"
+    apply_from_note: "After receiving the Maternal and Child Health Handbook (during pregnancy)"
+  edogawa.s05:
+    title: "Apply for the Pregnancy Support Benefit (1st payment, 50,000 yen)"
+    detail: "It is for people such as those who had the Piyo Mama consultation on or after April 1, Reiwa 7 (2025). The benefit requires that a doctor has confirmed the fetal heartbeat. Create a \"Mama Page\" (a dedicated page for applying) and apply. You choose cash or a gift card (you cannot change it once decided). Cash is paid into the pregnant woman's account (an account under a former surname is not allowed). People who had a stillbirth or miscarriage can also apply. For inquiries, Call Center 03-4446-4327 (weekdays 9:00–17:00)."
+    channel: "Online (create a Mama Page and apply)"
+    deadline_note: "The ward's page gives no application deadline (check at the Piyo Mama consultation)"
+    apply_from_note: "After the ward's interview for pregnant women"
+  edogawa.s05c:
+    title: "Have the dental check-up for pregnant women (once during pregnancy, free)"
+    detail: "It is for pregnant women who are registered as residents of Edogawa City on the day of the check-up. Have it at a designated medical institution in the ward. The check-up is free, but treatment after the results is charged. If you could not have it during pregnancy, you can have it until the day 1 year after the date of birth passes."
+    channel: "Designated medical institution in the ward (dental clinic)"
+    deadline_note: "Once during pregnancy. If you could not have it, until the day 1 year after the date of birth passes"
+    apply_from_note: "After receiving the Maternal and Child Health Handbook (during pregnancy)"
+  edogawa.s06d:
+    title: "(For people on Edogawa City's National Health Insurance) Notify the ward to exempt National Health Insurance premiums for the period before and after birth"
+    detail: "The per capita portion and the income-based portion of the premiums are exempted for 4 months starting from the month before the month of the due date (or the date of birth) (for multiple births, 6 months starting 3 months before). It covers births at 85 days of pregnancy or later, including stillbirth, miscarriage and premature birth. You can notify the ward online (Pittari Service), at the counter (Resident Affairs Division of the ward office, branch offices) or by post. You need identification, a document showing the My Number, something showing the due date or date of birth (such as the Maternal and Child Health Handbook), and a document showing whether it is a single or multiple pregnancy. For inquiries, National Health Insurance Eligibility Section 03-5662-0560."
+    channel: "Online / counter / post"
+    deadline_note: "You can apply from 6 months before the due date"
+    apply_from_note: "From 6 months before the due date"
+  edogawa.s08c:
+    title: "Have the newborn hearing test (hand in the voucher)"
+    detail: "Part of the test cost (ceiling 3,000 yen) is subsidized. If you paid yourself at a place other than a contracted medical institution and could not use the voucher (excluding overseas), you can apply by the day before the child's 1st birthday and receive a subsidy of up to 3,000 yen per child. Apply at the counter or online (Pittari Service). For an online application, send or bring the original of the unused voucher within 1 month. For inquiries, Health Services Division, General Affairs Section 03-5661-2473."
+    channel: "Medical institution"
+    deadline_note: "Use the voucher by the day the baby reaches 50 days old"
+    apply_from_note: "From the day of birth (in principle, while the mother is in the hospital after the birth)"
+  edogawa.s07c:
+    title: "Apply for the newborn home visit (birth contact form)"
+    detail: "It is for households that have submitted the birth registration and have a baby under 4 months old. A midwife or public health nurse visits your home. Apply through the child-rearing support app \"Piyo Navi Edogawa\" or the online application service. You need the issue date and number of the Maternal and Child Health Handbook and the mother's authentication number, among other things. In principle, you are contacted about the date around 10 days after applying. At this visit, you receive the guide to the \"Pregnancy Support Benefit (2nd payment)\". For inquiries, Maternal and Child Health Section of the Health Services Division 03-5661-2466. The booklet says it is for households with babies under 4 months old and that you apply online through the child-rearing support app \"Piyo Navi Edogawa\" (fiscal year Reiwa 8 (2026) Edogawa Child-rearing Guide)."
+    channel: "\"Piyo Navi Edogawa\" app / online application"
+    deadline_note: "The visit is until the baby is 4 months old"
+    apply_from_note: "From the day of birth (as soon as possible)"
+  edogawa.s08:
+    title: "Apply for the Pregnancy Support Benefit (2nd payment, 50,000 yen)"
+    detail: "It is for people who gave birth on or after April 1, Reiwa 7 (2025) and had the newborn home visit. Apply from the \"Mama Page\". You choose cash or a gift card. Cash is paid into the pregnant woman's account (an account under a former surname is not allowed). The amount for multiples such as twins is not given on the ward's page. For inquiries, Call Center 03-4446-4327 (weekdays 9:00–17:00)."
+    channel: "Online (apply from the Mama Page)"
+    deadline_note: "The ward's page gives no application deadline (check at the newborn home visit)"
+    apply_from_note: "After the birth, after the ward's visit"
+  edogawa.s08b:
+    title: "Have the postpartum check-up (up to 2 times)"
+    detail: "It is for people registered as residents of Edogawa City who are less than 2 months after birth (stillbirth and miscarriage are also covered). 2 check-ups per birth, with a ceiling of 5,000 yen each. As a guide, the 1st is around 2 weeks after the birth and the 2nd around 1 month after the birth. The voucher can be used only at contracted medical institutions and midwife clinics in Tokyo, on or after October 1, Reiwa 8 (2026). For check-ups where you could not use the voucher, a refund is made if you apply within 1 year from the day of birth (online or at the counter). For inquiries, Health Services Division, General Affairs Section 03-5661-2473."
+    channel: "Medical institution / midwife clinic"
+    deadline_note: "Less than 2 months after the birth"
+    apply_from_note: "From the day of birth"
+  edogawa.s08d:
+    title: "Have the one-month check-up for the baby"
+    detail: "It is for babies 28 to 41 days old who are registered as residents of Edogawa City. Subsidized with a ceiling of 6,000 yen per check-up. The voucher can be used only at contracted medical institutions in Tokyo, on or after October 1, Reiwa 8 (2026). For a refund for a check-up where you could not use the voucher, apply by the day before the child's 1st birthday. For inquiries, Health Services Division 03-5661-2473."
+    channel: "Designated medical institution"
+    deadline_note: "From 28 days to 41 days after birth (the day of birth is counted as day 0)"
+    apply_from_note: "From 28 days after birth"
+subsidies:
+  edogawa.shien_kyufu_1:
+    name: "Pregnancy Support Benefit (1st payment, at pregnancy)"
+    amount_note: "50,000 yen. You choose cash or a gift card (you cannot change it once decided). Cash is paid into the pregnant woman's account (an account under a former surname is not allowed)."
+    conditions: "People who had the Piyo Mama consultation on or after April 1, Reiwa 7 (2025), or who had it by March 31 of that year and have not yet received the childbirth support gift. A doctor must have confirmed the fetal heartbeat. People who had a stillbirth, miscarriage or induced abortion on or after April 1, Reiwa 7 (2025) can also apply."
+    apply_via: "Create a Mama Page (a dedicated page for applying) and apply. For inquiries, Call Center 03-4446-4327 (weekdays 9:00–17:00)"
+    apply_from_note: "For the 1st payment, after the interview following the heartbeat confirmation; for the 2nd payment, after the visit or guidance following the birth"
+  edogawa.shien_kyufu_2:
+    name: "Pregnancy Support Benefit (2nd payment, after birth)"
+    amount_note: "The ward's page says \"2nd payment after birth, 50,000 yen (cash or gift card)\". The amount for multiples is not given on the ward's page, so it is calculated to match the national system (number of fetuses x 50,000 yen)."
+    conditions: "People who gave birth on or after April 1, Reiwa 7 (2025) and had the newborn home visit."
+    apply_via: "Apply from the Mama Page. For inquiries, Call Center 03-4446-4327 (weekdays 9:00–17:00)"
+    apply_from_note: "For the 1st payment, after the interview following the heartbeat confirmation; for the 2nd payment, after the visit or guidance following the birth"
+  edogawa.kouketsuatsu:
+    name: "Medical expense subsidy during pregnancy (pregnancy-induced hypertension and related conditions, Edogawa City)"
+    amount_note: "Subsidizes your out-of-pocket cost after health insurance has applied to the cost of hospital treatment. Meal costs during hospitalization (the standard burden amount for meal therapy) are paid by you. Hospitalization for reasons other than the covered conditions, such as threatened miscarriage, placenta previa, cesarean section and delivery, is not covered."
+    conditions: "People who live in the ward and need hospital treatment for pregnancy-induced hypertension and related diseases, diabetes and gestational diabetes, anemia, obstetric hemorrhage or heart disease. Households whose income tax for the previous year (before tax credits) is 30,000 yen or less, or people whose expected hospitalization period or actual hospitalization is 26 days or more. Households receiving public assistance are not eligible."
+    apply_via: "The counter of each Health Support Center, or online through Pittari Service. In principle, apply in advance (before or during hospitalization). If you cannot prepare the documents in advance, within 3 months of the discharge date. For inquiries, Health Services Division 03-5661-2473"
+    apply_from_note: "After receiving hospital treatment (check the procedure on the ward's page)"

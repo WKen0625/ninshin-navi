@@ -2,31 +2,33 @@
 // 吹き出しの話し手は「よくある疑問」と「Tsugiraku」だけ。実在の人や体験談のように見せない（作った体験談は載せない）。
 // 見た目は東京アプリの型（2026-12-07）: 平らな白いカード、細い枠、文字を減らす（章は閉じて見出しだけ）。
 
+// 文言は t（呼ぶ側が getT(lang) を渡す。渡さなければ日本語）。
+import type { Lang } from "@/lib/i18n";
 import type { BoxKind, TalkLine } from "@/lib/markdown";
+import { jaT, tk, type T } from "@/lib/ui-i18n";
 import { Icon, type IconName } from "./Icon";
-import { illustOf, OfferButtons, OfferImage, type Offer } from "./OfferCard";
-import { ILLUST_LABELS } from "@/lib/illust";
+import { checkedMonth, illustLabelOf, joinSentences, OfferButtons, OfferImage, type Offer } from "./OfferCard";
 
 export type RelatedCard = { slug: string; title: string; description: string; href: string };
 
 const BOX: Record<BoxKind, { title: string; icon: IconName; cls: string; iconCls: string }> = {
-  summary: { title: "この記事でわかること", icon: "flag", cls: "border-indigo-200 bg-indigo-50", iconCls: "bg-indigo-700 text-white" },
-  point: { title: "ポイント", icon: "sparkle", cls: "border-amber-200 bg-amber-50", iconCls: "bg-amber-500 text-white" },
-  check: { title: "チェックリスト", icon: "check", cls: "border-emerald-200 bg-emerald-50", iconCls: "bg-emerald-600 text-white" },
-  caution: { title: "気をつけること", icon: "alert", cls: "border-amber-300 bg-amber-50", iconCls: "bg-amber-600 text-white" },
-  good: { title: "こんな人に合います", icon: "heart", cls: "border-slate-200 bg-white", iconCls: "bg-emerald-600 text-white" },
-  bad: { title: "こんな人は別の型も見て", icon: "help", cls: "border-slate-200 bg-white", iconCls: "bg-slate-600 text-white" },
-  memo: { title: "メモ", icon: "pen", cls: "border-slate-200 bg-white", iconCls: "bg-slate-500 text-white" },
+  summary: { title: tk("この記事でわかること"), icon: "flag", cls: "border-indigo-200 bg-indigo-50", iconCls: "bg-indigo-700 text-white" },
+  point: { title: tk("ポイント"), icon: "sparkle", cls: "border-amber-200 bg-amber-50", iconCls: "bg-amber-500 text-white" },
+  check: { title: tk("チェックリスト"), icon: "check", cls: "border-emerald-200 bg-emerald-50", iconCls: "bg-emerald-600 text-white" },
+  caution: { title: tk("気をつけること"), icon: "alert", cls: "border-amber-300 bg-amber-50", iconCls: "bg-amber-600 text-white" },
+  good: { title: tk("こんな人に合います"), icon: "heart", cls: "border-slate-200 bg-white", iconCls: "bg-emerald-600 text-white" },
+  bad: { title: tk("こんな人は別の型も見て"), icon: "help", cls: "border-slate-200 bg-white", iconCls: "bg-slate-600 text-white" },
+  memo: { title: tk("メモ"), icon: "pen", cls: "border-slate-200 bg-white", iconCls: "bg-slate-500 text-white" },
 };
 
 /** :::<kind> の囲み。中身（children）は本文と同じ部品 */
-export function ArticleBox({ kind, title, children }: { kind: BoxKind; title: string | null; children: React.ReactNode }) {
+export function ArticleBox({ kind, title, children, t = jaT }: { kind: BoxKind; title: string | null; children: React.ReactNode; t?: T }) {
   const b = BOX[kind];
   return (
     <section className={`article-box rounded-2xl border p-4 ${b.cls} ${kind === "check" ? "article-box-check" : ""}`}>
       <p className="mb-2 flex items-center gap-2 text-lg font-bold text-ink">
         <span className={`grid size-8 shrink-0 place-items-center rounded-full ${b.iconCls}`}><Icon name={b.icon} className="size-5" /></span>
-        {title ?? b.title}
+        {title ?? t(b.title)}
       </p>
       <div className="space-y-3">{children}</div>
     </section>
@@ -57,7 +59,7 @@ export function ArticleSections({ sections }: { sections: { id: string; title: s
  * 記事に出てくる商品を、絵（または写真）と名前だけで先に並べる（「この記事に出てくるもの」）。
  * 章を閉じていても、何の話かが絵で伝わるように。押すと、その商品の箱（章の中）へ飛ぶ。順位ではない（記事に出てくる順）。
  */
-export function ProductStrip({ title, items }: { title: string; items: { offer: Offer; anchor: string }[] }) {
+export function ProductStrip({ title, items, t = jaT, lang = "ja" }: { title: string; items: { offer: Offer; anchor: string }[]; t?: T; lang?: Lang }) {
   if (items.length < 2) return null;
   const sponsored = items.some(({ offer: o }) => o.asin || o.rakuten_keyword || o.a8_html);
   return (
@@ -70,9 +72,9 @@ export function ProductStrip({ title, items }: { title: string; items: { offer: 
         {items.map(({ offer: o, anchor }) => (
           <li key={o.id} className="relative flex w-[9.5rem] shrink-0 flex-col items-center gap-2 rounded-2xl border border-slate-200 bg-white p-3 text-center">
             {/* 写真（楽天の画像）は、その商品のページへのリンクつきのまま出す（OfferImage）。絵のときは、枠ぜんたいが記事の中への移動 */}
-            <span className={o.photo ? "relative z-10" : ""}><OfferImage offer={o} size="size-20" /></span>
+            <span className={o.photo ? "relative z-10" : ""}><OfferImage offer={o} size="size-20" t={t} /></span>
             <a href={`#${anchor}`} className="text-base leading-snug font-bold text-ink no-underline after:absolute after:inset-0 after:rounded-2xl">
-              <span className="line-clamp-2">{o.name.replace(/（.*$/, "")}</span>
+              <span className="line-clamp-2">{o.name.replace(lang === "ja" ? /（.*$/ : /\s*[（(].*$/, "")}</span>
             </a>
           </li>
         ))}
@@ -85,7 +87,7 @@ export function ProductStrip({ title, items }: { title: string; items: { offer: 
  * 吹き出し。Q は読む人のよくある疑問、A は Tsugiraku の答え。
  * 話し手の名前を上に、ことばをその下に幅いっぱいで置く（印を横に置くと、ことばの列が細くなって縦長になる）。
  */
-export function Talk({ lines, render }: { lines: TalkLine[]; render: (text: string) => React.ReactNode }) {
+export function Talk({ lines, render, t = jaT }: { lines: TalkLine[]; render: (text: string) => React.ReactNode; t?: T }) {
   return (
     <div className="space-y-4">
       {lines.map((l, i) => {
@@ -98,7 +100,7 @@ export function Talk({ lines, render }: { lines: TalkLine[]; render: (text: stri
               ) : (
                 <span className="grid size-8 shrink-0 place-items-center rounded-full bg-indigo-700 text-white"><Icon name="check" className="size-5" /></span>
               )}
-              {q ? "よくある疑問" : "Tsugiraku"}
+              {q ? t("よくある疑問") : "Tsugiraku"}
             </p>
             <div className={`talk-bubble rounded-2xl border px-4 py-3 whitespace-pre-line ${q ? "border-slate-200 bg-white" : "border-indigo-100 bg-indigo-50"}`}>{render(l.text)}</div>
           </div>
@@ -109,11 +111,11 @@ export function Talk({ lines, render }: { lines: TalkLine[]; render: (text: stri
 }
 
 /** 目次（## の見出しへのリンク）。コラムは章の見出しの並びが目次になるので使わない（sectionsOf）。章に分けない文書用 */
-export function Toc({ items }: { items: { id: string; text: string }[] }) {
+export function Toc({ items, t = jaT }: { items: { id: string; text: string }[]; t?: T }) {
   if (items.length < 2) return null;
   return (
-    <nav aria-label="目次" className="rounded-2xl border border-slate-200 bg-white p-4">
-      <p className="mb-2 flex items-center gap-2 text-lg font-bold text-ink"><Icon name="book" className="size-6 text-indigo-700" />目次</p>
+    <nav aria-label={t("目次")} className="rounded-2xl border border-slate-200 bg-white p-4">
+      <p className="mb-2 flex items-center gap-2 text-lg font-bold text-ink"><Icon name="book" className="size-6 text-indigo-700" />{t("目次")}</p>
       <ol className="space-y-1">
         {items.map((t, i) => (
           <li key={t.id} className="flex gap-2">
@@ -159,10 +161,10 @@ export function ArticleTable({ head, rows, render }: { head: string[]; rows: str
  * 数字はメーカーの公表値（products.yaml の specs）。価格・評価は出さない（Amazon の規約。変わるため）。
  * 1列の幅を固定して横に動かす（列を細くしない）。
  */
-export function ProductCompare({ offers, id }: { offers: Offer[]; /** ページ内の行き先（lib/markdown.ts anchorsOf） */ id?: string }) {
+export function ProductCompare({ offers, id, t = jaT, lang = "ja" }: { offers: Offer[]; /** ページ内の行き先（lib/markdown.ts anchorsOf） */ id?: string; t?: T; lang?: Lang }) {
   if (offers.length < 2) return null;
   const keys = [...new Set(offers.flatMap((o) => Object.keys(o.specs ?? {})))];
-  const [y, m] = offers[0].checked_at.split("-").map(Number);
+  const date = checkedMonth(lang, offers[0].checked_at);
   const sponsored = offers.some((o) => o.asin || o.rakuten_keyword);
   return (
     <figure id={id} data-offer="" className="scroll-mt-4 space-y-2">
@@ -176,8 +178,8 @@ export function ProductCompare({ offers, id }: { offers: Offer[]; /** ページ�
               {offers.map((o) => (
                 <th key={o.id} scope="col" className="w-[10.5rem] border-b border-slate-200 px-2 py-3 align-top font-normal">
                   <div className="flex flex-col items-center gap-2 text-center">
-                    <OfferImage offer={o} size="size-24" />
-                    <span className="text-sm text-slate-500">{o.photo ? o.item : ILLUST_LABELS[illustOf(o)]}</span>
+                    <OfferImage offer={o} size="size-24" t={t} />
+                    <span className="text-sm text-slate-500">{o.photo ? o.item : illustLabelOf(o, t)}</span>
                     <span className="text-base leading-snug font-bold text-ink">{o.name}</span>
                   </div>
                 </th>
@@ -192,22 +194,29 @@ export function ProductCompare({ offers, id }: { offers: Offer[]; /** ページ�
               </tr>
             ))}
             <tr>
-              <th scope="row" className="sticky left-0 z-10 bg-white px-2 py-3 text-left text-sm font-bold text-slate-600">見る</th>
-              {offers.map((o) => <td key={o.id} className="px-2 py-3 align-top"><OfferButtons offer={o} stacked /></td>)}
+              <th scope="row" className="sticky left-0 z-10 bg-white px-2 py-3 text-left text-sm font-bold text-slate-600">{t("見る")}</th>
+              {offers.map((o) => <td key={o.id} className="px-2 py-3 align-top"><OfferButtons offer={o} stacked t={t} /></td>)}
             </tr>
           </tbody>
         </table>
       </div>
       <figcaption className="text-sm text-slate-500">
-        数字はメーカーの公表値（{y}年{m}月に確認）。{offers.some((o) => !o.photo) ? "絵は種類のイメージです。" : ""}順位ではありません。価格と在庫はリンク先で確かめてください。表は横に動かせます。
+        {joinSentences(lang, [
+          t("数字はメーカーの公表値（{date}に確認）。", { date }),
+          offers.some((o) => !o.photo) ? t("絵は種類のイメージです。") : "",
+          t("順位ではありません。"),
+          t("価格と在庫はリンク先で確かめてください。"),
+          t("表は横に動かせます。"),
+        ])}
       </figcaption>
     </figure>
   );
 }
 
 /** 関連記事（[[related:a,b]]）。題名だけの行（東京アプリの一覧の型） */
-export function RelatedCards({ cards, title = "あわせて読みたい" }: { cards: RelatedCard[]; title?: string }) {
+export function RelatedCards({ cards, title: given, t = jaT }: { cards: RelatedCard[]; title?: string; t?: T }) {
   if (cards.length === 0) return null;
+  const title = given ?? t("あわせて読みたい");
   return (
     <section aria-label={title} className="space-y-2">
       <p className="text-lg font-bold text-ink">{title}</p>

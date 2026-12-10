@@ -1,0 +1,26 @@
+# English translation of data/i18n/ja/facilities/13109.yaml (AI translation)
+facilities:
+  bn-12199:
+    name: "Tokyo Birth Clinic (Keisokai Medical Corporation)"
+    address: "3-14-19 Kami-Osaki, Shinagawa-ku, Tokyo"
+    facility_type: "Clinic with beds"
+    booking_policy: "Apply through the birth booking form on the official website (a provisional booking; it is confirmed when the clinic contacts you to confirm the consultation date and time). Pay the 100,000 yen birth booking deposit by 11 weeks 6 days of pregnancy (the birth booking is not complete if it is unpaid). Pay a 250,000 yen birth guarantee deposit by 30 weeks 6 days, and, if you want an epidural (pain-relief) birth, a 200,000 yen epidural birth booking deposit by 34 weeks 6 days. Booking deposits and guarantee deposits are not refunded as a rule. There are conditions under which you cannot be accepted, so check the facility's page. For giving birth in your home town, visit once by 34 weeks with a referral letter."
+    costs.0.period: "April 2025 – September 2025"
+  bn-10802:
+    name: "NTT Medical Center Tokyo"
+    address: "5-9-22 Higashi-Gotanda, Shinagawa-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "Book by phone (03-3448-6111) or by web first-visit booking, then visit. People who have prenatal check-ups at another medical institution (semi-open) visit once by 33 weeks 6 days with a referral letter, and have check-ups at this hospital from 34 weeks. At other weeks too, you can consult by phone if you have a reason. Prenatal testing and twin births are not handled."
+    costs.0.period: "April 2025 – September 2025"
+  bn-10698:
+    name: "Tokyo Shinagawa Hospital (Tokyo Kyojukai Social Medical Corporation)"
+    address: "6-3-22 Higashi-Oi, Shinagawa-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "Get a referral letter from a local clinic or similar, then book the first visit (web provisional birth booking for obstetrics, or the Patient Support Center 03-3764-7481). Even if you come directly without a referral letter, you will not be seen the same day unless it is an emergency. People who want to give birth here pay a 100,000 yen advance payment by around 20 weeks (at the cashier or by bank transfer). Visits for prenatal check-ups only, for people who give birth in their home town, are not provided."
+    costs.0.period: "April 2025 – September 2025"
+  bn-10368:
+    name: "Showa Medical University Hospital"
+    address: "1-5-8 Hatanodai, Shinagawa-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "Come to the obstetrics and gynecology outpatient clinic between 8:30 and 11:00 to make the birth booking (birth bookings by phone are not accepted). If you are having check-ups at another medical institution, bring a referral letter. If the limit on numbers is exceeded, you may be turned away. For prenatal check-ups from 14 weeks to before 34 weeks, a semi-open system is used, in which you have them at a nearby clinic."
+    costs.0.period: "April 2025 – September 2025"

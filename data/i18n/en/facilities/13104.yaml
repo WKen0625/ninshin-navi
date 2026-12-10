@@ -1,0 +1,47 @@
+# English translation of data/i18n/ja/facilities/13104.yaml (AI translation)
+facilities:
+  bn-11267:
+    name: "Yotsuya Kawazoe Ladies Clinic (Kawazoe Memorial Association Medical Corporation)"
+    address: "18 Samoncho, Shinjuku-ku, Tokyo"
+    facility_type: "Clinic with beds"
+    booking_policy: "Admission is by booking, and birth bookings are first come, first served. Bookings close when the number for the birth month is reached, so tell the clinic as soon as you know you are pregnant. Submit the birth booking form at the reception (a personal seal is needed) and pay the birth booking deposit of 100,000 yen in cash to complete the procedure."
+    costs.0.period: "April 2025 – September 2025"
+  bn-11596:
+    name: "Tatsuki Clinic (Senrikai Medical Corporation)"
+    address: "Mikura Nishi-Shinjuku Building 2F, 7-16-14 Nishi-Shinjuku, Shinjuku-ku, Tokyo"
+    facility_type: "Clinic with beds"
+  bn-10273:
+    name: "Keio University Hospital"
+    address: "35 Shinanomachi, Shinjuku-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "Outpatient visits are by appointment. Call the outpatient booking counter (03-3353-1257, 8:30 to 16:00 on consultation days) to book your first visit. The hospital states that it has no limit on births. The booking deadline (in weeks) and the booking deposit are not stated on the official website."
+    costs.0.period: "April 2025 – September 2025"
+  bn-10661:
+    name: "National Center for Global Health and Medicine, Japan Institute for Health Security"
+    address: "1-21-1 Toyama, Shinjuku-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "Birth bookings are made at 20 to 24 weeks of pregnancy, at a visit (you cannot book by phone). A referral letter is needed for the visit, and you book through the booking center. There is no limit on births. The obstetric guarantee deposit is paid by 22 to 26 weeks of pregnancy (the amount is not stated). For giving birth in your home town, visit by 34 weeks and make the birth booking at the first prenatal check-up."
+    costs.0.period: "April 2025 – September 2025"
+  bn-10439:
+    name: "Seibo Hospital (Seibokai Social Welfare Corporation)"
+    address: "2-5-1 Naka-Ochiai, Shinjuku-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "If this is your first visit, book a first obstetrics visit at the booking center. Normally you complete the admission booking procedure at around 10 to 20 weeks of pregnancy (fee 3,000 yen). Tell the staff of the obstetrics and gynecology outpatient clinic at a check-up. You can also consult after 20 weeks."
+    costs.0.period: "April 2025 – September 2025"
+  bn-10275:
+    name: "JCHO Tokyo Yamate Medical Center"
+    address: "3-22-1 Hyakunincho, Shinjuku-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "For giving birth in your home town, visit once at around 20 weeks of pregnancy with a referral letter, and make the birth booking and a booking for check-ups after you return home (from 34 weeks you have check-ups here; if a cesarean section is planned, call to book and visit by around 32 weeks). Birth bookings are not accepted for multiple pregnancies or placenta previa. Prenatal check-ups are by appointment only. The timing of birth bookings and the booking deposit for people who are not giving birth in their home town are not stated on the official website."
+    costs.0.period: "April 2025 – September 2025"
+  bn-10272:
+    name: "Tokyo Medical University Hospital"
+    address: "6-7-1 Nishi-Shinjuku, Shinjuku-ku, Tokyo"
+    facility_type: "Hospital"
+    booking_policy: "If you are thinking of giving birth here, visit with a referral letter from the hospital you are attending. If you want an epidural (pain-relief) birth, attend the dedicated first-visit outpatient clinic on Tuesday afternoons (advance booking is not possible; there is a daily limit on the number of people accepted, and a lottery is held when there are many). Epidural births close each week as soon as the quota is filled. The booking deadline (in weeks) and the booking deposit are not stated on the official website."
+    costs.0.period: "April 2025 – September 2025"
+  bn-10859:
+    name: "Tokyo Women's Medical University Hospital"
+    address: "8-1 Kawadacho, Shinjuku-ku, Tokyo"
+    facility_type: "Hospital"
+    costs.0.period: "April 2025 – September 2025"

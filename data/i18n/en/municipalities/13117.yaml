@@ -1,0 +1,143 @@
+# English translation of data/i18n/ja/municipalities/13117.yaml (AI translation)
+region:
+  "13117":
+    name: "Kita City"
+documents:
+  kita.hoken_bag:
+    name: "Mother and Child Health Bag (Kita City; the bag you receive together with the Maternal and Child Health Handbook)"
+    description: "You receive it together with the Maternal and Child Health Handbook when you submit your pregnancy notification. It contains information about various health services and various check-up vouchers. If you submit the notification online, the Maternal and Child Health Handbook, check-up vouchers and other items are sent to you by post as a set."
+  kita.kenshin_ticket:
+    name: "Prenatal check-up voucher, prenatal ultrasound voucher and prenatal cervical cancer screening voucher (Kita City)"
+    description: "For 14 prenatal check-ups (public subsidy ceiling for Reiwa 8 (2026): 11,670 yen for the 1st, 5,460 yen each for the 2nd to 14th), 4 ultrasound exams (5,300 yen each) and 1 cervical cancer screening (3,400 yen). They come in the \"Mother and Child Health Bag\". Hand them in at the check-up at contracted medical institutions in Tokyo and similar facilities. You pay any amount over the ceiling yourself."
+  kita.shinseiji_choukaku_ticket:
+    name: "Newborn hearing test voucher (Kita City)"
+    description: "For 1 test. The public subsidy ceiling for Reiwa 8 (2026) is 3,000 yen. It comes in the \"Mother and Child Health Bag\"."
+  kita.shika_kenshin_ticket:
+    name: "Dental check-up voucher for pregnant and postpartum women (Kita City)"
+    description: "It is enclosed in the \"Mother and Child Health Bag\" given when you receive the Maternal and Child Health Handbook. It can be used only at participating medical institutions. It cannot be used if you move out of Kita City."
+  kita.sanpu_kenshin_ticket:
+    name: "Postpartum check-up voucher (Kita City)"
+    description: "For 2 check-ups. The public subsidy ceiling for Reiwa 8 (2026) is 5,000 yen per check-up. It can be used for check-ups on or after October 1, Reiwa 8 (2026). If you submitted your pregnancy notification on or after April 1, Reiwa 8 (2026), you receive it when you submit the notification (when the Maternal and Child Health Handbook is issued). If you submitted it earlier and your due date is on or after August 1, Reiwa 8 (2026), it is scheduled to be mailed to you by around summer of Reiwa 8 (2026)."
+  kita.ikkagetsuji_kenshin_ticket:
+    name: "One-month check-up voucher for the baby (Kita City)"
+    description: "For 1 check-up. The public subsidy ceiling for Reiwa 8 (2026) is 6,000 yen. It can be used for check-ups on or after October 1, Reiwa 8 (2026). If you submitted your pregnancy notification on or after April 1, Reiwa 8 (2026), you receive it when you submit the notification (when the Maternal and Child Health Handbook is issued). If you submitted it earlier and your due date is on or after August 1, Reiwa 8 (2026), it is scheduled to be mailed to you by around summer of Reiwa 8 (2026)."
+  kita.shien_kyufu_annai_1:
+    name: "QR code for the online application for the Pregnancy Support Benefit (1st payment) (received at the Happy Mama Tamago interview)"
+    description: "It is given to you at the \"Happy Mama Tamago interview\" during pregnancy."
+  kita.akachan_homon_annai:
+    name: "QR code for the online application for the Pregnancy Support Benefit (2nd payment) (received at the baby home visit)"
+    description: "It is given to you at the \"baby home visit\" after the birth."
+contacts:
+  kita.c_hoken_service:
+    name: "Kita City Ward Office, Health Services Division, Health Services Section (Main Building No. 1, 1st floor, counter 6)"
+    topics: "Pregnancy notification, Maternal and Child Health Handbook, Mother and Child Health Bag, check-up vouchers such as the prenatal check-up voucher, check-up subsidies for cases such as giving birth in your home town, check-up cost subsidy for women pregnant with multiples, Pregnancy Support Benefit (1st and 2nd payments), postpartum care program, subsidy for the first obstetric visit fee for low-income people, medical care for premature babies"
+    hours: "Weekdays 8:30–17:00 (excluding national holidays and the year-end and New Year holidays)"
+    address: "Kita City Ward Office Main Building No. 1, 1st floor, counter 6, 1-15-22 Oji Honcho, Kita-ku, Tokyo"
+    note: "For the pregnancy notification, the Happy Mama Tamago interview and the baby home visit, the counter is the Health Support Center in charge of your address (Oji 03-3919-7588 / Akabane 03-3903-6481 / Takinogawa 03-3915-0184). You can also have the interview at the Health Services Section, but the times are limited, so make a reservation by phone first."
+  kita.c_oji_center:
+    name: "Health Services Division, Oji Health Support Center (Kita City Public Health Center, 1st floor)"
+    topics: "Pregnancy notification, Maternal and Child Health Handbook, Health Bag, Happy Mama Tamago interview, baby home visit (birth notification form), infant check-ups, childbirth and childcare classes (baby classes), consultation on growth and development (areas covered: Oji, Oji Honcho, Toshima, Horifune, Kamijujo, Nakajujo, Higashijujo, Kishicho, Jujodai, Jujonakahara)"
+    hours: "Weekdays 8:30–17:00 (9:00–16:30 if you have the Tamago interview on the spot; 9:00–17:00 for growth and development consultation)"
+    address: "Kita City Public Health Center, 1st floor, 2-7-3 Higashijujo, Kita-ku, Tokyo"
+    note: "Akabane Health Support Center 03-3903-6481 (Akabane Kaikan, 6th floor, 1-13-1 Akabaneminami; covers Akabane, Nishigaoka, Akabanenishi, Akabanekita, Akabaneminami, Akabanedai, Shimo, Iwabuchimachi, Ukima, Kirigaoka, Kamiya). Takinogawa Health Support Center 03-3915-0184 (1-19-12 Nishigahara; covers Takinogawa, Nishigahara, Sakaecho, Kaminakazato, Nakazato, Showacho, Tabata Shinmachi, Higashitabata, Tabata). If you want a baby home visit at your home town, also call the Health Support Center in charge."
+  kita.c_teate:
+    name: "Kita City Ward Office, Children's Future Division, Child-rearing Benefits Section (Main Building No. 1, 2nd floor, counter 6)"
+    topics: "Child Allowance, children's medical expense subsidy (medical certificates for infants, children and youths), allowances and subsidies for single-parent families"
+    hours: "Weekdays 8:30–17:00 (relatively quiet around 8:30–10:00; crowded in June and August)"
+    address: "Kita City Ward Office Main Building No. 1, 2nd floor, counter 6, 1-15-22 Oji Honcho, Kita-ku, Tokyo"
+    note: "You can apply for the Child Allowance and the children's medical certificate at the counter, by post, or online (Mynaportal) (for post, the day it arrives is the application date). If you do the procedures on the same day as the birth registration, allow plenty of time (it cannot be done on the same day if you submit the birth registration at the basement security room)."
+  kita.c_koseki:
+    name: "Kita City Ward Office, Family Register and Resident Division, Family Register Section (Main Building No. 2, 2nd floor, counter 5)"
+    topics: "Birth registration, family register notifications, birth registration certificate in the Maternal and Child Health Handbook"
+    hours: "Weekdays 8:30–17:00"
+    address: "Kita City Ward Office Main Building No. 2, 2nd floor, 1-2-11 Oji Honcho, Kita-ku, Tokyo"
+    note: "Outside the Family Register Section's counter hours, and on weekends, national holidays and the year-end and New Year holidays (December 29 to January 3), notification forms are accepted at the basement security room of Main Building No. 1. If you submit at the security room, the \"birth registration certificate\" in the Maternal and Child Health Handbook is issued later, so take the Maternal and Child Health Handbook to the Family Register Section during counter hours. The phone number is the one for the ward's birth registration page (Family Register and Resident Division). The Family Register Section number in the booklet is not included because it could not be read reliably by OCR."
+  kita.c_kokuho:
+    name: "Kita City Ward Office, National Health Insurance and Pension Division, National Health Insurance Eligibility Section (Main Building No. 1, 2nd floor, counter 23)"
+    topics: "Enrolling the baby in National Health Insurance, reduction (exemption) of National Health Insurance premiums for the period before and after birth"
+    hours: "Weekdays 8:30–17:00"
+    address: "Kita City Ward Office Main Building No. 1, 2nd floor, counter 23, 1-15-22 Oji Honcho, Kita-ku, Tokyo"
+    note: "For the Childbirth and Childcare Lump-sum Allowance, contact the National Health Insurance Benefits Section (Main Building No. 1, 2nd floor, counter 22) 03-3908-1132. For the exemption of National Pension premiums before and after birth, contact the National Pension Section (2nd floor, counter 26). If you are covered by a health insurance other than Kita City's National Health Insurance, contact your own health insurance."
+  kita.c_kodomo_katei:
+    name: "Child and Family Support Center \"General Consultation on Children and Families\" (phone consultation)"
+    topics: "General consultation on pregnancy and on children under 18 and child-rearing (worries about raising a child, parent-child relationships, how to deal with children, etc.). Also inquiries about the Happy Mama Chick interview, the Anshin Mama Papa helper service and short stay"
+    hours: "Monday to Sunday 9:30–17:00 (closed on national holidays, substitute holidays, days between two national holidays, and the year-end and New Year holidays)"
+    address: "6-7-3 Oji, Kita-ku, Tokyo"
+    note: "For the Happy Mama Chick interview, the Anshin Mama Papa helper service and short stay, call 03-6903-0511. The main number is 03-3914-9565. For a child's sudden illness, consultation is available at"
+steps:
+  kita.s03:
+    title: "Submit your pregnancy notification and receive the Maternal and Child Health Handbook and the \"Mother and Child Health Bag\""
+    detail: "Submit it after a medical institution has diagnosed that you are pregnant. The counters are the Health Support Centers (Oji 03-3919-7588 / Akabane 03-3903-6481 / Takinogawa 03-3915-0184; weekdays 8:30–17:00), the Health Services Section of the Health Services Division (Kita City Ward Office Main Building No. 1, 1st floor, counter 6), and the ward residents' offices. If the pregnant woman herself submits it at a Health Support Center, she can in principle also have the \"Happy Mama Tamago interview\" on the spot (in that case, 9:00–16:30). If you submit at a ward residents' office, the interview takes place later. Bring the pregnant woman's My Number card. If she does not have one, bring a document that confirms her My Number (notification card, resident record with the number, etc.) and identification (1 item with a photo, or 2 items without a photo). An agent also needs the agent's own identification, and a person from a different household also needs a letter of proxy. You can also apply online through Mynaportal; in that case the Maternal and Child Health Handbook, check-up vouchers and other items are sent by post (this can take about 2 weeks from application). Even if you received your Maternal and Child Health Handbook in another municipality and then moved to Kita City, you will be given a \"Mother and Child Health Bag\" (for people moving in), so be sure to submit the notification (Kita City Child-rearing Guidebook)."
+    channel: "Health Support Center / Health Services Section / ward residents' office / online (Mynaportal; the set is sent by post)"
+    deadline_note: "Submit it once a medical institution has diagnosed your pregnancy (the ward's page gives no deadline)"
+    apply_from_note: "From the day the heartbeat is confirmed (as soon as possible after a medical institution confirms the pregnancy)"
+  kita.s03b:
+    title: "Have the Happy Mama Tamago interview (pregnancy interview)"
+    detail: "An interview for all pregnant women. You talk with a Happy Mama counselor, the public health nurse for your district and others, and make a \"self plan\" that suits you. It is for pregnant women who are registered as residents of Kita City and have submitted a pregnancy notification, and pregnant women who moved to Kita City after submitting a pregnancy notification in another municipality. The place is the Health Support Center in charge of your address (Oji, Akabane or Takinogawa; weekdays 9:00–16:30; it goes more smoothly if you reserve by phone first). You can also have it at the Health Services Section of the Health Services Division (03-3908-7050) and the Child and Family Support Center (03-6903-0511), but you need to reserve by phone. If it is difficult to come to a Health Support Center, an online interview by Zoom (about 30 minutes) is also possible (apply by phone to the Health Support Center in charge). At the interview, you receive the QR code for the online application for the Pregnancy Support Benefit (1st payment). People who finish the interview before the birth are sent \"Happy Mama goods\" (not cash) later. After the birth, there is also a \"Happy Mama Chick interview\" with a nursery teacher or similar staff member (Child and Family Support Center) (Kita City Child-rearing Guidebook)."
+    channel: "Health Support Center / Health Services Section / Child and Family Support Center (online also possible)"
+    deadline_note: "The ward's page gives no deadline for the interview itself. \"Happy Mama goods\" are for people who finish the interview before the birth"
+    apply_from_note: "After receiving the Maternal and Child Health Handbook (during pregnancy)"
+  kita.s05:
+    title: "Apply for the Pregnancy Support Benefit (1st payment, 50,000 yen in cash)"
+    detail: "It is for people who are registered as residents of Kita City at the time of application, were pregnant on or after April 1, 2025, and have had the fetal heartbeat confirmed at a medical institution. Apply online using the QR code given at the Happy Mama Tamago interview. The money is paid into an account in the pregnant woman's own name (an account under a former surname or the partner's account is not allowed). It takes about 1 month to 1.5 months from application to payment. If you want 50,000 points on a Tokyo gift card instead of cash, contact the Health Services Section (03-3908-7050). People who had a miscarriage or stillbirth are also eligible, with a separate application method (check the ward's page)."
+    channel: "Online (from the QR code given at the interview)"
+    deadline_note: "2 years from the day the fetal heartbeat was confirmed at a medical institution"
+    apply_from_note: "From the day the heartbeat is confirmed (after the ward interview)"
+  kita.s05c:
+    title: "Have the dental check-up for pregnant and postpartum women (1 time, free)"
+    detail: "You can have it once, free of charge, from during pregnancy until less than 1 year after the birth (treatment and mouth cleaning are not covered). Book directly with a participating medical institution and bring the Maternal and Child Health Handbook, your My Number health insurance card or certificate of eligibility, and the dental check-up voucher for pregnant and postpartum women. It cannot be used at institutions that do not participate."
+    channel: "Medical institution (participating dentist)"
+    deadline_note: "The ward recommends having it around the middle of pregnancy (weeks 16 to 27). It can be used until less than 1 year after the birth (example: if the birth is on May 1, until April 30 of the next year)"
+    apply_from_note: "After receiving the Maternal and Child Health Handbook (during pregnancy)"
+  kita.s06d:
+    title: "(For people on Kita City's National Health Insurance) Notify the ward to reduce National Health Insurance premiums for the period before and after birth"
+    detail: "The premiums of the woman who gave birth (the income-based portion and the per capita portion) are exempted for 4 months, from the month before the month of the birth (or due date) to the month after the next month (for multiple births, 6 months starting 3 months before). It covers deliveries at 85 days of pregnancy or later, including stillbirth, miscarriage (including induced abortion) and premature birth. Notify the ward online (if you have a My Number card), at the counter, or by post. The place to notify is the National Health Insurance Eligibility Section (Kita City Ward Office Main Building No. 1, 2nd floor, counter 23, 03-3908-1131); it cannot be done at the ward residents' offices. By post, first contact the National Health Insurance Eligibility Section and have them send you the notification form. At the counter, you need the reduction notification form, the Maternal and Child Health Handbook, identification with a face photo, and a certificate of eligibility or a notice of eligibility information. A notification may not be needed for people who have applied for Kita City National Health Insurance's Childbirth and Childcare Lump-sum Allowance. For households whose premiums have reached the ceiling, the amount may not change. Enrolling the baby in National Health Insurance is also handled at the same National Health Insurance Eligibility Section (Kita City Child-rearing Guidebook)."
+    channel: "Online (Mynaportal) / counter / post"
+    deadline_note: "You can notify the ward from 6 months before the due date"
+    apply_from_note: "From 6 months before the due date"
+  kita.s08c:
+    title: "Have the newborn hearing test"
+    detail: "Hand in the voucher at a contracted medical institution in Tokyo or similar facility. The public subsidy ceiling for Reiwa 8 (2026) is 3,000 yen (1 test). You pay any amount over the ceiling yourself. If you had the test at a place other than a contracted medical institution in Tokyo, such as in your home town, and could not use the voucher, you can apply for a subsidy for part of the cost."
+    channel: "Medical institution"
+    apply_from_note: "From the day of birth (in principle, while the mother is in the hospital after the birth)"
+  kita.s08:
+    title: "Apply for the Pregnancy Support Benefit (2nd payment, 50,000 yen in cash per child)"
+    detail: "Apply online using the QR code given at the \"baby home visit\" after the birth (a public health nurse or midwife comes to your home; for babies before the 3 to 4-month check-up). To receive the visit, submit the \"birth notification form\" online or with the postcard in the Health Bag (this is separate from the birth registration in the family register). The money is paid into an account in the name of the woman who gave birth (an account under a former surname or the partner's account is not allowed). It takes about 1 month to 1.5 months from application to payment. People who received the 1st payment outside Kita City can also receive the 2nd payment in Kita City. When you submit the birth notification form, the Health Support Center for your area calls you to arrange the visit date. If you want a visit at your home town, consult by phone with the Health Support Center in charge (the ward's official page)."
+    channel: "Online (from the QR code given at the visit)"
+    deadline_note: "2 years from the day 8 weeks before the due date (if the birth is before the due date, 2 years from the day of birth). The number of days is calculated as 730 days starting from the due date minus 56 days"
+    apply_from_note: "From 8 weeks before the due date (if the birth is earlier, from the day of birth)"
+  kita.s08b:
+    title: "Have the postpartum check-up (up to 2 times)"
+    detail: "A publicly subsidized postpartum check-up starts on October 1, Reiwa 8 (2026). Hand in the voucher at a contracted medical institution in Tokyo or similar facility. It includes an interview, an examination, weight and blood pressure measurement, a urine test, and an assessment of things like postpartum depression using a questionnaire. The public subsidy ceiling for Reiwa 8 (2026) is 5,000 yen per check-up (2 check-ups). You pay any amount over the ceiling yourself. Check-ups before October 1, Reiwa 8 (2026) are not covered."
+    channel: "Medical institution"
+    apply_from_note: "From the day of birth (the 1st check-up is around 2 weeks after the birth)"
+  kita.s08d:
+    title: "Have the one-month check-up for the baby"
+    detail: "A publicly subsidized one-month check-up for the baby starts on October 1, Reiwa 8 (2026). Hand in the voucher at a contracted medical institution in Tokyo or similar facility. It includes checking growth and nutrition, checking for illness or abnormalities, and confirming the vitamin K2 dose. The public subsidy ceiling for Reiwa 8 (2026) is 6,000 yen (1 check-up). You pay any amount over the ceiling yourself. Check-ups before October 1, Reiwa 8 (2026) are not covered."
+    channel: "Medical institution"
+    apply_from_note: "From 28 days after birth"
+  kita.s08e:
+    title: "(For people who had check-ups outside Tokyo, such as when giving birth in your home town) Apply for the subsidy for prenatal check-up costs"
+    detail: "For prenatal check-ups, ultrasound exams and cervical cancer screenings that you paid for yourself because the vouchers could not be used at a medical institution in Japan other than the contracted ones (such as outside Tokyo; overseas is not covered), a subsidy is paid according to the actual cost. The limits on the number of times are 14 prenatal check-ups, 4 ultrasound exams and 1 cervical cancer screening, and times when you used a voucher count toward these numbers. The ceilings for check-ups on or after April 1, Reiwa 8 (2026) are 11,670 yen for the 1st, 5,460 yen for the 2nd and after, 5,300 yen for ultrasound exams, and 3,400 yen for cervical cancer screening. Apply at the Kita City Ward Office application counter after the birth (after moving out, if you moved out before the birth). Bring the Maternal and Child Health Handbook, receipts and itemized statements (originals), unused vouchers, the \"check-up record list and cost entry form\" (enclosed in the Health Bag), and something showing your bank account for payment (an account under a former surname is not allowed). The subsidies for the newborn hearing test, postpartum check-up and one-month check-up for the baby are explained on separate pages. For inquiries, contact the Health Services Section of the Health Services Division 03-3908-7050."
+    channel: "Counter (Kita City Ward Office; by post also possible for people who moved out)"
+    deadline_note: "Within 1 year from the day of birth (if you moved out of Kita City before the birth, within 1 year from the day you moved out). You cannot apply after 1 year has passed"
+    apply_from_note: "From the day of birth"
+subsidies:
+  kita.shien_kyufu_1:
+    name: "Kita City Pregnancy Support Benefit (1st payment)"
+    amount_note: "50,000 yen in cash per pregnant woman. If you wish, you can choose 50,000 points on a Tokyo gift card instead of cash (usable only for items such as child-rearing and housework support goods). It takes about 1 month to 1.5 months from application to payment."
+    conditions: "People who are registered as residents of Kita City at the time of application, were pregnant on or after April 1, 2025, and have had the fetal heartbeat confirmed at a medical institution. People who had a miscarriage or stillbirth on or after April 1, 2025 are also eligible. People who applied for the \"childbirth support gift\" by March 31, 2025 are not eligible for the 1st payment."
+    apply_via: "Apply online using the QR code given at the Happy Mama Tamago interview. For inquiries, contact the Health Services Section of the Health Services Division 03-3908-7050"
+    apply_from_note: "From the day the heartbeat is confirmed (after the ward interview)"
+  kita.shien_kyufu_2:
+    name: "Kita City Pregnancy Support Benefit (2nd payment)"
+    amount_note: "50,000 yen in cash per child (fetus). If you wish, you can choose a Tokyo gift card instead of cash. People who received the 1st payment in a municipality other than Kita City can also receive the 2nd payment."
+    conditions: "People who are registered as residents of Kita City at the time of application, were pregnant on or after April 1, 2025, and have had the fetal heartbeat confirmed at a medical institution. People who had a miscarriage or stillbirth are also eligible."
+    apply_via: "Apply online using the QR code given at the baby home visit. For inquiries, contact the Health Services Section of the Health Services Division 03-3908-7050"
+    apply_from_note: "From 8 weeks before the due date (if the birth is earlier, from the day of birth)"
+  kita.kouketsuatsu:
+    name: "Medical expense subsidy for pregnancy-induced hypertension and related conditions (Kita City)"
+    amount_note: "Subsidizes your out-of-pocket cost when you are hospitalized and treated using medical insurance for a condition that meets the certification criteria (only costs within the certification period; meal therapy costs are not covered). The certification period is the expected length of hospitalization, and if the procedure is late, you may not receive the subsidy."
+    conditions: "People who live in Kita City, who meet the certification criteria for pregnancy-induced hypertension and related diseases, diabetes and gestational diabetes, anemia, obstetric hemorrhage, or heart disease (and its complications), and who need hospital treatment. In addition, people in households whose total income tax for the previous year was 30,000 yen or less, or people whose expected hospitalization is 26 days or more. People receiving public assistance, and people who have no out-of-pocket cost because of benefits under other laws, are not eligible."
+    apply_via: "The Health Support Center in charge of the area where you live (Oji 03-3919-7588 / Akabane 03-3903-6481 / Takinogawa 03-3915-0184; 8:30–17:00). Apply before or during hospitalization. If after discharge, within 3 months of the discharge date (you cannot apply after that)"
+    apply_from_note: "After receiving hospital treatment (check the procedure on the ward's page)"

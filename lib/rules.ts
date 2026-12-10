@@ -10,6 +10,8 @@ import type { BookingStat, Facility } from "./facilities";
 import { latestCost, type MoneyFacility, type Subsidy } from "./money";
 import { buildPublicModel, type AllData, type PublicModel } from "./public-model";
 import { loadSeedData } from "./seed/load";
+import { localizeAll } from "./data-i18n";
+import type { Lang } from "./i18n";
 
 export type Rules = { regions: Region[]; documents: DocumentDef[]; steps: Step[]; contacts: Contact[] };
 
@@ -245,11 +247,15 @@ async function allFromSupabase(): Promise<AllData> {
   };
 }
 
-let modelCache: { data: AllData; model: PublicModel } | null = null;
+const modelCache = new Map<Lang, { data: AllData; model: PublicModel }>();
 
-/** 公開ページの組み立て（getAllData を使い回す間は同じものを返す） */
-export async function getPublicModel(): Promise<PublicModel> {
+/**
+ * 公開ページの組み立て（getAllData を使い回す間は同じものを返す）。
+ * lang: 行に訳（tr）を添える。並べ方・URL・話題は日本語の欄で決めるので、どの言語でも同じ形になる（lib/data-i18n.ts）
+ */
+export async function getPublicModel(lang: Lang = "ja"): Promise<PublicModel> {
   const data = await getAllData();
-  if (modelCache?.data !== data) modelCache = { data, model: buildPublicModel(data) };
-  return modelCache.model;
+  const hit = modelCache.get(lang);
+  if (hit?.data !== data) modelCache.set(lang, { data, model: buildPublicModel(localizeAll(data, lang)) });
+  return modelCache.get(lang)!.model;
 }

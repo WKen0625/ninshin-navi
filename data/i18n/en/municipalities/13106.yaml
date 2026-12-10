@@ -1,0 +1,175 @@
+# English translation of data/i18n/ja/municipalities/13106.yaml (AI translation)
+region:
+  "13106":
+    name: "Taito City"
+documents:
+  taito.hoken_bag:
+    name: "Mother and Child Health Bag (Taito City; a bag given together with the Maternal and Child Health Handbook)"
+    description: "When you file your pregnancy notification, you receive this together with the Maternal and Child Health Handbook. It contains the prenatal check-up vouchers and various notices. If you filed online, it is mailed to you by Letter Pack."
+  taito.kenshin_ticket:
+    name: "Prenatal check-up vouchers (Taito City)"
+    description: "Prenatal check-up vouchers (1 light blue voucher for the 1st check-up at 11,670 yen, 13 yellow vouchers for the 2nd and later at 5,460 yen each), 1 cervical cancer screening voucher for pregnant women (1 pink voucher, 3,400 yen), and 4 pregnancy ultrasound exam vouchers (4 white vouchers, 5,300 yen each). The amounts are the subsidy limits for the Reiwa 8 (2026) fiscal year. In principle, they cannot be reissued."
+  taito.shika_kenshin_ticket:
+    name: "Prenatal dental check-up voucher (Taito City)"
+    description: "The voucher and guide are in the bag (Mother and Child Bag) you receive when you get your Maternal and Child Health Handbook."
+  taito.shinseiji_choukaku_ticket:
+    name: "Newborn hearing test voucher (Taito City; \"Guide to the newborn hearing test\")"
+    description: "Enclosed in the \"Mother and Child Health Bag\". It can be used at commissioned medical institutions in Tokyo. The public funding amount is 3,000 yen."
+  taito.sanpu_kenshin_ticket:
+    name: "Postpartum check-up vouchers (Taito City)"
+    description: "From April 1, Reiwa 8 (2026), 2 vouchers are enclosed in the \"Mother and Child Health Bag\". For eligible people who filed their pregnancy notification on or before March 31, Reiwa 8 (2026), the ward mails them. They can be used for check-ups on or after October 1, Reiwa 8 (2026)."
+  taito.ikkagetsuji_kenshin_ticket:
+    name: "One-month check-up voucher for the baby (Taito City)"
+    description: "From April 1, Reiwa 8 (2026), 1 voucher is enclosed in the \"Mother and Child Health Bag\". For eligible people who filed their pregnancy notification between January 1 and March 31, Reiwa 8 (2026), the ward mails it. It can be used for check-ups on or after October 1, Reiwa 8 (2026)."
+  taito.shien_kyufu_annai_1:
+    name: "Guide to the application form for the support benefit for pregnant women (1st payment) (Taito City)"
+    description: "You are told about it after the Yurikago Taito interview."
+  taito.akachan_homon_annai:
+    name: "Guidance received at the Konnichiwa Akachan visit (Taito City)"
+    description: "How to apply for the support benefit for pregnant women (2nd payment) is explained at the Konnichiwa Akachan visit."
+contacts:
+  taito.c_hoken_boshi:
+    name: "Taito Public Health Center, Health Services Division, Maternal, Child and Adult Health Section (Taito Public Health Center, 2nd floor)"
+    topics: "Pregnancy notification, Maternal and Child Health Handbook, Mother and Child Health Bag, vouchers for prenatal check-ups and detailed prenatal check-ups, check-up cost subsidy for home-town births and similar cases, newborn hearing test, infant and toddler check-ups, medical expense subsidy for pregnancy-induced hypertension and similar conditions"
+    hours: "Weekdays 8:30–17:15 (the ward's opening hours. Closed on weekends, public holidays and December 29 to January 3)"
+    address: "Taito Public Health Center, 2nd floor, 4-22-8 Higashiueno, Taito City, Tokyo"
+    note: "Prenatal dental check-ups and postpartum dental check-ups: the same section (Dental Hygiene), 03-3847-9449. You can also file the pregnancy notification at the Asakusa Health Consultation Center, the Family Register and Resident Services Division on the 1st floor of the ward office, and each resident office and branch office. A Father and Child Health Handbook is also given to those who want one."
+  taito.c_hoken_shido:
+    name: "Taito Public Health Center, Health Services Division, Health Guidance Section (Taito Public Health Center, 2nd floor)"
+    topics: "Reservations for the Yurikago Taito interview, Konnichiwa Akachan visit (birth notification form), Pre-Mama and Papa gatherings"
+    hours: "Weekdays 8:30–17:15 (interview reception: Monday to Friday 9:00–16:00, except public holidays and the year-end and New Year holidays)"
+    address: "Taito Public Health Center, 2nd floor, 4-22-8 Higashiueno, Taito City, Tokyo"
+    note: "Interview reservations are basically made through the online application on the Taito City website. For the Asakusa area, contact the Health Guidance Section of the Asakusa Health Consultation Center, 03-3844-8172."
+  taito.c_asakusa:
+    name: "Asakusa Health Consultation Center, Comprehensive Maternal and Child Health Support Section (3rd floor)"
+    topics: "Yurikago Taito interview, guidance on the support benefit for pregnant women, Hello Baby classes, birth notification form and Konnichiwa Akachan visit, postpartum care (overnight, day-use, outpatient, and home-visit breast care)"
+    hours: "Weekdays 8:30–17:15 (interview reception: Monday to Friday 9:00–16:00, except public holidays and the year-end and New Year holidays)"
+    address: "Asakusa Health Consultation Center, 2-11-10 Hanakawado, Taito City, Tokyo"
+    note: "Pregnancy notification, Maternal and Child Health Handbook, vouchers, check-up cost subsidy for home-town births and similar cases, and the prenatal and postpartum support helper \"Attaka Hand\": the center's General Affairs Section, 03-3844-8171. For interview reservations and visit contact, call the Health Guidance Section, 03-3844-8172."
+  taito.c_kyufu:
+    name: "Taito City Office, Child-rearing Support Division, Benefits Section (ward office 6th floor, counter 4)"
+    topics: "Child Allowance, child medical expense subsidy (infant, child and youth medical certificates), childbirth cost subsidy, Nigiyaka Family Support Plan (celebration gift for the 3rd and later children)"
+    hours: "Weekdays 8:30–17:15. Every Wednesday extended until 19:00 (except public holidays and the year-end and New Year holidays). On the 2nd Sunday of each month, 9:00–17:00, applications for the Child Allowance and child medical expense subsidy are accepted at counter 11 on the 1st floor of the ward office"
+    address: "Taito City Office, 6th floor, counter 4, 4-5-6 Higashiueno, Taito City, Tokyo"
+    note: "You can also apply online for the Child Allowance, child medical expense subsidy and childbirth cost subsidy. If your address on the day you file the birth registration is in Taito City, you can apply for the Child Allowance and child medical expense subsidy the same day, within opening hours. For hospital delivery assistance and child-rearing consultation at ward-run daycare centers, contact the General Affairs Section of the same division at 03-5246-1237."
+  taito.c_koseki:
+    name: "Taito City Office, Family Register and Resident Services Division, Notifications Section (ward office 1st floor, counter 10)"
+    topics: "Birth registration, family register notifications, birth registration stamp in the Maternal and Child Health Handbook"
+    hours: "Weekdays 8:30–17:15. On the 2nd Sunday of each month, 9:00–17:00, family register notifications are also accepted at counter 10 on the 1st floor"
+    address: "Taito City Office, 1st floor, counter 10, 4-5-6 Higashiueno, Taito City, Tokyo"
+    note: "Family register notifications are accepted only at the main ward office (resident offices, branch offices and district centers cannot accept them). Outside opening hours, you can submit at the \"Night and Holiday Reception Counter\" on the 1st floor of the ward office (bring your Maternal and Child Health Handbook. The check is on the next business day, and if there are mistakes you must visit again during opening hours. Applications for the Child Allowance and similar cannot be made)."
+  taito.c_kokuho_shikaku:
+    name: "Taito City Office, National Health Insurance Division, Eligibility Section (ward office 2nd floor, counter 12)"
+    topics: "Enrolling in National Health Insurance, National Health Insurance premium reduction for the period before and after childbirth"
+    hours: "Weekdays 8:30–17:15. Every Wednesday extended until 19:00 (except public holidays and the year-end and New Year holidays)"
+    address: "Taito City Office, 2nd floor, counter 12, 4-5-6 Higashiueno, Taito City, Tokyo"
+    note: "You can also notify the ward by mail (if you call, the notification set and a return envelope are sent to you). For the National Pension exemption for the period before and after childbirth, contact the National Pension Section of the Resident Division, 03-5246-1262 (ward office 3rd floor, counter 1)."
+  taito.c_kokuho_kyufu:
+    name: "Taito City Office, National Health Insurance Division, Benefits Section (ward office 2nd floor, counter 14)"
+    topics: "Childbirth and Childcare Lump-sum Allowance (for people on Taito City National Health Insurance. When the direct payment system or receipt agent system could not be used, and claims for the difference)"
+    hours: "Weekdays 8:30–17:15. Every Wednesday extended until 19:00 (except public holidays and the year-end and New Year holidays)"
+    address: "Taito City Office, 2nd floor, counter 14, 4-5-6 Higashiueno, Taito City, Tokyo"
+    note: "If you are on a health insurance other than Taito City National Health Insurance, ask the health insurance you are enrolled in."
+  taito.c_kodomo_katei:
+    name: "Child and Family Support Centers, General Child-rearing Consultation (Nihonzutsumi, Taito, Kotobuki, Yanaka)"
+    topics: "Worries about child-rearing, and concerns about children around you (children aged 0 to under 18, their parents and related people). Child-rearing Assist (a counselor thinks together with you about using support)"
+    hours: "Monday to Saturday 9:00–17:00 (except public holidays and the year-end and New Year holidays). Interviews require a reservation; phone and email are also accepted"
+    note: "The phone number is for the Nihonzutsumi Child and Family Support Center. Taito Child and Family Support Center 03-3834-4497 / Kotobuki Child and Family Support Center 03-3841-4631 / Yanaka Child and Family Support Center 03-3824-5540"
+steps:
+  taito.s03:
+    title: "File your pregnancy notification and receive the Maternal and Child Health Handbook and the \"Mother and Child Health Bag\""
+    detail: "File after a medical institution has confirmed the baby's heartbeat or diagnosed the pregnancy. There are 2 ways. (1) The pregnant woman applies online through Mynaportal (Pittari Service), and the items arrive in about 1 week by Letter Pack Plus (received in person). You need a My Number Card, and people who have moved in cannot use this. (2) Fill in the form at the counter and receive the items on the spot (about 20 minutes). Counters: the Asakusa Health Consultation Center (2-11-10 Hanakawado, 03-3844-8171), the Health Services Division of the Taito Public Health Center (4-22-8 Higashiueno, 03-3847-9447), the Family Register and Resident Services Division on the 1st floor of the ward office, and each resident office and branch office. What to bring: your My Number Card (or identification if you do not have one). An agent needs the agent's identification, and a power of attorney if from a different household. The Mother and Child Health Bag contains the birth notification form (baby visit request form, tucked inside the front cover of the Maternal and Child Health Handbook), a maternity key holder, the vouchers and guides for prenatal check-ups, ultrasound exams, cervical cancer screening, newborn hearing tests and prenatal dental check-ups, a guide to the check-up cost subsidy for home-town births and similar cases, a guide to the Yurikago Taito interview, a guide to the Taito Parent and Child Handbook app and the childbirth cost subsidy, the Child-rearing Handbook, and other items. A Father and Child Health Handbook is also given to those who want one (Taito Child-rearing Handbook)."
+    channel: "Online (Mynaportal; received by mail) / counter (public health center, health consultation center, ward office, resident office)"
+    deadline_note: "As soon as possible (by about week 11)"
+    apply_from_note: "From the day the heartbeat is confirmed (as soon as pregnancy is confirmed at a medical institution)"
+  taito.s03b:
+    title: "Have the Yurikago Taito interview"
+    detail: "An interview with a public health nurse or similar staff (about 45 minutes; your partner can also attend). It is for pregnant women who are registered as residents of Taito City on the interview day, and cannot be had after giving birth. Place: the Asakusa Health Consultation Center (3rd floor, 2-11-10 Hanakawado) or the Health Services Division of the Taito Public Health Center (2nd floor, 4-22-8 Higashiueno). Monday to Friday, 9:00–16:00. Reserve online or by phone (Asakusa 03-3844-8172, Taito Public Health Center 03-3847-9497). You can also come without a reservation, but people with reservations come first. What to bring: your Maternal and Child Health Handbook and a bag that fits A4 documents. After the interview, you receive a child-rearing package (worth 10,000 yen) and are told about the application form for the support benefit for pregnant women (1st payment). For inquiries about the interview, call the Asakusa Health Consultation Center, Comprehensive Maternal and Child Health Support Section, 03-3844-8177 (Taito Child-rearing Handbook)."
+    channel: "Asakusa Health Consultation Center / Taito Public Health Center"
+    deadline_note: "Have it during pregnancy. People who have given birth are not eligible."
+    apply_from_note: "After you receive the Maternal and Child Health Handbook (during pregnancy)"
+  taito.s05:
+    title: "Apply for the support benefit for pregnant women (1st payment; 50,000 yen)"
+    detail: "This is for pregnant women who are on the resident register in Taito City at the time of application (from the Yurikago Taito interview on or after April 1, Reiwa 7 (2025)). Apply using the application form you are told about after the Yurikago Taito interview. It is a cash benefit paid into an account in your own name. Only people who have not received the Childbirth Support Gift or the 1st support benefit payment in Taito City or another municipality are eligible. In the case of miscarriage or stillbirth, there is a different way to apply (submit to the General Affairs Section of the Asakusa Health Consultation Center)."
+    channel: "Apply as guided at the interview"
+    deadline_note: "The ward page does not state an application deadline (check at the interview)."
+    apply_from_note: "After the ward interview"
+  taito.s05c:
+    title: "Have the prenatal dental check-up (once during pregnancy; free)"
+    detail: "This is for pregnant women living in the ward. The content is a medical interview, an examination inside the mouth, and dental health guidance. Venues: commissioned dental institutions in the ward (the ward page has a list in PDF). The voucher and guide are in the bag you receive together with the Maternal and Child Health Handbook. Inquiries: Taito Public Health Center, Health Services Division, Maternal, Child and Adult Health Section, 03-3847-9449."
+    channel: "Commissioned dental institutions in the ward"
+    deadline_note: "Once during pregnancy. Choose a day in the stable period when you feel well."
+    apply_from_note: "After you receive the Maternal and Child Health Handbook (during pregnancy)"
+  taito.s06d:
+    title: "(For people on Taito City National Health Insurance) Notify the ward to reduce National Health Insurance premiums for the period before and after childbirth"
+    detail: "The full per-capita and income-based premium amounts of the person giving birth are reduced for 4 months for a single baby (from the month before the (expected) birth month to the month after the next), or 6 months for multiple births (from 3 months before to the month after the next). This applies to births at 85 days (4 months) of pregnancy or later. Counter: the Eligibility Section of the National Health Insurance Division at counter 12 on the 2nd floor of the ward office (03-5246-1252). You can also notify the ward by mail (if you call, the notification set and a return envelope are sent to you). What you need: identification, something that confirms your My Number, your Maternal and Child Health Handbook and similar."
+    channel: "Counter / mail"
+    deadline_note: "You can apply from 6 months before the expected birth date. You can also notify the ward after the birth, but do it early."
+    apply_from_note: "From 6 months before the expected birth date"
+  taito.s08c:
+    title: "Have the newborn hearing test"
+    detail: "A test of your baby's hearing. It is for babies registered as residents of Taito City who have not yet reached 50 days old. The public funding amount is 3,000 yen. The voucher can be used at commissioned medical institutions in Tokyo. If you paid out of pocket outside Tokyo, you can apply afterward for a partial subsidy of the cost. Ask the medical institution about the dates and times of the test (Taito Child-rearing Handbook)."
+    channel: "Medical institution"
+    deadline_note: "Until the baby reaches 50 days old"
+    apply_from_note: "From the day of birth (in principle, while you are in hospital for the birth)"
+  taito.s07b:
+    title: "Apply for Taito City's childbirth cost subsidy (flat 50,000 yen)"
+    detail: "A flat 50,000 yen is subsidized for mothers who are on the Taito City resident register on the day of birth (miscarriage and stillbirth at 12 weeks (85 days) of pregnancy or later are also covered). It applies even if your out-of-pocket cost at the hospital is 0 yen, and no interview with a public health nurse or similar is needed. The mother herself applies using the Logo Form (the ward's online application) or the \"Taito Parent and Child Handbook app\". Attach images of identification, the passbook or cash card for the receiving account, and documents showing you gave birth (receipt, delivery and birth statement, decision notice for the Childbirth and Childcare Lump-sum Allowance, and similar). The money is paid around the end of the month 2 months after the month of application. You cannot apply before the birth. If the resident register of the child born this time is outside Taito City, your Maternal and Child Health Handbook is also needed (Taito Child-rearing Handbook)."
+    channel: "Online (Logo Form / Taito Parent and Child Handbook app)"
+    deadline_note: "1 year from the birth date (until the day before the child's 1st birthday). After the deadline, you are not eligible for any reason."
+    apply_from_note: "From the day of birth"
+  taito.s07c:
+    title: "Submit the birth notification form and receive the Konnichiwa Akachan visit"
+    detail: "A public health nurse or midwife visits every family with a newborn (free). It is for families living in the ward with a baby who has not yet turned 4 months old. After birth, preferably within 2 weeks, submit the \"birth notification form (baby visit request form)\" online (by phone is also fine if that is difficult). You can have the baby weighed, ask for advice on child-rearing and your health after birth, and get information on check-ups and vaccinations. If you want the visit where you are staying in your home town, write it on the birth notification form. Contacts: Taito Public Health Center, Health Services Division, 03-3847-9497, and Asakusa Health Consultation Center, 03-3844-8172. For inquiries about the birth notification form, you can also call the Asakusa Health Consultation Center, Comprehensive Maternal and Child Health Support Section, 03-3844-8177 (Taito Child-rearing Handbook)."
+    channel: "Online / phone, then a home visit"
+    deadline_note: "Preferably submit the birth notification form within 2 weeks of the birth"
+    apply_from_note: "From the day of birth (as soon as possible)"
+  taito.s08:
+    title: "Apply for the support benefit for pregnant women (2nd payment; 50,000 yen per child)"
+    detail: "This is for mothers who are on the resident register in Taito City at the time of application (for births on or after April 1, Reiwa 7 (2025)). 50,000 yen per child you were pregnant with this time (including miscarriage and stillbirth). How to apply is explained at the Konnichiwa Akachan visit. It is a cash benefit paid into an account in your own name. Only people who have not received the Child-rearing Support Gift or the 2nd support benefit payment in Taito City or another municipality are eligible."
+    channel: "Apply as guided at the visit"
+    deadline_note: "The ward page does not state an application deadline (check at the visit)."
+    apply_from_note: "After the birth, after the ward's visit"
+  taito.s08b:
+    title: "Have the postpartum check-up (up to 2 times)"
+    detail: "This is for people who are registered as residents of Taito City, have filed a pregnancy notification, and have the check-up on or after October 1, Reiwa 8 (2026) (check-ups on or before September 30, Reiwa 8 (2026) are not covered). Up to 2 check-ups per mother, with a subsidy limit of 5,000 yen per check-up. The voucher can be used at medical institutions and midwife clinics under contract with the Tokyo Metropolitan Government. The content is a medical interview, an examination, weight and blood pressure measurement, a urine test, and a questionnaire."
+    channel: "Medical institution / midwife clinic"
+    deadline_note: "The voucher is valid within 2 months after birth. As a guide, about 2 weeks after birth (1st) and about 1 month after birth (2nd)."
+    apply_from_note: "From the day of birth (the 1st is about 2 weeks after birth)"
+  taito.s08d:
+    title: "Have the one-month check-up for the baby (1 time)"
+    detail: "This is for babies registered as residents of Taito City, and is subsidized for check-ups on or after October 1, Reiwa 8 (2026) (check-ups on or before September 30, Reiwa 8 (2026) are not covered). 1 check-up per child, with a subsidy limit of 6,000 yen. The voucher can be used at medical institutions under contract with the Tokyo Metropolitan Government. Bring your Maternal and Child Health Handbook."
+    channel: "Medical institution"
+    deadline_note: "28 to 41 days after birth (the day of birth is counted as day 0)"
+    apply_from_note: "From 28 days after birth"
+  taito.s08e:
+    title: "(For people who paid out of pocket for check-ups outside Tokyo or at some midwife clinics) Apply for the check-up cost subsidy"
+    detail: "For people who could not use the vouchers, for example when giving birth in their home town, and paid out of pocket for prenatal check-ups, postpartum check-ups, newborn hearing tests or one-month check-ups, part of the cost is subsidized (postpartum check-ups and one-month check-ups are covered from October, Reiwa 8 (2026)). The Reiwa 8 (2026) fiscal year limits are: 11,670 yen for the 1st prenatal check-up, 5,460 yen each for check-ups 2 to 14, 3,400 yen for cervical cancer screening, 5,300 yen each for ultrasound exams, 3,000 yen for the newborn hearing test, 5,000 yen each for postpartum check-ups, and 6,000 yen for the one-month check-up. Midwife clinics are covered only for prenatal check-ups 2 to 14 and 2 postpartum check-ups. Apply by mail, all together in one application only. Send to the General Affairs Section of the Asakusa Health Consultation Center (2-11-10 Hanakawado, 111-0033). You need the application form, unused vouchers, receipts and itemized statements, and a copy of your Maternal and Child Health Handbook. After review, the money is paid around the end of the month 2 months after the month of application."
+    channel: "Mail"
+    deadline_note: "Until the day before the 1st birthday of the child born (must arrive by then)"
+    apply_from_note: "From the day of birth"
+subsidies:
+  taito.shien_kyufu_1:
+    name: "Support benefit for pregnant women (1st payment)"
+    amount_note: "50,000 yen per pregnant woman. A cash benefit paid into an account in your own name (after the Yurikago Taito interview is held)."
+    conditions: "Pregnant women who are on the resident register in Taito City at the time of application. From the Yurikago Taito interview on or after April 1, Reiwa 7 (2025). People who have not received the Childbirth Support Gift or the 1st support benefit payment in Taito City or another municipality. People who miscarried before filing a pregnancy notification are also eligible."
+    apply_via: "The application form you are told about after the Yurikago Taito interview"
+    apply_from_note: "1st payment: after the interview following heartbeat confirmation. 2nd payment: after the visit or guidance following the birth."
+  taito.shien_kyufu_2:
+    name: "Support benefit for pregnant women (2nd payment)"
+    amount_note: "50,000 yen per child you were pregnant with this time (including miscarriage and stillbirth). A cash benefit paid into an account in your own name (after the Konnichiwa Akachan visit is held)."
+    conditions: "Mothers who are on the resident register in Taito City at the time of application. For births on or after April 1, Reiwa 7 (2025). People who have not received the Child-rearing Support Gift or the 2nd support benefit payment in Taito City or another municipality."
+    apply_via: "Explained at the Konnichiwa Akachan visit"
+    apply_from_note: "1st payment: after the interview following heartbeat confirmation. 2nd payment: after the visit or guidance following the birth."
+  taito.shussanhi:
+    name: "Taito City childbirth cost subsidy"
+    amount_note: "A flat 50,000 yen per mother (per mother, not per number of children). It applies even if your out-of-pocket cost at the hospital is 0 yen. Bank transfer only."
+    conditions: "Mothers who are on the resident register in Taito City on the day of birth. Miscarriage and stillbirth at 12 weeks (85 days) of pregnancy or later are also covered. People who moved in after the birth are not eligible; people who moved out after the birth are eligible."
+    apply_via: "Apply online on the Logo Form (you can also apply from the Taito Parent and Child Handbook app). The applicant is the mother herself"
+    apply_from_note: "From the day of birth"
+  taito.kouketsuatsu:
+    name: "Medical expense subsidy for pregnancy-induced hypertension and similar conditions"
+    amount_note: "Subsidizes the out-of-pocket amount of inpatient treatment using medical insurance, either with a medical ticket (contracted medical institutions) or by a later refund. Meals during hospitalization (standard burden amount) and document fees are not covered."
+    conditions: "People registered as residents of Taito City who meet the certification criteria and need inpatient treatment for pregnancy-induced hypertension and related conditions, diabetes and gestational diabetes, anemia, obstetric hemorrhage, or heart disease. Households whose income tax for the previous year was 30,000 yen or less, or whose expected hospital stay is 26 days or more."
+    apply_via: "At the counter or by mail to the Taito Public Health Center, Health Services Division, Maternal, Child and Adult Health Section (Taito Public Health Center, 2nd floor, 4-22-8 Higashiueno). Apply within 3 months from the issue date of the medical certificate."
+    apply_from_note: "After receiving inpatient treatment (check the procedure on the ward page)"

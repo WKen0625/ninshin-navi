@@ -3,16 +3,18 @@
 
 import type { IconName } from "../components/Icon";
 import { regionChain, type Family, type NextAction, type Region, type Step } from "./next-actions";
+import { tk } from "./ui-i18n";
 
 export const PHASES = ["pre_notification", "notification", "pregnancy", "birth", "postpartum"] as const;
 export type Phase = (typeof PHASES)[number];
 
+/** 段階の名前（日本語）。画面では t(PHASE_INFO[x].name) のように訳す */
 export const PHASE_INFO: Record<Phase, { name: string; short: string; hint: string; icon: IconName }> = {
-  pre_notification: { name: "妊娠がわかった", short: "判明", hint: "受診・心拍の確認・分娩予約", icon: "heart" },
-  notification: { name: "妊娠届と母子手帳", short: "届出", hint: "区役所で届を出し、紙を受け取る", icon: "document" },
-  pregnancy: { name: "妊娠中", short: "妊娠中", hint: "健診・面接・職場・里帰り", icon: "calendar" },
-  birth: { name: "出産", short: "出産", hint: "入院・出生届の準備", icon: "baby" },
-  postpartum: { name: "産後", short: "産後", hint: "出生届・児童手当・保険・助成", icon: "home" },
+  pre_notification: { name: tk("妊娠がわかった"), short: tk("判明"), hint: tk("受診・心拍の確認・分娩予約"), icon: "heart" },
+  notification: { name: tk("妊娠届と母子手帳"), short: tk("届出"), hint: tk("区役所で届を出し、紙を受け取る"), icon: "document" },
+  pregnancy: { name: tk("妊娠中"), short: tk("妊娠中"), hint: tk("健診・面接・職場・里帰り"), icon: "calendar" },
+  birth: { name: tk("出産"), short: tk("出産"), hint: tk("入院・出生届の準備"), icon: "baby" },
+  postpartum: { name: tk("産後"), short: tk("産後"), hint: tk("出生届・児童手当・保険・助成"), icon: "home" },
 };
 
 export type PhaseSummary = {

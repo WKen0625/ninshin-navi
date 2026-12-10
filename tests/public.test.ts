@@ -101,15 +101,15 @@ describe("サイトマップと robots.txt", () => {
     const urls = entries.map((e) => e.url);
     expect(new Set(urls).size).toBe(urls.length);
     for (const u of urls) expect(u.startsWith("https://www.tsugiraku.jp/"), u).toBe(true);
-    for (const path of ["/", "/en", "/navi", "/tokyo", "/tokyo/minato", "/tokyo/minato/ninshin-todoke", "/tokyo/common/shussei-todoke", "/tokyo/compare/mensetsu", "/articles", "/articles/hospital-bag", "/articles/hospital-bag?lang=en"]) {
+    for (const path of ["/", "/en", "/navi", "/tokyo", "/tokyo/minato", "/tokyo/minato/ninshin-todoke", "/tokyo/common/shussei-todoke", "/tokyo/compare/mensetsu", "/articles", "/articles/hospital-bag", "/articles/hospital-bag?lang=en", "/en/navi", "/zh/tokyo/minato/ninshin-todoke", "/ru/tokyo/common/shussei-todoke"]) {
       expect(urls, path).toContain(`https://www.tsugiraku.jp${path === "/" ? "/" : path}`);
     }
     for (const bad of ["/todo", "/hospitals", "/money", "/subsidies", "/print", "/share", "/privacy", "/notify", "/api/"]) {
-      expect(urls.some((u) => new URL(u).pathname.startsWith(bad)), bad).toBe(false);
+      expect(urls.some((u) => new URL(u).pathname.replace(/^\/(en|zh|ko|ru)(?=\/)/, "").startsWith(bad)), bad).toBe(false);
     }
-    // 区の手続きの数だけページがある
+    // 区の手続きの数だけページがある（5言語。2026-12-10 から外国語の版もある）
     const wardPages = [...m.wardSteps.values()].flat().length;
-    expect(urls.filter((u) => /\/tokyo\/(?!common|compare)[a-z]+\/[^/]+$/.test(new URL(u).pathname)).length).toBe(wardPages);
+    expect(urls.filter((u) => /^(\/(en|zh|ko|ru))?\/tokyo\/(?!common|compare)[a-z]+\/[^/]+$/.test(new URL(u).pathname)).length).toBe(wardPages * 5);
     // 更新日は出典の確認日
     const p = entries.find((e) => e.url.endsWith("/tokyo/minato/ninshin-todoke"))!;
     expect(p.lastModified).toBeInstanceOf(Date);

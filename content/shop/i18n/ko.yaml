@@ -1,0 +1,377 @@
+# 상품 박스와 출산 준비 리스트의 한국어 문장 (AI 번역. docs/TRANSLATION.md).
+# 키는 content/shop/products.yaml 과 content/shop/junbi.yaml 의 id (lib/products.ts 가 덮어씁니다).
+# 화면에 나오는 문장만 둡니다. 링크, ASIN, 라쿠텐 검색어, A8 코드는 products.yaml 그대로입니다 (번역하지 않습니다).
+
+# 비교표의 항목 이름 (일본어 specs 의 키)
+spec_labels:
+  型: 유형
+  使える時期: 사용 시기
+  対象体重: 대상 체중
+  抱き方: 안는 방법
+  本体の重さ: 본체 무게
+  洗える: 세탁
+  重さ: 무게
+  SGマーク: SG 마크
+  シート: 시트
+  容器: 용기
+  入り数: 수량
+  対象: 대상
+  飲ませ方: 먹이는 방법
+  電源: 전원
+  動かし方: 이동 방법
+
+# 그림의 종류 (lib/illust.ts)
+illust:
+  carrier-belt: 허리 벨트형 아기띠
+  carrier-light: 가벼운 앞으로 안는 아기띠
+  carrier-wrap: 천을 감는 랩형 아기띠
+  stroller-a: 양대면 유모차 (A형)
+  stroller-b: 가벼운 유모차 (B형)
+  car-seat: 카시트
+  milk-can: 액상 분유 (캔)
+  milk-pack: 액상 분유 (종이팩)
+  nipple: 캔에 끼우는 젖꼭지 어태치먼트
+  bottle: 젖병
+  bottle-straw: 빨대가 달린 음료
+  diaper: 종이 기저귀
+  wipes: 물티슈
+  bag-roll: 냄새를 가두는 봉투
+  bin: 뚜껑 달린 쓰레기통
+  onesie: 내의
+  cloth: 거즈 손수건
+  blanket: 속싸개, 담요
+  futon: 이불, 시트
+  bath: 아기 욕조
+  thermometer: 체온계
+  nail-clipper: 아기용 손톱깎이
+  pad: 산욕 패드
+  shorts: 산욕 팬티
+  pouch: 모자건강수첩 케이스
+  bouncer: 바운서
+  highlow: 하이로 체어
+  monitor: 베이비 모니터
+  battery: 보조 배터리
+  cable: 긴 충전 케이블
+  stamp: 이름 스탬프
+  label: 이름 스티커
+  bank: 은행 계좌
+  bag: 상품
+
+products:
+  childseat:
+    item: 카시트 (신생아부터)
+    name: Combi Culmove Long R129 (ISOFIX, 회전식, 신생아~10세경)
+  babyseat:
+    item: 베이비 시트 (짧은 기간만 쓰는 유형)
+    name: Nebio 신생아~4세경, 안전벨트 고정
+  boshi-case:
+    item: 모자건강수첩 케이스
+    name: Elegante 모자건강수첩 케이스 A6
+  straw:
+    item: 빨대 달린 보틀 (누운 채로 마실 수 있음)
+    name: Skater 페트병용 롱 빨대 500ml용
+  cable:
+    item: 긴 충전 케이블
+    name: Anker PowerLine II 라이트닝 케이블 (iPhone용)
+  diaper-nb:
+    item: 신생아용 기저귀
+    name: Merries 테이프형 신생아용 82매
+  wipes:
+    item: 물티슈
+    name: GOO.N 수분 가득 물티슈 리필 840매
+  hadagi:
+    item: 신생아 내의
+    name: 신생아 내의 6장 세트 면 100%
+  gauze:
+    item: 거즈
+    name: 거즈 손수건 12장 세트 30×30cm
+  bath:
+    item: 아기 욕조
+    name: Richell 푹신푹신 아기 욕조 K
+  thermometer:
+    item: 체온계
+    name: Omron 켄온쿤 MC-688
+  nail:
+    item: 아기용 손톱깎이
+    name: Pigeon 신생아 손톱 가위
+  okurumi:
+    item: 속싸개
+    name: Keratta 이불 6겹 거즈 목욕 타월 105×105cm
+  pad:
+    item: 산욕 패드 (출산용 패드)
+    name: Moony 출산용 케어 패드 M 10매
+  shorts:
+    item: 산욕 팬티
+    name: Rose Madame 산욕 팬티
+  diaper-bin:
+    item: 기저귀 쓰레기통 (뚜껑 달림)
+    name: Risu 들고 다닐 수 있는 방취 페일 10L 뚜껑 달림
+  futon:
+    item: 단단한 요 (아기 요)
+    name: Nitori 세탁 가능한 단단한 솜 아기 요 70×120cm
+  sheet:
+    item: 매트 시트
+    name: un doudou 피팅 시트 2장 세트 70×120cm
+  waterproof:
+    item: 방수 시트
+    name: Keratta 방수 시트 (면 100%, 통째로 세탁)
+  gauze-ket:
+    item: 가벼운 덮개 (거즈 담요)
+    name: regalo 6겹 거즈 아기 담요
+  diaper-s:
+    item: 기저귀 S 사이즈
+    name: Moony 테이프형 S 사이즈 70매
+  tsukurioki:
+    item: 냉장 반찬 배달 (주 1회)
+    name: Chef no Mutenka Tsukurioki (셰프의 무첨가 반찬)
+    note: 매주 정한 요일에 냉장으로 배달되며, 전자레인지로 데워 먹습니다. 소비기한은 배달된 날을 포함해 4일간입니다. 결제는 신용카드입니다. 첫 회분은 취소, 건너뛰기를 할 수 없고, 2회째부터는 언제든지 해지할 수 있습니다.
+  mamaworks:
+    item: 재택, 단축 근무 구인 사이트
+    name: Mama Works (마마웍스)
+    note: 재택, 단축 근무 등의 구인을 근무 방식, 직종, 도도부현으로 찾을 수 있습니다. 지원하려면 무료 회원 등록이 필요합니다. 운영사는 주식회사 아이도마 홀딩스입니다.
+  bank-yucho:
+    item: 은행 계좌 (창구, 앱)
+    name: 유초 은행 (Japan Post Bank)
+    note: 재류카드의 만료일까지 3개월을 넘게 남아 있으면 신청할 수 있습니다. 외국 국적인 사람을 위한 앱 신청은 7개 언어입니다. 우체국 창구에서도 상담할 수 있습니다.
+  bank-rakuten:
+    item: 은행 계좌 (인터넷)
+    name: 라쿠텐 은행 (Rakuten Bank)
+    note: 영어 신청 페이지와 영어 전화 창구가 있습니다 (평일 9~17시). 재류카드 발급 후 6개월 미만이면 직장 건강보험의 자격확인서 등을 추가합니다. 신청 후의 지원은 일본어입니다.
+  bank-paypay:
+    item: 은행 계좌 (인터넷)
+    name: PayPay 은행
+    note: 재류카드의 IC 칩을 스마트폰으로 읽어 신청할 수 있습니다. 만료일까지 3개월 미만이면 신청할 수 없습니다. 2026년 6월 14일 이후에 발급된 재류카드는 우편으로 진행합니다.
+  bank-seven:
+    item: 은행 계좌 (인터넷, ATM)
+    name: 세븐 은행 (Seven Bank)
+    note: 외국 국적인 사람 전용 인터넷 신청이 있습니다. ATM 화면은 9개 언어입니다. 입국 6개월 미만이면 재직증명서나 사원증을 추가합니다. 2026년 6월 14일 이후에 발급된 재류카드는 인터넷으로는 사용할 수 없습니다.
+  carrier-ergo:
+    item: 아기띠 (허리 벨트형, 신생아부터)
+    name: Ergobaby OMNI Breeze (대면, 전방향, 허리 안기, 업기)
+    note: 대상 체중 3.2~20.4kg. 전방향 안기는 5개월부터입니다. 메쉬 소재, 세탁기 사용 가능. 일본 정규품은 보증이 있습니다.
+    specs:
+      型: 허리 벨트형
+      使える時期: 신생아~48개월 (전방향은 5개월부터)
+      対象体重: 3.2~20.4kg
+      抱き方: 대면, 전방향, 허리 안기, 업기
+      本体の重さ: 공식 사이트에서 확인
+      洗える: 세탁기 가능 (세탁망)
+  carrier-mini:
+    item: 아기띠 (신생아용 가벼운 앞으로 안기)
+    name: BabyBjörn Baby Carrier MINI Air
+    note: 신생아~약 12개월, 체중 3.2~11kg. 본체 약 500g, 메쉬 소재. 전방향은 5개월부터입니다.
+    specs:
+      型: 가벼운 앞으로 안기
+      使える時期: 신생아~약 12개월 (전방향은 5개월부터)
+      対象体重: 3.2~11kg
+      抱き方: 대면, 전방향
+      本体の重さ: 약 500g
+      洗える: 세탁기 가능
+  carrier-konny:
+    item: 아기띠 (랩형, 집 안이나 짧은 외출용)
+    name: Konny 아기띠 FLEX (사이즈 조절식)
+    note: 본체 약 195g. 대상 체중은 20kg까지입니다 (최소 체중은 공식 안내에서 확인). 세탁기 가능. SG 마크 제품이 아닙니다.
+    specs:
+      型: 랩형 (천)
+      使える時期: 생후 2주경~36개월 (제조사 표시)
+      対象体重: 20kg까지
+      抱き方: 대면
+      本体の重さ: 약 195g
+      洗える: 세탁기 가능
+  stroller-a:
+    item: 유모차 (A형, 양대면, 생후 1개월부터)
+    name: Aprica Karoon Air Mesh AD
+    note: 생후 1개월~36개월 (15kg 이하). 무게 3.9kg, 한 손으로 펴고 접기, 양대면. 제품안전협회의 SG (A형) 합격품입니다. 시트는 세탁기 가능.
+    specs:
+      型: A형 (양대면)
+      使える時期: 1개월~36개월 (15kg 이하)
+      重さ: 3.9 kg
+      SGマーク: A형 합격품
+      シート: 세탁기 가능
+  stroller-b:
+    item: 유모차 (B형, 생후 7개월부터)
+    name: Combi Acbee plus AO
+    note: 생후 7개월~36개월경 (15kg 이하). 무게 3.7kg. SG (B형). 시트는 세탁기 가능.
+    specs:
+      型: B형
+      使える時期: 7개월~36개월경 (15kg 이하)
+      重さ: 3.7 kg
+      SGマーク: B형
+      シート: 세탁기 가능
+  milk-meiji:
+    item: 영아용 액상 분유 (캔, 240ml)
+    name: Meiji 호호에미 라쿠라쿠 밀크 240ml×24캔
+    note: 0개월부터. 상온에서 보관할 수 있고, 조유하지 않고 그대로 사용할 수 있습니다. 2026년 1월부터 풀탭식 캔입니다.
+    specs:
+      容器: 캔 (240ml)
+      入り数: 24캔
+      対象: 0개월부터
+      飲ませ方: 어태치먼트 (별매)로 캔에서 바로, 또는 젖병에 옮겨서
+  milk-glico:
+    item: 영아용 액상 분유 (종이팩, 125ml)
+    name: ICREO 아기 밀크 125ml×18개
+    note: 0개월부터. 상온 보관. 상미기한은 제조일로부터 10개월입니다 (2025년 11월 제조분부터). 종이팩용 젖꼭지는 별매입니다.
+    specs:
+      容器: 종이팩 (125ml)
+      入り数: 18개
+      対象: 0개월부터
+      飲ませ方: 종이팩용 젖꼭지 (별매), 또는 젖병에 옮겨서
+  milk-attachment:
+    item: 액상 분유 캔에 끼우는 젖꼭지 어태치먼트
+    name: Meiji 라쿠라쿠 밀크 어태치먼트 (2026년 240ml 캔용)
+    note: 240ml 캔 전용입니다. Pigeon "모유실감" 젖꼭지 (별매)를 캔에 바로 끼워 먹입니다. 예전 120ml, 200ml 캔용 "어태치먼트 II"와는 다른 제품입니다.
+  bottle-disposable:
+    item: 일회용 젖병
+    name: Chuboo 외출용 젖병 (일회용, 4개입)
+    note: 소독되어 있어 씻지 않고 한 번 쓰고 버립니다. 주름관으로 각도를 바꿀 수 있습니다.
+  powerbank:
+    item: 보조 배터리 (대용량)
+    name: Anker Zolo Power Bank (20000mAh, 30W, 케이블 일체형)
+    note: 약 270g. USB-C 케이블이 본체에 달려 있습니다. 스마트폰을 여러 번 충전할 수 있는 용량입니다.
+  diaper-bag-bos:
+    item: 기저귀용 방취 봉투 (SS 사이즈)
+    name: BOS 기저귀 냄새가 안 나는 봉투 아기용 SS 사이즈 200매
+    note: SS는 17×27cm. 신생아용 기저귀 1장 분량입니다. 무향료.
+  name-stamp:
+    item: 이름 스탬프 (어린이집용)
+    name: Shachihata 이름 스탬프 입학 준비 BOX (메일 오더식)
+    note: 구입한 뒤 이름을 신청하면 인면이 배달됩니다. 크기 8종류, 스탬프 패드와 잉크 포함.
+  futon-nap:
+    item: 낮잠 이불 세트 (어린이집용)
+    name: Tansu no Gen 낮잠 이불 7종 세트 (70×120cm, 이름표 포함)
+    note: 덮는 이불, 요, 베개, 각 커버, 수납 가방. 모두 세탁할 수 있습니다. 어린이집이 지정한 크기와 맞는지 먼저 확인하세요.
+  name-seal:
+    item: 천용 이름 스티커 (다리미 불필요)
+    name: Zeal 이름 스티커 천용 논아이론 (이름 인쇄, 186매)
+    note: 주문할 때 이름을 넣습니다. 붙이고 48시간 뒤에 세탁할 수 있습니다. 세탁기, 건조기 가능.
+  bouncer:
+    item: 바운서
+    name: BabyBjörn 바운서 Bliss Air
+    note: 생후 약 1개월부터. 바운서로는 체중 9kg까지입니다 (공식). 전원 불필요, 본체 2.1kg, 접을 수 있습니다. 커버는 세탁기 가능.
+    specs:
+      電源: 필요 없음
+      使える時期: 생후 약 1개월부터 (바운서로는 9kg까지)
+      本体の重さ: 2.1 kg
+      動かし方: 접어서 들고 다닐 수 있음
+      洗える: 커버는 세탁기 가능
+  baby-monitor:
+    item: 베이비 모니터 (Wi-Fi 불필요)
+    name: Panasonic 베이비 모니터 KX-HC705
+    note: 카메라와 모니터 세트입니다. Wi-Fi도 앱도 필요 없습니다. 어두운 방에서도 보입니다. 소리, 움직임, 온도 알림.
+  highlow-chair:
+    item: 전동 하이로 체어
+    name: Combi Nemulila Auto DR
+    note: 신생아 (2.5kg 이상)~4세경 (18kg 이하). 전동 흔들림은 15분, 흔들 수 있는 것은 체중 8kg까지입니다. 무게 11.4kg.
+    specs:
+      電源: 필요 (전동 흔들림은 15분)
+      使える時期: 신생아 (2.5kg 이상)~4세경 (18kg 이하)
+      本体の重さ: 11.4 kg
+      動かし方: 바퀴 4개로 이동
+      洗える: 시트는 세탁기로 통째로 세탁
+
+junbi:
+  mid:
+    title: 임신 중기 (16~27주)에 준비
+    items:
+      boshi-case:
+        name: 모자건강수첩 케이스 (또는 A5가 들어가는 지퍼 파우치)
+        why: 모자건강수첩, 검진표, 진찰권, 보험증을 함께 들고 다닙니다. 전용 케이스가 아니어도 충분합니다.
+      childseat:
+        name: 카시트 (차로 퇴원하는 사람)
+        why: 6세 미만 아이를 차에 태울 때는 사용이 의무입니다. 퇴원하는 날까지 차에 설치하고 연습해 둡니다. 짧은 기간이라면 대여도 있습니다.
+  hospital:
+    title: 입원 가방 (34주경까지 현관 가까이에)
+    lead: 먼저 분만 시설의 "입원 준비물"을 보고, 분만 시설이 준비하는 것은 사지 않습니다.
+    items:
+      hospital-list:
+        name: 분만 시설의 준비물 리스트를 확인합니다
+        why: 산욕 팬티, 패드, 아기 기저귀 등은 분만 시설이 준비하는 경우가 많습니다. 중복해서 사지 않기 위한 첫걸음입니다.
+      papers:
+        name: 서류 (모자건강수첩, 보험증 또는 마이넘버 보험증, 진찰권, 직접지불제도 합의서 사본)
+        why: 입원 절차와 출생신고에 사용합니다.
+      cable:
+        name: 긴 충전 케이블
+        why: 침대에서 콘센트가 먼 경우가 많습니다.
+      straw:
+        name: 빨대 달린 보틀
+        why: 진통 중이나 산후에 누운 채로 마실 수 있습니다.
+      pad:
+        name: 산욕 패드 (분만 시설에서 주지 않을 때)
+        why: 퇴원 후에도 집에서 씁니다. 분만 시설의 리스트에서 필요한지 확인한 뒤에 준비합니다.
+      shorts:
+        name: 산욕 팬티 (분만 시설에서 주지 않을 때)
+        why: 앞이 열리는 속옷입니다. 2~3장 있으면 갈아입기 편합니다.
+  discharge:
+    title: 퇴원하는 날 필요한 것
+    items:
+      discharge-clothes:
+        name: 아기의 퇴원용 옷과 내의
+        why: 분만 시설이 준비하는지, 직접 가져가는지 확인합니다. 계절에 맞춰 1벌.
+      okurumi:
+        name: 속싸개 (또는 목욕 타월)
+        why: 안고 이동할 때 추위와 햇빛을 막습니다.
+      childseat-install:
+        name: 카시트 설치 (차로 돌아가는 사람)
+        why: 설치 실수는 적지 않습니다. 전날까지 차에서 확인합니다.
+  home:
+    title: 집에 준비 (28주~퇴원까지)
+    lead: 한꺼번에 많이 사지 않습니다. 사이즈나 피부에 맞는지는 태어난 뒤에야 알 수 있습니다.
+    items:
+      diaper-nb:
+        name: 신생아용 기저귀 1팩
+        why: 금방 사이즈가 바뀔 수 있습니다. 우선 1팩.
+      wipes:
+        name: 물티슈
+        why: 쓰는 양이 많아서 한꺼번에 사도 곤란하지 않습니다.
+      hadagi:
+        name: 내의 몇 장 (짧은 내의, 콤비 내의)
+        why: 하루에 여러 번 갈아입힙니다. 소재는 계절에 맞춰 고릅니다.
+      gauze:
+        name: 거즈
+        why: 수유, 목욕, 침. 많아도 곤란하지 않습니다.
+      bath:
+        name: 아기 욕조 (또는 대용품)
+        why: 쓰는 기간이 짧습니다. 분만 시설의 목욕 지도에서 집에서 쓸 도구를 물어본 뒤에 사도 됩니다.
+      thermometer:
+        name: 체온계
+        why: 1개월 영아 검진까지 쓸 일이 있습니다.
+      nail:
+        name: 아기용 손톱깎이
+        why: 신생아의 손톱은 빨리 자랍니다.
+      futon:
+        name: 단단한 요 (아기 요 또는 아기 침대 매트리스)
+        why: 소비자청은 단단한 침구, 1세까지는 반듯이 눕혀 재우기, 얼굴 주변에 물건을 두지 않기를 당부하고 있습니다.
+      sheet:
+        name: 매트 시트 2~3장
+        why: 토하거나 기저귀가 새면 갈아 줍니다.
+      waterproof:
+        name: 방수 시트
+        why: 요가 더러워지지 않도록 위에 깝니다.
+      gauze-ket:
+        name: 가벼운 덮개
+        why: 아기가 걷어찰 수 있을 만큼 가벼운 것. 두꺼운 이불은 피합니다.
+      diaper-bin:
+        name: 기저귀 쓰레기통 (뚜껑 달림)
+        why: 기저귀 쓰레기가 늘어납니다. 전용품을 사기 전에 뚜껑 달린 쓰레기통으로 충분한지 시험해 봅니다.
+      carrier:
+        name: 아기띠
+        why: 1개월 영아 검진이나 구청에서 두 손이 자유롭습니다. 제품의 "생후 ○개월부터" 표시로 고르고, 출산 전에 사용할 사람이 직접 착용해 봅니다.
+      stock:
+        name: 액상 분유와 기저귀 비축 (방재)
+        why: 도쿄도의 기준은 우선 3일분입니다. 액상 분유는 상온에서 보관할 수 있고, 데우지 않고 쓸 수 있습니다.
+      meals:
+        name: 산후 1개월 저녁 식사 준비
+        why: 퇴원 후 2주 동안은 구청 절차가 이어집니다. 누가 만들지, 무엇을 두어 둘지, 배달을 쓸지를 퇴원 전에 정해 둡니다.
+  postpartum:
+    title: 산후 1개월에 추가로 살 것
+    lead: 산후에는 쇼핑하러 갈 수 없습니다. 배송 날짜를 지정해 인터넷으로 주문합니다.
+    items:
+      diaper-s:
+        name: 기저귀 S 사이즈
+        why: 신생아 사이즈가 맞지 않게 되면 삽니다. 체중 표시를 보고 1팩씩.
+      wipes-more:
+        name: 물티슈 추가
+        why: 생각보다 빨리 줄어듭니다.
+      stroller:
+        name: 유모차
+        why: 1개월 영아 검진이나 외출부터 씁니다. A형은 생후 1개월부터입니다 (SG 기준). 현관과 엘리베이터에 들어가는 크기인지 먼저 잽니다.

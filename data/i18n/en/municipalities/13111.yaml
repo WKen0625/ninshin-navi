@@ -1,0 +1,143 @@
+# English translation of data/i18n/ja/municipalities/13111.yaml (AI translation)
+region:
+  "13111":
+    name: "Ota City"
+documents:
+  ota.hoken_bag:
+    name: "Mother and Child Health Bag (Ota City; a bag received together with the Maternal and Child Health Handbook)"
+    description: "Received together with the Maternal and Child Health Handbook when you file the pregnancy notification. Contains vouchers for prenatal check-ups, prenatal ultrasound exams, prenatal cervical cancer screening, postpartum check-ups and one-month check-ups for the baby, a QR code for the birth notice, and other items."
+  ota.kenshin_ticket:
+    name: "Prenatal check-up vouchers (Ota City)"
+    description: "14 prenatal check-up vouchers (1 light blue for the 1st, 13 yellow for the 2nd and later), prenatal ultrasound exams (4 white), and prenatal cervical cancer screening (1 pink). Subsidized up to a set amount (the amount is not stated on the city's page). They cannot be used at medical institutions outside Tokyo. If you filed the pregnancy notification on or after October 1, Reiwa 6 (2024), they can also be used at midwifery clinics in Tokyo."
+  ota.shika_kenshin_ticket:
+    name: "Prenatal dental check-up voucher (Ota City)"
+    description: "Included in the \"check-up set\" in the \"Mother and Child Health Bag\"."
+  ota.sanpu_kenshin_ticket:
+    name: "Postpartum check-up vouchers (Ota City)"
+    description: "2 vouchers. Included in the \"Mother and Child Health Bag\"."
+  ota.ikkagetsuji_kenshin_ticket:
+    name: "One-month check-up voucher for the baby (Ota City)"
+    description: "Included in the \"Mother and Child Health Bag\". For check-ups on or after October 1, Reiwa 8 (2026), in principle you use the voucher shared across Tokyo."
+  ota.shien_kyufu_annai_1:
+    name: "Application guide for the Pregnancy Support Benefit (1st payment) (Ota City)"
+    description: "A guide given to people who have the interview for pregnant women. You apply using the QR code on it."
+  ota.akachan_homon_annai:
+    name: "Application guide for the Pregnancy Support Benefit (2nd payment) (Ota City; received at the Sukoyaka Baby Visit)"
+    description: "A guide given to people who receive the Sukoyaka Baby Visit. You apply using the QR code on it."
+contacts:
+  ota.c_kenko:
+    name: "Ota City Health Promotion Division, Health Promotion Staff (Administration) (6th floor, Main Building, city office)"
+    topics: "Pregnancy notification, Maternal and Child Health Handbook, Mother and Child Health Bag (voucher set), vouchers for prenatal check-ups / ultrasound / cervical cancer screening, prenatal dental check-up, Pregnancy Support Benefit (1st and 2nd payments), cost subsidy for check-ups when giving birth in your home town and similar cases / newborn hearing tests, refunds for postpartum check-ups / one-month check-ups for the baby, Ota City child-rearing support email"
+    hours: "Weekdays 8:30-17:00"
+    address: "6th floor, Main Building, Ota City Office, 5-13-14 Kamata, Ota-ku, Tokyo"
+    note: "You can also file the pregnancy notification at each Community Health Division (Omori, Chofu, Kamata, Kojiya, Haneda) and each special branch office. In the evening (Monday and Thursday 17:00-19:00) and on holidays (Sunday 9:00-17:00), use the \"Maternal and Child Health Handbook counter (evening and holiday)\" on the 1st floor of the Main Building (closed on national holidays and the year-end and New Year holidays). Applications for the cost subsidy when giving birth in your home town and similar cases are accepted only at the Health Promotion Division on the 6th floor of the Main Building"
+  ota.c_chiiki_kenko:
+    name: "Ota City Community Health Divisions, Operations Section (Omori, Chofu, Kamata, Kojiya, Haneda)"
+    topics: "Interview for pregnant women (childbirth and child-rearing support program), home visits for pregnant and postpartum women, childbirth preparation classes, birth notice and Sukoyaka Baby Visit, check-ups for babies and young children, medical cost subsidy for pregnancy-induced hypertension and similar conditions, acceptance of pregnancy notifications"
+    hours: "Weekdays 8:30-17:00"
+    address: "Omori Community Health Division, Omori Regional Government Building, 1-12-1 Omorinishi, Ota-ku, Tokyo"
+    note: "Go to the Community Health Division that covers the area where you live. Operations Section phone numbers: Omori 03-5764-0661 / Chofu 03-3726-4145 (4-6 Yukigayaotsukamachi) / Kamata 03-5713-1701 (2-1-1 Kamatahoncho) / Kojiya and Haneda 03-3743-4161 (1-21-15 Higashikojiya). For home visits for pregnant and postpartum women, call the Health Program Section (Omori 03-5764-0662 / Chofu 03-3726-4147 / Kamata 03-5713-1702 / Kojiya and Haneda 03-3743-4163). Book the interview for pregnant women with the \"pregnancy interview booking system\" (phone booking is also possible)"
+  ota.c_teate:
+    name: "Ota City Child Growth Support Division, Child Growth Support Staff (Children's Medical Care) (counter 24, 3rd floor, Main Building, city office)"
+    topics: "Child Allowance, children's medical cost subsidy (medical certificates for infants, children and youth)"
+    hours: "Weekdays 8:30-17:00 (a change in counter hours from April 1, Reiwa 9 (2027) has been announced)"
+    address: "3rd floor, Main Building, Ota City Office, 5-13-14 Kamata, Ota-ku, Tokyo"
+    note: "You can also apply by mail (addressed to the Ota City Child Growth Support Division, Child Growth Support Staff (Children's Medical Care); the day it reaches the staff is the application acceptance date) and online (My Number card required). The special branch offices (17 places in the city, except Kamata Higashi) accept only applications related to moving in or birth. When an agent from another household applies at the counter, a power of attorney is needed"
+  ota.c_koseki:
+    name: "Ota City Family Register and Resident Division, Family Register and Resident Staff (family register) (counter 7, 1st floor, Main Building, city office)"
+    topics: "Birth registration, family register notifications, certification of birth registration in the Maternal and Child Health Handbook"
+    hours: "Weekdays 8:30-17:00 (counter 7 on the 1st floor of the Main Building, or each special branch office). Evening counter: Monday and Thursday 17:00-19:00. Holiday counter: Sunday 9:00-17:00 (Family Register and Resident Division counter on the 1st floor of the Main Building; documents are only held for later processing). At other closed times, and on national holidays and December 29 to January 3, use the night duty room on the 1st floor of the Main Building"
+    address: "1st floor, Main Building, Ota City Office, 5-13-14 Kamata, Ota-ku, Tokyo"
+    note: "If you submit at the evening counter, holiday counter or night duty room, the Maternal and Child Health Handbook cannot be certified on the spot; the certificate of notification is mailed later to the address where the parents are registered as residents. Issuing of the residence certificate is also from the next business day. You can get the form at the hospital where you gave birth (it is also available at the Family Register and Resident counter on the 1st floor of the Main Building and at each special branch office). Kamata Higashi special branch office suspends counter services from September 1, Reiwa 8 (2026)"
+  ota.c_kokuho:
+    name: "Ota City National Health Insurance and Pension Division (National Health Insurance Eligibility Section, National Health Insurance Benefits Section)"
+    topics: "Exemption from National Health Insurance premiums for the period before and after birth (Eligibility Section), Childbirth and Childcare Lump-sum Allowance (Benefits Section; when not using the direct payment system, the proxy receipt system, giving birth abroad, Childbirth and Childcare Lump-sum Allowance loan)"
+    hours: "Weekdays 8:30-17:00"
+    address: "Main Building, Ota City Office, 5-13-14 Kamata, Ota-ku, Tokyo"
+    note: "Phone: Eligibility Section (premium exemption) 03-5744-1210, Benefits Section (Childbirth and Childcare Lump-sum Allowance) 03-5744-1211. For exemption from National Pension premiums for the period before and after birth, call the National Pension Section 03-5744-1214. For the proxy receipt system, apply at the Benefits Section from 2 months before the due date. If you are not on National Health Insurance, contact the health insurance you belong to"
+  ota.c_kodomo_katei:
+    name: "Ota City Child and Family Centers (Omori, Chofu, Kamata, Kojiya, Haneda)"
+    topics: "Various consultations about pregnant and postpartum women and children and their families (by phone or in person). Worries about your health during pregnancy or preparing for after birth, worries about childbirth and child-rearing, and information about child-rearing support and services"
+    hours: "Monday to Friday 8:30-17:00 (except national holidays and the year-end and New Year holidays; a change in hours from April 1, Reiwa 9 (2027) has been announced)"
+    address: "Omori Child and Family Center, 2nd floor, Omori Regional Government Building, 1-12-1 Omorinishi, Ota-ku, Tokyo"
+    note: "Chofu Child and Family Center 03-6425-7566 (1st floor, Chofu Regional Government Building, 4-6 Yukigayaotsukamachi) / Kamata Child and Family Center 03-6424-5522 (3rd floor, Kamata Regional Government Building, 2-1-1 Kamatahoncho) / Kojiya and Haneda Child and Family Center 03-6423-8866 (2nd floor, Kojiya and Haneda Regional Government Building, 1-21-15 Higashikojiya). For all kinds of consultations about children and families, go to the Child and Family Support Center (Kids na Omori 03-5753-7830 and others; the booklet says the name changes in August of Reiwa 8 (2026))"
+steps:
+  ota.s03:
+    title: "File the pregnancy notification and receive the Maternal and Child Health Handbook and the \"Mother and Child Health Bag\""
+    detail: "On weekdays (8:30-17:00), the counters are each Community Health Division (Omori, Chofu, Kamata, Kojiya-Haneda), the Health Promotion Division, and each special branch office. In the evening (Monday and Thursday, 17:00-19:00) and on holidays (Sunday, 9:00-17:00), use the \"Maternal and Child Health Handbook counter (evening and holiday)\" on the 1st floor of the Ota City Office Main Building. Bring something that shows your My Number, identity documents, and the patient card of the medical institution where the pregnancy was diagnosed. If the pregnant person cannot go, a family member can file as an agent (a power of attorney is needed). Online filing is not described on the city's page. The Health Promotion Division counter is on the 6th floor of the city office Main Building. The evening and holiday counters are closed when the Monday or Thursday is a national holiday, and during the year-end and New Year holidays. According to the booklet, it also introduces the maternal and child health and child-rearing support app \"Ota City Oyako Techo\"."
+    channel: "Each Community Health Division, Health Promotion Division, each special branch office (1st floor of the Main Building in the evening and on holidays)"
+    deadline_note: "No deadline is stated on the city's page"
+    apply_from_note: "From the day the heartbeat is confirmed (as soon as possible once the pregnancy is confirmed at a medical institution)"
+  ota.s03b:
+    title: "Have the interview for pregnant women"
+    detail: "An interview with a public health nurse or midwife. It is for pregnant people registered as residents of Ota City on the day of the interview, and pregnant people who moved into Ota City. The place is the Community Health Division that covers the area where you live (Omori, Chofu, Kamata, Kojiya-Haneda). Book with the \"pregnancy interview booking system\" from 60 days before your preferred date until 12:00 the day before (phone booking is also possible). After the interview, you receive an \"Ota City child-rearing support gift worth 10,000 yen\" and an application guide for the Pregnancy Support Benefit (1st payment). The interview takes about 40 minutes. If you have the interview at the same time as the pregnancy notification on a weekday, book the interview and arrive about 10 minutes before the booked time."
+    channel: "Community Health Division in the area where you live (by appointment)"
+    deadline_note: "No deadline is stated on the city's page"
+    apply_from_note: "After receiving the Maternal and Child Health Handbook (during pregnancy)"
+  ota.s05:
+    title: "Apply for the Pregnancy Support Benefit (1st payment, 50,000 yen)"
+    detail: "Apply using the QR code in the guide you received at the interview for pregnant women. It is for people who applied for pregnancy benefit certification on or after April 1, Reiwa 7 (2025), have a resident record in Ota City on the day of application, and have had a doctor confirm the fetal heartbeat. Miscarriage, stillbirth and induced abortion are also covered (if you did not file the pregnancy notification, a medical certificate from the medical institution or similar is needed). It is transferred to an account in the name of the pregnant or postpartum person. The transfer is around the end of the month 2 months after the day you applied. For questions, call the Health Promotion Division, Administration Staff at 03-5744-1661."
+    channel: "Online (from the QR code in the guide)"
+    deadline_note: "The application deadline is not stated on the city's page (check at the interview)"
+    apply_from_note: "After the city's interview for pregnant women"
+  ota.s05c:
+    title: "Have the prenatal dental check-up (once during pregnancy, free)"
+    detail: "You can have it once during pregnancy at a designated dental institution in the city. The check-up is free (treatment is paid under insurance). Book by phone with the medical institution, and bring the voucher and the Maternal and Child Health Handbook. For questions, call the Health Promotion Division at 03-5744-1661."
+    channel: "Designated dental institution in the city"
+    deadline_note: "Once during pregnancy"
+    apply_from_note: "After receiving the Maternal and Child Health Handbook (during pregnancy)"
+  ota.s06d:
+    title: "(For people on Ota City National Health Insurance) Notify the city to get a reduction or exemption of National Health Insurance premiums for the period before and after birth"
+    detail: "The income-based and per-capita portions of the premium are reduced or exempted for 4 months starting from the month before the month of the due date (or birth date) (for twins or more, 6 months starting 3 months before). Notify at the National Health Insurance counter of the Ota City Office Main Building, or by mail. You need the reduction and exemption notification form, the Maternal and Child Health Handbook, and identity documents of the person notifying. For questions, call the Eligibility Section of the National Health Insurance and Pension Division at 03-5744-1210. For exemption from National Pension premiums for the period before and after birth, go to the National Pension Section of the National Health Insurance and Pension Division (03-5744-1214)."
+    channel: "Counter (Ota City Office Main Building) / mail"
+    deadline_note: "You can notify from 6 months before the due date"
+    apply_from_note: "From 6 months before the due date"
+  ota.s07c:
+    title: "Submit the \"birth notice\" online and receive the Sukoyaka Baby Visit"
+    detail: "A midwife or public health nurse visits the home of every baby up to 120 days after birth. When your baby is born, submit the \"birth notice\" (Sukoyaka Baby Visit request form) online through the form on the city's page. At the visit, you receive the application guide for the Pregnancy Support Benefit (2nd payment). The guide and QR code for the birth notice (Sukoyaka Baby Visit request form) are in the \"voucher set\". The visit is free."
+    channel: "Online (online application), then a visit at your home"
+    deadline_note: "Submit the birth notice within 14 days after birth if possible. Visits are for babies up to 120 days old"
+    apply_from_note: "From the day of birth (as soon as possible)"
+  ota.s08:
+    title: "Apply for the Pregnancy Support Benefit (2nd payment, number of fetuses multiplied by 50,000 yen)"
+    detail: "Apply using the QR code in the guide you received at the Sukoyaka Baby Visit. It is transferred to an account in the name of the pregnant or postpartum person. The transfer is around the end of the month 2 months after the day you applied. For questions, call the Health Promotion Division, Administration Staff at 03-5744-1661."
+    channel: "Online (from the QR code in the guide)"
+    deadline_note: "The application deadline is not stated on the city's page (check at the visit)"
+    apply_from_note: "After birth, after the city's visit"
+  ota.s08b:
+    title: "Have the postpartum check-up (up to 2 times: the 2-week check-up and the 1-month check-up)"
+    detail: "Subsidy of up to 5,000 yen per check-up. From October 1, Reiwa 8 (2026), if you have it at a medical institution in Tokyo, no application procedure is needed (if you have it outside Tokyo, you must apply). For check-ups from April 1 to September 30, Reiwa 8 (2026), apply later by mail to the Health Promotion Division (until the day before the day 1 year after the check-up; the postmark on that day is valid)."
+    channel: "Medical institution"
+    deadline_note: "The 2-week check-up and the 1-month check-up"
+    apply_from_note: "From the day of birth (the 1st check-up is around 2 weeks after birth)"
+  ota.s08d:
+    title: "Have the one-month check-up for the baby"
+    detail: "For children born on or after April 1, Reiwa 7 (2025); subsidy for 1 check-up per child, up to 6,000 yen. For check-ups on or after October 1, Reiwa 8 (2026), in principle you use the voucher shared across Tokyo. If you could not use the voucher, mail the receipt and itemized statement, a copy of the Maternal and Child Health Handbook and other documents to the Health Promotion Division to apply (until the day before the day 1 year after the check-up)."
+    channel: "Medical institution"
+    deadline_note: "At about 1 month after birth"
+    apply_from_note: "From day 28 after birth"
+  ota.s08e:
+    title: "(For people who had check-ups outside Tokyo) Apply for the cost subsidy for check-ups for pregnant and postpartum women and newborn hearing tests when giving birth in your home town and similar cases"
+    detail: "The city's vouchers cannot be used at medical institutions outside Tokyo, so the city subsidizes the cost you paid afterward. It covers prenatal check-ups (up to 14 times; up to 19 times for multiple births), postpartum check-ups (2 times; for check-ups on or after April 1, Reiwa 8 (2026)), the one-month check-up for the baby, and the newborn hearing test. Keep your receipts (and itemized statements if you have them). Download the application set from the city's page, or get it at the counter that issues the Maternal and Child Health Handbook. Applications are accepted only at the Health Promotion Division on the 6th floor of the Ota City Office. The upper limit of the subsidy is not stated on this page. For questions, call the Health Promotion Division at 03-5744-1661."
+    channel: "Counter (Health Promotion Division, 6th floor, Ota City Office)"
+    deadline_note: "Within 1 year of the last check-up you had while registered as a resident of Ota City"
+    apply_from_note: "From the day of birth (in principle, while you are in the hospital for the birth)"
+subsidies:
+  ota.shien_kyufu_1:
+    name: "Pregnancy Support Benefit (1st payment, Ota City)"
+    amount_note: "Transferred to an account in the name of the pregnant or postpartum person, around the end of the month 2 months after the day you applied."
+    conditions: "Pregnant or postpartum people who applied for pregnancy benefit certification on or after April 1, Reiwa 7 (2025). They must have a resident record in Ota City on the day of application and have had a doctor confirm the fetal heartbeat. Miscarriage, stillbirth and induced abortion are also covered."
+    apply_via: "Apply using the QR code in the guide received at the interview for pregnant women. For questions, call the Health Promotion Division, Administration Staff at 03-5744-1661"
+    apply_from_note: "1st payment: after the interview after the heartbeat is confirmed. 2nd payment: after the visit and guide after birth"
+  ota.shien_kyufu_2:
+    name: "Pregnancy Support Benefit (2nd payment, Ota City)"
+    amount_note: "Number of fetuses multiplied by 50,000 yen. Transferred to an account in the name of the pregnant or postpartum person."
+    conditions: "Pregnant or postpartum people who applied for pregnancy benefit certification on or after April 1, Reiwa 7 (2025). They must have a resident record in Ota City on the day of application."
+    apply_via: "Apply using the QR code in the guide received at the Sukoyaka Baby Visit"
+    apply_from_note: "1st payment: after the interview after the heartbeat is confirmed. 2nd payment: after the visit and guide after birth"
+  ota.kouketsuatsu:
+    name: "Medical cost subsidy for pregnancy-induced hypertension and similar conditions (Ota City)"
+    amount_note: "Subsidy for the out-of-pocket portion of health insurance (for the hospital stay period)."
+    conditions: "Pregnant or postpartum people who have pregnancy-induced hypertension syndrome, diabetes, obstetric hemorrhage, heart disease or anemia and need hospital treatment. The household's income tax for the previous fiscal year is 30,000 yen or less, or otherwise the expected hospital stay is 26 days or more."
+    apply_via: "Contact each Community Health Division (how to apply and the deadline are not stated on this page)"
+    apply_from_note: "After hospital treatment (check the procedure on the city's page)"

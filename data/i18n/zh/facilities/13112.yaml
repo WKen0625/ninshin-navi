@@ -1,0 +1,71 @@
+# 中文翻译 data/i18n/ja/facilities/13112.yaml（AI翻译）
+facilities:
+  ncchd:
+    name: "国立成育医疗研究中心"
+    address: "东京都世田谷区大藏2-10-1"
+    facility_type: "医院"
+    booking_policy: "希望分娩的人请在怀孕16周左右前就诊一次，办理胎儿诊察卡和分娩预约。如果经过没有问题，请致电预约中心，在怀孕34周6天前在本中心做产检。有剖宫产、子宫手术史的人，第2次就诊在32周6天前，前置胎盘、低置胎盘的人在30周6天前。正在其他医院就诊的人，请先向目前的医疗机构咨询。"
+    costs.0.period: "2025年4月～2025年9月"
+  aoki-sanfujinka:
+    name: "青木妇产科医院"
+    address: "东京都世田谷区赤堤5-30-15"
+    facility_type: "有床诊所"
+    costs.0.period: "2025年4月～2025年9月"
+  sugiyama-sanfujinka:
+    name: "医疗法人社团 杉四会 杉山妇产科"
+    address: "东京都世田谷区大原1-53-1"
+    facility_type: "有床诊所"
+    booking_policy: "从确认胎心的人开始依次通过电话或2层前台受理预约。超过可预约数量时可能被拒绝。"
+    costs.0.period: "2025年4月～2025年9月"
+  seijo-kinoshita:
+    name: "医疗法人社团九折会 成城木下医院"
+    address: "东京都世田谷区成城6-13-20"
+    facility_type: "医院"
+    booking_policy: "就诊后预约，或通过电话预约。请在怀孕13周0天前支付分娩预约金50,000日元（在窗口用现金、信用卡，或银行转账）。"
+    costs.0.period: "2025年4月～2025年9月"
+  tokyo-mothers:
+    name: "医疗法人准和会 东京妈妈诊所"
+    address: "东京都世田谷区上用贺4-5-1"
+    facility_type: "有床诊所"
+    booking_policy: "完全预约制。请在受理时间内通过电话咨询。分娩预约金100,000日元（无痛分娩、自然分娩相同）。"
+    costs.0.period: "2025年4月～2025年9月"
+  tamagawa-hospital:
+    name: "公益财团法人 日产厚生会 玉川医院"
+    address: "东京都世田谷区濑田4-8-1"
+    facility_type: "医院"
+    booking_policy: "确认胎囊（装着宝宝的囊）后，受理分娩预约。咨询请致电妇产科门诊（工作日10～16点，03-3700-1151）。初诊不需要预约，请在受理时间内前往。也接受回乡分娩（详情请向妇产科门诊咨询）。"
+    costs.0.period: "2025年4月～2025年9月"
+  shiseikai-daini:
+    name: "至诚会第二医院"
+    address: "东京都世田谷区上祖师谷5-19-1"
+    facility_type: "医院"
+    booking_policy: "分娩预约请在16周前办理。分娩预约金50,000日元。包括初诊在内均为预约制，请在工作日14～16点通过电话（03-3300-0366）预约。回乡分娩请在30～34周前就诊并预约分娩（需要转诊信）。"
+    costs.0.period: "2025年4月～2025年9月"
+  kugayama-hospital:
+    name: "社会福利法人康和会 久我山医院"
+    address: "东京都世田谷区北乌山2-14-20"
+    facility_type: "医院"
+    booking_policy: "门诊就诊时领取预约票，在1层出入院窗口办理手续。分娩预约金1万日元（出院结算时抵扣）。21周6天前的预约有早期优惠。视预约数量，可能被拒绝。回乡分娩请在34周前（希望剖宫产、无痛分娩的人在32周前）就诊。"
+    costs.0.period: "2025年4月～2025年9月"
+  mukaiyachi-josanjo:
+    name: "上门专门 向谷地幸子"
+    address: "东京都世田谷区"
+    facility_type: "无床助产所"
+    costs.0.period: "2025年4月～2025年9月"
+  jsdf-chuo-hospital:
+    name: "自卫队中央医院"
+    address: "东京都世田谷区池尻1-2-24"
+    facility_type: "医院"
+    costs.0.period: "2025年4月～2025年9月"
+  seijo-maternity:
+    name: "成城孕产诊所"
+    address: "东京都世田谷区成城1-1-2"
+    facility_type: "有床诊所"
+    booking_policy: "初诊的孕妇请通过电话（03-5727-5335，白天门诊时间内）预约。也可以回乡分娩，但建议尽早预约分娩。有无法接受的条件，以及需要个别咨询的情况，请在机构页面确认。"
+    costs.0.period: "2025年4月～2025年9月"
+  todoroki-sanfujinka:
+    name: "等等力妇产科"
+    address: "东京都世田谷区等等力7-3-20"
+    facility_type: "有床诊所"
+    booking_policy: "因怀孕6周前后分娩名额就会被占满，建议确认怀孕后尽早就诊。初诊请预约院长门诊（周一下午，周二、周五上午），名额已满时通过电话（03-3701-3033）预约。正式申请在第2次就诊（2周以内）时办理，需预存预约金12万日元（分娩费用的一部分）。因个人原因转院时，预约金不退还。"
+    costs.0.period: "2025年4月～2025年9月"

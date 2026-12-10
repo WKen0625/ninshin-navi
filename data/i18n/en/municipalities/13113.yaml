@@ -1,0 +1,143 @@
+# English translation of data/i18n/ja/municipalities/13113.yaml (AI translation)
+region:
+  "13113":
+    name: "Shibuya City"
+documents:
+  shibuya.hoken_bag:
+    name: "Mother and Child Health Bag (Shibuya City; a bag received together with the Maternal and Child Health Handbook)"
+    description: "Received together with the Maternal and Child Health Handbook when you file the pregnancy notification. Contains prenatal check-up vouchers, guides to various services, and other items."
+  shibuya.kenshin_ticket:
+    name: "Prenatal check-up vouchers (Shibuya City)"
+    description: "14 prenatal check-ups, 4 prenatal ultrasound exams and 1 prenatal cervical cancer screening. Included in the \"Mother and Child Health Bag\". If you have check-ups at a midwifery clinic, or at a medical institution outside Tokyo (for example when giving birth in your home town), apply for the \"subsidy for prenatal check-up costs when giving birth in your home town and similar cases\" after the birth."
+  shibuya.shika_kenshin_ticket:
+    name: "Shibuya City prenatal dental check-up form"
+    description: "Included in the \"Mother and Child Health Bag\"."
+  shibuya.sanpu_kenshin_ticket:
+    name: "Postpartum check-up vouchers (Shibuya City)"
+    description: "Can be used for check-ups on or after October 1, Reiwa 8 (2026) (check-ups up to September 30 are not eligible for the subsidy even if you have the voucher). If you filed the pregnancy notification on or after April 1, Reiwa 8 (2026), you receive them together with the Maternal and Child Health Handbook. For those who filed by March 31, they are sent on September 3."
+  shibuya.shien_kyufu_annai_1:
+    name: "Shibuya City Pregnancy Support Benefit (1st payment) guide (guide to applying for pregnancy benefit certification)"
+    description: "Sent by the city by around the end of the month after you file the pregnancy notification."
+  shibuya.shien_kyufu_annai_2:
+    name: "Shibuya City Pregnancy Support Benefit (2nd payment) guide"
+    description: "Sent by the city by around the end of the month after the month of your due date."
+contacts:
+  shibuya.c_boshi:
+    name: "Central Health Consultation Center, Maternal and Child Health Section"
+    topics: "Pregnancy notification, Maternal and Child Health Handbook, prenatal check-up vouchers, prenatal dental check-up, postpartum care, newborn hearing test, postpartum check-up, one-month check-up for the baby, birth notice card, newborn visit, newborn home visit, subsidy for prenatal check-up costs when giving birth in your home town and similar cases"
+    hours: "8:30-17:00 (closed on Saturdays, Sundays, national holidays, other holidays and the year-end and New Year holidays (December 29 to January 3), according to the facility guide page of the Central Health Consultation Center)"
+    address: "4th floor, Shibuya City Child-rearing Neuvola, 5-6 Udagawacho, Shibuya-ku, Tokyo"
+    note: "This is also the contact for registering and applying through the Shibuya City official LINE (@shibuyacity)"
+  shibuya.c_hokensodan:
+    name: "District public health nurses of the health consultation center that covers your home (Central, Ebisu, Hatagaya)"
+    topics: "Interview for pregnant women, child-rearing package, introductory class for dads and moms, breastfeeding consultation, child-rearing classes, baby short stay. Consultations when you have trouble with check-ups or child-rearing"
+    address: "Central Health Consultation Center, 4th floor, Shibuya City Child-rearing Neuvola, 5-6 Udagawacho, Shibuya-ku, Tokyo / Ebisu Health Consultation Center, 2-27-18 Ebisu, Shibuya-ku, Tokyo / Hatagaya Health Consultation Center, 3-39-1 Hatagaya, Shibuya-ku, Tokyo"
+    note: "Central Health Consultation Center 03-3463-2439 (Udagawacho, Shibuya, Yoyogi, Jinnan, Yoyogi Kamizonocho, Nishihara, Minamidaicho, Dogenzaka, Sarugakucho, Sakuragaokacho, Daikanyamacho, Hachiyamacho, Uguisudanicho, Shoto, Oyamacho, Sendagaya, Tomigaya, Kamiyamacho, Hatsudai, Motoyoyogicho, Uehara, Maruyamacho, Shinsencho, Jingumae) / Ebisu Health Consultation Center 03-3443-6251 (Higashi, Hiroo, Ebisu, Ebisu Nishi, Ebisu Minami) / Hatagaya Health Consultation Center 03-3374-7591 (Hatagaya, Honcho, Sasazuka)"
+  shibuya.c_koseki:
+    name: "Resident and Family Register Division, Family Register Section (birth registration)"
+    topics: "Birth registration, express issuing of a My Number card at the same time as the birth registration"
+    hours: "3rd floor, Main Building, ward office: Monday to Friday 8:30-17:00 (except national holidays, other holidays and the year-end and New Year holidays; according to the birth registration page)"
+    address: "3rd floor, Main Building, Shibuya City Office, 1-1 Udagawacho, Shibuya-ku, Tokyo"
+    note: "You can also file at local offices (Monday to Friday 8:30-16:00) and Citizen Service Centers (Monday to Friday 11:00-19:00, Saturday 9:00-17:00). The night and holiday counter on the 1st floor of the Main Building, and the evening (Monday to Friday 17:00-19:00) and Saturday hours at the Citizen Service Centers, only hold the form, and review is on the next business day or later. The night and holiday counter does not certify the Maternal and Child Health Handbook or accept allowance and subsidy applications (according to the birth registration page). For questions about express issuing of a My Number card, call the My Number Card Management Chief of the Resident and Family Register Division 03-3463-1785"
+  shibuya.c_kyufu:
+    name: "Children and Youth Division, Child-rearing Benefits Section"
+    topics: "Child Allowance, children's medical cost subsidy (applying for the medical certificate)"
+  shibuya.c_kokuho_shikaku:
+    name: "National Health Insurance Division, Eligibility and Premiums Section"
+    topics: "Exemption from National Health Insurance premiums for the period before and after birth, National Health Insurance enrollment"
+    address: "National Health Insurance Division counter, 3rd floor, Main Building, Shibuya City Office"
+  shibuya.c_kokuho_kyufu:
+    name: "National Health Insurance Division, Benefits Section"
+    topics: "Happy Mother childbirth subsidy"
+  shibuya.c_callcenter:
+    name: "Shibuya City Call Center for the Pregnancy Support Benefit"
+    topics: "Pregnancy Support Benefit (1st and 2nd payments), Birthday Support Program"
+  shibuya.c_yobou:
+    name: "Community Health Division, Vaccination Section"
+    topics: "Routine RS virus vaccination for pregnant people, children's vaccinations, vaccination request form when getting vaccinated outside the 23 wards of Tokyo"
+steps:
+  shibuya.s03:
+    title: "File the pregnancy notification and receive the Maternal and Child Health Handbook and the \"Mother and Child Health Bag\""
+    detail: "The counters are each health consultation center (Central Health Consultation Center Maternal and Child Health Section, Ebisu Health Consultation Center, Hatagaya Health Consultation Center), the Resident and Family Register Division counter on the 3rd floor of the ward office, local offices, and Citizen Service Centers. Bring identity documents of the pregnant person, documents confirming the individual number (My Number), and information about the medical institution that diagnosed the pregnancy (patient card, etc.). If an agent files, a power of attorney, the agent's identity documents, and documents confirming the pregnant person's number are needed. Online filing is not described on the city's page. The \"Mother and Child Health Bag\" contains the Neuvola Child-rearing Handbook, the newborn hearing test voucher, the RS virus vaccine voucher, vouchers for the postpartum check-up and the one-month check-up for the baby, and a guide for people who have check-ups at medical institutions outside Tokyo (according to the handbook)."
+    channel: "Each health consultation center, Resident and Family Register Division on the 3rd floor of the ward office, local offices, Citizen Service Centers"
+    deadline_note: "Early, once the pregnancy is diagnosed at a medical institution"
+    apply_from_note: "From the day the heartbeat is confirmed (as soon as possible once the pregnancy is confirmed at a medical institution)"
+  shibuya.s03b:
+    title: "Have the interview for pregnant women (weeks 16 to 32 of pregnancy)"
+    detail: "A public health nurse meets and talks with every pregnant person who lives in the ward. The place is the health consultation center that covers your home address (Central, Ebisu, Hatagaya). Weekdays 9:00-17:00, about 30 minutes. Book through the Shibuya City LINE official account (accepted 24 hours) or by phone, from 30 days before your preferred date. If it is hard to come in person, online consultation is also available. After the interview, you receive a child-rearing package (clothing such as underwear and baby clothes, bibs, a thermometer, gauze, a bath towel, toys, nail clippers, and so on)."
+    channel: "Health consultation center that covers your home address (online consultation also possible)"
+    deadline_note: "Have it between weeks 16 and 32 of pregnancy"
+    apply_from_note: "From week 16 of pregnancy"
+  shibuya.s05:
+    title: "Apply for the Shibuya City Pregnancy Support Benefit (1st payment, 50,000 yen)"
+    detail: "The city sends you a guide by around the end of the month after you file the pregnancy notification. When it arrives, apply online soon, in principle through LINE. When you apply, choose cash (bank transfer) or a gift of the same value. It is for pregnant people who have an address in Shibuya City and have received pregnancy benefit certification. Miscarriage and stillbirth are also covered. For questions, call the Shibuya City Call Center for the Pregnancy Support Benefit at 03-3463-3589."
+    channel: "Online (LINE)"
+    deadline_note: "2 years from the day the pregnancy was confirmed at a medical institution"
+    apply_from_note: "From the day the heartbeat is confirmed"
+  shibuya.s05c:
+    title: "Have the prenatal dental check-up (once during pregnancy)"
+    detail: "Contact a contracted dental institution in the ward in advance, and bring the \"Shibuya City prenatal dental check-up form\" and the Maternal and Child Health Handbook. The cost is not stated on the city's page. For questions, call the Central Health Consultation Center Maternal and Child Health Section at 03-3463-2409. The handbook says \"you can have a free dental check-up at cooperating dental clinics in the ward\". A list of available dental clinics is on the ward website."
+    channel: "Contracted dental institution in the ward"
+    deadline_note: "Once during pregnancy"
+    apply_from_note: "After receiving the Maternal and Child Health Handbook (during pregnancy)"
+  shibuya.s06d:
+    title: "(For people on Shibuya City National Health Insurance) Notify the city to get an exemption from National Health Insurance premiums for the period before and after birth"
+    detail: "For National Health Insurance members who give (or gave) birth at 85 days (4 months) of pregnancy or later. Premiums are exempted for 4 months starting from the month before the month of birth (for multiple births, 6 months starting 3 months before the month of birth). Notify at counter 3 on the 3rd floor of the ward office (Eligibility and Premiums Section, National Health Insurance Division), online, through LINE, or by mail. You need identity documents with a photo and the Maternal and Child Health Handbook showing the due date or birth date. You can also notify after the birth. For questions, call 03-3463-1781."
+    channel: "Counter / online / LINE / mail"
+    deadline_note: "You can notify from 6 months before the due date"
+    apply_from_note: "From 6 months before the due date"
+  shibuya.s07b:
+    title: "Apply for the Happy Mother childbirth subsidy (up to 100,000 yen)"
+    detail: "A subsidy Shibuya City provides on its own. Up to 100,000 yen per birth; if your health insurance pays an additional benefit (on top of the Childbirth and Childcare Lump-sum Allowance), that amount is deducted. You can apply at the counter (Benefits Section, National Health Insurance Division, 6th floor of the ward office; local offices; Citizen Service Centers), by mail, or through LINE. You need something that shows the birth took place (such as the \"birth registration certification\" page of the Maternal and Child Health Handbook), documents showing your health insurance, and documents showing the amount of the additional benefit (not needed for people on Shibuya City National Health Insurance or Japan Health Insurance Association). The subsidy is subject to income tax (occasional income). For questions, call the Benefits Section of the National Health Insurance Division at 03-3463-1776. Only people who apply through LINE can apply to receive it at a Seven Bank ATM (according to the handbook)."
+    channel: "Counter / mail / online (LINE)"
+    deadline_note: "Within 1 year counting from the birth date"
+    apply_from_note: "From the day of birth"
+  shibuya.s07c:
+    title: "Submit the \"birth notice card\" and receive the newborn home visit"
+    detail: "When your child is born, submit the \"birth notice card\". You can submit it through the Shibuya City LINE official account, by mail, or at the counter (Resident and Family Register Division on the 3rd floor of the ward office, local offices, Citizen Service Centers, each health consultation center). A public health nurse, midwife or nurse visits every household with a baby up to 4 months old (a letter about the visit arrives when your baby turns 2 months old). For newborns up to 28 days old, a newborn visit by a public health nurse or midwife is also available if needed. For questions, call the Central Health Consultation Center Maternal and Child Health Section at 03-3463-2409. The birth notice card also serves as the low-birth-weight baby notification, so submit it promptly if your baby's weight is low. If you want a visit outside the ward, for example while staying in your home town, ask the local government where you are staying (according to the handbook)."
+    channel: "LINE / mail / counter (then a visit at your home)"
+    deadline_note: "The deadline for the birth notice card is not stated on the city's page. Visits are for babies up to 4 months old"
+    apply_from_note: "From the day of birth (as soon as possible)"
+  shibuya.s08:
+    title: "Apply for the Shibuya City Pregnancy Support Benefit (2nd payment, 50,000 yen per fetus)"
+    detail: "The city sends you a guide by around the end of the month after the month of your due date. When it arrives, apply online soon, in principle through LINE. Choose cash (bank transfer) or a gift. It is for people who received pregnancy benefit certification in Shibuya City and reported the number of fetuses. For questions, call the Shibuya City Call Center for the Pregnancy Support Benefit at 03-3463-3589."
+    channel: "Online (LINE)"
+    deadline_note: "2 years from 8 weeks before the due date (= from due date minus 56 days, for 730 days)"
+    apply_from_note: "From 8 weeks before the due date (if you give birth earlier than that, from the day of birth)"
+  shibuya.s08b:
+    title: "Have the postpartum check-up (up to 2 times, at about 2 weeks and about 1 month after birth)"
+    detail: "For postpartum women within 2 months after birth who are registered as residents of Shibuya City on the day of the check-up (including miscarriage and stillbirth). The items on the voucher are covered by public funds. The voucher can be used for check-ups on or after October 1, Reiwa 8 (2026) (check-ups up to September 30 are not eligible). If you have it at a place other than a contracted medical institution in Tokyo, you can apply later for a refund of up to 5,000 yen per check-up, up to 2 times (the procedure page is scheduled to open around late September). For questions, call the Central Health Consultation Center Maternal and Child Health Section at 03-3463-2409. A guide for people who have the postpartum check-up and the one-month check-up for the baby at medical institutions outside Tokyo is included in the \"Mother and Child Health Bag\"."
+    channel: "Medical institution"
+    deadline_note: "In principle, within 2 months after birth (1st at about 2 weeks after birth, 2nd at about 1 month after birth)"
+    apply_from_note: "From the day of birth (the 1st check-up is around 2 weeks after birth)"
+  shibuya.s08e:
+    title: "(For people who had check-ups at a midwifery clinic or outside Tokyo) Apply for the subsidy for prenatal check-up costs when giving birth in your home town and similar cases, and the subsidy for newborn hearing test costs"
+    detail: "For people who were registered as residents of Shibuya City on the day of the check-up and had it at a place in Japan where the vouchers cannot be used (some midwifery clinics in Tokyo, or medical institutions and midwifery clinics outside Tokyo, for example when giving birth in your home town). The upper limits for check-ups on or after April 1, Reiwa 8 (2026) are: prenatal check-up 11,670 yen for the 1st and 5,460 yen each for the 2nd to 14th; ultrasound exam 5,300 yen (4 times); cervical cancer screening 3,400 yen; newborn hearing test 3,000 yen (first test up to 50 days after birth). In principle, send by mail the application and request form, the vouchers you did not use, copies of receipts and itemized statements of medical fees, and a copy of the Maternal and Child Health Handbook. For questions, call the Central Health Consultation Center Maternal and Child Health Section at 03-3463-2409. If you move out of the ward, you can apply even before delivery. It takes time until the transfer to your designated account (according to the handbook)."
+    channel: "Mail (counter also possible)"
+    deadline_note: "1 year from the delivery date or birth date (postmark valid)"
+    apply_from_note: "From the day of birth (in principle, while you are in the hospital for the birth)"
+subsidies:
+  shibuya.shien_kyufu_1:
+    name: "Shibuya City Pregnancy Support Benefit (1st payment)"
+    amount_note: "50,000 yen per pregnant person. When you apply, choose cash (bank transfer) or a gift of the same value."
+    conditions: "Pregnant people who have an address in Shibuya City and have received pregnancy benefit certification. Miscarriage and stillbirth are also covered. People who gave birth on or before March 31, Reiwa 7 (2025) are not eligible."
+    apply_via: "Apply online, in principle through LINE, following the guide sent by the city. For questions, call the Shibuya City Call Center for the Pregnancy Support Benefit at 03-3463-3589"
+    apply_from_note: "From the day the heartbeat is confirmed"
+  shibuya.shien_kyufu_2:
+    name: "Shibuya City Pregnancy Support Benefit (2nd payment)"
+    amount_note: "50,000 yen per fetus carried. Choose cash (bank transfer) or a gift."
+    conditions: "People who received pregnancy benefit certification in Shibuya City and reported the number of fetuses."
+    apply_via: "Apply online, in principle through LINE, following the guide sent by the city"
+    apply_from_note: "From 8 weeks before the due date (if you give birth earlier than that, from the day of birth)"
+  shibuya.happy_mother:
+    name: "Happy Mother childbirth subsidy (Shibuya City)"
+    amount_note: "Up to 100,000 yen per birth. If your health insurance pays an additional benefit, the amount is reduced by that benefit."
+    conditions: "People who gave birth at 12 weeks (85 days) of pregnancy or later (including miscarriage and stillbirth). They must have been continuously registered as residents of Shibuya City from 3 months before the birth date until the time of application, and be enrolled in health insurance."
+    apply_via: "Counter (Benefits Section, National Health Insurance Division, 6th floor of the ward office; local offices; Citizen Service Centers) / mail / LINE. For questions, call 03-3463-1776"
+    apply_from_note: "From the day of birth"
+  shibuya.kouketsuatsu:
+    name: "Medical cost subsidy for pregnancy-induced hypertension (Shibuya City)"
+    amount_note: "The city subsidizes the out-of-pocket cost of treatment covered by medical insurance, out of the medical costs of hospital treatment (excluding meal costs)."
+    conditions: "People registered as residents of Shibuya City who receive hospital treatment for pregnancy-induced hypertension and related diseases, diabetes and gestational diabetes, anemia, obstetric hemorrhage (1000 cc or more), or heart disease. The household's total income tax for the previous year is 30,000 yen or less, or the hospital stay for the eligible disease is 26 days or more. People receiving public assistance are excluded."
+    apply_via: "Ask the Community Medical Care Section of the Community Health Division (03-3463-1211) in advance, and apply at the counter or by mail as soon as the (expected) length of the hospital stay is decided. After discharge, apply as early as possible."
+    apply_from_note: "After hospital treatment (check the procedure on the city's page)"

@@ -1,0 +1,162 @@
+# English translation of data/i18n/ja/municipalities/13112.yaml (AI translation)
+region:
+  "13112":
+    name: "Setagaya City"
+documents:
+  setagaya.ninshin_todoke:
+    name: "Pregnancy notification form (Setagaya City)"
+    description: "Fill it in and submit it at the counter that issues the Maternal and Child Health Handbook. My Number and identity checks are required."
+  setagaya.hoken_bag:
+    name: "Mother and Child Health Bag (a bag containing the Maternal and Child Health Handbook and check-up vouchers)"
+    description: "Received when you file the pregnancy notification. Contains the Maternal and Child Health Handbook (Parent and Child Health Handbook) and vouchers for prenatal check-ups and other services."
+  setagaya.kenshin_ticket:
+    name: "Prenatal check-up vouchers (Setagaya City)"
+    description: "Vouchers for 14 prenatal check-ups, 4 ultrasound exams and 1 cervical cancer screening. Enclosed in the \"Mother and Child Health Bag\". For check-ups you paid for yourself at medical institutions or midwifery clinics outside Tokyo, you can apply for reimbursement within 1 year of the day you gave birth."
+  setagaya.kosodate_riyoken:
+    name: "Setagaya child-rearing vouchers"
+    description: "Vouchers that can be used for local services before and after birth. 1 set is worth 10,000 yen (14 vouchers of 500 yen and 30 vouchers of 100 yen). Received at the Neuvola interview (pregnancy interview, postpartum interview) at the Health Promotion Division. Valid until the day your child turns 2 years old."
+  setagaya.shien_kyufu_annai_1:
+    name: "Application guide for the Pregnancy Support Benefit (1st payment)"
+    description: "Received at the Neuvola interview (pregnancy interview)."
+  setagaya.shussanhi_shinsei:
+    name: "Setagaya City childbirth cost subsidy application and request form (Form No. 1)"
+  setagaya.akachan_homon_annai:
+    name: "Guide to the baby visit (home visit during infancy)"
+    description: "You receive the application guide for the 2nd payment of the Pregnancy Support Benefit at this visit."
+  setagaya.sanpu_kenshin_ticket:
+    name: "Postpartum check-up vouchers"
+    description: "For check-ups on or after October 1, Reiwa 8 (2026). 2 vouchers (up to 5,000 yen per check-up). Enclosed in the \"Mother and Child Health Bag\" if you filed the pregnancy notification on or after April 1, Reiwa 8 (2026); mailed to those who filed earlier."
+  setagaya.ikkagetsuji_kenshin_ticket:
+    name: "One-month check-up voucher for the baby (for check-ups on or after October 1, 2026)"
+    description: "1 voucher (up to 6,000 yen). Enclosed in the \"Mother and Child Health Bag\" if you filed the pregnancy notification on or after April 1, Reiwa 8 (2026); mailed to those who filed earlier."
+  setagaya.shinseiji_choukaku_ticket:
+    name: "Newborn hearing test voucher"
+    description: "Subsidy for the cost of the first test, up to 3,000 yen. Enclosed in the \"Mother and Child Health Bag\"."
+  setagaya.shika_kenshin_ticket:
+    name: "Dental check-up vouchers for before and after birth"
+    description: "Free, once each before and after birth. Enclosed in the \"Mother and Child Health Bag\"."
+contacts:
+  setagaya.c_kenko:
+    name: "Branch office Health Promotion Division (the branch office for the area where you live)"
+    topics: "Pregnancy notification, Maternal and Child Health Handbook, Neuvola interview, prenatal check-up vouchers, baby visits, postpartum care. Consultations about pregnancy, childbirth and child-rearing, and your child's growth and health"
+    hours: "Weekdays 8:30-17:00 (except the year-end and New Year holidays, national holidays and other holidays)"
+    note: "Setagaya 03-5432-2896 / Kitazawa 03-6804-9667 / Tamagawa 03-3702-1982 / Kinuta 03-3483-3166 / Karasuyama 03-3308-8246 (Health Promotion Division of the branch office for the area where you live)"
+  setagaya.c_hokenjo:
+    name: "Setagaya Public Health Center, Health Promotion Division"
+    topics: "Online consultation on trying to conceive, Setagaya child-rearing vouchers, childbirth cost subsidy"
+  setagaya.c_kokuho:
+    name: "National Health Insurance and Pension Division, Administration Section"
+    topics: "National Health Insurance Childbirth and Childcare Lump-sum Allowance, loans for childbirth costs"
+    note: "According to the Setagaya Child-rearing Support Book 2026, for the Childbirth and Childcare Lump-sum Allowance, call the National Health Insurance and Pension Division, Insurance Benefits 03-5432-2349. For National Health Insurance enrollment and premium exemption for the period before and after birth, call the National Health Insurance and Pension Division, Eligibility and Premiums (2nd floor, Second Building, ward office) 03-5432-2331. Enrollment can also be done at the Resident Services staff of each branch office's Kumin counter and at each local office (#page=29, 38)"
+  setagaya.c_yobou:
+    name: "Setagaya Public Health Center, Infectious Disease Control Division (vaccination call center)"
+    topics: "RS virus vaccination for pregnant people, children's vaccinations"
+  setagaya.c_teate:
+    name: "Children and Family Division, Children's Medical Care and Allowance Staff"
+    topics: "Child Allowance, children's medical cost subsidy (infant medical certificate), Setagaya City childbirth cost subsidy"
+    note: "For Child Allowance procedures, besides the Children and Family Division, Children's Medical Care and Allowance Staff, you can go to the Child and Family Support Division of the Health and Welfare Center at each branch office (Setagaya 03-5432-2311 / Kitazawa 03-6804-7526 / Tamagawa 03-3702-1792 / Kinuta 03-3482-1344 / Karasuyama 03-3326-9864). The Child Allowance is paid from the month after you apply and is not paid retroactively (there is a special rule for the 15th)"
+  setagaya.c_koseki:
+    name: "Branch office Kumin counter, Family Register Staff (Resident Division, Family Register Section)"
+    topics: "Birth registration, certification of birth registration in the Maternal and Child Health Handbook (Parent and Child Health Handbook), family register notifications"
+    hours: "Monday to Friday 8:30-17:00, Saturdays (except the 3rd Saturday) 9:00-17:00 (closed on Sundays, the 3rd Saturday, national holidays, other holidays and the year-end and New Year holidays)"
+    address: "Setagaya Branch Office (Setagaya Ward Office), 4-21-27 Setagaya, Setagaya-ku, Tokyo"
+    note: "Setagaya Branch Office 03-5432-2825; also Kitazawa 03-5478-8041 / Tamagawa 03-3702-1136 / Kinuta 03-3482-1326 / Karasuyama 03-3326-8293. In the evening and on holidays (the 3rd Saturday, Sundays, national holidays, other holidays, the year-end and New Year holidays, and weekdays after 17:00), the after-hours counter on the basement 1st floor of the Second Building of the ward office temporarily holds the form (it is accepted on a later business day; the Kitazawa, Tamagawa, Kinuta and Karasuyama branch offices do not have after-hours acceptance). The after-hours counter and the Saturday counter cannot certify birth registration in the Maternal and Child Health Handbook, so bring the Maternal and Child Health Handbook later, during counter hours, to the Family Register Section of the Resident Division at each branch office"
+  setagaya.c_kodomo_shien:
+    name: "Health and Welfare Center of each branch office, Child and Family Support Division (Child and Family Support Center)"
+    topics: "Consultations about worries over pregnancy, childbirth and child-rearing, consultations about childcare and daycare enrollment, and information on child-rearing support services"
+    hours: "Weekdays 8:30-17:00 (except the year-end and New Year holidays, national holidays and other holidays)"
+    note: "Setagaya 03-5432-2915 (4-22-33 Setagaya) / Kitazawa 03-6804-7525 (inside Kitazawa Town Hall, 2-8-18 Kitazawa) / Tamagawa 03-3702-1189 (3-4-1 Todoroki) / Kinuta 03-3482-1344 (6-2-1 Seijo) / Karasuyama 03-3326-6155 (6-22-14 Minamikarasuyama). Call the Child and Family Support Center for the area where you live"
+  setagaya.c_call:
+    name: "Setagaya City Inquiry Center \"Setagaya Call\""
+    topics: "General inquiries about city procedures, counters and events, and information on medical institutions on duty on holidays and at night"
+    hours: "8:00-21:00 (open every day of the year)"
+    note: "If you are unsure whether to see a doctor when your child suddenly falls ill, call the \"Children's Health Consultation Room\" (pediatric emergency consultation) #8000 or 03-5285-8898"
+steps:
+  setagaya.s03:
+    title: "File the pregnancy notification and receive the \"Mother and Child Health Bag\""
+    detail: "The counters are the Health Promotion Division of the branch office, the Kumin counter of the branch office, local offices, and community development centers (except Taishido, Kyodo, Kitazawa, Todoroki, Yoga, Futako-Tamagawa, Seijo and Karasuyama). You can also file through \"Pittari Service\" on Mynaportal. Bring documents to confirm your My Number and identity documents. For questions, call the Program Section of the Health Promotion Division of the Health and Welfare Center at each branch office (Setagaya 03-5432-2893 / Kitazawa 03-6804-9355 / Tamagawa 03-3702-1948 / Kinuta 03-3483-3161 / Karasuyama 03-3308-8228). The Mother and Child Health Bag contains vouchers for prenatal check-ups and other services, application forms for cost subsidies, and guides to child-rearing support (Setagaya Child-rearing Support Book 2026)."
+    channel: "Counter or online (Pittari Service)"
+    deadline_note: "As soon as possible"
+    apply_from_note: "From the day the heartbeat is confirmed (as soon as possible once the pregnancy is confirmed at a medical institution)"
+  setagaya.s03b:
+    title: "Have the Neuvola interview (pregnancy interview)"
+    detail: "Held at the Health Promotion Division of the branch office. Here you receive the \"Setagaya child-rearing vouchers\" and the application guide for the 1st payment of the Pregnancy Support Benefit. The interview is by appointment; book through the ward's official LINE or by phone with the Health Promotion Division for the area where you live (Health Consultation Section; Setagaya 03-5432-2896 / Kitazawa 03-6804-9667 / Tamagawa 03-3702-1982 / Kinuta 03-3483-3166 / Karasuyama 03-3308-8246). If you filed the pregnancy notification at the Health Promotion Division counter, you may be able to have the interview on the spot after filing. If you filed the pregnancy notification at a counter other than the Health Promotion Division, you have the interview later at the Health Promotion Division for the area where you live (Setagaya Child-rearing Support Book 2026)."
+    channel: "Health Promotion Division of the branch office"
+    apply_from_note: "After receiving the Maternal and Child Health Handbook (during pregnancy)"
+  setagaya.s05:
+    title: "Apply online for the Pregnancy Support Benefit (1st payment, 50,000 yen)"
+    detail: "Apply online following the application guide you received at the Neuvola interview. Only an account in your own name can be used. It takes about 2 months from application to payment. For questions, call 03-6705-0258 (weekdays 9:00-18:00)."
+    channel: "Online (online application)"
+    deadline_note: "2 years from the day the pregnancy was confirmed at a medical institution"
+    apply_from_note: "From the day the heartbeat is confirmed"
+  setagaya.s05b:
+    title: "Answer the \"8-month pregnancy questionnaire\" (an interview for those who want one or need one)"
+    detail: "After you pass 7 months of pregnancy, a questionnaire arrives from the ward. Be sure to answer it. After you answer, the Neuvola team will send you a guide to an interview if needed. If you are in a hurry, you can book an interview through the ward's official LINE."
+    channel: "Health Promotion Division of the branch office"
+    deadline_note: "After you pass 7 months of pregnancy, a questionnaire arrives from the ward (the interview is at about 8 months of pregnancy)"
+    apply_from_note: "Around 7 months of pregnancy (after the questionnaire arrives from the ward)"
+  setagaya.s05c:
+    title: "Have the prenatal dental check-up (free)"
+    detail: "For pregnant people with an address in the ward. Have it early, once you reach the stable period. You can have it only at medical institutions on the ward's \"List of medical institutions that offer dental check-ups\". Treatment other than the check-up is paid by you. The postpartum check-up is once within 1 year of the birth date."
+    channel: "Medical institution (dental)"
+    deadline_note: "Prenatal: once during pregnancy"
+    apply_from_note: "After receiving the Maternal and Child Health Handbook (during pregnancy)"
+  setagaya.s06d:
+    title: "(For people on Setagaya City National Health Insurance) Notify the city to get an exemption from National Health Insurance premiums for the period before and after birth"
+    detail: "Premiums are exempted for 4 months, from the month before the month of the due date (birth date) through the month after next (6 months starting 3 months before for multiple births). The counter is the National Health Insurance and Pension Division, Eligibility and Premiums (counter 26, 2nd floor), Second Building, Setagaya Ward Office. You may also mail the \"Notification form for premium reduction for the period before and after birth\" and copies of the required documents. Before birth, you need the Maternal and Child Health Handbook or similar; after birth, you need documents showing the birth date and the parent-child relationship."
+    channel: "Counter / mail"
+    deadline_note: "You can notify from 6 months before the due date"
+    apply_from_note: "From 6 months before the due date"
+  setagaya.s07b:
+    title: "Apply for the Setagaya City childbirth cost subsidy (50,000 yen per child born)"
+    detail: "By mail, at the counter (Children and Family Division, Children's Medical Care and Allowance Staff, or the Child and Family Support Division of each branch office), or online (Mynaportal). It is transferred to an account in the applicant's name. It takes 1 to 2 months from application to transfer. The subsidy is taxable as occasional income."
+    channel: "Mail / counter / online (Mynaportal)"
+    deadline_note: "Within 1 year of the day of birth"
+    apply_from_note: "From the day of birth"
+  setagaya.s08:
+    title: "Apply online for the Pregnancy Support Benefit (2nd payment, number of children multiplied by 50,000 yen)"
+    detail: "Apply online following the application guide you received at the baby visit (home visit during infancy). The baby visit contact form (birth notice card) can be submitted online; submit it within 2 weeks after your baby is born if possible. The ward uses this notice to contact you about the baby visit (Setagaya Child-rearing Support Book 2026)."
+    channel: "Online (online application)"
+    deadline_note: "2 years from 8 weeks before the due date (= from due date minus 56 days, for 730 days)"
+    apply_from_note: "From 8 weeks before the due date (if you give birth earlier than that, from the day of birth)"
+  setagaya.s08b:
+    title: "Have the postpartum check-up (at about 2 weeks and about 1 month after birth)"
+    detail: "For check-ups on or after October 1, Reiwa 8 (2026). Subsidy of up to 5,000 yen per check-up, 2 times per postpartum woman. You must be registered as a resident of Setagaya City on the day of the check-up."
+    channel: "Medical institution"
+    deadline_note: "At about 2 weeks after birth (1st) and about 1 month after birth (2nd)"
+    apply_from_note: "From the day of birth (the 1st check-up is around 2 weeks after birth)"
+  setagaya.s08c:
+    title: "Have the newborn hearing test"
+    detail: "Subsidy for the cost of the first test, up to 3,000 yen. Any amount above that is paid by you."
+    channel: "Medical institution"
+    deadline_note: "The first test you have by the day your baby reaches 50 days old is covered"
+    apply_from_note: "From the day of birth (in principle, while you are in the hospital for the birth)"
+  setagaya.s08d:
+    title: "Have the one-month check-up for the baby"
+    detail: "For check-ups on or after October 1, Reiwa 8 (2026). Subsidy for 1 check-up per baby, up to 6,000 yen. You must be registered as a resident of Setagaya City on the day of the check-up."
+    channel: "Medical institution"
+    deadline_note: "Between day 28 and day 41 after birth (the birth date is counted as day 0)"
+    apply_from_note: "From day 28 after birth"
+subsidies:
+  setagaya.shien_kyufu_1:
+    name: "Pregnancy Support Benefit (1st payment)"
+    conditions: "Pregnant or postpartum people registered as residents of Setagaya City on the application date. \"Pregnancy\" is defined as the fetal heartbeat having been confirmed at a medical institution."
+    apply_via: "Apply online following the guide given at the Neuvola interview"
+    apply_from_note: "From the day the heartbeat is confirmed (after the city's interview)"
+  setagaya.shien_kyufu_2:
+    name: "Pregnancy Support Benefit (2nd payment)"
+    conditions: "Pregnant or postpartum people registered as residents of Setagaya City on the application date."
+    apply_via: "Apply online following the guide given at the baby visit"
+    apply_from_note: "From 8 weeks before the due date (if you give birth earlier than that, from the day of birth)"
+  setagaya.shussanhi:
+    name: "Setagaya City childbirth cost subsidy"
+    amount_note: "50,000 yen per child born. Includes miscarriage and stillbirth at 85 days of pregnancy or later."
+    conditions: "You have an address in Setagaya City on the day of birth."
+    apply_via: "Mail / counter / Mynaportal online application. For questions, call 03-5432-2309"
+    apply_from_note: "From the day of birth"
+  setagaya.kouketsuatsu:
+    name: "Medical cost subsidy for pregnancy-induced hypertension and similar conditions"
+    amount_note: "The city subsidizes your out-of-pocket hospital medical costs (up to the ceiling amount if the High-cost Medical Expense Benefit system applies). Meal costs during hospital stays are not covered."
+    conditions: "Pregnant or postpartum people who need hospital treatment for pregnancy-induced hypertension and related diseases, diabetes, anemia, obstetric hemorrhage or heart disease. The household's total income tax for the previous year is 30,000 yen or less, or the expected hospital stay is 26 days or more."
+    apply_via: "The Health Promotion Division of the branch office for the area where you live. In principle, apply before admission (once the expected length of stay is decided) or during the stay. After discharge, you can apply only within 3 months of the day you were discharged, with a written reason for the delay."
+    apply_from_note: "After hospital treatment (check the procedure on the city's page)"

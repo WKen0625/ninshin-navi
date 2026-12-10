@@ -2,9 +2,13 @@
 // 設計原則10: おすすめ順や評価は付けない。並びは「施設が公表している締切週が早い順」だけ。
 // 設計原則8: この画面のデータに広告・製品を混ぜない。
 
+import type { Lang } from "./i18n";
 import { addDays, gestationalWeek, lmpOf, type Family } from "./next-actions";
+import { localeOf } from "./ui-i18n";
 
 export type Facility = {
+  /** 画面の言語の訳（lib/data-i18n.ts の attach が付ける。表示は tx(row, "欄")。計算には使わない） */
+  tr?: Record<string, string> | null;
   id: string;
   name: string;
   address: string | null;
@@ -91,4 +95,17 @@ export function listFacilities(input: {
       }
       return a.facility.name.localeCompare(b.facility.name, "ja") || (a.facility.id < b.facility.id ? -1 : 1);
     });
+}
+
+/**
+ * 費用の集計期間（出産なびの「2025年4月〜2025年9月」）を、画面の言語で。日本語はそのまま。
+ * 形が読めないときは、データの訳（tr の costs.N.period。無ければ日本語）を使う。
+ */
+export function periodIn(lang: Lang, period: string | null, translated?: string | null): string | null {
+  if (!period || lang === "ja") return period;
+  const m = /^(\d{4})年(\d{1,2})月\s*[〜～~\-–]\s*(\d{4})年(\d{1,2})月$/.exec(period.trim());
+  if (!m) return translated || period;
+  const f = new Intl.DateTimeFormat(localeOf(lang), { timeZone: "UTC", year: "numeric", month: "long" });
+  const month = (y: string, mo: string) => f.format(new Date(Date.UTC(Number(y), Number(mo) - 1, 1)));
+  return `${month(m[1], m[2])} – ${month(m[3], m[4])}`;
 }
