@@ -102,6 +102,8 @@ The Operator itself does not use cookies for advertising or for tracking behavio
 
 For access analysis we use Cloudflare Web Analytics (Cloudflare, Inc.). It does not use cookies. It records the path of the page you opened, the referrer (which site you came from), country, device type, OS and browser, how long the page took to load, and the time. It does not identify or track individual visitors. What you enter (such as your due date) and the contents of links you send to your partner are not recorded. We use it only to learn which pages are read most and to improve the guidance.
 
+We also count how many times links in our promotions are opened, using tags on those links. We keep only the date, the tags, the page opened and the number of times. We do not keep IP addresses or anything else that shows who opened the link.
+
 Some pages (such as columns) include affiliate (performance-based advertising) links and ad images to introduce products and services. Ads are marked "PR".
 
 - A8.net (FAN Communications, Inc.): ad images are loaded from that company's servers when you open the page. At that time, your device's IP address, browser type, the address of the page you opened and similar information are sent to that company. When you click an ad, the company may use cookies to record the result.

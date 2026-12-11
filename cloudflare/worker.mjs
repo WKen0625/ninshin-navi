@@ -4,6 +4,7 @@ import { default as handler } from "../.open-next/worker.js";
 // 記事・辞書・データのファイル（scripts/build-vfs.mjs がまとめたもの）。lib/vfs.ts が読む
 import vfsFiles from "../lib/generated/vfs-data.js";
 import { withBrowserCache } from "./browser-cache.mjs";
+import { recordUtm, utmHit } from "./utm.mjs";
 
 globalThis.__TSUGIRAKU_VFS__ = vfsFiles;
 
@@ -16,7 +17,10 @@ const CRON_PATHS = {
 
 export default {
   async fetch(request, env, ctx) {
-    return withBrowserCache(await handler.fetch(request, env, ctx));
+    const res = await handler.fetch(request, env, ctx);
+    const hit = utmHit(request, res);
+    if (hit) ctx.waitUntil(recordUtm(hit, env)); // 表示を待たせない
+    return withBrowserCache(res);
   },
 
   async scheduled(event, env, ctx) {
