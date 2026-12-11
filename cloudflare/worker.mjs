@@ -3,6 +3,7 @@
 import { default as handler } from "../.open-next/worker.js";
 // 記事・辞書・データのファイル（scripts/build-vfs.mjs がまとめたもの）。lib/vfs.ts が読む
 import vfsFiles from "../lib/generated/vfs-data.js";
+import { withBrowserCache } from "./browser-cache.mjs";
 
 globalThis.__TSUGIRAKU_VFS__ = vfsFiles;
 
@@ -14,7 +15,9 @@ const CRON_PATHS = {
 };
 
 export default {
-  fetch: handler.fetch,
+  async fetch(request, env, ctx) {
+    return withBrowserCache(await handler.fetch(request, env, ctx));
+  },
 
   async scheduled(event, env, ctx) {
     const path = CRON_PATHS[event.cron];

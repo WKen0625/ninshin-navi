@@ -6,6 +6,17 @@ import type { SupabaseClient } from "@supabase/supabase-js";
 export const LIMITS = { reports: 20, notifications: 5, suggestions: 10, feedback: 10, stuck: 30 } as const;
 
 /**
+ * 送ってきた人のIPアドレス。
+ * Cloudflare では cf-connecting-ip を使う（x-forwarded-for の先頭は送る側が書けるので、書き換えれば制限を逃れられる）。
+ * Vercel では逆に cf-connecting-ip が書けてしまうので、Vercel が上書きする x-forwarded-for を使う。
+ */
+export function clientIp(request: Request): string {
+  const forwarded = (request.headers.get("x-forwarded-for") ?? "").split(",")[0].trim();
+  const cf = process.env.VERCEL ? null : request.headers.get("cf-connecting-ip")?.trim();
+  return cf || forwarded || "unknown";
+}
+
+/**
  * 回数制限。超えていたら true（= 断る）。
  * IPアドレスは保存しない。サーバー側の秘密値と合わせたハッシュを、1時間ごとの区切りで数えるだけ（1日で消える）。
  * 数える仕組みが使えないとき（migration 未適用など）は、止めずに通す。
@@ -13,7 +24,7 @@ export const LIMITS = { reports: 20, notifications: 5, suggestions: 10, feedback
 export async function overLimit(db: SupabaseClient, request: Request, name: keyof typeof LIMITS): Promise<boolean> {
   const secret = process.env.REPORTER_HASH_SECRET;
   if (!secret) return false;
-  const ip = (request.headers.get("x-forwarded-for") ?? "").split(",")[0].trim() || "unknown";
+  const ip = clientIp(request);
   const key = `${name}:${createHash("sha256").update(`${ip}:${secret}`).digest("hex").slice(0, 32)}`;
   const hour = new Date();
   hour.setUTCMinutes(0, 0, 0);
