@@ -1,8 +1,8 @@
 import { NextResponse } from "next/server";
 import { createClient } from "@supabase/supabase-js";
 
-// 月1回（vercel.json の crons）。保存期間（2年）を過ぎた「その他の紙」の自由記述と「まちがいの知らせ」を消す。
-// Vercel は Authorization: Bearer $CRON_SECRET を付けて呼ぶ。手元では pnpm retention:run。
+// 月1回（wrangler.jsonc の triggers.crons）。保存期間（2年）を過ぎた「その他の紙」の自由記述と「まちがいの知らせ」を消す。
+// cloudflare/worker.mjs が Authorization: Bearer $CRON_SECRET を付けて呼ぶ。手元では pnpm retention:run。
 export const dynamic = "force-dynamic";
 
 export async function GET(request: Request) {

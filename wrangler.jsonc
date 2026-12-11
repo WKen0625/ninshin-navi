@@ -7,6 +7,9 @@
   "main": "cloudflare/worker.mjs",
   "compatibility_date": "2026-12-01",
   "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  // 本番のアドレス。www の記録を Proxied（オレンジの雲）にすると、ここに届く
+  "routes": [{ "pattern": "www.tsugiraku.jp/*", "zone_name": "tsugiraku.jp" }],
+  "workers_dev": true,
   "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
   "services": [{ "binding": "WORKER_SELF_REFERENCE", "service": "tsugiraku" }],
   // 1日ごとの作り直し（revalidate）で作ったページの置き場
@@ -14,10 +17,10 @@
   "durable_objects": { "bindings": [{ "name": "NEXT_CACHE_DO_QUEUE", "class_name": "DOQueueHandler" }] },
   "migrations": [{ "tag": "v1", "new_sqlite_classes": ["DOQueueHandler"] }],
   // 定期の処理（UTC。cloudflare/worker.mjs が /api/cron/* を呼ぶ）
-  // 切り替えるまでは空にする（Vercel の vercel.json の crons と二重に動いて、通知メールが2通届くのを防ぐ）。
-  // 切り替える日に ["0 23 * * 0", "0 0 * * 1", "0 1 1 * *"] に戻し、vercel.json の crons を消す。
-  "triggers": { "crons": [] },
-  "observability": { "enabled": true },
+  "triggers": { "crons": ["0 23 * * 0", "0 0 * * 1", "0 1 1 * *"] },
+  // 記録は、プログラムが自分で書いたもの（cron の結果・エラー）だけ。アクセスごとの記録は残さない
+  // （記録にはページのアドレス全体が入り、パートナーに送るリンク /share?d=… には予定日などの入力が入っているため）
+  "observability": { "enabled": true, "logs": { "enabled": true, "invocation_logs": false } },
   // 秘密でない値だけ。秘密の値はダッシュボードで入れ、deploy で消えないようにする
   "vars": { "NEXT_PUBLIC_SITE_URL": "https://www.tsugiraku.jp" },
   "keep_vars": true,

@@ -63,13 +63,13 @@ describe("利用規約・プライバシーポリシーの下書き", () => {
     expect(read("terms.md")).toContain("【要確認】");
     for (const f of ["privacy.md", "privacy.en.md", "privacy.zh.md", "privacy.ko.md", "privacy.ru.md"]) {
       expect(read(f), f).not.toMatch(/下書き|【要確認】|\(draft\)|草稿|초안|черновик|To be confirmed|需确认|확인 필요|Требует уточнения/);
-      for (const w of ["A8.net", "Amazon", f === "privacy.md" ? "楽天" : "Rakuten", "Vercel Web Analytics"]) expect(read(f), `${f} ${w}`).toContain(w);
+      for (const w of ["A8.net", "Amazon", f === "privacy.md" ? "楽天" : "Rakuten", "Cloudflare Web Analytics"]) expect(read(f), `${f} ${w}`).toContain(w);
     }
   });
 
   it("プライバシーポリシーは、サーバーに保存するもの（実装している5種類）と、利用している外部の事業者をすべて挙げている", () => {
     const p = read("privacy.md");
-    for (const word of ["一覧にない紙", "記録（任意の1問", "メール通知", "まちがいの知らせ", "回数制限", "Vercel", "Supabase", "Resend", "Anthropic", "localStorage"]) expect(p, word).toContain(word);
+    for (const word of ["一覧にない紙", "記録（任意の1問", "メール通知", "まちがいの知らせ", "回数制限", "Cloudflare", "Supabase", "Resend", "Anthropic", "localStorage"]) expect(p, word).toContain(word);
   });
 
   it("利用規約は、設計原則の約束（医療判断をしない・最終確認は窓口へ・謝礼なし・施設の画面に広告なし）を書いている", () => {

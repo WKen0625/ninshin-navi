@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import { runNotifyJob } from "@/lib/notify/server";
 
-// 週1回（vercel.json の crons）。Vercel は Authorization: Bearer $CRON_SECRET を付けて呼ぶ。
+// 週1回（wrangler.jsonc の triggers.crons）。cloudflare/worker.mjs が Authorization: Bearer $CRON_SECRET を付けて呼ぶ。
 // ?dry=1 なら送らずに件数と文面だけ返す（宛先は伏せ字）。
 export const dynamic = "force-dynamic";
 export const maxDuration = 300;

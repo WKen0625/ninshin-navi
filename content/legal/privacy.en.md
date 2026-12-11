@@ -2,7 +2,7 @@ This is a reference translation. The Japanese version is the official text.
 
 # Privacy Policy
 
-Last updated: December 10, 2026
+Last updated: December 12, 2026
 
 ## 1. Operator
 
@@ -88,7 +88,7 @@ If you send an email from "Ask the Tsugiraku team" or "Contact", the Operator re
 
 Except where required by law, we do not provide personal information to third parties. To run the Service, we use the services of the following companies.
 
-- Vercel Inc. (United States): delivery of the site, and access analysis (7.). Access records (IP address and so on) remain with that company.
+- Cloudflare, Inc. (United States): delivery of the site, and access analysis (7.). Access records (IP address and so on) remain with that company.
 - Supabase, Inc. (United States; the data is stored in the Tokyo region): storage of the data in 4.
 - Resend (United States): sending email notifications. Your email address and the message are passed to that company in order to send.
 - Anthropic, PBC (United States): summarizing changes on source pages. Only the text of public web pages is passed. No user information is passed.
@@ -100,7 +100,7 @@ The companies above are based in the United States, and the information entruste
 
 The Operator itself does not use cookies for advertising or for tracking behavior.
 
-For access analysis we use Vercel Web Analytics (Vercel Inc.). It does not use cookies. It records the path of the page you opened, where you came from (the referrer and any ad tags on the link), country and region, device type, OS and browser, and the time. To tell visitors apart it uses a value made from the incoming request, which is discarded after 24 hours. What you enter (such as your due date) and the contents of links you send to your partner are not sent. We use it only to learn which pages are read most and to improve the guidance.
+For access analysis we use Cloudflare Web Analytics (Cloudflare, Inc.). It does not use cookies. It records the path of the page you opened, the referrer (which site you came from), country, device type, OS and browser, how long the page took to load, and the time. It does not identify or track individual visitors. What you enter (such as your due date) and the contents of links you send to your partner are not recorded. We use it only to learn which pages are read most and to improve the guidance.
 
 Some pages (such as columns) include affiliate (performance-based advertising) links and ad images to introduce products and services. Ads are marked "PR".
 
@@ -131,3 +131,5 @@ If you are a minor, please use the Service after talking with a parent or guardi
 ## 11. Changes to this document
 
 When the content changes, we will announce it on the Service's screen.
+
+- December 12, 2026: We changed the company that delivers the site and provides access analysis from Vercel to Cloudflare (6. and 7.).
