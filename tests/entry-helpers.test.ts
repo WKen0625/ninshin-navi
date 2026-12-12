@@ -4,7 +4,7 @@ import { reentryEvents } from "../lib/calendar";
 import { estimateDueDate, isDueDateBasis } from "../lib/due-date";
 import { assignStep, markStep, parseState, toFamily, type FamilyState } from "../lib/family-state";
 import { nearestStation, type StationRow } from "../lib/geo";
-import { decodeShare, encodeShare, shareUrl } from "../lib/share";
+import { decodeShare, encodeShare, shareCodeFrom, shareUrl } from "../lib/share";
 import { isNaReason } from "../lib/stuck";
 import { suggestWho, whoOf } from "../lib/who";
 
@@ -71,7 +71,13 @@ describe("共有リンク", () => {
     expect(code).toMatch(/^[A-Za-z0-9_-]+$/);
     expect(await decodeShare(code)).toEqual(parseState(JSON.stringify(base)));
     expect(await decodeShare("!!!")).toBeNull();
-    expect(shareUrl("https://www.tsugiraku.jp", "abc")).toBe("https://www.tsugiraku.jp/share?d=abc");
+    expect(shareUrl("https://www.tsugiraku.jp", "abc")).toBe("https://www.tsugiraku.jp/share#d=abc");
+    expect(shareUrl("https://www.tsugiraku.jp", "abc", "en")).toBe("https://www.tsugiraku.jp/en/share#d=abc");
+    // 入力内容は # より後ろ（サーバーに送られない）。前の形（?d=）のリンクも読める
+    expect(new URL(shareUrl("https://www.tsugiraku.jp", code)).search).toBe("");
+    expect(shareCodeFrom("#d=abc", "")).toBe("abc");
+    expect(shareCodeFrom("", "?d=old")).toBe("old");
+    expect(shareCodeFrom("", "?utm_source=line")).toBeNull();
   });
 });
 

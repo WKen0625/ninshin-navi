@@ -78,10 +78,14 @@ describe("利用規約・プライバシーポリシー", () => {
     for (const word of ["医療上の判断や助言を行わず", "最新の情報を確認してください", "回答に対する謝礼はありません", "広告又は商品紹介を掲載せず", "施設から掲載料を受け取りません"]) expect(t, word).toContain(word);
   });
 
-  it("有料サービスの規約は、資格が要る業務を受けないと書き、いまは受け付けていないと示す（lib/request-service.ts は support_only のまま）", () => {
+  it("有料サービスの規約はまだ出さない（2026-12-13 運営者の指示。docs/legal/terms-paid*.md に保管）。相談は support_only のまま", async () => {
     const t = read("terms.md");
-    expect(t).toContain("資格、登録又は許可等を有する者に限り行うことができる業務は、運営者の受託対象としません");
-    expect(t).toContain("有料サービスは、現在受け付けていません。");
+    expect(t).not.toContain("有料サービス利用規約\n");
+    expect(t).not.toMatch(/^## .*有料/m);
+    const paid = readFileSync(join(ROOT, "docs", "legal", "terms-paid.md"), "utf8");
+    expect(paid).toContain("資格、登録又は許可等を有する者に限り行うことができる業務は、運営者の受託対象としません");
+    const { REQUEST_SERVICE } = await import("../lib/request-service");
+    expect(REQUEST_SERVICE.mode).toBe("support_only");
     for (const f of ["terms.en.md", "terms.zh.md", "terms.ko.md", "terms.ru.md"]) expect(read(f).split("\n").filter((l) => /^#|^>/.test(l)).length, f).toBe(t.split("\n").filter((l) => /^#|^>/.test(l)).length);
   });
 });

@@ -29,7 +29,7 @@ export function LegalDocument({ file, lang = "ja" }: { file: "terms" | "privacy"
   const blocks = parseMarkdown(readFileSync(legalPath(file, lang), "utf8"));
   return (
     <article className="space-y-4 text-base">
-      {/* プライバシーポリシーは 2026-12-10、利用規約は 2026-12-13（弁護士と協議した版。無料・有料の2つ）に公開版 */}
+      {/* プライバシーポリシーは 2026-12-10、利用規約は 2026-12-13（弁護士と協議した版の無料サービスの分。有料の分は docs/legal/ に保管し、まだ出さない）に公開版 */}
       {blocks.map((b, i) =>
         b.type === "h1" ? <h1 key={i} className="h-page">{b.text}</h1>
         : b.type === "h2" ? <h2 key={i} className="h-section pt-2">{b.text}</h2>

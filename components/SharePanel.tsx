@@ -1,11 +1,11 @@
 "use client";
 
-import { useRouter, useSearchParams } from "next/navigation";
+import { useRouter } from "next/navigation";
 import QRCode from "qrcode";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { Lang } from "@/lib/i18n";
 import { localizeHref } from "@/lib/lang-href";
-import { decodeShare, encodeShare, shareUrl } from "@/lib/share";
+import { decodeShare, encodeShare, shareCodeFrom, shareUrl } from "@/lib/share";
 import type { FamilyState } from "@/lib/family-state";
 import { fmtDate } from "@/lib/ui-i18n";
 import { wardNameIn } from "@/lib/wards";
@@ -20,7 +20,7 @@ const regionIn = (lang: Lang, s: FamilyState) => (lang === "ja" ? s.region_name 
 /**
  * 入力内容をもう1台の端末に写す（パートナーのスマホなど）。ログインなし・サーバーに送らない。
  *  出す側: この端末の入力を QR とリンクにする。
- *  受け取る側: リンク（?d=）を開くと内容を確かめてから、この端末の入力を置き換える。
+ *  受け取る側: リンク（#d=。前の形の ?d= も）を開くと内容を確かめてから、この端末の入力を置き換える。
  */
 export function SharePanel() {
   const t = useT();
@@ -29,11 +29,33 @@ export function SharePanel() {
   const fmt = (d: string) => fmtDate(lang, d);
   const { state, loaded, save } = useFamilyState();
   const router = useRouter();
-  const d = useSearchParams().get("d");
+  // リンクの中身は # より後ろ（サーバーに送られない）。読んだら、アドレス欄からは消す（ほかの画面へ移ったときに、アクセス解析に URL ごと渡らないように）
+  // undefined = まだ読んでいない
+  const [d, setD] = useState<string | null | undefined>(undefined);
   const [incoming, setIncoming] = useState<FamilyState | null | "broken">(null);
   const [url, setUrl] = useState("");
   const [qr, setQr] = useState("");
   const [copied, setCopied] = useState(false);
+
+  // 1回だけ読む（開発時に効果が2回走っても、消したあとのアドレス欄を読み直さない）
+  const read = useRef<string | null | undefined>(undefined);
+  useEffect(() => {
+    if (read.current === undefined) {
+      read.current = shareCodeFrom(window.location.hash, window.location.search);
+      if (read.current) window.history.replaceState(window.history.state, "", window.location.pathname);
+    }
+    setD(read.current);
+    // この画面を開いたまま、別のリンク（#d=…）を開いたとき
+    const onHash = () => {
+      const code = shareCodeFrom(window.location.hash, "");
+      if (!code) return;
+      window.history.replaceState(window.history.state, "", window.location.pathname);
+      setD(code);
+      decodeShare(code).then((s) => setIncoming(s ?? "broken"));
+    };
+    window.addEventListener("hashchange", onHash);
+    return () => window.removeEventListener("hashchange", onHash);
+  }, []);
 
   useEffect(() => {
     if (!d) return;
@@ -41,7 +63,7 @@ export function SharePanel() {
   }, [d]);
 
   useEffect(() => {
-    if (!state || d) return;
+    if (!state || d !== null) return;
     encodeShare(state).then(async (code) => {
       const u = shareUrl(window.location.origin, code, lang);
       setUrl(u);
@@ -49,7 +71,7 @@ export function SharePanel() {
     });
   }, [state, d, lang]);
 
-  if (!loaded) return <p className="text-base">{t("読み込み中…")}</p>;
+  if (!loaded || d === undefined) return <p className="text-base">{t("読み込み中…")}</p>;
 
   // 受け取る側
   if (d) {
