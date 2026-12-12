@@ -3,7 +3,7 @@
 import { tx } from "./data-i18n-core";
 import { LANGS, type Lang } from "./i18n";
 import { localizeHref } from "./lang-href";
-import { windowText, ym, type PublicModel, type PublicStep } from "./public-model";
+import { subsidyForStep, windowText, ym, type PublicModel, type PublicStep } from "./public-model";
 import { jaT, type T } from "./ui-i18n";
 import { wardNameIn } from "./wards";
 
@@ -59,4 +59,29 @@ export function stepDescription(p: PublicStep, m: PublicModel, t: T = jaT, lang:
     t("公式ページをもとに{month}に確認。", { month: ym(p.step.verified_at, lang) }),
   ];
   return clipIn(lang, parts.join(""), 140);
+}
+
+/**
+ * 手続きページの「よくある質問」（いつまで・どこで・何を持っていく）。画面と構造化データ（FAQPage）の両方に使う。
+ * 答えは、ページに出している出典つきのデータの文をそのまま使う（新しい事実は足さない）。データに無い問いは出さない。2026-12-13
+ */
+export function stepFaq(p: PublicStep, m: PublicModel, t: T = jaT, lang: Lang = "ja"): { q: string; a: string }[] {
+  const { step } = p;
+  const name = stepHeadline(p, t, lang);
+  const out: { q: string; a: string }[] = [];
+  const w = windowText(step, m.data.documents, t);
+  if (w.until) {
+    out.push({
+      q: t("{name}は、いつまでに？", { name }),
+      a: [w.from ? t("いつから: {from}", { from: w.from }) : "", t("いつまで: {until}", { until: w.until })].filter(Boolean).join("\n"),
+    });
+  }
+  const channel = step.channel ? tx(step, "channel") : "";
+  if (channel) out.push({ q: t("{name}は、どこで手続きする？", { name }), a: channel });
+  const subsidy = subsidyForStep(step, p.ward?.code ?? null, m.data);
+  const guide = step.apply_guide ?? subsidy?.apply_guide ?? null;
+  const guideRow = step.apply_guide ? step : subsidy;
+  const docs = (guide?.documents ?? []).map((d, i) => (guideRow ? tx(guideRow, `apply_guide.documents.${i}.name`) : "") || d.name);
+  if (docs.length > 0) out.push({ q: t("{name}には、何を持っていく？", { name }), a: docs.join(lang === "ja" || lang === "zh" ? "、" : ", ") });
+  return out;
 }

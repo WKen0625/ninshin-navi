@@ -157,3 +157,29 @@ describe("アクセス解析に送る URL", () => {
     expect(stripUrl("https://www.tsugiraku.jp/articles/x?lang=en#top")).toBe("https://www.tsugiraku.jp/articles/x?lang=en");
   });
 });
+
+describe("手続きページの「よくある質問」", () => {
+  it("答えは、ページに出しているデータの文と同じ（新しい事実を足さない）", async () => {
+    const { stepFaq } = await import("../lib/public-meta");
+    const p = m.byUrl.get("/tokyo/nakano/mensetsu")!;
+    const faq = stepFaq(p, m);
+    const w = windowText(p.step, m.data.documents);
+    expect(faq.map((f) => f.q)).toEqual([
+      "中野区のかんがるー面接（妊婦面談）は、いつまでに？",
+      "中野区のかんがるー面接（妊婦面談）は、どこで手続きする？",
+      "中野区のかんがるー面接（妊婦面談）には、何を持っていく？",
+    ]);
+    expect(faq[0].a).toContain(w.until!);
+    expect(faq[1].a).toBe(p.step.channel);
+    for (const d of p.step.apply_guide!.documents!) expect(faq[2].a).toContain(d.name);
+  });
+
+  it("データに無い問いは出さない", async () => {
+    const { stepFaq } = await import("../lib/public-meta");
+    for (const p of [...m.wardSteps.values()].flat()) {
+      const faq = stepFaq(p, m);
+      for (const f of faq) expect(f.a.trim(), `${p.url} ${f.q}`).not.toBe("");
+      if (!windowText(p.step, m.data.documents).until) expect(faq.some((f) => f.q.endsWith("いつまでに？")), p.url).toBe(false);
+    }
+  });
+});

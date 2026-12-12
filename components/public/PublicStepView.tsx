@@ -6,6 +6,7 @@ import type { Lang } from "@/lib/i18n";
 import { localizeHref } from "@/lib/lang-href";
 import { paperVariantOf } from "@/lib/paper";
 import { amountText, contactForStep, subsidyForStep, windowText, ym, type PublicModel, type PublicStep } from "@/lib/public-model";
+import { stepFaq } from "@/lib/public-meta";
 import { absUrl } from "@/lib/site";
 import { getT } from "@/lib/ui-dict";
 import { rich } from "@/lib/ui-i18n";
@@ -73,6 +74,7 @@ export function PublicStepView({ p, m, lang = "ja" }: { p: PublicStep; m: Public
     { name: p.topic ? t(p.topic.label) : title, href: p.url },
   ];
   const topicLabel = p.topic ? t(p.topic.label) : "";
+  const faq = stepFaq(p, m, t, lang);
 
   return (
     <article className="space-y-7">
@@ -177,6 +179,20 @@ export function PublicStepView({ p, m, lang = "ja" }: { p: PublicStep; m: Public
 
       <NaviCta ward={ward} step={step} targets={targets} lang={lang} />
 
+      {faq.length > 0 ? (
+        <section aria-labelledby="faq" className="space-y-3">
+          <SectionHeading icon="help" tone="violet" id="faq">{t("よくある質問")}</SectionHeading>
+          <dl className="space-y-3">
+            {faq.map((f) => (
+              <div key={f.q} className="card card-quiet space-y-1 p-4">
+                <dt className="text-base font-bold text-ink">{f.q}</dt>
+                <dd className="text-base whitespace-pre-line text-slate-700">{f.a}</dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+      ) : null}
+
       <section className="space-y-1">
         <p className="text-base font-bold text-ink">{t("出典と確認日")}</p>
         <SourceLink url={step.source_url} verifiedAt={step.verified_at} needsReview={step.needs_review} />
@@ -236,6 +252,17 @@ export function PublicStepView({ p, m, lang = "ja" }: { p: PublicStep; m: Public
       ) : null}
 
       <p className="notice notice-muted">{t("この案内は手続きの説明です。医療の判断はしません。最終確認は窓口・医療機関へ。")}</p>
+
+      {faq.length > 0 ? (
+        <JsonLd
+          data={{
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            inLanguage: lang,
+            mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+          }}
+        />
+      ) : null}
 
       <JsonLd
         data={{
