@@ -62,7 +62,7 @@ export default async function Home(props: PageProps) {
       <section className="card space-y-5 px-5 py-7 text-center">
         <p className="text-base font-bold text-indigo-800">{t("東京23区・横浜市の妊娠・出産の手続き")}</p>
         {/* 改行の位置も訳の中に（<0></0> の所で改行） */}
-        <h1 className="text-[1.9rem] leading-snug font-bold tracking-tight text-ink">{rich(t("次にやることが、<0></0>すぐわかる"), [() => <br key="0" />])}</h1>
+        <h1 className="text-[1.9rem] leading-snug font-bold tracking-tight text-ink max-[359px]:text-[1.55rem]">{rich(t("次にやることが、<0></0>すぐわかる"), [() => <br key="0" />])}</h1>
         <p className="text-base text-slate-600">{t("区と予定日を入れるだけ。名前もログインも要りません。")}</p>
         <Link href="/navi" className="btn btn-primary w-full">{t("はじめる（約1分）")}</Link>
         <Link href="/tokyo" className="link justify-center">{t("入力しないで、区ごとの手続きを見る")}</Link>
@@ -75,7 +75,8 @@ export default async function Home(props: PageProps) {
         <ul className="space-y-4">
           {ABOUT.map((a) => (
             <li key={a.title} className="flex items-start gap-3">
-              <IconTile name={a.icon} tone="indigo" size="size-10" />
+              {/* 幅 360px 未満ではアイコンを出さず、文の幅を取る（細い列で縦長にならないように） */}
+              <span className="max-[359px]:hidden"><IconTile name={a.icon} tone="indigo" size="size-10" /></span>
               <span className="min-w-0 flex-1">
                 <span className="block text-base font-bold text-ink">{t(a.title)}</span>
                 <span className="block text-base text-slate-600">{t(a.body)}</span>
@@ -88,10 +89,11 @@ export default async function Home(props: PageProps) {
       {/* 2. できること（2列のタイル） */}
       <section aria-labelledby="features" className="space-y-3">
         <h2 id="features" className="h-section">{t("できること")}</h2>
-        <ul className="grid grid-cols-2 gap-3">
+        {/* 日本語以外は文が長いので、幅 440px 未満では1列・横並びにする（2列だと説明が1行に数文字の縦長になる。2026-12-12） */}
+        <ul className={`grid gap-3 ${lang === "ja" ? "grid-cols-2" : "grid-cols-1 min-[440px]:grid-cols-2"}`}>
           {FEATURES.map((f) => (
             <li key={f.title}>
-              <Link href={f.href} className="card flex h-full min-h-[7rem] flex-col justify-between gap-2 p-4 hover:border-indigo-300">
+              <Link href={f.href} className={`card flex h-full min-h-[7rem] flex-col justify-between gap-2 p-4 hover:border-indigo-300 ${lang === "ja" ? "" : "max-[439px]:min-h-0 max-[439px]:flex-row max-[439px]:items-center max-[439px]:justify-start max-[439px]:gap-4"}`}>
                 <IconTile name={f.icon} tone={f.tone} size="size-11" />
                 <span>
                   <span className="block text-base leading-snug font-bold text-ink">{t(f.title)}</span>
