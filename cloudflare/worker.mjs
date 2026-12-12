@@ -1,12 +1,17 @@
 // Cloudflare Workers の入口。OpenNext が作る .open-next/worker.js に、定期の処理（Cron Triggers）を足す。
 // 定期の処理は Vercel のときと同じく /api/cron/* を Authorization: Bearer $CRON_SECRET 付きで呼ぶ。
 import { default as handler } from "../.open-next/worker.js";
-// 記事・辞書・データのファイル（scripts/build-vfs.mjs がまとめたもの）。lib/vfs.ts が読む
-import vfsFiles from "../lib/generated/vfs-data.js";
 import { withBrowserCache } from "./browser-cache.mjs";
 import { recordUtm, utmHit } from "./utm.mjs";
 
-globalThis.__TSUGIRAKU_VFS__ = vfsFiles;
+// 記事・辞書・データのファイル（scripts/build-vfs.mjs がまとめたもの、約8MB）。lib/vfs.ts が読む。
+// 起動時に読み込むと、Cloudflare の「起動時の CPU 時間」の上限を超えて公開できない（2026-12-12）。
+// そのため最初のアクセスのときに一度だけ読み込む（import() の中身は、呼ばれるまで動かない）。
+let vfsReady;
+const loadVfs = () =>
+  (vfsReady ??= import("../lib/generated/vfs-data.js").then((m) => {
+    globalThis.__TSUGIRAKU_VFS__ = m.default;
+  }));
 
 // wrangler.jsonc の triggers.crons と同じ並び（UTC）
 const CRON_PATHS = {
@@ -17,6 +22,7 @@ const CRON_PATHS = {
 
 export default {
   async fetch(request, env, ctx) {
+    await loadVfs();
     const res = await handler.fetch(request, env, ctx);
     const hit = utmHit(request, res);
     if (hit) ctx.waitUntil(recordUtm(hit, env)); // 表示を待たせない
@@ -24,6 +30,7 @@ export default {
   },
 
   async scheduled(event, env, ctx) {
+    await loadVfs();
     const path = CRON_PATHS[event.cron];
     if (!path) throw new Error(`知らない cron: ${event.cron}`);
     const req = new Request(`https://www.tsugiraku.jp${path}`, { headers: { authorization: `Bearer ${env.CRON_SECRET}` } });
