@@ -13,12 +13,14 @@ const loadVfs = () =>
     globalThis.__TSUGIRAKU_VFS__ = m.default;
   }));
 
-// wrangler.jsonc の triggers.crons と同じ並び（UTC）
+// wrangler.jsonc の triggers.crons と同じ文字列（UTC。Cloudflare は曜日を SUN・MON などで書く。0 や 1 は受け付けない）
 const CRON_PATHS = {
-  "0 23 * * 0": "/api/cron/source-watch",
-  "0 0 * * 1": "/api/cron/notify",
+  "0 23 * * SUN": "/api/cron/source-watch",
+  "0 0 * * MON": "/api/cron/notify",
   "0 1 1 * *": "/api/cron/retention",
 };
+// 念のため、曜日を数字で渡された場合も受ける（Cloudflare の数字は 1 = 日曜）
+const CRON_ALIASES = { "0 23 * * 1": "0 23 * * SUN", "0 0 * * 2": "0 0 * * MON" };
 
 export default {
   async fetch(request, env, ctx) {
@@ -31,7 +33,7 @@ export default {
 
   async scheduled(event, env, ctx) {
     await loadVfs();
-    const path = CRON_PATHS[event.cron];
+    const path = CRON_PATHS[event.cron] ?? CRON_PATHS[CRON_ALIASES[event.cron]];
     if (!path) throw new Error(`知らない cron: ${event.cron}`);
     const req = new Request(`https://www.tsugiraku.jp${path}`, { headers: { authorization: `Bearer ${env.CRON_SECRET}` } });
     const res = await handler.fetch(req, env, ctx);

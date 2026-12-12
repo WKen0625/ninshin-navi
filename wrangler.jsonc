@@ -17,7 +17,7 @@
   "durable_objects": { "bindings": [{ "name": "NEXT_CACHE_DO_QUEUE", "class_name": "DOQueueHandler" }] },
   "migrations": [{ "tag": "v1", "new_sqlite_classes": ["DOQueueHandler"] }],
   // 定期の処理（UTC。cloudflare/worker.mjs が /api/cron/* を呼ぶ）
-  "triggers": { "crons": ["0 23 * * 0", "0 0 * * 1", "0 1 1 * *"] },
+  "triggers": { "crons": ["0 23 * * SUN", "0 0 * * MON", "0 1 1 * *"] },
   // 記録は、プログラムが自分で書いたもの（cron の結果・エラー）だけ。アクセスごとの記録は残さない
   // （記録にはページのアドレス全体が入り、パートナーに送るリンク /share?d=… には予定日などの入力が入っているため）
   "observability": { "enabled": true, "logs": { "enabled": true, "invocation_logs": false } },
