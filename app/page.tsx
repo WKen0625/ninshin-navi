@@ -31,6 +31,14 @@ const PROMISES: { title: string; icon: IconName }[] = [
   { title: tk("医療の判断はしません"), icon: "stethoscope" },
 ];
 
+/** Tsugirakuとは？（2026-12-12 運営者の指示: 「はじめる」のすぐ下に。登録なし・公式の情報・手続きの管理・パートナーと一緒に） */
+const ABOUT: { title: string; body: string; icon: IconName }[] = [
+  { title: tk("登録なしで使える"), body: tk("メールアドレスもGoogleアカウントも要りません。入力した内容は、お使いの端末の中に保存されます。"), icon: "lock" },
+  { title: tk("公式の情報をひとつに"), body: tk("区・市・都県・国の公式ページから、期限・窓口・持ち物を集めています。金額と期限には、すべて出典と確認日を付けています。"), icon: "document" },
+  { title: tk("手続きをまとめて管理"), body: tk("終わった手続きにチェックを付けると、残りの手続きと次の期限がひと目でわかります。"), icon: "check" },
+  { title: tk("パートナーと一緒に"), body: tk("リンクを送るだけで、パートナーのスマホにも同じ一覧を写せます。"), icon: "share" },
+];
+
 /** できること（東京アプリのホームのタイルの型: アイコン＋短い名前＋1行）。押すとその画面へ（入力が無い人には「はじめる」が出る） */
 const FEATURES: { title: string; body: string; icon: IconName; tone: Tone; href: string }[] = [
   { title: tk("次にやること"), body: tk("期限つきで1件ずつ"), icon: "flag", tone: "indigo", href: "/todo" },
@@ -58,6 +66,23 @@ export default async function Home(props: PageProps) {
         <p className="text-base text-slate-600">{t("区と予定日を入れるだけ。名前もログインも要りません。")}</p>
         <Link href="/navi" className="btn btn-primary w-full">{t("はじめる（約1分）")}</Link>
         <Link href="/tokyo" className="link justify-center">{t("入力しないで、区ごとの手続きを見る")}</Link>
+      </section>
+
+      {/* 1-2. Tsugirakuとは？（はじめるのすぐ下。何のサイトかを、登録なし・公式の情報・管理・共有の4点で） */}
+      <section aria-labelledby="what-is" className="card space-y-4 p-5">
+        <h2 id="what-is" className="h-section">{t("Tsugirakuとは？")}</h2>
+        <p className="text-base leading-relaxed text-slate-700">{t("東京23区と横浜市の妊娠・出産の手続きを、公式の情報をもとに「次にやること」の一覧にまとめ、ひとつずつ進められるサイトです。")}</p>
+        <ul className="space-y-4">
+          {ABOUT.map((a) => (
+            <li key={a.title} className="flex items-start gap-3">
+              <IconTile name={a.icon} tone="indigo" size="size-10" />
+              <span className="min-w-0 flex-1">
+                <span className="block text-base font-bold text-ink">{t(a.title)}</span>
+                <span className="block text-base text-slate-600">{t(a.body)}</span>
+              </span>
+            </li>
+          ))}
+        </ul>
       </section>
 
       {/* 2. できること（2列のタイル） */}

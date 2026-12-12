@@ -22,7 +22,24 @@ export function stepHeadline(p: PublicStep, t: T = jaT, lang: Lang = "ja"): stri
   if (p.step.title.includes(p.ward.name)) {
     return lang === "ja" ? clip(p.step.title.replace(/を申請する$|を受ける$|を受け取る$/, ""), 30) : clipIn(lang, tx(p.step, "title"), 30);
   }
+  // 区が独自の名前で呼んでいる手続きは、その名前も入れる（「カンガルー面接 中野区」のように、区の呼び名で探す人がいるため。2026-12-12）
+  //   例: 中野区の「かんがるー面接を受ける（妊娠20週以降）」→「中野区のかんがるー面接（妊婦面談）」
+  const local = lang === "ja" ? localName(p.step.title) : null;
+  if (local && p.topic) {
+    // 「妊婦支援給付金（1回目）」→ 一般の名前「妊婦支援給付金」と、回数「1回目」
+    const m = base.match(/^(.*)（([^）]*)）$/);
+    const general = m ? m[1] : base;
+    const extra = m && /\d/.test(m[2]) ? `・${m[2]}` : "";
+    // 一般の名前とほぼ同じ呼び名（「妊婦面接」と「妊婦面談」など。最初の2文字が同じ）は足さない
+    if (local.slice(0, 2) !== general.slice(0, 2) && !local.includes(general) && !general.includes(local)) return `${p.ward.name}の${local}（${general}${extra}）`;
+  }
   return t("{ward}の{topic}", { ward: wardNameIn(p.ward.code, lang) ?? p.ward.name, topic: base });
+}
+
+/** 手続きの題名から、区の呼び名を取り出す（「ままぱぱ面談（妊婦の全数面談）を受ける」→「ままぱぱ面談」）。短い名前のときだけ */
+export function localName(title: string): string | null {
+  const m = title.match(/^([^、。（）「」()]{2,12}?)(?:（[^）]*）)?を(?:受ける|申請する|受け取る|届け出る|出す)/);
+  return m ? m[1] : null;
 }
 
 /** 検索結果の題名。「東京都 <手続き> やり方」で探す人に合わせ、「やり方」を含める。先頭30文字ほどしか出ないので、地域と手続きを先に */
