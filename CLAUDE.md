@@ -158,7 +158,7 @@ data/facilities/13112.yaml       # 世田谷区の分娩施設
 data/surveys.yaml                # 完了チェック後の1問
 data/reference/postal-13.json    # 郵便番号 → 位置（scripts/build-postal.ts が作る。pnpm build:postal）
 content/articles/<slug>/{ja,en}.md  # 記事（docs/ARTICLES.md の決まりで書く）
-content/legal/                   # 利用規約・プライバシーポリシーの下書き
+content/legal/                   # 利用規約（無料・有料。2026-12-13 弁護士と協議した版）・プライバシーポリシー
 app/ lib/ components/ scripts/   # Claude Code が作成
 ```
 

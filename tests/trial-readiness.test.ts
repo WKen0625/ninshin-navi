@@ -40,7 +40,7 @@ describe("投稿の回数制限（本物のスキーマ）", () => {
   });
 });
 
-describe("利用規約・プライバシーポリシーの下書き", () => {
+describe("利用規約・プライバシーポリシー", () => {
   const read = (f: string) => readFileSync(join(ROOT, "content", "legal", f), "utf8");
 
   it("見出し・箇条書き・段落に分けられる", () => {
@@ -53,14 +53,15 @@ describe("利用規約・プライバシーポリシーの下書き", () => {
     ]);
   });
 
-  it("運営者と問い合わせ先を書いてある。利用規約はまだ下書き（【要確認】が残る）。プライバシーポリシーは公開版（2026-12-10 運営者の指示「公開してOK」）で、下書き・【要確認】は残さない", () => {
+  it("運営者と問い合わせ先を書いてある。どちらも公開版で、下書き・【要確認】は残さない（プライバシーポリシーは 2026-12-10 運営者の指示「公開してOK」、利用規約は 2026-12-13 弁護士と協議した版）", () => {
     for (const f of ["terms.md", "privacy.md"]) {
       expect(read(f)).toContain("Tsugiraku事務局");
       expect(read(f)).toContain("info@tsugiraku.jp");
       expect(read(f)).not.toContain("【運営者名】");
     }
-    expect(read("terms.md")).toContain("下書き");
-    expect(read("terms.md")).toContain("【要確認】");
+    for (const f of ["terms.md", "terms.en.md", "terms.zh.md", "terms.ko.md", "terms.ru.md"]) {
+      expect(read(f), f).not.toMatch(/下書き|【要確認】|（案）|\(draft\)|草稿|草案|초안|черновик|To be confirmed|需确认|확인 필요|Требует уточнения/);
+    }
     for (const f of ["privacy.md", "privacy.en.md", "privacy.zh.md", "privacy.ko.md", "privacy.ru.md"]) {
       expect(read(f), f).not.toMatch(/下書き|【要確認】|\(draft\)|草稿|초안|черновик|To be confirmed|需确认|확인 필요|Требует уточнения/);
       for (const w of ["A8.net", "Amazon", f === "privacy.md" ? "楽天" : "Rakuten", "Cloudflare Web Analytics"]) expect(read(f), `${f} ${w}`).toContain(w);
@@ -72,9 +73,16 @@ describe("利用規約・プライバシーポリシーの下書き", () => {
     for (const word of ["一覧にない紙", "記録（任意の1問", "メール通知", "まちがいの知らせ", "回数制限", "Cloudflare", "Supabase", "Resend", "Anthropic", "localStorage"]) expect(p, word).toContain(word);
   });
 
-  it("利用規約は、設計原則の約束（医療判断をしない・最終確認は窓口へ・謝礼なし・施設の画面に広告なし）を書いている", () => {
+  it("利用規約は、設計原則の約束（医療判断をしない・最新の情報は窓口へ・謝礼なし・施設の画面に広告なし）を書いている", () => {
     const t = read("terms.md");
-    for (const word of ["医療に関する判断や助言をしません", "最終確認", "お礼の品やポイントはありません", "広告や製品の紹介は置きません", "掲載料を受け取りません"]) expect(t, word).toContain(word);
+    for (const word of ["医療上の判断や助言を行わず", "最新の情報を確認してください", "回答に対する謝礼はありません", "広告又は商品紹介を掲載せず", "施設から掲載料を受け取りません"]) expect(t, word).toContain(word);
+  });
+
+  it("有料サービスの規約は、資格が要る業務を受けないと書き、いまは受け付けていないと示す（lib/request-service.ts は support_only のまま）", () => {
+    const t = read("terms.md");
+    expect(t).toContain("資格、登録又は許可等を有する者に限り行うことができる業務は、運営者の受託対象としません");
+    expect(t).toContain("有料サービスは、現在受け付けていません。");
+    for (const f of ["terms.en.md", "terms.zh.md", "terms.ko.md", "terms.ru.md"]) expect(read(f).split("\n").filter((l) => /^#|^>/.test(l)).length, f).toBe(t.split("\n").filter((l) => /^#|^>/.test(l)).length);
   });
 });
 

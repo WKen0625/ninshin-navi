@@ -35,7 +35,7 @@ export function SiteFooter() {
         <Link href={to("/contact")} className="link">{t.contact}</Link>
         {REQUEST_SERVICE.enabled ? <Link href={requestHref(null, null, lang)} className="link">{requestButtonLabel(lang)}</Link> : null}
         <Link href={to("/privacy")} className="link">{t.privacy}</Link>
-        <Link href={to("/terms")} className="link">{t.terms}{t.draft}</Link>
+        <Link href={to("/terms")} className="link">{t.terms}</Link>
         <Link href={to("/policy")} className="link">{t.policy}</Link>
       </nav>
     </footer>

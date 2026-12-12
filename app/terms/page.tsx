@@ -7,7 +7,7 @@ import { getT } from "@/lib/ui-dict";
 export async function generateMetadata(props: PageProps): Promise<Metadata> {
   const lang = await pageLang(props);
   const t = getT(lang);
-  return { title: t("利用規約（下書き）｜Tsugiraku Navi"), alternates: alternatesOf("/terms", lang) };
+  return { title: t("利用規約｜Tsugiraku Navi"), alternates: alternatesOf("/terms", lang) };
 }
 
 export default async function Page(props: PageProps) {

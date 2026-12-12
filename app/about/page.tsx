@@ -16,7 +16,7 @@ import { rich, type T } from "@/lib/ui-i18n";
 // 検索エンジンは「誰が書いているか・どう確かめているか」を評価に使うので、トップ・コンタクト・規約に散らばっていた事実を1ページにまとめる。
 // 書くのは、ほかのページ（利用規約・コンタクト・トップ・CLAUDE.md の設計原則）にすでにある事実だけ。
 
-const descriptionOf = (t: T) => t("Tsugirakuは、東京23区の妊娠・出産の手続き（窓口・期限・持ち物・お金）を、区・東京都・国の公式ページをもとに案内するサイトです。運営者、情報の確かめ方、しないこと、製品の紹介（PR）の扱いをまとめました。");
+const descriptionOf = (t: T) => t("Tsugirakuは、東京23区と横浜市の妊娠・出産の手続き（窓口・期限・持ち物・お金）を、区・市・都県・国の公式ページをもとに案内するサイトです。運営者、情報の確かめ方、しないこと、製品の紹介（PR）の扱いをまとめました。");
 
 export async function generateMetadata(props: PageProps): Promise<Metadata> {
   const lang = await pageLang(props);
@@ -37,7 +37,7 @@ export default async function AboutPage(props: PageProps) {
       <header className="space-y-2">
         <h1 className="h-page">{t("このサイトについて")}</h1>
         <p className="text-lg text-slate-700">
-          {t("Tsugiraku（つぎらく）は、東京23区に住む妊婦さんとご家族のための、妊娠・出産の手続きの案内サイトです。妊娠届から産後の助成まで、「次に何をするか」を、窓口・期限・持ち物・お金とあわせて出します。")}
+          {t("Tsugiraku（つぎらく）は、東京23区と横浜市に住む妊婦さんとご家族のための、妊娠・出産の手続きの案内サイトです。妊娠届から産後の助成まで、「次に何をするか」を、窓口・期限・持ち物・お金とあわせて出します。")}
         </p>
       </header>
 
@@ -50,7 +50,7 @@ export default async function AboutPage(props: PageProps) {
       <section className="space-y-3">
         <SectionHeading icon="document">{t("情報の作り方")}</SectionHeading>
         <ul className="list-disc space-y-2 pl-6 text-base">
-          <li>{t("手続きの窓口・期限・持ち物・金額は、区・東京都・国（こども家庭庁・厚生労働省など）の公式ページを読んで載せています。画面に出る数字には、出典へのリンクと「いつ確認したか」を必ず添えます。出典のない数字は、仕組みのうえで表示できません。")}</li>
+          <li>{t("手続きの窓口・期限・持ち物・金額は、区・市・都県・国（こども家庭庁・厚生労働省など）の公式ページを読んで載せています。画面に出る数字には、出典へのリンクと「いつ確認したか」を必ず添えます。出典のない数字は、仕組みのうえで表示できません。")}</li>
           <li>{t("公式ページの変更は週1回、自動で見張っています。変わっていれば、人が公式ページを読み直してから更新します。確認中のものには「確認中」と表示します。")}</li>
           <li>{t("コラム（読みもの）は、制度の数字に出典と確認日を添えます。英語版がある記事は、日本語版と同じ数字と出典を使います。")}</li>
           <li>{rich(t("入力した内容（区・出産予定日・持っている紙）は、あなたの端末の中にだけ保存します。名前もログインも要りません。くわしくは<0>保存するものと取り消し</0>へ。"), [(s) => <Link key="0" href="/privacy" className="link-inline">{s}</Link>])}</li>
