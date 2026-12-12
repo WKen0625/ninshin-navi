@@ -68,15 +68,24 @@ export default async function Home(props: PageProps) {
         <Link href="/tokyo" className="link justify-center">{t("入力しないで、区ごとの手続きを見る")}</Link>
       </section>
 
-      {/* 1-2. Tsugirakuとは？（はじめるのすぐ下。何のサイトかを、登録なし・公式の情報・管理・共有の4点で） */}
-      <section aria-labelledby="what-is" className="card space-y-4 p-5">
-        <h2 id="what-is" className="h-section">{t("Tsugirakuとは？")}</h2>
-        <p className="text-base leading-relaxed text-slate-700">{t("東京23区と横浜市の妊娠・出産の手続きを、公式の情報をもとに「次にやること」の一覧にまとめ、ひとつずつ進められるサイトです。")}</p>
-        <ul className="space-y-4">
+      {/* 1-2. Tsugirakuとは？（はじめるのすぐ下。何のサイトかを、登録なし・公式の情報・管理・共有の4点で）
+          目立たせるため、上を藍の帯（白い字・飾りの丸）にし、4点は薄い藍の枠に入れる。2026-12-13 */}
+      <section aria-labelledby="what-is" className="overflow-hidden rounded-[1.25rem] border-2 border-indigo-200 bg-white shadow-card">
+        <div className="relative overflow-hidden bg-gradient-to-br from-indigo-800 to-indigo-600 px-5 py-6 text-white">
+          <span aria-hidden="true" className="pointer-events-none absolute -top-12 -right-10 size-40 rounded-full bg-white/10" />
+          <span aria-hidden="true" className="pointer-events-none absolute -bottom-14 right-20 size-28 rounded-full bg-white/10" />
+          <p className="relative inline-flex items-center gap-2 rounded-full bg-white/15 px-3 py-1 text-sm font-bold">
+            <Icon name="check" className="size-4" />
+            {t("はじめての方へ")}
+          </p>
+          <h2 id="what-is" className="relative mt-3 text-[1.6rem] leading-tight font-bold tracking-tight">{t("Tsugirakuとは？")}</h2>
+          <p className="relative mt-2 text-base leading-relaxed text-white/90">{t("東京23区と横浜市の妊娠・出産の手続きを、公式の情報をもとに「次にやること」の一覧にまとめ、ひとつずつ進められるサイトです。")}</p>
+        </div>
+        <ul className={`grid gap-3 p-4 ${lang === "ja" ? "min-[600px]:grid-cols-2" : ""}`}>
           {ABOUT.map((a) => (
-            <li key={a.title} className="flex items-start gap-3">
+            <li key={a.title} className="flex items-start gap-3 rounded-2xl border border-indigo-100 bg-indigo-50/60 p-4">
               {/* 幅 360px 未満ではアイコンを出さず、文の幅を取る（細い列で縦長にならないように） */}
-              <span className="max-[359px]:hidden"><IconTile name={a.icon} tone="indigo" size="size-10" /></span>
+              <span className="max-[359px]:hidden"><IconTile name={a.icon} tone="hero" size="size-10" /></span>
               <span className="min-w-0 flex-1">
                 <span className="block text-base font-bold text-ink">{t(a.title)}</span>
                 <span className="block text-base text-slate-600">{t(a.body)}</span>
