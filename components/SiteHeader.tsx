@@ -111,7 +111,7 @@ export function HeaderView({ lang, path, query = "" }: { lang: Lang; path: strin
               key={tab.href}
               href={tab.href}
               aria-current={tab.active ? "page" : undefined}
-              className={`flex min-h-11 flex-1 flex-wrap items-center justify-center rounded-full px-2 text-center text-base font-bold leading-tight transition max-[359px]:px-1 max-[359px]:text-[0.9rem] ${tab.active ? "bg-indigo-700 text-white" : "text-slate-700 hover:bg-slate-50"}`}
+              className={`flex min-h-11 flex-1 flex-wrap items-center justify-center rounded-full px-2 text-center text-base font-bold leading-tight transition max-[399px]:px-1 max-[399px]:text-[0.9rem] ${tab.active ? "bg-indigo-700 text-white" : "text-slate-700 hover:bg-slate-50"}`}
             >
               {/* 言葉のかたまり（「|」で区切ったもの）の途中では折らない。2行になるときは、かたまりの間で折る */}
               {tab.label.split("|").map((part) => <span key={part} className="inline-block">{part}</span>)}
