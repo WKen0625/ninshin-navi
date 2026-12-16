@@ -36,7 +36,7 @@ export function PrintSheet() {
   const t = useT();
   const lang = useLang();
   const { state, loaded } = useFamilyState();
-  const { loaded: accessLoaded, unlocked, redeem } = useAccess();
+  const { loaded: accessLoaded, unlocked, ended, redeem } = useAccess();
   const [rules, setRules] = useState<Rules | null>(null);
   const today = todayLocal();
   const region = state?.region_code;
@@ -81,7 +81,7 @@ export function PrintSheet() {
   if (isLocked({ status: gateStatus(today), unlocked, loss: state.loss === true && state.birth_date != null })) {
     return (
       <div className="space-y-4">
-        <InviteGate what="print" hidden={0} soon={0} regionCode={state.region_code} redeem={redeem} />
+        <InviteGate what="print" hidden={0} soon={0} regionCode={state.region_code} redeem={redeem} ended={ended} />
         <Link href="/todo" className="link">{t("今週やることへ戻る")}</Link>
       </div>
     );

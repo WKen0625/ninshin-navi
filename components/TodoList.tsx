@@ -318,7 +318,7 @@ export function TodoList() {
   const today = todayLocal();
   // 招待制（lib/access.ts）: 始まっていれば、3件目から先は招待コードを入れた端末だけ
   const gate = gateStatus(today);
-  const { loaded: accessLoaded, unlocked, redeem } = useAccess();
+  const { loaded: accessLoaded, unlocked, ended, redeem } = useAccess();
 
   useEffect(() => {
     fetch(apiUrl("/api/surveys", lang))
@@ -596,7 +596,7 @@ export function TodoList() {
             );
           })()}
           {upcomingOpen.filter((a) => applyTo === "all" || classifyApplyTo(a.step.channel, a.step.region_code).includes(applyTo)).filter((a) => whoFilter === "all" || whoOf(a.step, state.assignments).who === whoFilter || (whoFilter === "partner" && whoOf(a.step, state.assignments).who === "either")).map((a) => <ActionCard key={a.step.id} action={a} today={today} emphasized={false} regionCode={state.region_code} state={state} week={state.birth_date ? null : result.gestational_week} rules={rules} onMark={mark} onSave={save} />)}
-          {locked && upcomingHidden.length > 0 ? <InviteGate hidden={upcomingHidden.length} soon={hiddenSoon} regionCode={state.region_code} redeem={redeem} /> : null}
+          {locked && upcomingHidden.length > 0 ? <InviteGate hidden={upcomingHidden.length} soon={hiddenSoon} regionCode={state.region_code} redeem={redeem} ended={ended} /> : null}
         </section>
       ) : null}
 

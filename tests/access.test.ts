@@ -41,6 +41,12 @@ describe("招待制", () => {
     expect(accessValid(null, "2027-01-01")).toBe(false);
     expect(needsRecheck(a, "2027-01-30")).toBe(false);
     expect(needsRecheck(a, "2027-01-31")).toBe(true);
+    // 期限を過ぎたら、30日を待たずに確かめ直す（契約が続いて期限が延びていれば、入れ直さずに使える）。同じ日に2回は確かめない
+    const b = { ...a, checked: "2027-03-20" };
+    expect(needsRecheck(b, "2027-03-31")).toBe(false);
+    expect(needsRecheck(b, "2027-04-01")).toBe(true);
+    expect(needsRecheck({ ...b, checked: "2027-04-01" }, "2027-04-01")).toBe(false);
+    expect(needsRecheck({ ...b, until: null }, "2027-04-01")).toBe(false);
     for (const bad of ["", "{", JSON.stringify({ code: "x", kind: "company", checked: "2027-01-01" }), JSON.stringify({ code: "TSGAB12CD34", kind: "vip", checked: "2027-01-01" }), JSON.stringify({ code: "TSGAB12CD34", kind: "invite" })]) expect(parseAccess(bad), bad).toBeNull();
     expect(parseAccess(JSON.stringify({ code: "TSGAB12CD34", kind: "invite", checked: "2027-01-01" }))?.until).toBeNull();
   });

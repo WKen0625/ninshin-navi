@@ -205,7 +205,7 @@ export function SubsidyNavi() {
   const lang = useLang();
   const { state, loaded, save } = useFamilyState();
   // 招待制（lib/access.ts）: この画面は、招待コードを入れた端末だけ。流産・死産のときは鍵をかけない
-  const { loaded: accessLoaded, unlocked, redeem } = useAccess();
+  const { loaded: accessLoaded, unlocked, ended, redeem } = useAccess();
   const today = todayLocal();
   const [data, setData] = useState<{ money: MoneyData; rules: Rules } | null>(null);
   const [failed, setFailed] = useState(false);
@@ -240,7 +240,7 @@ export function SubsidyNavi() {
     return (
       <div className="space-y-4">
         <h1 className="sr-only">{t("助成金Navi")}</h1>
-        <InviteGate what="subsidies" hidden={0} soon={0} regionCode={state.region_code} redeem={redeem} />
+        <InviteGate what="subsidies" hidden={0} soon={0} regionCode={state.region_code} redeem={redeem} ended={ended} />
       </div>
     );
   }

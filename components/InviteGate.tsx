@@ -18,8 +18,9 @@ export const publicListHref = (regionCode: string) => {
  * 招待制の案内（lib/access.ts）。「今週やること」の3件目から先の代わりに出す。
  * 招待コードを入れる欄・問い合わせ・誰でも読める区のページへの案内。
  * hidden = 出していない手続きの数、soon = そのうち期限が30日以内（過ぎたものも含む）の数
+ * ended = この端末に入れてあったコードが、使えなくなった（期限が切れた・新しいコードに変わった）
  */
-export function InviteGate({ hidden, soon, regionCode, redeem, what = "list" }: { hidden: number; soon: number; regionCode: string; redeem: (code: string) => Promise<RedeemResult>; what?: "list" | "print" | "money" | "subsidies" }) {
+export function InviteGate({ hidden, soon, regionCode, redeem, ended = false, what = "list" }: { hidden: number; soon: number; regionCode: string; redeem: (code: string) => Promise<RedeemResult>; ended?: boolean; what?: "list" | "print" | "money" | "subsidies" }) {
   const t = useT();
   const [code, setCode] = useState("");
   const [busy, setBusy] = useState(false);
@@ -56,6 +57,7 @@ export function InviteGate({ hidden, soon, regionCode, redeem, what = "list" }: 
         </div>
       </div>
       <div className="space-y-4 p-5">
+        {ended ? <p role="status" className="notice notice-warn">{t("この端末に入れてあった招待コードは、使えなくなりました（期限が切れたか、新しいコードに変わりました）。コードを受け取った先にお確かめください。")}</p> : null}
         {soon > 0 ? (
           <p className="notice notice-warn">
             {t("見えていない手続きのうち{n}件は、期限が30日以内です。区の手続きの一覧は、どなたでも読めます。", { n: soon })}{" "}

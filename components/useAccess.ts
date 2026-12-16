@@ -15,11 +15,13 @@ export type RedeemResult = "ok" | "invalid" | "busy" | "failed";
 
 /**
  * 招待制（lib/access.ts）: この端末が、招待コードで開いてあるか。
- * loaded になるまでは「まだわからない」。30日ごとに、コードがまだ有効かを確かめ直す（つながらないときは、そのまま使える）。
+ * loaded になるまでは「まだわからない」。30日ごとと、端末に残した期限を過ぎたときに、コードがまだ有効かを確かめ直す（つながらないときは、そのまま）。
  */
 export function useAccess() {
   const [access, setAccess] = useState<Access | null>(null);
   const [loaded, setLoaded] = useState(false);
+  /** 確かめ直したら、この端末のコードが使えなくなっていた（期限が切れた・止められた）。この画面を開いているあいだだけ覚えておく */
+  const [ended, setEnded] = useState(false);
   const today = todayLocal();
 
   const store = useCallback((next: Access | null) => {
@@ -41,7 +43,10 @@ export function useAccess() {
     const saved = a;
     ask(saved.code, false)
       .then(async (res) => {
-        if (res.status === 404) return store(null);
+        if (res.status === 404) {
+          setEnded(true);
+          return store(null);
+        }
         if (!res.ok) return;
         const r = (await res.json()) as Reply;
         if (r.ok && r.kind) store({ code: saved.code, kind: r.kind, until: r.until ?? null, checked: todayLocal() });
@@ -61,6 +66,7 @@ export function useAccess() {
         const r = (await res.json()) as Reply;
         if (!r.ok || !r.kind) return "invalid";
         store({ code, kind: r.kind, until: r.until ?? null, checked: todayLocal() });
+        setEnded(false);
         return "ok";
       } catch {
         return "failed";
@@ -69,5 +75,5 @@ export function useAccess() {
     [store],
   );
 
-  return { loaded, access, unlocked: accessValid(access, today), redeem, clear: () => store(null) };
+  return { loaded, access, unlocked: accessValid(access, today), ended, redeem, clear: () => store(null) };
 }

@@ -42,8 +42,11 @@ export function parseAccess(raw: string | null): Access | null {
 export const accessValid = (a: Access | null, today: string): a is Access => a != null && (a.until == null || today <= a.until);
 
 const daysBetween = (from: string, to: string) => Math.round((Date.parse(`${to}T00:00:00Z`) - Date.parse(`${from}T00:00:00Z`)) / 86400000);
-/** 30日ごとに、コードがまだ有効かをサーバーに確かめ直す */
-export const needsRecheck = (a: Access, today: string) => daysBetween(a.checked, today) >= 30;
+/**
+ * 30日ごとに、コードがまだ有効かをサーバーに確かめ直す。
+ * 端末に残した期限を過ぎたときも確かめる（1日に1回まで）: 契約が続いて期限が延びていれば、コードを入れ直さずにそのまま使える。
+ */
+export const needsRecheck = (a: Access, today: string) => daysBetween(a.checked, today) >= 30 || (a.until != null && today > a.until && a.checked < today);
 
 /** この画面に鍵をかけるか。流産・死産の手続きにはかけない */
 export const isLocked = (o: { status: GateStatus; unlocked: boolean; loss: boolean }) => o.status === "on" && !o.unlocked && !o.loss;
