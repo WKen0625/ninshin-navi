@@ -8,6 +8,7 @@ import { tx } from "@/lib/data-i18n-core";
 import { toFamily } from "@/lib/family-state";
 import type { Lang } from "@/lib/i18n";
 import { journeyOf, PHASE_INFO, PHASES } from "@/lib/journey";
+import { gateStatus, isLocked } from "@/lib/access";
 import { expandHeldDocuments, regionChain, resolveNextActions } from "@/lib/next-actions";
 import { apiUrl } from "@/lib/lang-href";
 import type { Rules } from "@/lib/rules";
@@ -16,6 +17,8 @@ import { wardNameIn } from "@/lib/wards";
 import { suggestWho, WHO_LABEL } from "@/lib/who";
 import { Icon } from "./Icon";
 import { JourneyMap } from "./JourneyMap";
+import { InviteGate } from "./InviteGate";
+import { useAccess } from "./useAccess";
 import { useLang, useT } from "./UiLang";
 import { todayLocal, useFamilyState } from "./useFamilyState";
 
@@ -33,6 +36,7 @@ export function PrintSheet() {
   const t = useT();
   const lang = useLang();
   const { state, loaded } = useFamilyState();
+  const { loaded: accessLoaded, unlocked, redeem } = useAccess();
   const [rules, setRules] = useState<Rules | null>(null);
   const today = todayLocal();
   const region = state?.region_code;
@@ -72,7 +76,16 @@ export function PrintSheet() {
       </div>
     );
   }
-  if (!view) return <p className="text-base">{t("読み込み中…")}</p>;
+  if (!view || !accessLoaded) return <p className="text-base">{t("読み込み中…")}</p>;
+  // 招待制（lib/access.ts）: 1枚の一覧には全部の手続きが出るので、招待コードを入れた端末だけ。流産・死産の手続きには鍵をかけない
+  if (isLocked({ status: gateStatus(today), unlocked, loss: state.loss === true && state.birth_date != null })) {
+    return (
+      <div className="space-y-4">
+        <InviteGate what="print" hidden={0} soon={0} regionCode={state.region_code} redeem={redeem} />
+        <Link href="/todo" className="link">{t("今週やることへ戻る")}</Link>
+      </div>
+    );
+  }
   const weekLabel = state.birth_date ? t("出産後") : t("妊娠{week}週", { week: view.result.gestational_week });
   // 区の名前は画面の言語で（日本語のページは入力のときの名前のまま）
   const regionName = lang === "ja" ? state.region_name : wardNameIn(state.region_code, lang) ?? state.region_name;

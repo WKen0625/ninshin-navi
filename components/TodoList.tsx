@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import Link from "@/components/LangLink";
+import { ACCESS_GATE, gateStatus, isLocked, splitLocked } from "@/lib/access";
 import { applyWindowOf } from "@/lib/apply-window";
 import { downloadIcs, eventOfStep, googleCalendarUrl, icsOf, reentryEvents } from "@/lib/calendar";
 import { APPLY_TO_LABEL, classifyApplyTo, type ApplyTo } from "@/lib/apply-to";
@@ -23,6 +24,7 @@ import { ApplyToChips, ApplyWindowBox, isApplication } from "./ApplyWindow";
 import { ContactBox, ContactList } from "./ContactBox";
 import { Disclosure } from "./Disclosure";
 import { Icon, IconTile, SectionHeading, type IconName, type Tone } from "./Icon";
+import { InviteGate } from "./InviteGate";
 import { JourneyMap } from "./JourneyMap";
 import { TARGET_ICON } from "./CounterGrid";
 import { DocumentGuide } from "./DocumentGuide";
@@ -32,6 +34,7 @@ import { RequestLink } from "./RequestLink";
 import { SourceLink } from "./SourceLink";
 import { StatusBadge } from "./StatusBadge";
 import { SurveyCard } from "./SurveyCard";
+import { useAccess } from "./useAccess";
 import { useLang, useT } from "./UiLang";
 import { getDeviceId, todayLocal, useFamilyState, useNotifyAvailable } from "./useFamilyState";
 
@@ -313,6 +316,9 @@ export function TodoList() {
   const [panel, setPanel] = useState<Tile["panel"] | null>(null);
   const notifyAvailable = useNotifyAvailable();
   const today = todayLocal();
+  // 招待制（lib/access.ts）: 始まっていれば、3件目から先は招待コードを入れた端末だけ
+  const gate = gateStatus(today);
+  const { loaded: accessLoaded, unlocked, redeem } = useAccess();
 
   useEffect(() => {
     fetch(apiUrl("/api/surveys", lang))
@@ -339,13 +345,18 @@ export function TodoList() {
     [state, rules, today],
   );
 
-  if (!loaded) return <p className="text-base">{t("読み込み中…")}</p>;
+  if (!loaded || (gate === "on" && !accessLoaded)) return <p className="text-base">{t("読み込み中…")}</p>;
   if (!state) {
     return <EmptyState icon="flag" title={t("次にやること")} body={t("住んでいる区と予定日を入れると、次にやる手続きが期限の日付つきで出ます。")} />;
   }
   if (failed) return <p className="notice notice-warn">{t("情報を読み込めませんでした。少し待ってから開き直してください。")}</p>;
   if (!result || !rules) return <p className="text-base">{t("読み込み中…")}</p>;
 
+  const loss = state.loss === true && state.birth_date != null;
+  // 鍵をかけるのは「次にやること」の1件を含めて FREE 件より先。流産・死産の手続きにはかけない
+  const locked = isLocked({ status: gate, unlocked, loss });
+  const { open: upcomingOpen, hidden: upcomingHidden } = splitLocked(result.upcoming, ACCESS_GATE.freeItems - (result.current ? 1 : 0), locked);
+  const shownIds = new Set([...(result.current ? [result.current.step.id] : []), ...upcomingOpen.map((a) => a.step.id)]);
   const stepById = new Map(rules.steps.map((s) => [s.id, s]));
   // カレンダー: 日付のある手続きをまとめて .ics に（期限の7日前に通知の印）
   // 区の名前は画面の言語で（日本語のページは入力のときの名前のまま）
@@ -354,21 +365,25 @@ export function TodoList() {
   const held = expandHeldDocuments(familyNow.held_documents, rules.documents);
   const windows = new Map(result.actions.map((a) => [a.step.id, applyWindowOf(a.step, { ...familyNow, held_documents: held }, rules.documents, t)]));
   const events = [
-    ...result.actions.map((a) => eventOfStep(a.step, windows.get(a.step.id)!, regionName, t)).filter((e) => e != null),
+    ...result.actions.filter((a) => !locked || shownIds.has(a.step.id)).map((a) => eventOfStep(a.step, windows.get(a.step.id)!, regionName, t)).filter((e) => e != null),
     ...reentryEvents(state, typeof window === "undefined" ? undefined : window.location.origin, t, lang),
   ];
-  const loss = state.loss === true && state.birth_date != null;
   const provisional = state.due_date_basis != null && state.due_date_basis !== "known";
   const journey = journeyOf({ steps: rules.steps, regions: rules.regions, family: familyNow, progress: state.progress, actions: result.actions, current: result.current });
   const weekLabel = state.birth_date ? (loss ? t("妊娠を終えた") : t("出産後")) : t("妊娠{week}週", { week: result.gestational_week });
   const finished = state.progress.filter((p) => stepById.has(p.step_id));
   const mark = (step: Step, status: "done" | "not_applicable") => save(markStep(state, step, status, today));
   // 期限が近いもの（東京アプリの「重要なお知らせ」の型）: 次にやること以外で、期限の日付があるものを近い順に3件
-  const soon = result.upcoming
+  const soon = upcomingOpen
     .map((a) => ({ a, until: windows.get(a.step.id)?.until?.date ?? null }))
     .filter((x): x is { a: NextAction; until: string } => x.until != null)
     .sort((x, y) => x.until.localeCompare(y.until))
     .slice(0, 3);
+  // 鍵の先にある手続きのうち、期限が30日以内（過ぎたものも）の数。案内に出して、誰でも読める区のページへ送る
+  const hiddenSoon = upcomingHidden.filter((a) => {
+    const until = windows.get(a.step.id)?.until?.date;
+    return until != null && daysBetween(today, until) <= 30;
+  }).length;
 
   // 完了チェック直後に、任意で1問だけ（設計原則7）。「該当しない」のときは出さない。答えた／答えないと決めたら二度と出さない。
   const asking = state.progress
@@ -439,6 +454,12 @@ export function TodoList() {
         )}
       </section>
 
+      {gate === "announced" && !unlocked && !loss ? (
+        <p className="notice notice-info">
+          {t("{date}から、「今週やること」は{free}件までどなたでも、その先は招待制になります。区の手続きの一覧は、これまでどおりどなたでも読めます。", { date: fmt(ACCESS_GATE.startsOn!, lang), free: ACCESS_GATE.freeItems })}{" "}
+          <Link href="/contact#invite" className="link-inline">{t("招待について問い合わせる")}</Link>
+        </p>
+      ) : null}
       {provisional && !state.birth_date ? (
         <p className="notice notice-info">{t("予定日は仮です（{basis}）。病院で予定日がわかったら「変更」から直してください。", { basis: t(BASIS_LABEL[state.due_date_basis!]) })}</p>
       ) : null}
@@ -551,6 +572,8 @@ export function TodoList() {
       {result.upcoming.length > 0 ? (
         <section aria-labelledby="later" className="space-y-3">
           <h2 id="later" className="h-section">{t("このあとの手続き（{n}件）", { n: result.upcoming.length })}</h2>
+          {/* 鍵がかかっているあいだは1件しか出ないので、絞り込みは出さない */}
+          {locked ? null : (
           <div role="group" aria-label={t("担当で絞る")} className="flex gap-1 rounded-full bg-slate-200/70 p-1">
             {(["all", "partner", "mother"] as const).map((w) => (
               <button key={w} type="button" aria-pressed={whoFilter === w} onClick={() => setWhoFilter(w)} className={segment(whoFilter === w)}>
@@ -558,8 +581,9 @@ export function TodoList() {
               </button>
             ))}
           </div>
+          )}
           {(() => {
-            const present = new Set(result.upcoming.flatMap((a) => classifyApplyTo(a.step.channel, a.step.region_code)));
+            const present = new Set(upcomingOpen.flatMap((a) => classifyApplyTo(a.step.channel, a.step.region_code)));
             if (present.size < 2) return null;
             const options: (ApplyTo | "all")[] = ["all", ...(["ward", "tokyo", "national", "employer", "facility"] as ApplyTo[]).filter((k) => present.has(k))];
             return (
@@ -571,7 +595,8 @@ export function TodoList() {
               </label>
             );
           })()}
-          {result.upcoming.filter((a) => applyTo === "all" || classifyApplyTo(a.step.channel, a.step.region_code).includes(applyTo)).filter((a) => whoFilter === "all" || whoOf(a.step, state.assignments).who === whoFilter || (whoFilter === "partner" && whoOf(a.step, state.assignments).who === "either")).map((a) => <ActionCard key={a.step.id} action={a} today={today} emphasized={false} regionCode={state.region_code} state={state} week={state.birth_date ? null : result.gestational_week} rules={rules} onMark={mark} onSave={save} />)}
+          {upcomingOpen.filter((a) => applyTo === "all" || classifyApplyTo(a.step.channel, a.step.region_code).includes(applyTo)).filter((a) => whoFilter === "all" || whoOf(a.step, state.assignments).who === whoFilter || (whoFilter === "partner" && whoOf(a.step, state.assignments).who === "either")).map((a) => <ActionCard key={a.step.id} action={a} today={today} emphasized={false} regionCode={state.region_code} state={state} week={state.birth_date ? null : result.gestational_week} rules={rules} onMark={mark} onSave={save} />)}
+          {locked && upcomingHidden.length > 0 ? <InviteGate hidden={upcomingHidden.length} soon={hiddenSoon} regionCode={state.region_code} redeem={redeem} /> : null}
         </section>
       ) : null}
 

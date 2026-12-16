@@ -1,3 +1,4 @@
+import { InviteInfo } from "@/components/InviteInfo";
 import type { Metadata } from "next";
 import Link from "@/components/LangLink";
 import { Icon, IconTile, type IconName, type Tone } from "@/components/Icon";
@@ -66,6 +67,8 @@ export default async function Home(props: PageProps) {
         <p className="text-base text-slate-600">{t("区と予定日を入れるだけ。名前もログインも要りません。")}</p>
         <Link href="/navi" className="btn btn-primary w-full">{t("はじめる（約1分）")}</Link>
         <Link href="/tokyo" className="link justify-center">{t("入力しないで、区ごとの手続きを見る")}</Link>
+        {/* 招待制の知らせ（lib/access.ts。始める日が決まるまでは出ない） */}
+        <InviteInfo where="top" />
       </section>
 
       {/* 1-2. Tsugirakuとは？（はじめるのすぐ下。何のサイトかを、登録なし・公式の情報・管理・共有の4点で）

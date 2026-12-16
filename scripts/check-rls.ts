@@ -29,7 +29,7 @@ async function main() {
   const del = await db.from("facilities").delete().eq("id", "ncchd").select();
   check("facilities を消せない", del.error != null || (del.data?.length ?? 0) === 0, del.error?.message ?? `${del.data?.length}行を削除`);
 
-  for (const table of ["profiles", "held_documents", "step_progress", "booking_reports", "cost_reports", "product_reports", "document_suggestions", "source_watch", "notification_subscriptions", "rate_limits", "feedback", "utm_visits"]) {
+  for (const table of ["profiles", "held_documents", "step_progress", "booking_reports", "cost_reports", "product_reports", "document_suggestions", "source_watch", "notification_subscriptions", "rate_limits", "feedback", "utm_visits", "invite_codes"]) {
     const { data, error } = await db.from(table).select("*").limit(1);
     check(`${table} を読めない`, error != null || (data?.length ?? 0) === 0, error?.message ?? `${data?.length}行`);
   }
@@ -43,6 +43,8 @@ async function main() {
   check("回数制限の関数を公開の鍵で呼べない", rpc.error != null, rpc.error?.message ?? "呼べてしまった");
   const utm = await db.rpc("utm_hit", { p_source: "rls-check", p_medium: "", p_campaign: "", p_content: "", p_path: "/" });
   check("宣伝のリンクを数える関数を公開の鍵で呼べない", utm.error != null, utm.error?.message ?? "呼べてしまった");
+  const invite = await db.rpc("invite_redeem", { p_hash: "rls-check", p_count: false });
+  check("招待コードを確かめる関数を公開の鍵で呼べない", invite.error != null, invite.error?.message ?? "呼べてしまった");
 
   for (const view of ["v_booking_stats", "v_cost_stats", "v_source_urls"]) {
     const { error } = await db.from(view).select("*").limit(1);

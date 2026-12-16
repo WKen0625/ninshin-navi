@@ -1,3 +1,4 @@
+import { InviteInfo } from "@/components/InviteInfo";
 import type { Metadata } from "next";
 import Link from "@/components/LangLink";
 import { FeedbackLink } from "@/components/FeedbackLink";
@@ -56,6 +57,9 @@ export default async function ContactPage(props: PageProps) {
           {t("メールには、体調・健診の結果・母子手帳の番号など、健康にかかわることを書かないでください。医療の相談は、医療機関へ。")}
         </p>
       </section>
+
+      {/* 招待制の問い合わせ（lib/access.ts。始める日が決まるまでは出ない） */}
+      <InviteInfo where="contact" contact={area.contact} />
 
       {/* 手続きの相談（lib/request-service.ts。公開の設定が入のときだけ出る） */}
       {REQUEST_SERVICE.enabled ? (

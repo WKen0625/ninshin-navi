@@ -16,6 +16,7 @@
     "watch:run": "tsx --conditions=react-server --env-file-if-exists=.env.local scripts/source-watch.ts",
     "watch:report": "tsx --conditions=react-server --env-file-if-exists=.env.local scripts/source-watch.ts --report",
     "utm:report": "tsx --env-file-if-exists=.env.local scripts/utm.ts",
+    "invite": "tsx --conditions=react-server --env-file-if-exists=.env.local scripts/invite.ts",
     "feedback:list": "tsx --env-file-if-exists=.env.local scripts/feedback.ts",
     "preflight": "pnpm seed:check && pnpm typecheck && pnpm test && pnpm db:check-rls && pnpm watch:report",
     "layout:check": "node scripts/layout-check.cjs",
