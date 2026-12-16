@@ -119,7 +119,8 @@ describe("ページとコラム", () => {
   it("日本語のすべてのページに、外国語の版（app/[lang]/…）がある", () => {
     const pages = (dir: string): string[] => readdirSync(dir).flatMap((f) => {
       const p = join(dir, f);
-      if (statSync(p).isDirectory()) return ["api", "[lang]", "articles"].includes(f) ? [] : pages(p);
+      // for-companies: 企業の人事・総務向けの案内。日本語だけ（2026-12-16。下書きで、検索にも出していない）
+      if (statSync(p).isDirectory()) return ["api", "[lang]", "articles", "for-companies"].includes(f) ? [] : pages(p);
       return f === "page.tsx" ? [p] : [];
     });
     const missing = pages("app").map((p) => p.replace(/^app/, "app/[lang]")).filter((p) => !existsSync(p));

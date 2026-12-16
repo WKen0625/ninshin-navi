@@ -26,7 +26,7 @@ export function InviteInfo({ where, contact }: { where: "top" | "contact"; conta
   const free = ACCESS_GATE.freeItems;
   const lead =
     status === "on"
-      ? t("「今週やること」は{free}件まで、どなたでも使えます。その先は招待制です。", { free })
+      ? t("「今週やること」は{free}件まで、どなたでも使えます。その先と、「お金の見通し」「助成金Navi」は招待制です。", { free })
       : t("{date}から、「今週やること」は{free}件までどなたでも、その先は招待制になります。", { date: fmtDate(lang, ACCESS_GATE.startsOn!), free });
 
   if (where === "top") {

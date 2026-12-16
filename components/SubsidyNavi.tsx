@@ -1,5 +1,8 @@
 "use client";
 
+import { gateStatus, isLocked } from "@/lib/access";
+import { InviteGate } from "./InviteGate";
+import { useAccess } from "./useAccess";
 import { useEffect, useMemo, useState } from "react";
 import { DOCUMENT_FROM_LABEL, FORM_FROM_LABEL, type ApplyGuide } from "@/lib/apply-guide";
 import { applyWindowOf } from "@/lib/apply-window";
@@ -201,6 +204,8 @@ export function SubsidyNavi() {
   const t = useT();
   const lang = useLang();
   const { state, loaded, save } = useFamilyState();
+  // 招待制（lib/access.ts）: この画面は、招待コードを入れた端末だけ。流産・死産のときは鍵をかけない
+  const { loaded: accessLoaded, unlocked, redeem } = useAccess();
   const today = todayLocal();
   const [data, setData] = useState<{ money: MoneyData; rules: Rules } | null>(null);
   const [failed, setFailed] = useState(false);
@@ -227,9 +232,17 @@ export function SubsidyNavi() {
     return judgeItems({ subsidies: data.money.subsidies, steps, preferences: state.preferences });
   }, [state, data]);
 
-  if (!loaded) return <p className="text-base">{t("読み込み中…")}</p>;
+  if (!loaded || !accessLoaded) return <p className="text-base">{t("読み込み中…")}</p>;
   if (!state) {
     return <EmptyState icon="document" tone="violet" title={t("助成金Navi")} body={t("住んでいる区と予定日を入れると、もらえるお金と、どこに何を出すかが出ます。")} />;
+  }
+  if (isLocked({ status: gateStatus(todayLocal()), unlocked, loss: state.loss === true && state.birth_date != null })) {
+    return (
+      <div className="space-y-4">
+        <h1 className="sr-only">{t("助成金Navi")}</h1>
+        <InviteGate what="subsidies" hidden={0} soon={0} regionCode={state.region_code} redeem={redeem} />
+      </div>
+    );
   }
   if (failed) return <p className="notice notice-warn">{t("情報を読み込めませんでした。少し待ってから開き直してください。")}</p>;
   if (!data) return <p className="text-base">{t("読み込み中…")}</p>;

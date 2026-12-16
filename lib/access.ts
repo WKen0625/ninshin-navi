@@ -1,5 +1,6 @@
 // 招待制（2026-12-16 運営者の指示）。
 // 「今週やること」は FREE 件まで、どなたでも。その先は、招待コード（企業が契約した社員向けのコード・個別の招待）を入れた端末だけ。
+// 「お金の見通し」「助成金Navi」「1枚の印刷」も、招待コードを入れた端末だけ（「病院と締切」は誰でも）。
 // コードの無い人には「お問い合わせください」と案内する。メールアドレスなどの登録は要らない（コードを1回入れるだけ）。
 //
 // ■ 守ること
@@ -8,8 +9,8 @@
 // - 鍵をかけた先に期限の近い手続きがあるときは、件数を伝え、誰でも読める区のページへ案内する（期限を知らずに過ぎることがないように）。
 // - 始める前に、サイトで知らせる（利用規約 第7条「重要な影響がある変更は、実施前にお知らせ」）。startsOn を先の日付にすると、その日までは予告だけが出る。
 
-/** startsOn: 招待制を始める日（YYYY-MM-DD、日本時間）。null のあいだは何も変わらない */
-export const ACCESS_GATE: { startsOn: string | null; freeItems: number } = { startsOn: null, freeItems: 2 };
+/** startsOn: 招待制を始める日（YYYY-MM-DD、日本時間）。null のあいだは何も変わらない。2026-12-16 に開始（運営者の指示「もうはじめて良い」。予告の期間は置かなかった） */
+export const ACCESS_GATE: { startsOn: string | null; freeItems: number } = { startsOn: "2026-12-16", freeItems: 2 };
 
 export type GateStatus = "off" | "announced" | "on";
 export const gateStatus = (today: string, gate: { startsOn: string | null } = ACCESS_GATE): GateStatus =>

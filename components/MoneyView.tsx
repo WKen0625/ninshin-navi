@@ -1,5 +1,8 @@
 "use client";
 
+import { gateStatus, isLocked } from "@/lib/access";
+import { InviteGate } from "./InviteGate";
+import { useAccess } from "./useAccess";
 import { useEffect, useMemo, useState } from "react";
 import { tx } from "@/lib/data-i18n-core";
 import { periodIn } from "@/lib/facilities";
@@ -135,6 +138,8 @@ export function MoneyView() {
   const t = useT();
   const lang = useLang();
   const { state, loaded, save } = useFamilyState();
+  // 招待制（lib/access.ts）: この画面は、招待コードを入れた端末だけ。流産・死産のときは鍵をかけない
+  const { loaded: accessLoaded, unlocked, redeem } = useAccess();
   const today = todayLocal();
   const [data, setData] = useState<{ money: MoneyData; rules: Rules } | null>(null);
   const [failed, setFailed] = useState(false);
@@ -165,9 +170,17 @@ export function MoneyView() {
     );
   }, [state, data, facility, children, wantsEpidural, t]);
 
-  if (!loaded) return <p className="text-base">{t("読み込み中…")}</p>;
+  if (!loaded || !accessLoaded) return <p className="text-base">{t("読み込み中…")}</p>;
   if (!state) {
     return <EmptyState icon="money" tone="green" title={t("お金の見通し")} body={t("住んでいる区と予定日を入れると、出産にかかる費用から、もらえるお金を引いた目安が出ます。")} />;
+  }
+  if (isLocked({ status: gateStatus(todayLocal()), unlocked, loss: state.loss === true && state.birth_date != null })) {
+    return (
+      <div className="space-y-4">
+        <h1 className="sr-only">{t("お金の見通し")}</h1>
+        <InviteGate what="money" hidden={0} soon={0} regionCode={state.region_code} redeem={redeem} />
+      </div>
+    );
   }
   if (failed) return <p className="notice notice-warn">{t("情報を読み込めませんでした。少し待ってから開き直してください。")}</p>;
   if (!data) return <p className="text-base">{t("読み込み中…")}</p>;

@@ -100,7 +100,8 @@ export function HeaderView({ lang, path, query = "" }: { lang: Lang; path: strin
           <span className="text-xl font-bold text-ink max-[359px]:text-lg">Tsugiraku</span>
           <span className="sr-only">{t.tagline}</span>
         </Link>
-        <LangMenu lang={lang} path={path} query={query} />
+        {/* 企業向けの案内（/for-companies）は日本語だけなので、言語の切り替えは出さない */}
+        {path === "/for-companies" ? null : <LangMenu lang={lang} path={path} query={query} />}
       </div>
       {app ? null : (
         // 幅 360px 未満では、タブの左右の余白を詰め、文字を少し小さくする（「コンタクト」を1行に、「負担軽減コラム」を2行に収める）

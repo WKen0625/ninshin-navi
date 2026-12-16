@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>Tsugiraku 企業・団体向けのご案内（案）</title>
+<!--
+  人事・総務の方に渡す A4・1枚の資料（案）。2026-12-16 運営者の指示「人事向けのページと資料の案を作って」。
+  PDF にする: Chrome で開いて印刷（A4・余白なし・背景のグラフィックあり）。または
+    "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --no-pdf-header-footer --print-to-pdf=out.pdf docs/sales/hr-one-pager.html
+  書いてよいこと・だめなことは app/for-companies/page.tsx の先頭と docs/marketing/promotion-rules.md。
+  数字（259件・23件・10件）は 2026-12-16 のサイトの数。直すときはサイトの数に合わせる。料金は決まっていないので書かない。
+-->
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Noto Sans JP", Arial, sans-serif; color: #1e1b4b; font-size: 9pt; line-height: 1.48; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .page { width: 210mm; height: 297mm; padding: 0; overflow: hidden; position: relative; }
+  .hero { background: linear-gradient(135deg, #3730a3, #4f46e5); color: #fff; padding: 8mm 14mm 6mm; position: relative; overflow: hidden; }
+  .hero::after { content: ""; position: absolute; right: -18mm; top: -22mm; width: 62mm; height: 62mm; border-radius: 50%; background: rgba(255,255,255,.10); }
+  .brand { display: flex; align-items: center; gap: 3mm; font-weight: 700; font-size: 12pt; }
+  .mark { width: 8mm; height: 8mm; border-radius: 2mm; background: #fff; display: grid; place-items: center; }
+  .mark svg { width: 5mm; height: 5mm; }
+  .chip { display: inline-block; margin-top: 3mm; padding: .8mm 3mm; border-radius: 99px; background: rgba(255,255,255,.16); font-size: 8.5pt; font-weight: 700; }
+  h1 { margin: 2mm 0 1.4mm; font-size: 16.5pt; line-height: 1.3; letter-spacing: .01em; }
+  .lead { margin: 0; font-size: 9pt; color: rgba(255,255,255,.92); max-width: 165mm; }
+  .body { padding: 4.6mm 14mm 0; }
+  h2 { margin: 0 0 1.5mm; font-size: 10.4pt; display: flex; align-items: center; gap: 2mm; }
+  h2::before { content: ""; width: 1.4mm; height: 4.2mm; border-radius: 1mm; background: #4338ca; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; }
+  .box { border: .35mm solid #c7d2fe; border-radius: 2.6mm; padding: 2.4mm 3.4mm; background: #fff; }
+  .box.tint { background: #eef2ff; }
+  .box b.t { display: block; font-size: 9pt; margin-bottom: .5mm; }
+  .box p { margin: 0; color: #334155; }
+  ul { margin: 0; padding-left: 4.2mm; color: #334155; }
+  li { margin: .3mm 0; }
+  section { margin-bottom: 4.2mm; }
+  .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.2mm; }
+  .pt { border: .3mm solid #e0e7ff; background: #f5f7ff; border-radius: 2.4mm; padding: 2mm 2.8mm; }
+  .pt b { display: block; font-size: 8.8pt; margin-bottom: .3mm; }
+  .pt span { color: #475569; font-size: 7.9pt; line-height: 1.4; display: block; }
+  .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2.2mm; }
+  .step { border: .3mm solid #e2e8f0; border-radius: 2.4mm; padding: 2mm 2.6mm; background: #fff; }
+  .num { display: inline-grid; place-items: center; width: 4.6mm; height: 4.6mm; border-radius: 50%; background: #4338ca; color: #fff; font-weight: 700; font-size: 7.8pt; margin-right: 1.2mm; }
+  .step b { font-size: 8.6pt; }
+  .step span:not(.num) { display: block; margin-top: .5mm; color: #475569; font-size: 7.8pt; line-height: 1.4; }
+  .strong { border: .5mm solid #4338ca; background: #eef2ff; border-radius: 2.6mm; padding: 2.4mm 3.4mm; }
+  .strong b.t { font-size: 9.6pt; display: block; margin-bottom: .5mm; }
+  .foot { position: absolute; left: 14mm; right: 14mm; bottom: 6mm; }
+  .contact { display: flex; justify-content: space-between; align-items: center; gap: 6mm; background: #1e1b4b; color: #fff; border-radius: 2.6mm; padding: 2.6mm 4.4mm; }
+  .contact b { font-size: 10pt; }
+  .contact .r { text-align: right; font-size: 9.6pt; font-weight: 700; }
+  .contact small { display: block; font-weight: 400; font-size: 7.8pt; color: rgba(255,255,255,.85); }
+  .src { margin: 1.6mm 0 0; font-size: 6.3pt; color: #64748b; line-height: 1.4; }
+  .draft { position: absolute; right: 14mm; top: 8mm; z-index: 2; border: .4mm solid rgba(255,255,255,.8); color: #fff; border-radius: 1.6mm; padding: .6mm 2.4mm; font-size: 8.5pt; font-weight: 700; }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="draft">案（2026年12月16日）</div>
+  <div class="hero">
+    <div class="brand">
+      <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="#4338ca" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+      Tsugiraku（つぎらく）
+    </div>
+    <span class="chip">企業・団体の人事・総務の方へ</span>
+    <h1>社員の妊娠・出産の手続きを、会社の福利厚生に</h1>
+    <p class="lead">Tsugiraku は、東京23区と横浜市に住む人が、妊娠・出産の手続きを「次にやること」の一覧で確かめられるサイトです。会社の招待コードがあれば、社員とご家族がすべての機能を使えます。</p>
+  </div>
+
+  <div class="body">
+    <section>
+      <h2>会社が知らせることと、社員が自分で調べること</h2>
+      <div class="two">
+        <div class="box">
+          <b class="t">会社が知らせること（法律で決まっていること）</b>
+          <ul>
+            <li>妊娠・出産を申し出た社員に、育児休業などの制度を個別に知らせ、取るかどうかの意向を面談などで確かめる（事業主の義務）<sup>※1</sup></li>
+            <li>2025年10月1日から、勤務時間や勤務地などの希望を個別に聞き、配慮することも義務に<sup>※2</sup></li>
+          </ul>
+        </div>
+        <div class="box tint">
+          <b class="t">社員が自分で調べること</b>
+          <p>妊娠届、妊婦健診の受診票、出生届、児童手当、自治体の助成など、区役所・市役所に出す手続きは、左の「会社が知らせること」には入っていません<sup>※3</sup>。区や市によって窓口・期限・金額が違います。<b>Tsugiraku は、この部分を公式の情報をもとに一覧にします。</b></p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Tsugiraku でできること</h2>
+      <div class="grid3">
+        <div class="pt"><b>次にやることが、期限の順にわかる</b><span>住んでいる区と出産予定日を入れると、妊娠届から産後の助成まで、いまやる手続きが期限の日付つきで出ます。</span></div>
+        <div class="pt"><b>公式の情報だけ。出典と確認日つき</b><span>区・市・都県・国の公式ページを読んで載せています。金額と期限には、出典と確認した日を添えています。</span></div>
+        <div class="pt"><b>勤務先・健康保険に出す手続きも</b><span>出産手当金、育児休業給付金、産休・育休中の社会保険料の免除なども、同じ一覧に並びます。</span></div>
+        <div class="pt"><b>パートナーと同じ一覧を見られる</b><span>リンクを送るだけで、配偶者のスマホにも同じ一覧を写せます。男性の社員にも使えます。</span></div>
+        <div class="pt"><b>5つの言語</b><span>日本語・英語・中国語・韓国語・ロシア語（外国語はAIによる訳。金額と期限は日本語のページか窓口で確認）。</span></div>
+        <div class="pt"><b>登録なし</b><span>社員は、名前もメールアドレスも登録しません。予定日などの入力は、本人の端末の中にだけ保存されます。</span></div>
+      </div>
+      <p style="margin:1.4mm 0 0; color:#475569; font-size:7.7pt;">掲載している手続き: 東京23区の区ごとの手続き 259件、国・東京都の共通の手続き 23件（うち勤務先・健康保険が窓口のもの 10件）、横浜市の手続き（2026年12月16日時点）</p>
+    </section>
+
+    <section>
+      <div class="strong">
+        <b class="t">会社に伝わるのは「使い始めた端末の数」だけです</b>
+        <ul>
+          <li><b>だれが使ったかは、会社にも Tsugiraku にも伝わりません。</b>妊娠をまだ会社に伝えていない社員も、安心して使えます。</li>
+          <li>予定日・住んでいる区・手続きの進み具合は、社員の端末の中にだけ保存されます。社員の名簿の受け渡しも要りません。</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>導入の流れ</h2>
+      <div class="steps">
+        <div class="step"><span class="num">1</span><b>お問い合わせ</b><span>会社の名前と、社員のおおよその人数をお知らせください。</span></div>
+        <div class="step"><span class="num">2</span><b>招待コードを発行</b><span>会社ごとに1つ。使える期間と、端末の数の上限を決められます。</span></div>
+        <div class="step"><span class="num">3</span><b>社内にお知らせ</b><span>コードとサイトの場所を伝えるだけ。お知らせ文のひな形をお渡しします。</span></div>
+        <div class="step"><span class="num">4</span><b>社員がコードを入れる</b><span>自分のスマホで1回入れると、その端末ですべての機能が使えます。</span></div>
+      </div>
+    </section>
+
+    <section style="margin-bottom:0">
+      <h2>先に知っておいていただきたいこと</h2>
+      <ul>
+        <li><b>対応している地域は、東京23区と横浜市です。</b>会社の場所ではなく、社員が住んでいる区・市で決まります。</li>
+        <li><b>会社の制度の説明の代わりにはなりません。</b>育児休業などの個別のお知らせと意向の確認は、これまでどおり会社で行ってください。</li>
+        <li>医療の判断、書類の作成・提出の代行はしません。最終の確認は、区・市の窓口、医療機関、健康保険でお願いしています。</li>
+      </ul>
+    </section>
+  </div>
+
+  <div class="foot">
+    <div class="contact">
+      <div><b>導入のご相談</b><small>料金と契約の形は、お問い合わせのうえでご案内します。</small></div>
+      <div class="r">info@tsugiraku.jp<small>https://www.tsugiraku.jp ／ Tsugiraku事務局</small></div>
+    </div>
+    <p class="src">※1 厚生労働省 育児休業制度特設サイト「育児休業」 https://www.mhlw.go.jp/seisakunitsuite/bunya/koyou_roudou/koyoukintou/ryouritsu/ikuji/childcare/ ／ ※2 同「法改正のポイント」 https://www.mhlw.go.jp/seisakunitsuite/bunya/koyou_roudou/koyoukintou/ryouritsu/ikuji/law-amendment/ ／ ※3 ※1・※2のページに挙がっている事項で確認（いずれも2026年12月16日に確認）</p>
+  </div>
+</div>
+</body>
+</html>

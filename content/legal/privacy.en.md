@@ -2,7 +2,7 @@ This is a reference translation. The Japanese version is the official text.
 
 # Privacy Policy
 
-Last updated: December 12, 2026
+Last updated: December 16, 2026
 
 ## 1. Operator
 
@@ -75,12 +75,19 @@ To prevent many posts in a short time, we save the IP address hashed together wi
 
 If you send an email from "Ask the Tsugiraku team" or "Contact", the Operator receives your email address and what is written in the message in the Operator's own email. It is not saved on the site's server. It is used only to respond to your request or inquiry. Please do not write your full name, address, or My Number in the first email.
 
+### 4.7 Invitation codes (only if you enter one)
+
+The items after the first two in "This week's to-do", "Money outlook", "Subsidy Navi", and the one-page print can be used on a device where an invitation code has been entered. When you enter an invitation code, the code is sent to the server to check whether it is valid. The only thing kept on the server is, for each code, the number of devices that have started using it. No name, no email address, and no record of who used it is kept. Even with a code you received from your employer, your employer is not told who used it (the only thing given to an employer is the number of devices that started using the code).
+
+The code you enter is also saved on your device (localStorage), and about every 30 days the server checks whether it is still valid. You can delete it from the device on the "Records and consent" screen.
+
 ## 5. Purposes of use
 
 - Providing the Service (what to do this week, hospitals and deadlines, a rough guide to money, email notifications)
 - Providing totals to users in the same area (4.2)
 - Correcting mistakes in system data, and improving the list of documents
 - Responding to requests and inquiries received by email (4.6)
+- Checking whether an invitation code is valid (4.7)
 - Preventing improper use
 - Improving the guidance using totals of which pages are read most (7.)
 
@@ -120,6 +127,7 @@ Showing ads does not change the content or order of the procedure guidance.
 - 4.3: Until you stop the notifications.
 - 4.5: 1 day.
 - 4.6: Deleted by the Operator within 2 years after the response is finished.
+- 4.7: Only the count for each code is kept on the server. It is deleted by the Operator within 2 years after the code's period of use ends. The code on your device can be deleted from the screen.
 
 ## 9. Requests for disclosure, correction, deletion, and so on
 
@@ -134,4 +142,5 @@ If you are a minor, please use the Service after talking with a parent or guardi
 
 When the content changes, we will announce it on the Service's screen.
 
+- December 16, 2026: We started the invitation system and added how invitation codes are handled (4.7).
 - December 12, 2026: We changed the company that delivers the site and provides access analysis from Vercel to Cloudflare (6. and 7.).

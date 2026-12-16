@@ -19,7 +19,7 @@ export const publicListHref = (regionCode: string) => {
  * 招待コードを入れる欄・問い合わせ・誰でも読める区のページへの案内。
  * hidden = 出していない手続きの数、soon = そのうち期限が30日以内（過ぎたものも含む）の数
  */
-export function InviteGate({ hidden, soon, regionCode, redeem, what = "list" }: { hidden: number; soon: number; regionCode: string; redeem: (code: string) => Promise<RedeemResult>; what?: "list" | "print" }) {
+export function InviteGate({ hidden, soon, regionCode, redeem, what = "list" }: { hidden: number; soon: number; regionCode: string; redeem: (code: string) => Promise<RedeemResult>; what?: "list" | "print" | "money" | "subsidies" }) {
   const t = useT();
   const [code, setCode] = useState("");
   const [busy, setBusy] = useState(false);
@@ -49,6 +49,8 @@ export function InviteGate({ hidden, soon, regionCode, redeem, what = "list" }: 
           <p className="text-base text-slate-700">
             {what === "print"
               ? t("1枚にまとめた一覧の印刷は、招待コードをお持ちの方だけが使えます。")
+              : what === "money" || what === "subsidies"
+              ? t("「{name}」は、招待コードをお持ちの方だけが使えます。「今週やること」は{free}件まで、どなたでも使えます。", { name: what === "money" ? t("お金の見通し") : t("助成金Navi"), free: ACCESS_GATE.freeItems })
               : t("「今週やること」は{free}件まで、どなたでも使えます。このあとの{n}件は、招待コードをお持ちの方だけが見られます。", { free: ACCESS_GATE.freeItems, n: hidden })}
           </p>
         </div>
