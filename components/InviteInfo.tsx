@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { ACCESS_GATE, gateStatus, type GateStatus } from "@/lib/access";
 import { fmtDate } from "@/lib/ui-i18n";
+import Link from "next/link";
 import { Icon } from "./Icon";
 import { useLang, useT } from "./UiLang";
 import { todayLocal } from "./useFamilyState";
@@ -50,6 +51,12 @@ export function InviteInfo({ where, contact }: { where: "top" | "contact"; conta
         <a href={mail(t("招待コードについて"), t("住んでいる区・市: "))} className="btn btn-ghost"><Icon name="mail" className="size-5" />{t("招待コードについて")}</a>
         <a href={mail(t("企業・団体での利用（人事・総務の方）"), t("会社・団体の名前: \nご担当の方のお名前: \n社員の人数（おおよそ）: "))} className="btn btn-ghost"><Icon name="building" className="size-5" />{t("企業・団体での利用（人事・総務の方）")}</a>
       </div>
+      {/* 企業・団体向けの案内は日本語だけなので、日本語の画面にだけ出す */}
+      {lang === "ja" ? (
+        <p className="text-base text-slate-700">
+          人事・総務の方へ: 導入のメリット・しくみ・流れは、<Link href="/for-companies" className="link-inline">企業・団体の方へ</Link>にまとめています。
+        </p>
+      ) : null}
     </section>
   );
 }

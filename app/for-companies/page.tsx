@@ -5,10 +5,11 @@ import { Icon, IconTile, SectionHeading, type IconName, type Tone } from "@/comp
 import { classifyApplyTo } from "@/lib/apply-to";
 import { getPublicModel } from "@/lib/rules";
 import { loadServiceArea } from "@/lib/service-area";
+import { OG_IMAGE } from "@/lib/site";
 
 // 企業・団体（人事・総務）向けの案内。2026-12-16 運営者の指示「企業を先に。人事にアプローチしたい」。
-// ■ いまは下書き: 検索に出さない（noindex）・サイトのどこからもリンクしない。運営者の確認のあとで公開する。
-// ■ 日本語だけ（読むのは日本の会社の人事・総務）。外国語の版は作っていない。
+// ■ 2026-12-17 に公開（運営者の指示「人事向けページを公開して」）: 検索に出す・サイトマップに入れる・日本語の画面下とコンタクトからリンクする。
+// ■ 日本語だけ（読むのは日本の会社の人事・総務）。外国語の版は作っていない。だから、外国語の画面からはリンクしない（1ページ＝1言語）。
 // ■ 書いてよいこと（docs/marketing/promotion-rules.md）
 //   - 対応地域は「東京23区と横浜市」。社員の住んでいる場所で決まる（勤務地ではない）
 //   - 法律の話は、厚生労働省のページで確かめたことだけ（LAW の url と verified）。会社の義務を Tsugiraku が代わりに果たすようには書かない
@@ -21,10 +22,14 @@ import { loadServiceArea } from "@/lib/service-area";
 //   - ほかの区・市は「ご要望があれば追加します」（運営者の指示）。いま対応しているようには書かない
 export const revalidate = 86400;
 
+const TITLE = "企業・団体の方へ｜社員の妊娠・出産の手続きを福利厚生に｜Tsugiraku";
+const DESCRIPTION = "東京23区と横浜市に住む社員とご家族が、妊娠・出産の手続きを期限つきで確かめられる Tsugiraku を、会社の招待コードで使えるようにします。だれが使ったかは、会社に伝わりません。";
+
 export const metadata: Metadata = {
-  title: "企業・団体の方へ｜社員の妊娠・出産の手続きを福利厚生に｜Tsugiraku",
-  description: "東京23区と横浜市に住む社員とご家族が、妊娠・出産の手続きを期限つきで確かめられる Tsugiraku を、会社の招待コードで使えるようにします。だれが使ったかは、会社に伝わりません。",
-  robots: { index: false, follow: false },
+  title: TITLE,
+  description: DESCRIPTION,
+  alternates: { canonical: "/for-companies" },
+  openGraph: { images: [OG_IMAGE], title: TITLE, description: DESCRIPTION, url: "/for-companies" },
 };
 
 /** 厚生労働省のページで確かめたこと（verified の日に読んだ。数字や義務の中身を足すときは、先にページを読む） */
@@ -117,8 +122,6 @@ export default async function ForCompaniesPage() {
 
   return (
     <div className="space-y-8">
-      <p className="notice notice-warn">このページは下書きです（公開前。検索には出ません）。</p>
-
       {/* 1. 何のページか（東京アプリの最初の画面の型: 何の案内か1行・大きなボタン1つ） */}
       <section className="card space-y-5 px-5 py-7 text-center">
         <p className="text-base font-bold text-indigo-800">企業・団体の人事・総務の方へ</p>

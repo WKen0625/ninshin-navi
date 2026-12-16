@@ -107,6 +107,9 @@ describe("サイトマップと robots.txt", () => {
     for (const bad of ["/todo", "/hospitals", "/money", "/subsidies", "/print", "/share", "/privacy", "/notify", "/api/"]) {
       expect(urls.some((u) => new URL(u).pathname.replace(/^\/(en|zh|ko|ru)(?=\/)/, "").startsWith(bad)), bad).toBe(false);
     }
+    // 企業・団体向けの案内は日本語だけ（外国語の版は無い）
+    expect(urls).toContain("https://www.tsugiraku.jp/for-companies");
+    expect(urls.some((u) => /\/(en|zh|ko|ru)\/for-companies/.test(u))).toBe(false);
     // 区の手続きの数だけページがある（5言語。2026-12-10 から外国語の版もある）
     const wardPages = [...m.wardSteps.values()].flat().length;
     expect(urls.filter((u) => /^(\/(en|zh|ko|ru))?\/tokyo\/(?!common|compare)[a-z]+\/[^/]+$/.test(new URL(u).pathname)).length).toBe(wardPages * 5);

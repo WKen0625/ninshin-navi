@@ -33,6 +33,8 @@ export function SiteFooter() {
         <Link href={to("/junbi")} className="link">{t.junbi}</Link>
         <Link href={to("/about")} className="link">{t.about}</Link>
         <Link href={to("/contact")} className="link">{t.contact}</Link>
+        {/* 企業・団体向けの案内は日本語だけなので、日本語の画面にだけ出す */}
+        {lang === "ja" ? <Link href="/for-companies" className="link">企業・団体の方へ</Link> : null}
         {REQUEST_SERVICE.enabled ? <Link href={requestHref(null, null, lang)} className="link">{requestButtonLabel(lang)}</Link> : null}
         <Link href={to("/privacy")} className="link">{t.privacy}</Link>
         <Link href={to("/terms")} className="link">{t.terms}</Link>

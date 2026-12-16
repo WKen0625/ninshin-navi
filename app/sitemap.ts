@@ -35,6 +35,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...everyLang("/junbi", { changeFrequency: "monthly", priority: 0.9 }, 0.5),
     ...everyLang("/about", { changeFrequency: "yearly", priority: 0.4 }, 0.3),
     ...everyLang("/contact", { changeFrequency: "yearly", priority: 0.3 }, 0.2),
+    // 企業・団体（人事・総務）向けの案内。日本語だけ
+    { url: absUrl("/for-companies"), changeFrequency: "monthly" as const, priority: 0.7 },
     ...everyLang("/terms", { changeFrequency: "yearly", priority: 0.2 }, 0.1),
     ...everyLang("/policy", { changeFrequency: "yearly", priority: 0.2 }, 0.1),
     // 制度の公開ページ
