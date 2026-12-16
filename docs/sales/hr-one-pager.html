@@ -14,7 +14,7 @@
   @page { size: A4; margin: 0; }
   * { box-sizing: border-box; }
   html, body { margin: 0; padding: 0; }
-  body { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Noto Sans JP", Arial, sans-serif; color: #1e1b4b; font-size: 9pt; line-height: 1.48; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Noto Sans JP", Arial, sans-serif; color: #1e1b4b; font-size: 8.6pt; line-height: 1.42; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   .page { width: 210mm; height: 297mm; padding: 0; overflow: hidden; position: relative; }
   .hero { background: linear-gradient(135deg, #3730a3, #4f46e5); color: #fff; padding: 8mm 14mm 6mm; position: relative; overflow: hidden; }
   .hero::after { content: ""; position: absolute; right: -18mm; top: -22mm; width: 62mm; height: 62mm; border-radius: 50%; background: rgba(255,255,255,.10); }
@@ -34,7 +34,7 @@
   .box p { margin: 0; color: #334155; }
   ul { margin: 0; padding-left: 4.2mm; color: #334155; }
   li { margin: .3mm 0; }
-  section { margin-bottom: 4.2mm; }
+  section { margin-bottom: 3.3mm; }
   .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.2mm; }
   .pt { border: .3mm solid #e0e7ff; background: #f5f7ff; border-radius: 2.4mm; padding: 2mm 2.8mm; }
   .pt b { display: block; font-size: 8.8pt; margin-bottom: .3mm; }
@@ -46,6 +46,14 @@
   .step span:not(.num) { display: block; margin-top: .5mm; color: #475569; font-size: 7.8pt; line-height: 1.4; }
   .strong { border: .5mm solid #4338ca; background: #eef2ff; border-radius: 2.6mm; padding: 2.4mm 3.4mm; }
   .strong b.t { font-size: 9.6pt; display: block; margin-bottom: .5mm; }
+  .merit { border: .5mm solid #4338ca; border-radius: 2.8mm; overflow: hidden; background: #fff; }
+  .merit .mh { background: #4338ca; color: #fff; font-weight: 700; font-size: 10.2pt; padding: 1.5mm 3.4mm; }
+  .merit.co { border-color: #047857; }
+  .merit.co .mh { background: #047857; }
+  .merit ol { margin: 0; padding: 2mm 3.4mm 2.2mm 7.4mm; color: #1e1b4b; }
+  .merit li { margin: 0 0 1.2mm; }
+  .merit li b { display: block; font-size: 9.4pt; }
+  .merit li span { display: block; color: #475569; font-size: 8pt; line-height: 1.4; }
   .foot { position: absolute; left: 14mm; right: 14mm; bottom: 6mm; }
   .contact { display: flex; justify-content: space-between; align-items: center; gap: 6mm; background: #1e1b4b; color: #fff; border-radius: 2.6mm; padding: 2.6mm 4.4mm; }
   .contact b { font-size: 10pt; }
@@ -70,6 +78,26 @@
 
   <div class="body">
     <section>
+      <div class="two">
+        <div class="merit">
+          <div class="mh">社員とご家族のメリット</div>
+          <ol>
+            <li><b>助成金・給付の申請もれを防ぐ</b><span>対象になりうる助成・給付と、申請の期限・窓口が一覧に出ます。知らないまま期限を過ぎることを防ぐ助けになります。</span></li>
+            <li><b>手続きの負担を軽くする</b><span>必要な書類・窓口・持ち物を1か所で確認。迷ったときはメールで相談できます（案内のみ。書いて出すのはご本人）。</span></li>
+            <li><b>自分の状況に合った「次にやること」がわかる</b><span>区・予定日・手元の書類に合わせて、申請する項目と次の一手が期限の順に出ます。</span></li>
+          </ol>
+        </div>
+        <div class="merit co">
+          <div class="mh">会社・人事のメリット</div>
+          <ol>
+            <li><b>産休・育休中の社員からの問い合わせを減らす</b><span>役所の手続きや給付など、身の回りの手続きを社員が自分で確かめられます。人事・総務への問い合わせを減らす助けになります。</span></li>
+            <li><b>使われている状況を、数で把握できる</b><span>会社のコードを使い始めた端末の数をお知らせします。だれが使ったかや、一人ひとりの状況は、会社には伝わりません。</span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section>
       <h2>会社が知らせることと、社員が自分で調べること</h2>
       <div class="two">
         <div class="box">
@@ -87,25 +115,11 @@
     </section>
 
     <section>
-      <h2>Tsugiraku でできること</h2>
+      <h2>Tsugiraku のしくみ</h2>
       <div class="grid3">
-        <div class="pt"><b>次にやることが、期限の順にわかる</b><span>住んでいる区と出産予定日を入れると、妊娠届から産後の助成まで、いまやる手続きが期限の日付つきで出ます。</span></div>
         <div class="pt"><b>公式の情報だけ。出典と確認日つき</b><span>区・市・都県・国の公式ページを読んで載せています。金額と期限には、出典と確認した日を添えています。</span></div>
         <div class="pt"><b>勤務先・健康保険に出す手続きも</b><span>出産手当金、育児休業給付金、産休・育休中の社会保険料の免除なども、同じ一覧に並びます。</span></div>
-        <div class="pt"><b>パートナーと同じ一覧を見られる</b><span>リンクを送るだけで、配偶者のスマホにも同じ一覧を写せます。男性の社員にも使えます。</span></div>
-        <div class="pt"><b>5つの言語</b><span>日本語・英語・中国語・韓国語・ロシア語（外国語はAIによる訳。金額と期限は日本語のページか窓口で確認）。</span></div>
-        <div class="pt"><b>登録なし</b><span>社員は、名前もメールアドレスも登録しません。予定日などの入力は、本人の端末の中にだけ保存されます。</span></div>
-      </div>
-      <p style="margin:1.4mm 0 0; color:#475569; font-size:7.7pt;">掲載している手続き: 東京23区の区ごとの手続き 259件、国・東京都の共通の手続き 23件（うち勤務先・健康保険が窓口のもの 10件）、横浜市の手続き（2026年12月16日時点）</p>
-    </section>
-
-    <section>
-      <div class="strong">
-        <b class="t">会社に伝わるのは「使い始めた端末の数」だけです</b>
-        <ul>
-          <li><b>だれが使ったかは、会社にも Tsugiraku にも伝わりません。</b>妊娠をまだ会社に伝えていない社員も、安心して使えます。</li>
-          <li>予定日・住んでいる区・手続きの進み具合は、社員の端末の中にだけ保存されます。社員の名簿の受け渡しも要りません。</li>
-        </ul>
+        <div class="pt"><b>パートナーと共有・5つの言語</b><span>リンクを送るだけで、配偶者のスマホにも同じ一覧を写せます。日本語・英語・中国語・韓国語・ロシア語（外国語はAIによる訳）。</span></div>
       </div>
     </section>
 
@@ -122,9 +136,9 @@
     <section style="margin-bottom:0">
       <h2>先に知っておいていただきたいこと</h2>
       <ul>
-        <li><b>対応している地域は、東京23区と横浜市です。</b>会社の場所ではなく、社員が住んでいる区・市で決まります。</li>
-        <li><b>会社の制度の説明の代わりにはなりません。</b>育児休業などの個別のお知らせと意向の確認は、これまでどおり会社で行ってください。</li>
-        <li>医療の判断、書類の作成・提出の代行はしません。最終の確認は、区・市の窓口、医療機関、健康保険でお願いしています。</li>
+        <li><b>だれが使ったかは、会社にも Tsugiraku にも伝わりません。</b>社員は名前もメールアドレスも登録しません。妊娠をまだ会社に伝えていない社員も、安心して使えます。</li>
+        <li><b>対応している地域は、東京23区と横浜市です</b>（社員が住んでいる区・市で決まります）。<b>ほかの区・市は、ご要望があれば追加します。</b></li>
+        <li><b>会社の制度の説明の代わりにはなりません。</b>育児休業などの個別のお知らせは、これまでどおり会社で行ってください。医療の判断、書類の作成・提出の代行もしません。</li>
       </ul>
     </section>
   </div>
