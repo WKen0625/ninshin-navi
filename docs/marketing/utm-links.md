@@ -13,7 +13,7 @@
 
 | 印 | 意味 | 使う言葉 |
 |---|---|---|
-| utm_source | どこに載せたか | instagram / threads / x / line / whatsapp / facebook / tiktok / youtube / note / flyer |
+| utm_source | どこに載せたか | instagram / threads / x / line / whatsapp / facebook / tiktok / youtube / note / flyer / email / form |
 | utm_medium | 載せ方 | social（投稿・プロフィール）/ message（LINE などのメッセージ）/ qr（チラシなど紙）/ ad（広告） |
 | utm_campaign | 企画の名前 | intro（紹介動画）/ profile（プロフィール欄）/ 企画ごとに決める |
 | utm_content | 細かい区別（任意） | story1 / post2 など |
@@ -33,3 +33,5 @@
 | WhatsApp で送る（英語） | https://www.tsugiraku.jp/en?utm_source=whatsapp&utm_medium=message&utm_campaign=intro |
 | Facebook のグループ（英語） | https://www.tsugiraku.jp/en?utm_source=facebook&utm_medium=social&utm_campaign=intro |
 | チラシの QR | https://www.tsugiraku.jp/?utm_source=flyer&utm_medium=qr&utm_campaign=intro |
+| 企業向けのメール（人事・総務あて） | https://www.tsugiraku.jp/for-companies?utm_source=email&utm_medium=message&utm_campaign=hr-outreach |
+| 企業のお問い合わせフォームに書く | https://www.tsugiraku.jp/for-companies?utm_source=form&utm_medium=message&utm_campaign=hr-outreach |
