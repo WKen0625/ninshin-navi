@@ -14,3 +14,6 @@ content/articles/ALL.md
 .wrangler
 .dev.vars
 lib/generated/vfs-data.js
+
+# 送り先の会社の一覧・送った記録（公開のリポジトリに入れない）
+docs/sales/送り先/
